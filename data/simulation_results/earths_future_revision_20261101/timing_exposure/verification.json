@@ -1,0 +1,74 @@
+{
+  "complete": true,
+  "historical_sequences": 52669,
+  "common_counterfactual_sequences": 52669,
+  "counterfactual_excluded": 0,
+  "recorded_eligibility": [
+    {
+      "protocol": "spatial",
+      "recorded_windows": 22887,
+      "eligible_decomposition": 22887,
+      "excluded": 0
+    },
+    {
+      "protocol": "temporal_2011",
+      "recorded_windows": 7593,
+      "eligible_decomposition": 7593,
+      "excluded": 0
+    }
+  ],
+  "controlled_eligible_sequences": 21655,
+  "controlled_excluded_sequences": 1232,
+  "exposure_replay_max_error_d": 3.019806626980426e-14,
+  "independent_overlap_sample_max_error_d": 0.0,
+  "decomposition_residual_max_d": 0.0,
+  "example": {
+    "u": 3340,
+    "unit": "iowa:u003353",
+    "source": "C2D2",
+    "country": "FR",
+    "en_zone": "MDS",
+    "year": 2019,
+    "sowing_date": "2019-04-29",
+    "selection": "Spatial recorded MDS window nearest its median observed exposure, then median duration, then u"
+  },
+  "definitions": {
+    "primary_threshold_c": 30,
+    "thresholds_c": [
+      25,
+      30,
+      35
+    ],
+    "controlled_start_and_duration_shifts_d": [
+      -10,
+      -5,
+      0,
+      5,
+      10
+    ],
+    "control_definition": "Shift flowering date and change flowering-to-milk duration independently under fixed daily weather",
+    "attribution": "Symmetric two-factor/Shapley accounting; split interaction equally over the two change orders",
+    "aggregation": "Average comparisons within sequence, sequences within observation location, then equal locations",
+    "interpretation": "Signed accounting contributions and controlled sensitivities, not variance shares or uncertainty probabilities",
+    "counterfactual_exclusions": "All four swapped windows must be positive, finite and within archived weather; never clip",
+    "bootstrap": "2000 whole-weather-cell resamples of location means; conditional on fixed predictions",
+    "example_selection": "Spatial recorded MDS window nearest its median observed exposure, then median duration, then u"
+  },
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/unit_exposures.csv.gz": "e99f857ab6b42cc9860946746b373c7165dad4192a620b0a0eebc2045ad53ae8",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/native_exposure_records.csv.gz": "d961f9ff286640ef29a2929361fe22c69acc005c93eb9238816fe704cc1907c4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/iowa_beta_qc_20261029/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/weather/iowa_beta_qc_20261029/native_inputs.npz": "5cd1cc5528e83f4df7d154de223fd44fc369cee857616f1b215e1e196c8b5fb5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/timing_exposure.py": "b8c93a2ae9bc552a4e9df48e1ac6e2a38366cf1f4994230e0cf5cccdcb5a8c9b"
+  },
+  "output_sha256": {
+    "recorded_window_contributions.csv.gz": "efd4d03030a7513b110c31989e6ba1cb6dd3079a28096aa091671d2ef642ad4e",
+    "pairwise_contributions.csv.gz": "eaab9091ddd10908be5a77f7b712159614174780674b7e74d380bced182e8c4a",
+    "contribution_summary.csv": "7b2d2e976ec94dd0913f007bf12c601cf6563cd5a29ea6ee4dd4055608efa81d",
+    "example_weather.csv": "95c92489bef32fe79d05089bda5f839ade0c4332709b4d1b48ac7f5f73f8ba23",
+    "recorded_window_eligibility.csv": "7e2984117a029e83d469b53b19fc1163f80b1d177f30fb31742b0c9903e235aa",
+    "controlled_sensitivity.csv": "bb22bb2be080de79d2ced1e6c343e33eb521ebc86bb5e6688f8642785d97a5a8",
+    "controlled_baselines.csv.gz": "d432b4f1c4790301166396dddc7bd3414595a9aefe347005b5f6cc8c900f251c",
+    "example_windows.csv": "f0980ea5dd4b77b9f1c644008461f121164d7876e57ff4557fd23e01d84a3cea"
+  }
+}

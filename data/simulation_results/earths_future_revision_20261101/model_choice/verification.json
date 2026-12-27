@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "sequences": 52669,
+  "locations": 4521,
+  "aggregation": "Sequence means within observation location, then equal-location regional means",
+  "dates": "Days after recorded sowing; common sowing dates make between-model differences identical to calendar-date differences",
+  "interpretation": "Descriptive model disagreement under identical historical weather, not observation errors or yield effects",
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/unit_exposures.csv.gz": "e99f857ab6b42cc9860946746b373c7165dad4192a620b0a0eebc2045ad53ae8",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/verification.json": "e99740c35d5fbbcff64d41aad7eee2bef8c06021751d18bda8d795b6528bc196",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/overall_exposures.csv": "559342883b1775359c87904bac7a272d311864d7c1932d178eaf3921e8277b25",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/zone_exposures.csv": "3eb95b3fa8edf2df2bc0a7290a17aee93fa9b1ea2186f4e6ef5a0db05328fd55",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_beta_qc_20261029/analysis/day_overall.csv": "148003d0fe27693874190633c444e243bd6ac56f3c356d72e415568a30e8a5df",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_beta_qc_20261029/analysis/day_en.csv": "a637d4c147d8d12537de4b06b57a03b15961286b2098a83b67e3acd9f11485c3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/model_choice.py": "9420602e46cacf1285b5b6156168673288f8bfe739453fa25a233dc5afbc5fc7"
+  },
+  "output_sha256": {
+    "location_means.csv": "4e830cf7fa4417407b03e9b2656772c8d6dd3207a0b9f5d8f24c8435906caf79",
+    "regional_means.csv": "c7311b4fa91c5a65d19cbba3621d0009eac0e22abc37cbb042d20377cd0127c3",
+    "regional_contrasts.csv": "a7fb8f764f221ca93dfc1ceae176d18b39dbac2f31339c50a66259a1a3f7a395",
+    "regional_spread.csv": "52cc6cba5bc4e6f22fafb4d9f5e166f430e340d79ce552963aa690eb6324178a"
+  },
+  "independent_published_exposure_replay": true
+}

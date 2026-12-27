@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "method": "Independent nested group means, no evaluation-weight helper",
+  "checked_estimates": 1512,
+  "maximum_absolute_difference_d": 5.9188209888816345e-12,
+  "inputs": {
+    "evaluation_scores.csv": "e1e0db5c9a5ce8b886ebfb9c2a4d5977a33d74a6f634caee059aab2dc2c460bf",
+    "frozen_date_records.csv.gz": "3e56feedc94f42b2d16bb9b2be784cc90deaf0d6fffbba8ee826fcb00681be55"
+  },
+  "verification_source_sha256": "d2a0695f8be773bac0c2aea4c61c771366f4d7400aff43f7ccc5ffbed13e7abc"
+}

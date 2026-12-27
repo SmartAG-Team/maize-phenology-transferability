@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "replicates": 2000,
+  "date_error_policy": "Both DWD and C2D2 use simulated arrival minus recorded day",
+  "original_operator_sensitivity": true,
+  "bootstrap": "Shared whole-weather-cell Exp(1) multipliers, renormalized within fixed target strata",
+  "source_files": {
+    "code/research/earths_future_revision/source_balance.py": "05b10adceea5c69b6ab0bab3e4aa586cdec74251f0356af5afc1d6b2f997208e",
+    "data/phen_ob/iowa_beta_qc_20261029/labels.csv.gz": "f767b20c14acc5895e5522c8e717e91f535db3105ec8b584240c3ecd73c8c1fd",
+    "data/simulation_results/iowa_beta_qc_20261029/analysis/day_predictions.csv.gz": "a00effb42470a621fe879332ff32428736496d3d094f9a8237cf139dffc8e175",
+    "data/simulation_results/earths_future_revision_20261101/observations/native_exposure_records.csv.gz": "d961f9ff286640ef29a2929361fe22c69acc005c93eb9238816fe704cc1907c4"
+  },
+  "files": {
+    "frozen_date_records.csv.gz": "3e56feedc94f42b2d16bb9b2be784cc90deaf0d6fffbba8ee826fcb00681be55",
+    "evaluation_scores.csv": "e1e0db5c9a5ce8b886ebfb9c2a4d5977a33d74a6f634caee059aab2dc2c460bf",
+    "evaluation_support.json": "d3b0c7f3fd072106e6c89b18e2038ca7afc4785b8e8f0931c66bea0c0b8fd53b",
+    "evaluation_support.csv": "63ac788e7faaef09f4d2a99bce6b5d75159f094e4c351658c99d1490ab1c78b5",
+    "source_composition.csv": "1ba6ee35ecfeb49ab4bc5f3fcacf73f6af07cbef4ac0f7f5f86a7dbfd714dcb2"
+  }
+}

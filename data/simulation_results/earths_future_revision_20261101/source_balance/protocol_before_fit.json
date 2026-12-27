@@ -1,0 +1,49 @@
+{
+  "version": "source_balance_20261108",
+  "source_masses": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "cases": [
+    "spatial_f0_w0.25",
+    "spatial_f1_w0.25",
+    "spatial_f2_w0.25",
+    "spatial_f3_w0.25",
+    "spatial_f4_w0.25",
+    "temporal_f0_w0.25_before2011"
+  ],
+  "families": [
+    "T",
+    "nonlinear_T",
+    "residual_RF",
+    "residual_MLP",
+    "thermal_transformer"
+  ],
+  "initial_updates": 320,
+  "target": "Simulated arrival minus recorded day after sowing for DWD and C2D2 alike",
+  "fitting": "Separate source-specific stage/location/year/record hierarchy, then declared source mass",
+  "benchmark": "Original model parameters and observation operators remain preserved",
+  "evaluation": [
+    "record",
+    "source",
+    "location",
+    "zone_location",
+    "shared",
+    "DWD",
+    "C2D2"
+  ],
+  "common_support": "Shared recorded years and source-stage-zone strata present in both sources",
+  "uncertainty": "2000 whole-weather-cell exponential multiplier bootstrap replicates; fixed fits",
+  "source_only_tuning": true,
+  "test_response_selection": false,
+  "curvature_grid": [
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "budget_extensions": "Existing source-only rule through 2560",
+  "manuscript_policy": "Report balanced findings and material limitations; archive every result"
+}

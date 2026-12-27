@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "verified_fitted_bundles": 18,
+  "models": 90,
+  "independent_score_checks": 756,
+  "maximum_absolute_difference_d": 6.352252057695296e-12,
+  "checks": [
+    "Original outer and tuning memberships unchanged",
+    "Whole-group test exclusion",
+    "Current calibration/model dependencies and source input tables match pre-fit fingerprints",
+    "Declared source mass in training, tuning and final fitting",
+    "Source-only normalizers and nested teachers",
+    "Common finite records across every source mass and family",
+    "Independent nested-mean scoring"
+  ],
+  "verification_source_sha256": "d2a0695f8be773bac0c2aea4c61c771366f4d7400aff43f7ccc5ffbed13e7abc"
+}

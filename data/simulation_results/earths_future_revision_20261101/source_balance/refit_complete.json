@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "source_masses": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "cases": 6,
+  "families": [
+    "T",
+    "nonlinear_T",
+    "residual_RF",
+    "residual_MLP",
+    "thermal_transformer"
+  ],
+  "independent_fits": 18,
+  "common_finite_across_all_masses_and_models": true,
+  "source_files": {
+    "code/research/earths_future_revision/source_balance.py": "05b10adceea5c69b6ab0bab3e4aa586cdec74251f0356af5afc1d6b2f997208e",
+    "code/research/earths_future_revision/source_balance_fit.py": "69bfbc489c80d8cccf63325ec291ecd79f76d98501aa64b57904d3601c85261b"
+  },
+  "files": {
+    "refit_scores.csv": "9565f0efd081310293ee98feae50888aaee2c16adccce1528b2b123931166f5d",
+    "refit_predictions.csv.gz": "ff1e2a10365c850c059bfd39b1c7f95f6da9eaf6519f180e04ed1f9e158bb043",
+    "refit_support.json": "d951c2d3c53652f619303c2bf6f8e00273a6d207dabf81c9e99bef37b4e00db7",
+    "refit_weight_contrasts.csv": "477e578345e4d46cd0f73b8ab9a523dedc8a10781d96665cb40db4d5d35debc4",
+    "refit_availability.csv": "859537f31a489c7293908313b44c8939af69acfab74b4e92716c7e6e1e711e61"
+  }
+}

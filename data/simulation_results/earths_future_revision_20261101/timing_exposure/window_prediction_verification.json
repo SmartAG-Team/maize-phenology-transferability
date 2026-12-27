@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/recorded_window_contributions.csv.gz": "efd4d03030a7513b110c31989e6ba1cb6dd3079a28096aa091671d2ef642ad4e",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/iowa_beta_qc_20261029/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/window_prediction_figure.py": "87bb71ebd08b57f19f1210e9b2e9078191ad9dc5cac49fc8df8790b7d9f79206"
+  },
+  "output_sha256": {
+    "window_prediction_scores.csv": "ba4b7977a80f2d6d808c4a540b6a77819abba18edda458bf970ad627f4a1b581"
+  },
+  "interpretation": "Absolute discrepancies from recorded flowering/milk dates and their duration, not proof of exact biological onsets",
+  "aggregation": "Equal observation-location means; 2000 weather-cell bootstrap resamples; same sequence support across five models within protocol",
+  "support": {
+    "spatial": 22887,
+    "temporal_2011": 7593
+  }
+}

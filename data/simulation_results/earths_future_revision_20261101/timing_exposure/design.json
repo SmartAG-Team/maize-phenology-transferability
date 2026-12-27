@@ -1,0 +1,22 @@
+{
+  "primary_threshold_c": 30,
+  "thresholds_c": [
+    25,
+    30,
+    35
+  ],
+  "controlled_start_and_duration_shifts_d": [
+    -10,
+    -5,
+    0,
+    5,
+    10
+  ],
+  "control_definition": "Shift flowering date and change flowering-to-milk duration independently under fixed daily weather",
+  "attribution": "Symmetric two-factor/Shapley accounting; split interaction equally over the two change orders",
+  "aggregation": "Average comparisons within sequence, sequences within observation location, then equal locations",
+  "interpretation": "Signed accounting contributions and controlled sensitivities, not variance shares or uncertainty probabilities",
+  "counterfactual_exclusions": "All four swapped windows must be positive, finite and within archived weather; never clip",
+  "bootstrap": "2000 whole-weather-cell resamples of location means; conditional on fixed predictions",
+  "example_selection": "Spatial recorded MDS window nearest its median observed exposure, then median duration, then u"
+}

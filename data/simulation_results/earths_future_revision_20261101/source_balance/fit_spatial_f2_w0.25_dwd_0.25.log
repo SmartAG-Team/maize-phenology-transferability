@@ -1,0 +1,44 @@
+Starting spatial_f2_w0.25, DWD mass=0.25
+joint_fit T complete; updates=320
+joint_fit nonlinear_T complete; beta_curvature=0.25; updates=320
+joint_fit residual_RF complete; updates=320
+joint_select residual_MLP budget=320 updates=0 loss=1.1146461012907563 invalid=0.0003971055418284504
+joint_select residual_MLP budget=320 updates=80 loss=0.999029803041253 invalid=0.0003971055418284504
+joint_select residual_MLP budget=320 updates=160 loss=0.9781284988292412 invalid=0.0003971055418284504
+joint_select residual_MLP budget=320 updates=320 loss=0.9774270558376117 invalid=0.0003971055418284504
+joint_fit residual_MLP complete; updates=320
+joint_select thermal_transformer budget=320 updates=0 loss=1.5372540155461891 invalid=0.010192375573596894
+joint_select thermal_transformer budget=320 updates=80 loss=1.119496592262716 invalid=0.0010589481115425344
+joint_select thermal_transformer budget=320 updates=160 loss=1.0436326006306351 invalid=0.0006177197317331451
+joint_select thermal_transformer budget=320 updates=320 loss=1.056915675698259 invalid=0.0
+joint_fit thermal_transformer source-only budget extension 320->640
+joint_select thermal_transformer budget=640 updates=0 loss=1.5372540155461891 invalid=0.010192375573596894
+joint_select thermal_transformer budget=640 updates=80 loss=1.2105890898555054 invalid=0.0014560536533709848
+joint_select thermal_transformer budget=640 updates=160 loss=1.0351925619286393 invalid=0.0003971055418284504
+joint_select thermal_transformer budget=640 updates=320 loss=1.0338938456175544 invalid=0.0
+joint_select thermal_transformer budget=640 updates=640 loss=1.0052816858242228 invalid=4.4122837980938934e-05
+joint_fit thermal_transformer complete; updates=320
+joint_fit 5 model(s) and reporting links complete; seconds=91.4
+Completed spatial_f2_w0.25, DWD mass=0.25; seconds=91.4
+Starting spatial_f2_w0.25, DWD mass=0.25
+joint_fit T complete; updates=320
+joint_fit nonlinear_T complete; beta_curvature=0.25; updates=320
+joint_fit residual_RF complete; updates=320
+joint_select residual_MLP budget=320 updates=0 loss=1.1145858573502863 invalid=0.0003971055418284504
+joint_select residual_MLP budget=320 updates=80 loss=0.9989870589657956 invalid=0.0003971055418284504
+joint_select residual_MLP budget=320 updates=160 loss=0.97808795890774 invalid=0.0003971055418284504
+joint_select residual_MLP budget=320 updates=320 loss=0.9773765682694933 invalid=0.0003971055418284504
+joint_fit residual_MLP complete; updates=320
+joint_select thermal_transformer budget=320 updates=0 loss=1.5353449445332301 invalid=0.010192375573596894
+joint_select thermal_transformer budget=320 updates=80 loss=1.1467929228463403 invalid=0.0010148252735615955
+joint_select thermal_transformer budget=320 updates=160 loss=1.045624513126032 invalid=0.0004853512177903283
+joint_select thermal_transformer budget=320 updates=320 loss=1.023452016340857 invalid=0.0
+joint_fit thermal_transformer source-only budget extension 320->640
+joint_select thermal_transformer budget=640 updates=0 loss=1.5353449445332301 invalid=0.010192375573596894
+joint_select thermal_transformer budget=640 updates=80 loss=1.2002675382833856 invalid=0.0014560536533709848
+joint_select thermal_transformer budget=640 updates=160 loss=1.0749205233756671 invalid=0.0010148252735615955
+joint_select thermal_transformer budget=640 updates=320 loss=1.027689895725694 invalid=0.0
+joint_select thermal_transformer budget=640 updates=640 loss=1.0330179981901364 invalid=0.0
+joint_fit thermal_transformer complete; updates=320
+joint_fit 5 model(s) and reporting links complete; seconds=144.2
+Completed spatial_f2_w0.25, DWD mass=0.25; seconds=144.2

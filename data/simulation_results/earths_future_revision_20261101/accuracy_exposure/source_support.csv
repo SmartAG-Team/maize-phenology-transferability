@@ -1,0 +1,13 @@
+protocol,threshold_c,source,sequences,observation_locations,weather_cells
+spatial,25,C2D2,494,329,328
+spatial,25,DWD,22393,1649,1649
+spatial,30,C2D2,494,329,328
+spatial,30,DWD,22393,1649,1649
+spatial,35,C2D2,494,329,328
+spatial,35,DWD,22393,1649,1649
+temporal_2011,25,C2D2,454,303,302
+temporal_2011,25,DWD,7139,890,890
+temporal_2011,30,C2D2,454,303,302
+temporal_2011,30,DWD,7139,890,890
+temporal_2011,35,C2D2,454,303,302
+temporal_2011,35,DWD,7139,890,890

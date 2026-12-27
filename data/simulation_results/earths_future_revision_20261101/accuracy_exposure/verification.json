@@ -1,0 +1,259 @@
+{
+  "complete": true,
+  "source_sha256": {
+    "data/simulation_results/earths_future_revision_20261101/observations/native_exposure_records.csv.gz": "d961f9ff286640ef29a2929361fe22c69acc005c93eb9238816fe704cc1907c4",
+    "data/phen_ob/iowa_beta_qc_20261029/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "code/research/earths_future_revision/accuracy_exposure.py": "5290f40928d2e6e3cae98268ad102a4621ebca0855906746eb2747489a7b2b38"
+  },
+  "output_sha256": {
+    "sequence_gains.csv.gz": "4683bb1ca2440889237183920000776c4f1b84f25ba64bbd507e72dfcbfd77fa",
+    "location_gains.csv.gz": "cd60c6e38a591220a99af341771f0089a484819d63f8085834873e5cfb496c46",
+    "common_support.csv": "dc3adc6118955e70f55f365d325841cc47a468768c4170e62ceaca6e1dbd90ba",
+    "source_support.csv": "5d15db77a909e67d067c2b671f80af9b97bfc291609c6f747c755d68149e1576",
+    "joint_means.csv": "ea1ed670f4dbd06325fb8189950cf5c6a0ccc57f5ae8ec49f368d4315875403d",
+    "quadrant_fractions.csv": "ccab5a2809b9dceea2b70f6e07be24b4d169aaa2babc64865b2cce5792434442",
+    "summary.json": "996a3978d05a477bd44f861cc52fbc5d698de00bd5a6fe1b5a699f1eb6ecfbcd"
+  },
+  "metadata": {
+    "primary_threshold_c": 30,
+    "sensitivity_thresholds_c": [
+      25,
+      35
+    ],
+    "baseline": "nonlinear_T",
+    "models": [
+      "T",
+      "residual_RF",
+      "residual_MLP",
+      "thermal_transformer"
+    ],
+    "protocols": [
+      "spatial",
+      "temporal_2011"
+    ],
+    "gain_definition": "abs(beta error) minus abs(model error); positive means smaller error",
+    "flowering_error": "model flowering date minus source recorded flowering date",
+    "duration_error": "model (milk minus flowering) minus recorded (milk minus flowering)",
+    "exposure_error": "archived count error of days with daily Tmax at or above threshold within recorded and model windows",
+    "support": "All outcomes and all five fitted models use identical finite, available recorded windows within each protocol and threshold",
+    "aggregation": "Sequence gains averaged within source-specific coordinate location, then equal-location means and fractions",
+    "location_identity": "source:latitude:longitude; coordinates rounded to six decimal places",
+    "uncertainty": "Pointwise percentile 95% shared whole-weather-cell bootstrap intervals; all locations in a selected cell retained",
+    "bootstrap_replicates": 4000,
+    "bootstrap_seed": 20261110,
+    "shared_draw_scope": "One cell draw set per protocol, shared over thresholds, all outcomes, models, regions and quadrant indicators",
+    "regional_draws": "Regional estimates use the same global cell multiplicities; draws without a regional location are undefined and excluded",
+    "ties": "Exact zero location-mean gain; nine disjoint sign categories retain the direction of the untied axis",
+    "small_support": "Regions with fewer than 20 weather cells flagged; cell counts and valid bootstrap draws accompany every estimate",
+    "interpretation": "Conditional association of fixed-model accuracy improvements; no causal link, posterior probability, crop injury or common biological onset is inferred",
+    "native_target_qualification": "Recorded DWD male-flowering onset and milk events and C2D2 flowering/milk assessments retain source-specific definitions; harmonized labels do not establish identical biological events",
+    "figure_region_selection": "Three spatial regions with the most observation locations at 30 C, plus all-region means; complete regions and later-year estimates retained in tables"
+  },
+  "denominators": [
+    {
+      "protocol": "spatial",
+      "en_zone": "all",
+      "sequences": 22887,
+      "observation_locations": 1978,
+      "weather_cells": 1955,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "spatial",
+      "en_zone": "ALS",
+      "sequences": 223,
+      "observation_locations": 22,
+      "weather_cells": 22,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "spatial",
+      "en_zone": "ATC",
+      "sequences": 2831,
+      "observation_locations": 248,
+      "weather_cells": 242,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "spatial",
+      "en_zone": "ATN",
+      "sequences": 5666,
+      "observation_locations": 448,
+      "weather_cells": 447,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "spatial",
+      "en_zone": "CON",
+      "sequences": 13559,
+      "observation_locations": 1051,
+      "weather_cells": 1035,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "spatial",
+      "en_zone": "LUS",
+      "sequences": 23,
+      "observation_locations": 19,
+      "weather_cells": 19,
+      "valid_bootstrap_draws": 4000,
+      "small_support": true
+    },
+    {
+      "protocol": "spatial",
+      "en_zone": "MDM",
+      "sequences": 61,
+      "observation_locations": 32,
+      "weather_cells": 32,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "spatial",
+      "en_zone": "MDN",
+      "sequences": 78,
+      "observation_locations": 49,
+      "weather_cells": 49,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "spatial",
+      "en_zone": "MDS",
+      "sequences": 42,
+      "observation_locations": 21,
+      "weather_cells": 21,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "spatial",
+      "en_zone": "NEM",
+      "sequences": 6,
+      "observation_locations": 3,
+      "weather_cells": 3,
+      "valid_bootstrap_draws": 3803,
+      "small_support": true
+    },
+    {
+      "protocol": "spatial",
+      "en_zone": "PAN",
+      "sequences": 398,
+      "observation_locations": 85,
+      "weather_cells": 85,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "all",
+      "sequences": 7593,
+      "observation_locations": 1193,
+      "weather_cells": 1181,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "ALS",
+      "sequences": 74,
+      "observation_locations": 12,
+      "weather_cells": 12,
+      "valid_bootstrap_draws": 4000,
+      "small_support": true
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "ATC",
+      "sequences": 841,
+      "observation_locations": 144,
+      "weather_cells": 140,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "ATN",
+      "sequences": 1788,
+      "observation_locations": 232,
+      "weather_cells": 232,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "CON",
+      "sequences": 4503,
+      "observation_locations": 618,
+      "weather_cells": 610,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "LUS",
+      "sequences": 21,
+      "observation_locations": 18,
+      "weather_cells": 18,
+      "valid_bootstrap_draws": 4000,
+      "small_support": true
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "MDM",
+      "sequences": 59,
+      "observation_locations": 32,
+      "weather_cells": 32,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "MDN",
+      "sequences": 63,
+      "observation_locations": 41,
+      "weather_cells": 41,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "MDS",
+      "sequences": 41,
+      "observation_locations": 20,
+      "weather_cells": 20,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "NEM",
+      "sequences": 5,
+      "observation_locations": 2,
+      "weather_cells": 2,
+      "valid_bootstrap_draws": 3441,
+      "small_support": true
+    },
+    {
+      "protocol": "temporal_2011",
+      "en_zone": "PAN",
+      "sequences": 198,
+      "observation_locations": 74,
+      "weather_cells": 74,
+      "valid_bootstrap_draws": 4000,
+      "small_support": false
+    }
+  ],
+  "checks": {
+    "common_gain_values_finite": true,
+    "no_duplicate_sequences": true,
+    "no_duplicate_locations": true,
+    "quadrant_fractions_sum_to_one": true,
+    "all_primary_global_draws_defined": true
+  }
+}

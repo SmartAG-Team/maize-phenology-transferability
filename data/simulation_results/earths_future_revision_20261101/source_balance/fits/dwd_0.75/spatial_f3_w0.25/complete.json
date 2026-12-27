@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "signature": {
+    "case": "spatial_f3_w0.25",
+    "dwd_mass": 0.75,
+    "max_updates": 320,
+    "protocol_sha256": "420eac132df5799a84d9e21e693d9ca6d94ae50cdb58fb44de4ba63a7295dc70",
+    "fit_source_sha256": "69bfbc489c80d8cccf63325ec291ecd79f76d98501aa64b57904d3601c85261b",
+    "observation_weights_sha256": "a40230a6c256b790001e828648041d7b5fe1ecd842f60e699533e4490c233633",
+    "dependency_fingerprint_sha256": "40bb994f6bd09ec5c05598cf521d8492c8aa0dc831cea106d55382269296632d"
+  },
+  "files": {
+    "bundle.pkl": "5ade2fbfcc87b2678a54d78b9d19bb2140c4ef6bdd46e3d4f86c5533834d0493",
+    "stage_schedules.npz": "367e0cc5ceb5be6f97e504a5fa759054b0b2a42bef2f137e8c594c17eb6f14a6",
+    "predictions.csv.gz": "ab8c02366fe49220b1fba57abc844d000fff8e103e9f487d5d8080344672e7fb",
+    "memberships.csv.gz": "35ca3d6fe31e1977549d7eaf1d795fca2f98f15b632a5e0c7ba8f9b083975ac4",
+    "fit_receipt.json": "0bd17efb2261021c2fdbc87ff0e9a1a5a2827341606dd9f21a6e1c05208b2ac1",
+    "dependencies.json": "4f627aeca1f3a96537225bffdde14becadf6c6f7153fc1c27609d169a0eef2e3"
+  }
+}

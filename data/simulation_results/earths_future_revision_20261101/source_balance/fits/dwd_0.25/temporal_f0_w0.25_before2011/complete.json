@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "signature": {
+    "case": "temporal_f0_w0.25_before2011",
+    "dwd_mass": 0.25,
+    "max_updates": 320,
+    "protocol_sha256": "420eac132df5799a84d9e21e693d9ca6d94ae50cdb58fb44de4ba63a7295dc70",
+    "fit_source_sha256": "69bfbc489c80d8cccf63325ec291ecd79f76d98501aa64b57904d3601c85261b",
+    "observation_weights_sha256": "a40230a6c256b790001e828648041d7b5fe1ecd842f60e699533e4490c233633",
+    "dependency_fingerprint_sha256": "40bb994f6bd09ec5c05598cf521d8492c8aa0dc831cea106d55382269296632d"
+  },
+  "files": {
+    "bundle.pkl": "4e97c3b9ab179c010c26b986eec2c359b5575aa82526a29579d2c1a9e87a4254",
+    "stage_schedules.npz": "e049f85eb3cc6d284dff88d88f9fa993e84ca81fb1c142d0432561cf1b534d91",
+    "predictions.csv.gz": "ab348f0beb9e7780dfe9f44ac58680bd8dc1f49412da0949ec3d79cc1bee7cac",
+    "memberships.csv.gz": "201dd731c7fa06e18e84734807d084d3a1e4b71cdcb0ed91926a68ed8d019cca",
+    "fit_receipt.json": "4c8490a88c6df8d945ac74711db88f5bb9e188ed54da292859827131a77944ad",
+    "dependencies.json": "4f627aeca1f3a96537225bffdde14becadf6c6f7153fc1c27609d169a0eef2e3"
+  }
+}
