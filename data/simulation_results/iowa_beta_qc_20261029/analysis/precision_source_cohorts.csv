@@ -1,0 +1,13 @@
+protocol,source,support,observations,weather_cells,planting_sequences,sites,site_years,original_C2D2_trial_groups,countries,environmental_zones,non_common_finite_observations
+spatial,C2D2,all_test,28340,2225,8291,2225,4777,7761,22,10,17
+spatial,C2D2,common_finite,28323,2225,8290,2225,4776,7760,22,10,17
+spatial,DWD,all_test,191941,2232,44758,2232,41517,0,1,5,1536
+spatial,DWD,common_finite,190405,2232,44754,2232,41517,0,1,5,1536
+temporal_2011,C2D2,all_test,26059,2051,7494,2051,4235,7017,22,10,8
+temporal_2011,C2D2,common_finite,26051,2051,7493,2051,4234,7016,22,10,8
+temporal_2011,DWD,all_test,54264,1029,9561,1029,9177,0,1,5,42
+temporal_2011,DWD,common_finite,54222,1029,9561,1029,9177,0,1,5,42
+temporal_2016,C2D2,all_test,11278,1166,3355,1166,1931,3149,21,10,2
+temporal_2016,C2D2,common_finite,11276,1165,3354,1165,1930,3148,21,10,2
+temporal_2016,DWD,all_test,33382,838,5878,838,5671,0,1,5,13
+temporal_2016,DWD,common_finite,33369,838,5878,838,5671,0,1,5,13

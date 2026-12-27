@@ -1,0 +1,175 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 7.6000000000000005,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": null,
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        19.0
+      ],
+      "y_limits": [
+        0.0,
+        7.6
+      ],
+      "x_ticks": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0,
+        12.5,
+        15.0,
+        17.5,
+        20.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_20261029/data/manifest.json": "2c2573ad14c49110dd09dfaed1a191ec458ef8dba22faa25c0a10e44c1d93cae",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_20261029/analysis/day_overall.csv": "01c8d2f6f7c486fb160d3c88312728a532c5194cb90c9b161f836449067ba5cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_20261029/analysis/day_en_contrasts.csv": "d6946a487c430b7fa7ad306a43cf3ca82f26f79df3272e8d99450bd16aa56111",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_calibration_scale_20261029/analysis/contrasts.csv": "10fe192ecef9d4354a2061366c2d6a8782d1a672b61dbd650a15f17daaab0416",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_20261029/analysis/exposure_scores.csv": "1df5810e409343ca52af2db953ea8cc2d0bca9b6310f61fb0747a393e494979d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta/figures.py": "282e5d67fcc2e0dcb4252875d2394d0b3d2394231609d9855bdc2d5f8f9c9941",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta/terminology.py": "33168976f84dbb31801b67fa6c2dbed60dae714595afb35ba25102b993faeb42"
+  },
+  "caption_words": 55,
+  "study_version": "iowa_beta_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer",
+    "support_blend": "Blend"
+  },
+  "pixels": [
+    2244,
+    897
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "Stage timing\nSpatial MAE (d)\nBeta 7.21\nMLP 6.73",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07956315789473681,
+        0.5593333333333333,
+        0.17245263157894739,
+        0.26291228070175443
+      ]
+    },
+    {
+      "text": "Calibration controls\nPooled · zone · partial\n7 validation cases\nInner validation",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3782986293859649,
+        0.5593333333333333,
+        0.24340274122807015,
+        0.26291228070175443
+      ]
+    },
+    {
+      "text": "Threshold exposure\nΔMAE (d)\nSpatial -0.010\n95% CI\n[-0.020, +0.001]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7234893640350876,
+        0.5264692982456141,
+        0.22144232456140345,
+        0.328640350877193
+      ]
+    },
+    {
+      "text": "Timing gains persist beyond pooled and regional calibration\nLower timing MAE does not establish lower exposure MAE\nHistorical evidence; observation precision retained",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1628094298245614,
+        0.09877631578947368,
+        0.6743811403508773,
+        0.19718421052631577
+      ]
+    }
+  ],
+  "figure_sha256": "815a40be080d44a8b3291e0b01149b1cf548c43adfdb1e6e45d058387ea6e534",
+  "plot_data_sha256": "242cfaa6af6ff63a712e36ec58536b606cb328a1064856608569c31051202ecf"
+}

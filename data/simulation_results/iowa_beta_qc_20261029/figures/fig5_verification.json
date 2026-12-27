@@ -1,0 +1,647 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 15.4,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": null,
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        19.0
+      ],
+      "y_limits": [
+        0.0,
+        15.4
+      ],
+      "x_ticks": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0,
+        12.5,
+        15.0,
+        17.5,
+        20.0
+      ],
+      "y_ticks": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/experiment_design.json": "c1d938bbf9ef08a04117a5bd3db1a0f46c4e3fc1fcd333e681ded9f44ad20430",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/ocm.py": "729ede58fd3314459c5b84dc06d0f3fa0856d23092677e75ac4ae1af43fcb678",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/learning.py": "b061fc21986d8dac85f0b852437fb98fc9887513a91f1cbff3733d5202837641",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/features.py": "43486646d2a039f76aebbeaa8164e32751e91a40a3d72604058793aa2ede95bb",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/model_structure_figure.py": "5900dad782cd74d2f47d95e373c0c5813d62678adcf31fe60a006166ca58c8cc",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/published_models.py": "cb636c3332ffebbe4a50f36476ebdd5a2f61cb362e734e0d948fe0bf78a2ed06",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 115,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer"
+  },
+  "diagram_schematic": true,
+  "panels": 5,
+  "all_diagram_text_collision_checked": true,
+  "residual_baseline": "Same calibrated beta artifact for RF and MLP",
+  "transformer_backbone": "Linear triangular; causal weather prefixes; no static climate/sowing-season inputs",
+  "representative_models": true,
+  "architecture_comparison_is_causal": false,
+  "stage_order_explicit": true,
+  "stage_outputs": 17,
+  "stage_order": "VE,V1,V2,V3,V4,V5,V6,V7,V8,V9,VT,R1,R2,R3,R4,R5,R6",
+  "output_dates_nondecreasing": true,
+  "model_names_as_facet_titles": false,
+  "pixels": [
+    2244,
+    1818
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.032631578947368414,
+        0.9225054112554114,
+        0.03163859649122808,
+        0.03161255411255404
+      ]
+    },
+    {
+      "text": "Daily mean temperature",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.11297351973684211,
+        0.8835443722943724,
+        0.2766845394736842,
+        0.03161255411255404
+      ]
+    },
+    {
+      "text": "Σ",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.23497543859649125,
+        0.7991287878787879,
+        0.014259649122807,
+        0.03161255411255404
+      ]
+    },
+    {
+      "text": "Response",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.051399561403508764,
+        0.7471807359307359,
+        0.10772719298245612,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Daily sum",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.18618070175438597,
+        0.7471807359307359,
+        0.11184912280701756,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Thresholds",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3176963267543859,
+        0.7471807359307359,
+        0.12250208333333334,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5299999999999999,
+        0.9225054112554114,
+        0.032084210526315826,
+        0.03161255411255404
+      ]
+    },
+    {
+      "text": "Daily mean temperature",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6103419407894736,
+        0.8835443722943724,
+        0.2766845394736842,
+        0.03161255411255404
+      ]
+    },
+    {
+      "text": "Σ",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7323438596491227,
+        0.7991287878787879,
+        0.014259649122806972,
+        0.03161255411255404
+      ]
+    },
+    {
+      "text": "Response",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5487679824561402,
+        0.7471807359307359,
+        0.10772719298245614,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Daily sum",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6835491228070175,
+        0.7471807359307359,
+        0.11184912280701753,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Thresholds",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8150647478070173,
+        0.7471807359307359,
+        0.12250208333333346,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "(c)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.032631578947368414,
+        0.6335443722943723,
+        0.0298561403508772,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Beta dates + weather + context",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0692546052631579,
+        0.5945833333333334,
+        0.3641223684210526,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Trees",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.09700274122807015,
+        0.4419859307359307,
+        0.058626096491228075,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Beta date + Δ",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2763894736842105,
+        0.5218560606060605,
+        0.15774736842105258,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Enforce stage order",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2337719846491228,
+        0.4419859307359307,
+        0.2219297149122807,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "(d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5299999999999999,
+        0.6335443722943723,
+        0.032084210526315826,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Beta dates + weather + context",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5666230263157893,
+        0.5945833333333334,
+        0.3641223684210526,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Neural network",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.537457894736842,
+        0.4419859307359307,
+        0.1724526315789474,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Beta date + Δ",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.773757894736842,
+        0.5218560606060605,
+        0.15774736842105264,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "Enforce stage order",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7311404057017543,
+        0.4419859307359307,
+        0.22192971491228053,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "(e)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.032631578947368414,
+        0.34783008658008663,
+        0.03163859649122808,
+        0.03161255411255409
+      ]
+    },
+    {
+      "text": "Weather history\n7-d sampling",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07883522478070176,
+        0.3041017316017316,
+        0.17917165570175436,
+        0.06322510822510824
+      ]
+    },
+    {
+      "text": "Causal\nattention",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2222157894736842,
+        0.2378679653679654,
+        0.10293684210526316,
+        0.06322510822510818
+      ]
+    },
+    {
+      "text": "Positive factor",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.28860740131578944,
+        0.3023755411255411,
+        0.15962730263157893,
+        0.03161255411255415
+      ]
+    },
+    {
+      "text": "×",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.46958947368421045,
+        0.25367424242424247,
+        0.018715789473684186,
+        0.03161255411255409
+      ]
+    },
+    {
+      "text": "Daily linear\nthermal rate",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.48745986842105254,
+        0.31254329004329,
+        0.1408697368421052,
+        0.06322510822510824
+      ]
+    },
+    {
+      "text": "7-d updates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.41165964912280695,
+        0.1984794372294372,
+        0.13457543859649124,
+        0.03161255411255412
+      ]
+    },
+    {
+      "text": "Σ",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.640238596491228,
+        0.25367424242424247,
+        0.014259649122807083,
+        0.03161255411255409
+      ]
+    },
+    {
+      "text": "Daily sum",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5914438596491228,
+        0.1984794372294372,
+        0.11184912280701753,
+        0.03161255411255412
+      ]
+    },
+    {
+      "text": "Thresholds",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7940121162280701,
+        0.1984794372294372,
+        0.12250208333333323,
+        0.03161255411255412
+      ]
+    },
+    {
+      "text": "Sequential outputs:  t₁ ≤ t₂ ≤ ⋯ ≤ t₁₇",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.269840350877193,
+        0.11406385281385281,
+        0.46031929824561396,
+        0.03161255411255409
+      ]
+    },
+    {
+      "text": "VE",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.030031578947368413,
+        0.0244534632034632,
+        0.029410526315789467,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "V1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08693947368421051,
+        0.0244534632034632,
+        0.02941052631578947,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "V2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.14384736842105258,
+        0.0244534632034632,
+        0.029410526315789498,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "V3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.20075526315789466,
+        0.0244534632034632,
+        0.02941052631578947,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "V4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.25766315789473676,
+        0.0244534632034632,
+        0.029410526315789498,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "V5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3145710526315788,
+        0.0244534632034632,
+        0.029410526315789498,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "V6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3714789473684209,
+        0.0244534632034632,
+        0.029410526315789498,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "V7",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.42838684210526307,
+        0.0244534632034632,
+        0.029410526315789498,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "V8",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.48529473684210517,
+        0.0244534632034632,
+        0.029410526315789498,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "V9",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5422026315789472,
+        0.0244534632034632,
+        0.029410526315789443,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "VT",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5993333333333332,
+        0.0244534632034632,
+        0.02896491228070175,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "R1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6557956140350875,
+        0.0244534632034632,
+        0.029856140350877247,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "R2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7127035087719297,
+        0.0244534632034632,
+        0.029856140350877136,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "R3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7696114035087718,
+        0.0244534632034632,
+        0.029856140350877247,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "R4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8265192982456139,
+        0.0244534632034632,
+        0.029856140350877136,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "R5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8834271929824559,
+        0.0244534632034632,
+        0.029856140350877136,
+        0.03161255411255411
+      ]
+    },
+    {
+      "text": "R6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.9403350877192981,
+        0.0244534632034632,
+        0.029856140350877136,
+        0.03161255411255411
+      ]
+    }
+  ],
+  "figure_sha256": "64aadac2781be9ab0f0b5ad804ea41de5500860e4b88ca710add6e0f9d368e28",
+  "plot_data_sha256": "b275cded8e1fca0828f28ed314f9480b53b7cdb7e93855f16b9508defa989bc3"
+}

@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "implementation_sha256": "bdea0c98e65e08a9b7aa44c2d01357b11460348cd3eeede00435df939aa93673",
+  "excluded_source_records": 14,
+  "excluded_R5": 9,
+  "excluded_linked_vegetative": 5,
+  "input_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/raw/c2d2/c2d2_maize_processed_native.csv.gz": "71b3e03f1d195eb4b80e8f0b185bdedb247f7b5ccc309d16af4ce792dc1077de",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/excluded_calendar_records.csv": "ecba933a0ebcbee888fb8ff8b5bd6252905679fd69f3d99599f193b270d1a204"
+  },
+  "template_sha256": {
+    "provenance/previous_paper/article_content.json": "93b3769f6bf80b409d4b383a241c9bd1184a310004a4f62ec93d819cdf030a36",
+    "provenance/previous_paper/supplementary_content.json": "0421108794ac54148989b86ac4845cc0f134cbc237a89de55ee13675fa66b7b4"
+  },
+  "output_sha256": {
+    "excluded_original_source_records.csv": "775b1fbfbf27f435c6844714c14c6b12758a08f36a47a78f4d2a5746fe450184",
+    "calendar_exclusion_audit.xlsx": "e2873e25ec8cbbedd08fdd958e94664ea978d8c28e632aed75f72f0e693a8720"
+  }
+}

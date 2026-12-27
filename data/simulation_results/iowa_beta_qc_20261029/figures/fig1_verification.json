@@ -1,0 +1,462 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 14.399999999999999,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": null,
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        19.0
+      ],
+      "y_limits": [
+        0.0,
+        14.4
+      ],
+      "x_ticks": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0,
+        12.5,
+        15.0,
+        17.5,
+        20.0
+      ],
+      "y_ticks": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/manifest.json": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/en_reference_cells.csv": "6499d6e0614ecba5a5a07be0f2aa164fb1440a56451d86fa5bf5b8e5f70a6eee",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/experiment_design.json": "c1d938bbf9ef08a04117a5bd3db1a0f46c4e3fc1fcd333e681ded9f44ad20430",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/question_figure.py": "954d82f53aa4bc23d6a5cc778c244d987d2089f5d9b1cf28de698814237e4b32",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/published_models.py": "cb636c3332ffebbe4a50f36476ebdd5a2f61cb362e734e0d948fe0bf78a2ed06",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 114,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer"
+  },
+  "research_question": "How does phenology model choice affect regional accuracy and climate-impact uncertainty?",
+  "workflow_type": "Common evidence → paired model comparison → three tests → conditional model use",
+  "diagram_schematic": true,
+  "result_numbers_in_diagram": false,
+  "all_diagram_text_collision_checked": true,
+  "shared_controls_support_all_tests": true,
+  "grouped_random_role": "Reference only for matched paired later-period contrasts",
+  "climate_scope": "Historical observed-weather hindcasts, SSP climate projections and diagnostic temperature-input perturbations",
+  "pixels": [
+    2244,
+    1700
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "How does phenology model choice affect regional accuracy\nand uncertainty in climate-impact assessment?",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1272438596491228,
+        0.9126388888888889,
+        0.7455122807017543,
+        0.0705555555555556
+      ]
+    },
+    {
+      "text": "220,281 observations · 17 Iowa stages · 22 countries · 10 EN zones",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.12167368421052631,
+        0.84,
+        0.7566526315789474,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "DWD stage dates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.09999999999999998,
+        0.7844444444444445,
+        0.19562456140350876,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "C2D2 growth stage\nassessments",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7131578947368421,
+        0.7668055555555555,
+        0.21652664473684202,
+        0.0705555555555556
+      ]
+    },
+    {
+      "text": "Joint calibration",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3856754385964912,
+        0.7844444444444445,
+        0.17601754385964907,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Calibrated thermal models",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07433157894736839,
+        0.7011111111111111,
+        0.3355473684210526,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Learned models",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6363561403508772,
+        0.7011111111111111,
+        0.20097192982456136,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Linear",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1387035087719298,
+        0.6129166666666667,
+        0.06996140350877192,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Beta",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.27941754385964906,
+        0.6129166666666667,
+        0.051691228070175455,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "RF",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5962666666666665,
+        0.6129166666666667,
+        0.028519298245614055,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "MLP",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.714338596491228,
+        0.6129166666666667,
+        0.045007017543859607,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Transformer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8059996162280701,
+        0.6129166666666667,
+        0.13536918859649116,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Beyond thermal timing?",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.01735789473684211,
+        0.50875,
+        0.3021263157894737,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Does the gain transfer?",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3513877192982456,
+        0.50875,
+        0.2972245614035088,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "What does MAE measure?",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6687070175438596,
+        0.50875,
+        0.3257438596491228,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "vs",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1559438596491228,
+        0.40736111111111106,
+        0.024954385964912285,
+        0.0352777777777778
+      ]
+    },
+    {
+      "text": "Thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05362828947368419,
+        0.3351388888888889,
+        0.09274342105263156,
+        0.0352777777777778
+      ]
+    },
+    {
+      "text": "Learned",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.19133377192982456,
+        0.3351388888888889,
+        0.09101666666666666,
+        0.0352777777777778
+      ]
+    },
+    {
+      "text": "ΔMAE + signed bias (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.036742105263157895,
+        0.27541666666666664,
+        0.26335789473684207,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Calibration within each split",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.011787719298245618,
+        0.23166666666666663,
+        0.31326666666666664,
+        0.0352777777777778
+      ]
+    },
+    {
+      "text": "2011",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5372701754385965,
+        0.45249999999999996,
+        0.057038596491228,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "25-km buffer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.34841754385964907,
+        0.3351388888888889,
+        0.14527017543859644,
+        0.0352777777777778
+      ]
+    },
+    {
+      "text": "Later years",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5099614035087718,
+        0.3351388888888889,
+        0.1274456140350878,
+        0.0352777777777778
+      ]
+    },
+    {
+      "text": "Transfer and response (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.35571853070175435,
+        0.27541666666666664,
+        0.28856293859649124,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Holdouts · SSP scenarios",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.36163684210526315,
+        0.23166666666666663,
+        0.2767263157894737,
+        0.0352777777777778
+      ]
+    },
+    {
+      "text": "VE",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7247684210526315,
+        0.37124999999999997,
+        0.029410526315789443,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "VT",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8170964912280702,
+        0.37124999999999997,
+        0.02896491228070175,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "R6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.908756140350877,
+        0.37124999999999997,
+        0.029856140350877247,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Position · width · duration",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6880424890350877,
+        0.27541666666666664,
+        0.2870729166666667,
+        0.03527777777777774
+      ]
+    },
+    {
+      "text": "Timing → weather exposure",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6757254385964911,
+        0.23166666666666663,
+        0.31170701754385965,
+        0.0352777777777778
+      ]
+    },
+    {
+      "text": "Conditional model choice for regional crop assessment",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1544263157894737,
+        0.10458333333333332,
+        0.6911473684210525,
+        0.03527777777777778
+      ]
+    },
+    {
+      "text": "Historical validation · SSP climate scenarios",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.25491228070175437,
+        0.05736111111111111,
+        0.4901754385964912,
+        0.03527777777777777
+      ]
+    }
+  ],
+  "figure_sha256": "2586d845128d16789e0663d1841a85fa6094eb7b5e835dbf785db7902e01318b",
+  "plot_data_sha256": "4a1874537b55c7d590804c3a8218c964a56161e6ce5a0a62cf583770d2cfc0cd"
+}

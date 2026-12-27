@@ -1,0 +1,347 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 10.8,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "",
+      "ylabel": "Selected optimization updates",
+      "x_limits": [
+        -0.24000000000000002,
+        2.0
+      ],
+      "y_limits": [
+        -80.0,
+        2680.0
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "y_ticks": [
+        0.0,
+        640.0,
+        1280.0,
+        1920.0,
+        2560.0
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        -0.24000000000000002,
+        2.0
+      ],
+      "y_limits": [
+        -80.0,
+        2680.0
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "y_ticks": [
+        0.0,
+        640.0,
+        1280.0,
+        1920.0,
+        2560.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/random_f0_w0.25/fit_receipt.json": "3792e5a84f4671bad56af09bf5e657b0928ce3528f7c9184b6bd415e45774cdd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/random_f1_w0.25/fit_receipt.json": "5e18b57feecd0d07d0dd813b71f91e76b293439d5eea84b64a76fbf78289bf99",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/random_f2_w0.25/fit_receipt.json": "9cc3a4106b1596180ded5dbdae543d2501cdc42c1de0ee3f8dabf2888787e248",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/random_f3_w0.25/fit_receipt.json": "ad41aa5945653702ad85e837bd9504f4686fea413a12593a5d6d7fe46678ec12",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/random_f4_w0.25/fit_receipt.json": "668e260b759971b5362786ccd7f5debd70bc30c1621e97e8572e7a011f011fc0",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f0_w0.25/fit_receipt.json": "fe70060ed2db5a660c6cd7054f92d999d85144f7e0b64ed0ad4dba0d00f20e0f",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f1_w0.25/fit_receipt.json": "139454e05cf8bac715316483994a3ad7ebc5d690a1c5f3ae3fa67183d8af624a",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f2_w0.25/fit_receipt.json": "452a764f184983d9f3bb6ccc97900cfadf20ed574655c011ae3bbd959576e21f",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f3_w0.25/fit_receipt.json": "5592e744019ed2c12eff5a403b3450dffd3c447e3050ac18d60f1ea419806a71",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/fit_receipt.json": "1b18c4575c36f6b8a72826067404b522933e531bfc72b2b5336936bd7ab427cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2011/fit_receipt.json": "a2818b8d7cfde716381eabbdac46325cfedacd6d3373f6532ca2589fa91b0ca5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/validation_plots.py": "b52a0f47755a3e630842256f9c180a7049d26742bf3c3319db2c092c4f5f6ef2",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/published_models.py": "cb636c3332ffebbe4a50f36476ebdd5a2f61cb362e734e0d948fe0bf78a2ed06",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 64,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer"
+  },
+  "pixels": [
+    2244,
+    1275
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.11578947368421054,
+        0.8656018518518519,
+        0.03163859649122806,
+        0.03920671778549378
+      ]
+    },
+    {
+      "text": "Random",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10611349809328602,
+        0.05757348964234505,
+        0.09378804140741293,
+        0.10474646920539157
+      ]
+    },
+    {
+      "text": "Spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2682373656882783,
+        0.06913834380752133,
+        0.07969068215727793,
+        0.09318161504021528
+      ]
+    },
+    {
+      "text": "Temporal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4117014788953345,
+        0.05008791259541357,
+        0.10291283168301513,
+        0.11223204625232305
+      ]
+    },
+    {
+      "text": "Selected optimization updates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.01604097679093568,
+        0.21285185185185193,
+        0.022285923793859675,
+        0.602074074074074
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08853274853801171,
+        0.17993340975996377,
+        0.014259649122807014,
+        0.03919753086419753
+      ]
+    },
+    {
+      "text": "640",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06001345029239768,
+        0.3323757071297974,
+        0.04277894736842105,
+        0.03919753086419753
+      ]
+    },
+    {
+      "text": "1280",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.045753801169590665,
+        0.48481800449963103,
+        0.05703859649122806,
+        0.03919753086419747
+      ]
+    },
+    {
+      "text": "1920",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.045753801169590665,
+        0.6372603018694647,
+        0.05703859649122806,
+        0.03919753086419753
+      ]
+    },
+    {
+      "text": "2560",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.045753801169590665,
+        0.7897025992392983,
+        0.05703859649122806,
+        0.03919753086419753
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5578947368421052,
+        0.8656018518518519,
+        0.032084210526315826,
+        0.03920671778549378
+      ]
+    },
+    {
+      "text": "Random",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.550474400348925,
+        0.05757348964234505,
+        0.09378804140741293,
+        0.10474646920539157
+      ]
+    },
+    {
+      "text": "Spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7219967641845189,
+        0.06913834380752133,
+        0.07969068215727793,
+        0.09318161504021528
+      ]
+    },
+    {
+      "text": "Temporal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8748593736321765,
+        0.05008791259541357,
+        0.10291283168301524,
+        0.11223204625232305
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5306380116959064,
+        0.17993340975996377,
+        0.014259649122806972,
+        0.03919753086419753
+      ]
+    },
+    {
+      "text": "640",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5021187134502924,
+        0.3323757071297974,
+        0.04277894736842103,
+        0.03919753086419753
+      ]
+    },
+    {
+      "text": "1280",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4878590643274853,
+        0.48481800449963103,
+        0.057038596491228055,
+        0.03919753086419747
+      ]
+    },
+    {
+      "text": "1920",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4878590643274853,
+        0.6372603018694647,
+        0.057038596491228055,
+        0.03919753086419753
+      ]
+    },
+    {
+      "text": "2560",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4878590643274853,
+        0.7897025992392983,
+        0.057038596491228055,
+        0.03919753086419753
+      ]
+    }
+  ],
+  "figure_sha256": "a9ec46bf9c0adc636c4346fe50b2e09fc3580d711017247e29376306ebc05d9d",
+  "plot_data_sha256": "d19ccf25c4929a1d0283c03249ecc9da3fde1b295dc6c2a87c8807c90909eb4d"
+}

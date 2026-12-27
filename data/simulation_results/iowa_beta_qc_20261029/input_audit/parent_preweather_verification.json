@@ -1,0 +1,39 @@
+{
+  "complete": true,
+  "source_rows": 231968,
+  "admitted_preweather": 220474,
+  "units": 53105,
+  "stages": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "counts_by_source": {
+    "DWD": 191941,
+    "C2D2": 28533
+  },
+  "excluded_reasons": {
+    "missing_coordinates": 10387,
+    "missing_planting_date": 545,
+    "observation_after_day366": 447,
+    "observation_before_planting": 115
+  },
+  "source_sha256": "4ad3fffbf5c35513d8c5a7442db8c09a41b51ed91d58737df3549635de123109",
+  "source_audit_sha256": "60fdb267d266e5ee0f4b2629b9e3e27f18a0653b517f142b248c0573a840197a",
+  "input_code_sha256": "cf316aa09c4fe02ed673ea95d206c98fb71faaf5f0a6649cf7b7713529c11718",
+  "random_group": "Weather-cell planting year, joined across repeated original C2D2 trial groups"
+}

@@ -1,0 +1,253 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 10.6,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": null,
+      "xlabel": "Maximum allowed difference among predictions (d)",
+      "ylabel": "Shared error >7 d (%)",
+      "x_limits": [
+        0.65,
+        5.35
+      ],
+      "y_limits": [
+        0.0,
+        40.0
+      ],
+      "x_ticks": [
+        1.0,
+        2.0,
+        3.0,
+        5.0
+      ],
+      "y_ticks": [
+        0.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_large_area_20261030/agreement_scores.csv": "f85e07c0c4b6727ca528581a0b75343600e46f78544e3873b8527f22a9721548",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/validation_plots.py": "b52a0f47755a3e630842256f9c180a7049d26742bf3c3319db2c092c4f5f6ef2",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/published_models.py": "cb636c3332ffebbe4a50f36476ebdd5a2f61cb362e734e0d948fe0bf78a2ed06",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 91,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer"
+  },
+  "pixels": [
+    2244,
+    1251
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "Maximum allowed difference among predictions (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.25512949561403503,
+        0.03916778858752621,
+        0.5792146929824562,
+        0.03994646717767295
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.18374363568495708,
+        0.0924266247379455,
+        0.014259649122807028,
+        0.03993710691823901
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3606753266144084,
+        0.0924266247379455,
+        0.014259649122807028,
+        0.03993710691823901
+      ]
+    },
+    {
+      "text": "3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5376070175438596,
+        0.0924266247379455,
+        0.014259649122807083,
+        0.03993710691823901
+      ]
+    },
+    {
+      "text": "5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8914703994027623,
+        0.0924266247379455,
+        0.014259649122807083,
+        0.03993710691823901
+      ]
+    },
+    {
+      "text": "Shared error >7 d (%)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05771816977339181,
+        0.27677653301886795,
+        0.02228592379385967,
+        0.4464469339622641
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1016906432748538,
+        0.1308946909394654,
+        0.014259649122807014,
+        0.03993710691823901
+      ]
+    },
+    {
+      "text": "10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08743099415204679,
+        0.30306450226022014,
+        0.028519298245614028,
+        0.039937106918238985
+      ]
+    },
+    {
+      "text": "20",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08743099415204679,
+        0.47523431358097484,
+        0.028519298245614028,
+        0.039937106918238985
+      ]
+    },
+    {
+      "text": "30",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08743099415204679,
+        0.6474041249017296,
+        0.028519298245614028,
+        0.03993710691823904
+      ]
+    },
+    {
+      "text": "40",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08743099415204679,
+        0.8195739362224843,
+        0.028519298245614028,
+        0.03993710691823893
+      ]
+    },
+    {
+      "text": "Spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3911114035087719,
+        0.899298815841195,
+        0.07753684210526313,
+        0.03994646717767303
+      ]
+    },
+    {
+      "text": "Temporal (2011)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5755956140350876,
+        0.899298815841195,
+        0.18515263157894735,
+        0.03994646717767303
+      ]
+    }
+  ],
+  "figure_sha256": "fae126575534e5749c9b077e93a3bb3136607465411d6c1d2201f6afc7292b1b",
+  "plot_data_sha256": "ca7addcb777a6938c5462cbb6a65df7c3e933a1943e55991358ae7f3ba2cf695"
+}

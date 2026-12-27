@@ -1,0 +1,25 @@
+{
+  "format": "iowa_beta_qc_20261029",
+  "family": "residual_RF",
+  "stage_order": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "bundle": "../../bundle.pkl",
+  "bundle_sha256": "4a0369052ad5fb582335b5d3f8006cf1d150e4fa93903c9583a8b4fb7f41288a"
+}

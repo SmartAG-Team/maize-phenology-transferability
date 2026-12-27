@@ -1,0 +1,448 @@
+{
+  "complete": true,
+  "study_version": "iowa_beta_20261029",
+  "documents": [
+    {
+      "complete": true,
+      "document": "manuscript",
+      "figures": 12,
+      "placements": [
+        {
+          "figure": "fig1",
+          "section": "2.1. Overall workflow",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig2",
+          "section": "2.2. Phenological observations and stage conversion",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig3",
+          "section": "2.2. Phenological observations and stage conversion",
+          "paragraph": 3,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig4",
+          "section": "2.3. Weather, sowing context and environmental zones",
+          "paragraph": 1,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig5",
+          "section": "2.4. Phenological models",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig6",
+          "section": "3.1. Gains over thermal baselines",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig7",
+          "section": "3.2. Stage-wise accuracy and bias",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig8",
+          "section": "3.2. Stage-wise accuracy and bias",
+          "paragraph": 1,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig9",
+          "section": "3.3. Performance in later periods",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig10",
+          "section": "3.4. Weather-exposure consequences of stage timing",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig11",
+          "section": "3.5. Regional consistency of accuracy and bias",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig12",
+          "section": "3.5. Regional consistency of accuracy and bias",
+          "paragraph": 1,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        }
+      ],
+      "pdf_images": [
+        {
+          "figure": "fig1",
+          "page": 6,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.3621826171875,
+            566.9291381835938,
+            470.37939453125
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig2",
+          "page": 8,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.36224365234375,
+            566.9291381835938,
+            663.1075439453125
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig3",
+          "page": 10,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.3621826171875,
+            566.9291381835938,
+            643.4266967773438
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig4",
+          "page": 14,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.362152099609375,
+            566.9291381835938,
+            368.37506103515625
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig5",
+          "page": 16,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.362213134765625,
+            566.9291381835938,
+            439.1781005859375
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig6",
+          "page": 30,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.362152099609375,
+            566.9291381835938,
+            473.25946044921875
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig7",
+          "page": 33,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            218.36215209960938,
+            566.9291381835938,
+            629.2594604492188
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig8",
+          "page": 34,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            140.36215209960938,
+            566.9291381835938,
+            551.2594604492188
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig9",
+          "page": 36,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.362152099609375,
+            566.9291381835938,
+            520.0614624023438
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig10",
+          "page": 38,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.36212158203125,
+            566.9291381835938,
+            612.225341796875
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig11",
+          "page": 40,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.362152099609375,
+            566.9291381835938,
+            524.3816528320312
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig12",
+          "page": 42,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.36224365234375,
+            566.9291381835938,
+            654.7071533203125
+          ],
+          "caption_same_page": true
+        }
+      ],
+      "no_end_appended_figures": true,
+      "actual_embedded_images_match_sources": true,
+      "native_word_line_numbers": "continuous",
+      "pdf_line_numbers": {
+        "continuous": true,
+        "count": 975,
+        "first": 1,
+        "last": 975,
+        "numbers_per_page": [
+          20,
+          29,
+          29,
+          29,
+          19,
+          15,
+          16,
+          6,
+          29,
+          7,
+          7,
+          7,
+          20,
+          6,
+          16,
+          16,
+          29,
+          15,
+          26,
+          25,
+          12,
+          25,
+          21,
+          27,
+          19,
+          24,
+          20,
+          26,
+          21,
+          14,
+          16,
+          7,
+          13,
+          13,
+          11,
+          13,
+          13,
+          7,
+          26,
+          12,
+          4,
+          6,
+          28,
+          28,
+          28,
+          29,
+          20,
+          27,
+          28,
+          27,
+          28,
+          16
+        ],
+        "font_size_pt": 8,
+        "right_edge_cm": 0.78,
+        "no_clipping_or_overlap": true
+      },
+      "descriptive_caption_titles": true,
+      "caption_titles_bold": true,
+      "pdf_pages": 52,
+      "formal_text_matches_frozen_source": true,
+      "editable_equations": 4,
+      "editable_tables": 3,
+      "table_contents_match_source": true,
+      "pdf_equations": "vector glyphs and rules",
+      "source_content_sha256": "851bec053cb64a15bb4e5427993793ff11f1cb2d5cf82d5a1703c688963ec1a9",
+      "equation_definitions_immediately_follow": true,
+      "equation_base_font_size_pt": 12,
+      "thermal_response_equation_profile": "beta",
+      "output_sha256": {
+        "docx": "e348c83b6e779f893e664efef3de01f3477d3b186ada5da38e1c70ee2c6a1e50",
+        "pdf": "04e576ee7599e51612e4c534bb70170af530338e4d56bda38e13eb11a6168430"
+      }
+    },
+    {
+      "complete": true,
+      "document": "supplementary_material",
+      "figures": 3,
+      "placements": [
+        {
+          "figure": "figs1",
+          "section": "S4. Model fitting and source-only selection",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "figs2",
+          "section": "S4. Model fitting and source-only selection",
+          "paragraph": 4,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "figs3",
+          "section": "S6. Metrics, contrasts and uncertainty",
+          "paragraph": 2,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        }
+      ],
+      "pdf_images": [
+        {
+          "figure": "figs1",
+          "page": 9,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.3621826171875,
+            566.9291381835938,
+            325.8932800292969
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "figs2",
+          "page": 11,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.362152099609375,
+            566.9291381835938,
+            368.37506103515625
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "figs3",
+          "page": 15,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.362152099609375,
+            566.9291381835938,
+            572.3836669921875
+          ],
+          "caption_same_page": true
+        }
+      ],
+      "no_end_appended_figures": true,
+      "actual_embedded_images_match_sources": true,
+      "native_word_line_numbers": "continuous",
+      "pdf_line_numbers": {
+        "continuous": true,
+        "count": 361,
+        "first": 1,
+        "last": 361,
+        "numbers_per_page": [
+          26,
+          26,
+          6,
+          0,
+          0,
+          0,
+          0,
+          25,
+          20,
+          19,
+          7,
+          2,
+          28,
+          12,
+          6,
+          16,
+          22,
+          21,
+          14,
+          15,
+          16,
+          22,
+          26,
+          28,
+          4
+        ],
+        "font_size_pt": 8,
+        "right_edge_cm": 0.78,
+        "no_clipping_or_overlap": true
+      },
+      "descriptive_caption_titles": true,
+      "caption_titles_bold": true,
+      "pdf_pages": 25,
+      "formal_text_matches_frozen_source": true,
+      "editable_equations": 8,
+      "editable_tables": 2,
+      "table_contents_match_source": true,
+      "pdf_equations": "vector glyphs and rules",
+      "source_content_sha256": "045f8a3cff369d10d6f00a6b48d8e1ae40e83ba562a5aed73de8dc5f30f88013",
+      "equation_definitions_immediately_follow": true,
+      "equation_base_font_size_pt": 12,
+      "thermal_response_equation_profile": "beta",
+      "output_sha256": {
+        "docx": "3f357cebc7d4d476bc7ea448697cf3eb0da46f6c551a9877517b04e95096f84c",
+        "pdf": "5e504b0d87e28f5a24ccd1d3fb270a067fb882d1813b335d28c458a72eecc30c"
+      }
+    }
+  ],
+  "figure_placement": "Immediately after first citation; native 19 cm",
+  "external_paths_required": false
+}

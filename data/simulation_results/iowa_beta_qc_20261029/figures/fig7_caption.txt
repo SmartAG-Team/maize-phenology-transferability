@@ -1,0 +1,1 @@
+Fig. 7. Spatial-test MAE by Iowa stage. Cells show values in days to one decimal. DWD and C2D2 are pooled; all five models share observations with valid predictions from every model. Compatible growth stage assessments score zero. Counts and 95% whole-weather-cell bootstrap intervals are retained in the workbook.

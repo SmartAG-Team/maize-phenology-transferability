@@ -1,0 +1,16 @@
+source,en_zone,en_zone_status,observations,weather_cells,planting_sequences
+C2D2,ALS,assigned,265,28,79
+C2D2,ATC,assigned,4145,429,1203
+C2D2,ATN,assigned,788,88,206
+C2D2,CON,assigned,6432,477,1861
+C2D2,LUS,assigned,1432,175,419
+C2D2,MDM,assigned,1952,124,605
+C2D2,MDN,assigned,5358,353,1503
+C2D2,MDS,assigned,1725,140,506
+C2D2,NEM,assigned,243,16,71
+C2D2,PAN,assigned,6000,395,1838
+DWD,ALS,assigned,1950,24,414
+DWD,ATC,assigned,24691,277,6027
+DWD,ATN,assigned,50075,603,12435
+DWD,CON,assigned,112667,1301,25299
+DWD,PAN,assigned,2558,27,583

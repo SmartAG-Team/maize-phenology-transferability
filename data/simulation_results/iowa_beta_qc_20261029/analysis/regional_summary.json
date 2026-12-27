@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "version": "iowa_beta_qc_20261029",
+  "rows": 640,
+  "input_sha256": {
+    "day_en.csv": "a637d4c147d8d12537de4b06b57a03b15961286b2098a83b67e3acd9f11485c3"
+  },
+  "output_sha256": {
+    "day_en_contrasts.csv": "347907a7032332c93df03bb956bd24eda27ee9653c65cb6555b58c2bba48bceb"
+  },
+  "implementation_sha256": "8383dbc4adc852846022bc2d772ddcb1b24446574f1ad8dab9cb17d7f94b7e00",
+  "baselines": [
+    "T",
+    "nonlinear_T"
+  ],
+  "models": [
+    "residual_RF",
+    "residual_MLP",
+    "thermal_transformer",
+    "support_blend"
+  ],
+  "metrics": [
+    "mae_days",
+    "bias_days"
+  ],
+  "support": "Identical common finite observations across all six families within each protocol and EN zone",
+  "difference_is": "model_minus_baseline",
+  "mae_interpretation": "Negative differences mean lower model MAE than the thermal baseline",
+  "bias_interpretation": "Differences are signed shifts in bias; a negative difference is not necessarily an improvement",
+  "uncertainty": "Point estimates only; no confidence intervals or regional significance claims"
+}

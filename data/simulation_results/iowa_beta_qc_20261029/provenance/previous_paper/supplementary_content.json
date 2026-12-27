@@ -1,0 +1,292 @@
+{
+  "author": "Linjia Yao, Bin Chen, Dingrong Wu, Liang He, Amit Kumar Srivastava, Linchao Li, Gang Zhao*",
+  "affiliation": "1 College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China\n2 State Key Laboratory of Soil and Water Conservation and Desertification Control, College of Soil and Water Conservation Science and Engineering, Northwest A&F University, Yangling, Shaanxi 712100, China.\n3 State Key Laboratory of Severe Weather Meteorological Science and Technology, Shenyang Institute of Agricultural and Ecological Meteorology, Chinese Academy of Meteorological Sciences, Beijing, 100081, China\n4 National Meteorological Centre, Beijing 100081, China\n5 Leibniz-Centre for Agricultural Landscape Research (ZALF), Eberswalder Straße 84, 15374 Müncheberg, Germany\n6 State Key Laboratory of Water Engineering Ecology and Environment in Arid Area, Inner Mongolia Agricultural University, Hohhot 010018, China",
+  "email": "*Corresponding author: Gang Zhao (gang.zhao@nwafu.edu.cn).",
+  "author_details": [
+    {
+      "name": "Linjia Yao",
+      "affiliation_ids": [
+        1
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Bin Chen",
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Dingrong Wu",
+      "affiliation_ids": [
+        3
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Liang He",
+      "affiliation_ids": [
+        4
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Amit Kumar Srivastava",
+      "affiliation_ids": [
+        5
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Linchao Li",
+      "affiliation_ids": [
+        6
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Gang Zhao",
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": true
+    }
+  ],
+  "affiliations": [
+    {
+      "id": 1,
+      "text": "College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China",
+      "source": "grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx, author block and affiliations a"
+    },
+    {
+      "id": 2,
+      "text": "State Key Laboratory of Soil and Water Conservation and Desertification Control, College of Soil and Water Conservation Science and Engineering, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+      "source": "User-confirmed Gang Zhao full affiliation; Bin Chen shares grape manuscript affiliation b"
+    },
+    {
+      "id": 3,
+      "text": "State Key Laboratory of Severe Weather Meteorological Science and Technology, Shenyang Institute of Agricultural and Ecological Meteorology, Chinese Academy of Meteorological Sciences, Beijing, 100081, China",
+      "source": "Full English affiliation supplied by user on 2026-10-26"
+    },
+    {
+      "id": 4,
+      "text": "National Meteorological Centre, Beijing 100081, China",
+      "source": "Full English affiliation supplied by user on 2026-10-26 for Liang He"
+    },
+    {
+      "id": 5,
+      "text": "Leibniz-Centre for Agricultural Landscape Research (ZALF), Eberswalder Straße 84, 15374 Müncheberg, Germany",
+      "source": "ZALF wording follows the grape manuscript affiliation d; user confirms ZALF as Amit Kumar Srivastava’s sole affiliation"
+    },
+    {
+      "id": 6,
+      "text": "State Key Laboratory of Water Engineering Ecology and Environment in Arid Area, Inner Mongolia Agricultural University, Hohhot 010018, China",
+      "source": "grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx, author block and affiliations e"
+    }
+  ],
+  "author_contributions_status": "Draft contribution allocation; subject to confirmation by all authors.",
+  "study_version": "iowa_stage_20261028",
+  "title": "Supplementary material: Predicting crop development stages from dated observations: random, spatial and temporal validation across Europe",
+  "sections": [
+    [
+      "S1. Observation identity and qualification",
+      [
+        "The source table and modelling cohort have separate purposes. The source table retains all 230,630 curated rows after stage, repeat and sowing-window processing. Each row has a stable identity and an original-record locator. The modelling cohort contains 219,210 rows with coordinates, sowing dates, valid elapsed days, complete 367-day weather and complete 1981–2010 reference climate. Excluded records retain their reason and provider fields.",
+        "Preweather exclusions are 10,184 missing-coordinate rows, 547 additional rows with missing sowing dates, 412 observations after day 366 and 105 before sowing. The priority ordering assigns one primary reason per row. Weather qualification removes a further 172 rows in 47 sequences. Original source records, later same-stage repeats and excluded developmental states remain in the source audit. No stage-onset date is created from a C2D2 visit."
+      ]
+    ],
+    [
+      "S2. Point-stage crosswalk and observation operators",
+      [
+        "The crosswalk preserves stage order but is approximate for every converted record. Table S1 specifies its retained groups. Chronological cumulative maxima are applied within each source/site/year/sowing sequence before earliest-repeat selection. Excluded V10–V18 labels retain their original rank in the audit; the model category order directly connects V9 to VT.",
+        "Maxima, means, majority scores and application observations all become flagged point categories under the stated extraction rule. A maximum describes the advanced end of reported development and does not identify a stand-average stage. The fitted likelihood has one arrival-time uncertainty scale and no field-specific or statistic-specific timing correction."
+      ]
+    ],
+    [
+      "S3. Weather arrays and group separation",
+      [
+        "The raw array has shape 53,014 × 367 × 3: daily minimum temperature, daily maximum temperature and astronomical daylength. Unit identifiers index contiguous array rows. Static context contains five values: annual mean temperature, diurnal temperature range, sine and cosine of sowing day of year, and daylength at sowing. The source observation coordinates and containing weather-grid coordinates are stored separately.",
+        "Random groups are connected components of weather-cell planting-year nodes joined by repeated original C2D2 trial identifiers. All stages and varieties in a component remain together. Spatial folds act on 50-km ETRS89-LAEA blocks, with 25-km source buffers measured between qualified weather-cell centres. A source group linked to any target group is excluded. Temporal source weather is truncated at the cutoff and source events beyond that prefix are ineligible."
+      ]
+    ],
+    [
+      "S4. Model fitting and source-only selection",
+      [
+        "Candidate temperature responses are illustrated in Fig. S1. Table S2 gives fixed model and optimization settings. Source training and source validation are disjoint complete random groups. Three additional group folds produce baseline date features for residual training; their fit and held-out memberships are archived. Final selected models are refitted on all eligible source observations, with source-only normalizers and climate geometry.",
+        "Date and point-visit weights balance stages, source-specific weather locations, years and within-year observations separately. The RF fits negative gradients of the mixed observation loss using squared-error trees. Stochastic gradient batches do not remove observations from eligibility. The MLP projects corrected times into stage order before computing its loss; all model outputs also receive an ordered projection at inference.",
+        "Transformer inputs contain 18 past-weather summaries sampled every seven days and five zero channels retained by the fixed architecture. The summaries include temperature, daylength, clipped thermal time, cumulative quantities and trailing 7- and 30-day means. The Transformer has no static reference-climate input; RF and MLP use the five context variables. Its daily base rate is the piecewise linear thermal response.",
+        "Selected MLP and Transformer update counts are shown in Fig. S2. The final 2,560-update ceiling is fixed independently of target performance. Source validation prioritizes availability before combined loss. Low budget candidates can therefore win when later updates leave more stages unresolved."
+      ]
+    ],
+    [
+      "S5. Stage likelihood and missing future stages",
+      [
+        "Seventeen logistic arrival probabilities define 18 mutually exclusive category probabilities by adjacent differences. Predicted times are nondecreasing; future unresolved times receive a distant threshold for likelihood evaluation. This permits a valid early visit score even if a later stage is not reached. Probabilities are clamped at 10⁻¹⁰ and normalized before computing the log loss.",
+        "The post-fit uncertainty-scale calibration uses source visits with fully finite schedules; omitted source visits are counted in each reporting-link receipt. This calibration changes probabilities but leaves arrival times and hard classifications fixed.",
+        "Hard stage classification counts the arrivals reached on the actual visit day, independently of the source-fitted logistic uncertainty scale. Before-emergence predictions enter MAE and bias although PRE observations have been excluded. A single retained-category error can span the excluded late-vegetative interval. Fig. S3 shows the complete Transformer confusion matrices."
+      ]
+    ],
+    [
+      "S6. Metrics, contrasts and uncertainty",
+      [
+        "Ordinary DWD errors weight each valid observed date equally. Source fitting uses hierarchical weights, so the training criterion and reported ordinary MAE have different aggregation purposes. C2D2 MAE and bias give each evaluated observation equal weight; an exact stage match has zero error. Exploratory strata can contain different stage supports and require their counts for comparison.",
+        "Paired comparisons join exact label identities. Date differences use dates that are finite under both conditions. MAE differences retain all matched observations and average their paired absolute-error differences. Bootstrap draws sample weather-grid locations with replacement, using the same draw for every stage within a comparison. Overall and paired intervals use 2,000 draws; stage intervals use 1,000. These intervals do not represent refitting or crosswalk uncertainty.",
+        "Location-level MAEs for the five other models are mapped for DWD (Fig. S4) and C2D2 (Fig. S5). The indicators retain their source-specific units. Bias, availability and zone support accompany MAE in the numerical workbook. One coastal cell is assigned to the nearest polygon; its original coverage flag and assignment distance remain in the geographic audit."
+      ]
+    ],
+    [
+      "Supplementary equations",
+      [
+        "The equations specify reference climate, the piecewise linear thermal response, stage accumulation, observation losses, category probabilities, climate blending, hierarchical weights and signed stage error."
+      ]
+    ],
+    [
+      "S7. Reproduction records",
+      [
+        "Every fitted bundle records data and code hashes, source and target memberships, selected settings, teacher groups and normalization units. Saved seventeen-stage schedules and independent label-level predictions are sufficient to reconstruct all numerical summaries without training. Portable family indexes reference their bundle checksum; replay compares saved predictions with fresh artifact inference under explicit numerical tolerances.",
+        "Machine-readable tables retain unrounded estimates, bootstrap limits, stratum counts and confusion counts; each figure has a separate Excel plotting workbook."
+      ]
+    ]
+  ],
+  "references": [
+    "Coulter, J., Hicks, D.R., Naeve, S.L., Nicolai, D., 2021. Corn growth and development. University of Minnesota Extension. Reviewed in 2021. https://extension.umn.edu/agriculture/crop-production/corn/growth-and-development",
+    "Field, C.A., Welsh, A.H., 2007. Bootstrapping clustered data. Journal of the Royal Statistical Society: Series B (Statistical Methodology) 69(3), 369–390. https://doi.org/10.1111/j.1467-9868.2007.00593.x",
+    "Fox, D.G., 1981. Judging air quality model performance: A summary of the AMS workshop on dispersion model performance, Woods Hole, Mass., 8–11 September 1980. Bulletin of the American Meteorological Society 62(5), 599–609. https://doi.org/10.1175/1520-0477(1981)062<0599:JAQMP>2.0.CO;2",
+    "Kusmec, A., Schnable, P.S., 2024. Phenological adaptation is insufficient to offset climate change-induced yield losses in US hybrid maize. Global Change Biology 30(10), e17539. https://doi.org/10.1111/gcb.17539",
+    "Nielsen, B., 2002. Corn Root Development. Pest & Crop Newsletter, June 7, Issue 12. Purdue University Cooperative Extension Service. https://extension.entm.purdue.edu/pestcrop/2002/issue12/#development",
+    "Tao, F., Zhang, S., Zhang, Z., Rötter, R.P., 2014. Maize growing duration was prolonged across China in the past three decades under the combined effects of temperature, agronomic management, and cultivar shift. Global Change Biology 20(12), 3686–3699. https://doi.org/10.1111/gcb.12684",
+    "Willmott, C.J., Ackleson, S.G., Davis, R.E., Feddema, J.J., Klink, K.M., Legates, D.R., O'Donnell, J., Rowe, C.M., 1985. Statistics for the evaluation and comparison of models. Journal of Geophysical Research 90(C5), 8995–9005. https://doi.org/10.1029/JC090iC05p08995",
+    "Yin, X., Kropff, M.J., McLaren, G., Visperas, R.M., 1995. A nonlinear model for crop development as a function of temperature. Agricultural and Forest Meteorology 77(1–2), 1–16. https://doi.org/10.1016/0168-1923(95)02236-Q"
+  ],
+  "figure_stems": [
+    "figs1",
+    "figs2",
+    "figs3",
+    "figs4",
+    "figs5"
+  ],
+  "equation_key": "MAT is mean annual air temperature; each reference year has equal weight and Ny days. T is daily mean temperature in °C; r and rα are daily development rates in °C d. The power exponent α is source-selected. The positive, ordered thresholds θh define 17 retained stage arrivals, with linear interpolation between daily cumulative rates. In the loss, ti is a DWD Iowa stage date, dj a C2D2 visit day, and yj its point-stage category; λ is fixed at 0.25. Weights wi and vj are normalized separately and R contains fixed parameter penalties. The logistic arrival function ah gives probabilities for before VE (state 0), the 16 intermediate retained stages and R6 (state 17). The positive uncertainty scale s is source-fitted and constrained to 0.5–15 days. Blend distance δ uses standardized reference mean temperature and diurnal temperature range, with source-neighbour radius r. In Eq. (S7), K is the number of represented stages; Sk counts supporting source locations, Ys,k their supporting years, and Ns,y,k the records in that location-year-stage. The same hierarchy applies separately to dates and point visits. In Eq. (S8), si is the observed retained-stage index (VE = 0 to R6 = 16), ŝi is its prediction, and −1 denotes a prediction before VE. Positive ei indicates development predicted too far advanced; visit-MAE and bias apply Eqs. (1) and (2) to these signed stage errors.",
+  "tables": [
+    {
+      "caption": "Table S1. Retained BBCH-to-Iowa point conversion. Fractional scores follow the documented numeric rounding rule; all assignments are flagged proxies.",
+      "headers": [
+        "Original BBCH group",
+        "Retained Iowa point",
+        "Interpretation"
+      ],
+      "rows": [
+        [
+          "9 to below 13",
+          "VE",
+          "Emergence and early-leaf proxy"
+        ],
+        [
+          "13 to below 30",
+          "V1–V7",
+          "Rounded BBCH − 12, capped at V7; approximate leaf-count correspondence"
+        ],
+        [
+          "30 to below 40",
+          "V8–V9 retained",
+          "Rounded BBCH − 22; resulting V10–V17 excluded"
+        ],
+        [
+          "40 to below 51",
+          "Excluded",
+          "Provisional late-vegetative V18"
+        ],
+        [
+          "51 to below 61",
+          "VT",
+          "Tassel-emergence proxy"
+        ],
+        [
+          "61 to below 71",
+          "R1",
+          "Flowering proxy; female silking unconfirmed"
+        ],
+        [
+          "71 to below 73",
+          "R2",
+          "Blister-stage proxy"
+        ],
+        [
+          "73 to below 83",
+          "R3",
+          "Milk/kernel-development proxy"
+        ],
+        [
+          "83 to below 85; 85 to below 87",
+          "R4; R5",
+          "Early dough; late dough/dent proxies"
+        ],
+        [
+          "87 to below 90",
+          "R6",
+          "Physiological/full-maturity proxy"
+        ]
+      ],
+      "after_section": "S2. Point-stage crosswalk and observation operators",
+      "column_widths_cm": [
+        4.0,
+        3.2,
+        8.8
+      ]
+    },
+    {
+      "caption": "Table S2. Fixed fitting settings. All hyperparameter choices use source records only.",
+      "headers": [
+        "Component",
+        "Setting"
+      ],
+      "rows": [
+        [
+          "Thermal cardinal temperatures",
+          "Base 8 °C; optimum 30 °C; maximum 44 °C"
+        ],
+        [
+          "Response exponents",
+          "0.125, 0.25, 0.5, 0.75, 1"
+        ],
+        [
+          "Joint calibration weight",
+          "λ = 0.25; date loss scaled by 10 d"
+        ],
+        [
+          "Budgets",
+          "0, 80, 160, 320; adaptive MLP/Transformer extensions 640, 1280, 2560"
+        ],
+        [
+          "Forest",
+          "16 trees per 40-update round; depth 6; feature fraction 0.7; up to 32768 active gradients and 8192 bootstrap rows; correction rate 0.8"
+        ],
+        [
+          "MLP",
+          "48/32 hidden units; GELU; AdamW 0.003; weight decay 0.001"
+        ],
+        [
+          "Transformer",
+          "2 layers; width 32; 4 heads; feed-forward width 64; AdamW 0.001; weight decay 0.0001"
+        ],
+        [
+          "Thermal optimization",
+          "Adam 0.008; gradient norm capped at 5"
+        ],
+        [
+          "Arrival uncertainty",
+          "Initial 2 d; range 0.5–15 d; Adam 0.025; 20–80 source-only calibration updates"
+        ],
+        [
+          "Resampling",
+          "2000 whole-location draws overall/paired; 1000 per-stage draws"
+        ]
+      ],
+      "after_section": "S4. Model fitting and source-only selection",
+      "column_widths_cm": [
+        4.2,
+        11.8
+      ]
+    }
+  ]
+}

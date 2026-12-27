@@ -1,0 +1,37 @@
+{
+  "complete": true,
+  "version": "iowa_beta_qc_20261029",
+  "exploratory_post_fit": true,
+  "model_training_performed": false,
+  "input_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/day_predictions.csv.gz": "a00effb42470a621fe879332ff32428736496d3d094f9a8237cf139dffc8e175",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f0_w0.25/stage_schedules.npz": "ac3b6266dcdbaf85e4cc61d90e136ef9fb2a6b702b58c47d8fdf2c6f8c0b3168",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f1_w0.25/stage_schedules.npz": "9ca19bc0dce8ff85b4cbf5643e97df4a9b902bd1448c7d6df8c4798465048ff4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f2_w0.25/stage_schedules.npz": "59b0aee591ccade66cb8fb896fec0fb2e2b36685d10dcc4977f02a53bc1816cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f3_w0.25/stage_schedules.npz": "8424d2b64d8a07d7e217c40b76ea47ccc027a845cd50e4e2218819bd0f9f2fff",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/stage_schedules.npz": "2358b8fb68e36ef5a3df87c8c564ad96b168b2805f15fcb9088ef6b7534616c6",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2011/stage_schedules.npz": "75e5f9f9fa10f69324885009dd1dc3cdc61f25d900351aef8e6e761bdb09f57c",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2016/stage_schedules.npz": "983c863607df5293e3a953b348c06966d5825c2904c4c9055325fd4fc4f2fdd9",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/exposure_predictions.csv.gz": "e338c4b48314c2e51e6fa9bb011287a0da3e5e89e849082d36c06d1490e8926a",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/native_inputs.npz": "5cd1cc5528e83f4df7d154de223fd44fc369cee857616f1b215e1e196c8b5fb5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/insight_mechanisms.py": "86fd724171c2d1b5b14933b539c79379c278734a6a796068b831f40cf2fb52c2"
+  },
+  "output_sha256": {
+    "insight_interval_records.csv.gz": "df7219d01c0f3e404ede6f33ea341287f4ff9e17c22bd6b5c38dacf37a9b1d1e",
+    "insight_interval_scores.csv": "4e19efc4935c4fc57577746c7e6e699866ac977b8c9ae425097be5480afa188f",
+    "insight_exposure_records.csv.gz": "ca1842d8747e2b61c89fedd55cc251deca31b5a8d6bb379e9e3e016b95b913d4",
+    "insight_exposure_scores.csv": "9eef7af810b7daec19ad2dc70592f75988ab1b0b552f4f7fd2266997d44c51ac",
+    "insight_exposure_paired.csv": "0f458f84fa9a50baad0f357103bfeab78023647bf6319fd1f4631ec493992b11",
+    "insight_exposure_descriptives.csv": "28343d913b8ce1417eb75037854a22aa0e3c2a4487edca94ccf858bf8207fe7b",
+    "insight_window_records.csv.gz": "21c522ddbca92b6808e052aca96efcc5adcf4937c929ab14a23706dad02794ed",
+    "insight_window_scores.csv": "30dc52b114a6350c781ae4c5571b24fd3385264f91eccf5e4ab6d4ac344f59db"
+  },
+  "interval_support": "C2D2 common-finite nonterminal observations with finite next-stage boundaries under all six families; terminal R6 excluded.",
+  "interval_estimand": "Symmetric two-order decomposition of model-minus-beta MAE and signed bias into interval-center shift and width change; this does not identify unobserved arrival accuracy.",
+  "exposure_support": "Exact original common-finite DWD German exposure cohorts; fractional daily hot-day overlap retained.",
+  "exposure_identity": "net error = extra - missed; gross misassigned exposure = extra + missed = absolute net error + 2 min(extra,missed).",
+  "window_identity": "Average absolute boundary error = max(abs(common shift),abs(duration error)/2).",
+  "window_decomposition": "Symmetric two-order decomposition of boundary MAE change into window-position and duration-error contributions on identical dated sequences.",
+  "uncertainty": "Pointwise whole-weather-cell percentile intervals; 2000 draws overall and 1000 within stages or zones; fixed forecasts and cohorts.",
+  "selection": "No model or threshold selection from these exploratory diagnostics; original Tmax30 primary and25/35 sensitivities retained."
+}

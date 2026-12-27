@@ -1,0 +1,92 @@
+{
+  "complete": true,
+  "case": {
+    "protocol": "spatial",
+    "fold": 0,
+    "joint_weight": 0.25,
+    "cutoff": 0
+  },
+  "signature": {
+    "version": "iowa_beta_qc_20261029",
+    "case": {
+      "protocol": "spatial",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    "max_updates": 320,
+    "device": "mps",
+    "dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+    "code_sha256": {
+      "code/research/iowa_beta_qc/__init__.py": "7b9e651484966d3ca730d40cd97f70ffda3f6e9fbca257ba2eb1f76f55f1f51a",
+      "code/research/iowa_beta_qc/ocm.py": "729ede58fd3314459c5b84dc06d0f3fa0856d23092677e75ac4ae1af43fcb678",
+      "code/research/iowa_beta_qc/learning.py": "b061fc21986d8dac85f0b852437fb98fc9887513a91f1cbff3733d5202837641",
+      "code/research/iowa_beta_qc/features.py": "43486646d2a039f76aebbeaa8164e32751e91a40a3d72604058793aa2ede95bb",
+      "code/research/iowa_beta_qc/weights.py": "04ba560936fdb333682c0bf5bafc433d78020f01a971f0c9d20953f4506c5455",
+      "code/research/iowa_beta_qc/run.py": "bb3ad638b263e918c28c4529b8890b0520640cf7a1e5deb069ca6eafe0413034",
+      "code/research/iowa_beta_qc/data.py": "0ad04922b279c9a5fe953c7661d522ee4e1f72b94bcd830c973afcbffdfb2b78",
+      "code/research/iowa_beta_qc/api.py": "ce6a2a640ad17df11896cc15d6b29500d6d7fb742b3ff063f4a017da54069dee",
+      "code/research/iowa_beta_qc/calendar_qc.py": "f8d543b6f7f26d3f573a0170671c5831d6766f76355869b4be7c5f707c361176",
+      "code/research/phenology_exploration/neural.py": "b766a737aa9cee73e7f53d37a4f0f9e43da82dd1758b61bdc00459aa0fb7d5b5",
+      "code/research/europe_climate_transfer/joint_data.py": "63db2c607163b783b50eec72b7b118a94be7d3c12f518154c56ca2dd7efd47b7"
+    },
+    "ocm_source_sha256": "1dd66d5d2bbf5fc6008cd543ae17c3ed68ee4e30236660f8197517cc92a5b9ff",
+    "thermal_response": "beta",
+    "beta_curvature_grid": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "beta_source_doi": "10.1016/0168-1923(95)02236-Q"
+  },
+  "train_units": 25273,
+  "validation_units": 6296,
+  "test_units": 8696,
+  "excluded_units": 12784,
+  "test_observations": 36201,
+  "stage_order": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "original_trial_and_location_year_groups_disjoint": true,
+  "fitting_max_weather_date": "All supplied source years",
+  "temporal_weather_prefixes_enforced": false,
+  "saved_model_replay_units": [
+    5,
+    11,
+    52898,
+    52899
+  ],
+  "saved_model_replay_passed": true,
+  "files": {
+    "bundle.pkl": "f2ca0653c7abd177eb58afd33e5e26052704101b0defa203274a10c79dd1d7f3",
+    "fit_receipt.json": "fe70060ed2db5a660c6cd7054f92d999d85144f7e0b64ed0ad4dba0d00f20e0f",
+    "memberships.csv.gz": "e4105a1e10fd6b7693db2e5ca94bf509b7e5de70d5198fab6813c842edf4f303",
+    "model/T/model.json": "43b53c8b338f47ad20ea009644d0a4e8a4ad6f5112882c20579576f7d1aaa76b",
+    "model/nonlinear_T/model.json": "31b9e6686d918a66d5942dbe3d89d75b3ee1053f2781d2d81b2f53db7284db7d",
+    "model/residual_MLP/model.json": "0e7489c0784d432bc2a63a1cfb3f2fca1d2d11aa08e7233289999b99f4969409",
+    "model/residual_RF/model.json": "88c36c0355b7e0b23be8ef880d2f7f23716e0acfd7332155fbebe3ba87124b0a",
+    "model/support_blend/model.json": "41af77e49aed4c2b98d769ca6340715fb2093565b714bc458f8ce475631bd857",
+    "model/thermal_transformer/model.json": "e86778380d067c27c6f236353e92ca20001e9d83b2e1a47d5e0baa53e6c12750",
+    "predictions.csv.gz": "50a40b74a0a18004f2b41071ae832511446b2177dfe84b09adf182b3090cb45b",
+    "stage_schedules.npz": "ac3b6266dcdbaf85e4cc61d90e136ef9fb2a6b702b58c47d8fdf2c6f8c0b3168"
+  },
+  "seconds": 178.10850591701455
+}

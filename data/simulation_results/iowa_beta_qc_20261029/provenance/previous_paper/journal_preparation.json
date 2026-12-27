@@ -1,0 +1,300 @@
+{
+  "author_order": [
+    "Linjia Yao",
+    "Bin Chen",
+    "Dingrong Wu",
+    "Liang He",
+    "Amit Kumar Srivastava",
+    "Linchao Li",
+    "Gang Zhao"
+  ],
+  "superscript_affiliation_mapping": {
+    "Linjia Yao": [
+      1
+    ],
+    "Bin Chen": [
+      2
+    ],
+    "Dingrong Wu": [
+      3
+    ],
+    "Liang He": [
+      4
+    ],
+    "Amit Kumar Srivastava": [
+      5
+    ],
+    "Linchao Li": [
+      6
+    ],
+    "Gang Zhao": [
+      2
+    ]
+  },
+  "author_affiliations_complete": true,
+  "credit_statement_format": "One paragraph",
+  "manuscript_ai_declaration": "AI-assisted tools supported manuscript drafting and editing, code development, data analysis and figure preparation. Responsibility for the scientific content, verification and final approval rests with the authors.",
+  "pending_author_fields": [
+    "Funding",
+    "Competing interests",
+    "Confirmation of draft CRediT roles and final author approval",
+    "Public data and code archive identifier",
+    "Author ORCID identifiers, where required"
+  ],
+  "study_version": "iowa_beta_20261029",
+  "preparation_updated": "2026-10-29",
+  "target_journal": "Agricultural Systems",
+  "article_type": "Research Paper",
+  "journal_limits_verified": false,
+  "journal_limits": {
+    "main_text_words": null,
+    "abstract_words": null,
+    "keywords_min": null,
+    "keywords_max": null,
+    "running_title_characters": null
+  },
+  "adopted_preparation_profile": {
+    "abstract_format": "structured",
+    "abstract_headings": [
+      "CONTEXT",
+      "OBJECTIVE",
+      "METHODS",
+      "RESULTS AND CONCLUSIONS",
+      "SIGNIFICANCE"
+    ],
+    "abstract_words_max": 250,
+    "keywords_min": 1,
+    "keywords_max": 7,
+    "basis": "Conservative preparation choices; exact current journal limits remain unverified"
+  },
+  "publisher_sources": [
+    {
+      "topic": "Agricultural Systems scope",
+      "url": "https://shop.elsevier.com/journals/agricultural-systems/0308-521X",
+      "status": "Official journal scope verified"
+    },
+    {
+      "topic": "Current author guide",
+      "url": "https://www.sciencedirect.com/journal/agricultural-systems/publish/guide-for-authors",
+      "status": "Primary page returned HTTP 403; exact current limits and required files remain unverified"
+    },
+    {
+      "topic": "Agricultural systems research framing",
+      "url": "https://doi.org/10.1016/j.agsy.2026.104796",
+      "author_repository": "https://cgspace.cgiar.org/items/f3316e66-5731-43fd-a7d9-80adcf1932f9",
+      "status": "2026 editorial and author repository support journal-fit framing, not submission limits"
+    },
+    {
+      "topic": "Published structured abstract",
+      "url": "https://doi.org/10.1016/j.agsy.2024.104215",
+      "status": "Indexed 2025 Agricultural Systems article uses the five adopted headings; published style is not proof of a mandatory current rule"
+    }
+  ],
+  "research_question": "When do weather- and climate-dependent corrections improve crop-stage timing beyond a calibrated thermal model?",
+  "application_context": "Historical evaluation of crop-stage timing inputs for field operations and crop protection across European locations, periods and environmental zones",
+  "study_extensions": "Existing historical simulations; no global climate-impact experiment",
+  "journal_checks_pending": [
+    "Verify current Agricultural Systems author-guide limits and required submission files"
+  ],
+  "abstract_words": 207,
+  "body_words": 6389,
+  "keywords": [
+    "Maize phenology",
+    "Crop modelling",
+    "Model transferability",
+    "Regional assessment",
+    "Process-guided learning",
+    "Calibration"
+  ],
+  "running_title": "Regional phenology and weather exposure",
+  "running_title_characters": 39,
+  "abstract_format": "structured",
+  "abstract_headings": [
+    "CONTEXT",
+    "OBJECTIVE",
+    "METHODS",
+    "RESULTS AND CONCLUSIONS",
+    "SIGNIFICANCE"
+  ],
+  "abstract_word_count_scope": "Section prose; excludes the five section labels",
+  "word_count_scope": "Numbered main-text headings and paragraphs; excludes abstract, references and declarations",
+  "main_figures": 12,
+  "supplementary_figures": 3,
+  "plotting_workbooks_reconstructed": 16,
+  "plotting_workbook_stems": [
+    "fig1",
+    "fig2",
+    "fig3",
+    "fig4",
+    "fig5",
+    "fig6",
+    "fig7",
+    "fig8",
+    "fig9",
+    "fig10",
+    "fig11",
+    "fig12",
+    "figs1",
+    "figs2",
+    "figs3",
+    "graphical_abstract"
+  ],
+  "methods_subsections": [
+    "2.1. Overall workflow",
+    "2.2. Phenological observations and stage conversion",
+    "2.3. Weather, sowing context and environmental zones",
+    "2.4. Phenological models",
+    "2.5. Joint calibration and source-only model selection",
+    "2.6. Validation designs",
+    "2.7. Performance indicators and uncertainty",
+    "2.8. Analysis of prediction gains and regional consistency",
+    "2.9. Calibration scale and thermal-comparator adequacy",
+    "2.10. Weather-exposure consequences of stage timing"
+  ],
+  "results_subsections": [
+    "3.1. Gains over thermal baselines",
+    "3.2. Stage-wise accuracy and bias",
+    "3.3. Performance in later periods",
+    "3.4. Weather-exposure consequences of stage timing",
+    "3.5. Regional consistency of accuracy and bias"
+  ],
+  "metrics_equation_section": "2.7. Performance indicators and uncertainty",
+  "primary_regional_comparison": "Fig.11 compares the four learners with beta thermal using ΔMAE and Δ|bias| across environmental zones; negative values indicate improvement for both metrics",
+  "regional_score_maps": "Fig.12 shows spatial-test MAE for all six models in panels (a–f) and signed bias for all six models in panels (g–l), with two shared colourbars",
+  "regional_map_panels": 12,
+  "regional_map_colourbars": 2,
+  "regional_map_geographic_scale_bar": false,
+  "regional_contrast_model_families": [
+    "residual_RF",
+    "residual_MLP",
+    "thermal_transformer",
+    "support_blend"
+  ],
+  "supplementary_figure_purposes": {
+    "figs1": "Thermal-response kernels",
+    "figs2": "Source-only model selection",
+    "figs3": "Signed temporal-error distributions"
+  },
+  "descriptive_figure_titles": {
+    "fig1": "Research question and study design",
+    "fig2": "Observation coverage and sowing dates",
+    "fig3": "Harmonization of phenological observations",
+    "fig4": "European Environmental Zones",
+    "fig5": "Phenological model structures",
+    "fig6": "Model performance across validation settings",
+    "fig7": "Spatial-test MAE across Iowa stages",
+    "fig8": "Spatial-test bias across Iowa stages",
+    "fig9": "Changes in performance during later periods",
+    "fig10": "Flowering-to-milk temperature exposure in Germany",
+    "fig11": "Regional gains from learned corrections",
+    "fig12": "Regional MAE and bias",
+    "figs1": "Thermal response functions",
+    "figs2": "Model selection within calibration data",
+    "figs3": "Distributions of prediction errors"
+  },
+  "caption_title_style": "Bold opening sentence; 12 pt",
+  "model_structure_display": "Six compact model schematics, panels (a–f)",
+  "overall_score_display": "Six aligned forest plots; common axes within MAE and bias rows",
+  "editable_supplementary_tables": 2,
+  "cover_letter_format": "Conventional scientific and journal-fit letter",
+  "regional_contrast_environmental_zones": 10,
+  "reference_records": 26,
+  "fitted_cases": 12,
+  "primary_joint_weight": 0.25,
+  "model_families": 6,
+  "retained_stages": 17,
+  "observations": 220295,
+  "source_observations": 231968,
+  "editable_main_equations": 4,
+  "editable_supplementary_equations": 8,
+  "editable_main_tables": 3,
+  "external_submission": false,
+  "submission_ready": false,
+  "status": "prepared_candidate_for_author_review",
+  "figure_dpi": 300,
+  "figure_width_cm": 19,
+  "figure_font_pt": 12,
+  "figures_png_only": true,
+  "figures_follow_first_citation": true,
+  "primary_source": "data/results/iowa_beta_20261029",
+  "primary_DWD_years": [
+    1981,
+    2025
+  ],
+  "C2D2_years": [
+    2002,
+    2021
+  ],
+  "extended_dataset_scope": "231,968 curated rows; 220,295 qualified observations; all twelve bundles refitted",
+  "primary_environmental_grouping": "Official published European Environmental Zones (EnZ), EnS v8",
+  "environmental_zones": {
+    "dataset_title": "The Environmental Stratification of Europe",
+    "version": "EnSv8",
+    "dataset_doi": "https://doi.org/10.7488/ds/2356",
+    "source_archive_sha256": "40864992e6815cbcb616e93ffe394ac338634614a41ea5856473ce7e4c5cbf96",
+    "assignment_code_sha256": "15932359f995cfe7b68e7734a60f7a6c6a8764791878865e5fccd6d4f4301fd1",
+    "study_grouping": "Official EnZ only; zone is the same string code as en_zone",
+    "reference_cells": 4285,
+    "directly_covered_cells": 4284,
+    "nearest_polygon_cells": 1,
+    "zone_counts": {
+      "CON": 1680,
+      "ATC": 675,
+      "ATN": 654,
+      "PAN": 416,
+      "MDN": 353,
+      "LUS": 175,
+      "MDS": 140,
+      "MDM": 124,
+      "ALS": 52,
+      "NEM": 16
+    },
+    "nearest_polygon_records": [
+      {
+        "weather_cell": "1886_353",
+        "weather_latitude": 54.7,
+        "weather_longitude": 8.6,
+        "en_zone": "ATN",
+        "en_stratum": "ATN4",
+        "en_zone_original_status": "no_coverage",
+        "en_zone_assignment": "nearest_polygon",
+        "en_zone_distance_m": 282.1155223939568
+      }
+    ],
+    "assignment": "Exact official polygon covers at weather-cell centers; uncovered valid points use nearest EnZ polygon in EPSG:3035, retaining original coverage, method and distance",
+    "climate_context": "Continuous MAT and DTR retained without discretization or modification",
+    "split_groups": "Weather-cell/year and original-trial connected groups unchanged"
+  },
+  "evaluation": "Pooled MAE and bias in days; arrival-date error and minimum stage-interval inconsistency; common-finite support",
+  "correction_baseline": "Directly calibrated normalized beta temperature response (Yin et al., 1995); disjoint-group teachers",
+  "thermal_response": "beta",
+  "beta_source_doi": "10.1016/0168-1923(95)02236-Q",
+  "parameter_sharing": "One fitted model per family and case; shared ML/DL functions produce input-conditioned corrections or rates",
+  "primary_cases": 7,
+  "random_reference_cases": 5,
+  "source_sensitivity_cases": 0,
+  "primary_protocols": [
+    "spatial",
+    "temporal_2011",
+    "temporal_2016"
+  ],
+  "calibration_scale_cases": 7,
+  "study_extension_evidence": {
+    "precision_summary_sha256": "8160da5ce786c90d81d686ea3bfe7dc02e9453a9c8831941a0f669f2068447d7",
+    "exposure_summary_sha256": "629b6cf7fe7813e107313f756711c54ee807d1503706c5dcab193719fead13a6",
+    "exposure_boundary_summary_sha256": "e27e9ab9dc594015dbfcc650c25b8806cb14c8f53232eccca862c019385b7375",
+    "calibration_summary_sha256": "2e042fa701d9e0c7a16a134ac6017694042ca283871f96c3636c54f3b769f338"
+  },
+  "numerical_evidence_tables_reconstructed": 30,
+  "local_data_archive": "supplementary_data_1.zip",
+  "local_code_archive": "reproducibility_code.zip",
+  "local_fitted_artifacts": "data/results/iowa_beta_20261029/fits",
+  "public_data_code_archive_doi": null,
+  "highlights_characters": [
+    53,
+    57,
+    64,
+    62,
+    53
+  ]
+}

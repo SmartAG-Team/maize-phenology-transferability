@@ -1,0 +1,23 @@
+{
+  "complete": true,
+  "example": {
+    "u": 46557,
+    "unit": "iowa:u046604",
+    "case": "spatial_f2_w0.25",
+    "year": 1992,
+    "observed_stages": 7,
+    "median_candidate_MAT_c": 9.107762755150198,
+    "selected_MAT_c": 9.107762755150198,
+    "error_blind_selection": true
+  },
+  "purpose": "Historical flowering-to-milk weather-exposure assessment",
+  "example_weather_replay": {
+    "complete": true,
+    "all_daily_Tmax_equal": true,
+    "unit": "iowa:u046604",
+    "weather_cell": "1926_411",
+    "days": 367,
+    "Tmax_float32_sha256": "6cf08007fb1b2076e8f77dad2f1118d52a0364d747af2844c1dec9afd6fca4c2"
+  },
+  "analysis_sha256": "629b6cf7fe7813e107313f756711c54ee807d1503706c5dcab193719fead13a6"
+}

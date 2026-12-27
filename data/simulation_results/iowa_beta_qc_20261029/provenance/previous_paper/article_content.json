@@ -1,0 +1,446 @@
+{
+  "author": "Linjia Yao, Bin Chen, Dingrong Wu, Liang He, Amit Kumar Srivastava, Linchao Li, Gang Zhao*",
+  "affiliation": "1 College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China\n2 State Key Laboratory of Soil and Water Conservation and Desertification Control, College of Soil and Water Conservation Science and Engineering, Northwest A&F University, Yangling, Shaanxi 712100, China.\n3 State Key Laboratory of Severe Weather Meteorological Science and Technology, Shenyang Institute of Agricultural and Ecological Meteorology, Chinese Academy of Meteorological Sciences, Beijing, 100081, China\n4 National Meteorological Centre, Beijing 100081, China\n5 Leibniz-Centre for Agricultural Landscape Research (ZALF), Eberswalder Straße 84, 15374 Müncheberg, Germany\n6 State Key Laboratory of Water Engineering Ecology and Environment in Arid Area, Inner Mongolia Agricultural University, Hohhot 010018, China",
+  "email": "*Corresponding author: Gang Zhao (gang.zhao@nwafu.edu.cn).",
+  "author_details": [
+    {
+      "name": "Linjia Yao",
+      "affiliation_ids": [
+        1
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Bin Chen",
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Dingrong Wu",
+      "affiliation_ids": [
+        3
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Liang He",
+      "affiliation_ids": [
+        4
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Amit Kumar Srivastava",
+      "affiliation_ids": [
+        5
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Linchao Li",
+      "affiliation_ids": [
+        6
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Gang Zhao",
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": true
+    }
+  ],
+  "affiliations": [
+    {
+      "id": 1,
+      "text": "College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China",
+      "source": "grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx, author block and affiliations a"
+    },
+    {
+      "id": 2,
+      "text": "State Key Laboratory of Soil and Water Conservation and Desertification Control, College of Soil and Water Conservation Science and Engineering, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+      "source": "User-confirmed Gang Zhao full affiliation; Bin Chen shares grape manuscript affiliation b"
+    },
+    {
+      "id": 3,
+      "text": "State Key Laboratory of Severe Weather Meteorological Science and Technology, Shenyang Institute of Agricultural and Ecological Meteorology, Chinese Academy of Meteorological Sciences, Beijing, 100081, China",
+      "source": "Full English affiliation supplied by user on 2026-10-26"
+    },
+    {
+      "id": 4,
+      "text": "National Meteorological Centre, Beijing 100081, China",
+      "source": "Full English affiliation supplied by user on 2026-10-26 for Liang He"
+    },
+    {
+      "id": 5,
+      "text": "Leibniz-Centre for Agricultural Landscape Research (ZALF), Eberswalder Straße 84, 15374 Müncheberg, Germany",
+      "source": "ZALF wording follows the grape manuscript affiliation d; user confirms ZALF as Amit Kumar Srivastava’s sole affiliation"
+    },
+    {
+      "id": 6,
+      "text": "State Key Laboratory of Water Engineering Ecology and Environment in Arid Area, Inner Mongolia Agricultural University, Hohhot 010018, China",
+      "source": "grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx, author block and affiliations e"
+    }
+  ],
+  "author_contributions_status": "Draft contribution allocation; subject to confirmation by all authors.",
+  "study_version": "iowa_stage_20261028",
+  "title": "Predicting crop development stages from dated observations: random, spatial and temporal validation across Europe",
+  "abstract": "Reliable crop development predictions support the timing of field operations and the assessment of weather-related risks. It remains unclear how the accuracy and ranking of jointly calibrated stage models change between random sequences, new locations and later years. The study compared six jointly calibrated stage models using random, spatial and temporal validation. DWD onset dates and C2D2 stages at visits were combined into 219,210 qualified observations across 22 European countries and 17 Iowa stage categories. Six models, including linear and nonlinear thermal models, were jointly calibrated with separate date and visit losses. Tests held out complete location–year groups, spatial blocks or later years. Under random and spatial validation, the multilayer perceptron (MLP) had MAEs of 6.77 and 6.84 days for DWD, and 1.24 and 1.21 Iowa-stage steps for C2D2, respectively. MLP had lower MAE than linear thermal in 7 of 10 C2D2 environmental zones. MLP date availability was 99.1% in both tests. Matched spatial-minus-random MAE changes ranged from -0.07 to +0.12 days; the 2011 temporal holdout increased MAE by 0.09–0.82 days. Performance varies with observation type and environmental zone; location-level error maps identify errors within the sampled footprint. Random validation was not uniformly optimistic in spatial tests; later-year performance required separate evaluation.",
+  "abstract_sections": [
+    [
+      "CONTEXT",
+      "Reliable crop development predictions support the timing of field operations and the assessment of weather-related risks. It remains unclear how the accuracy and ranking of jointly calibrated stage models change between random sequences, new locations and later years."
+    ],
+    [
+      "OBJECTIVE",
+      "The study compared six jointly calibrated stage models using random, spatial and temporal validation."
+    ],
+    [
+      "METHODS",
+      "DWD onset dates and C2D2 stages at visits were combined into 219,210 qualified observations across 22 European countries and 17 Iowa stage categories. Six models, including linear and nonlinear thermal models, were jointly calibrated with separate date and visit losses. Tests held out complete location–year groups, spatial blocks or later years."
+    ],
+    [
+      "RESULTS AND CONCLUSIONS",
+      "Under random and spatial validation, the multilayer perceptron (MLP) had MAEs of 6.77 and 6.84 days for DWD, and 1.24 and 1.21 Iowa-stage steps for C2D2, respectively. MLP had lower MAE than linear thermal in 7 of 10 C2D2 environmental zones. MLP date availability was 99.1% in both tests. Matched spatial-minus-random MAE changes ranged from -0.07 to +0.12 days; the 2011 temporal holdout increased MAE by 0.09–0.82 days."
+    ],
+    [
+      "SIGNIFICANCE",
+      "Performance varies with observation type and environmental zone; location-level error maps identify errors within the sampled footprint. Random validation was not uniformly optimistic in spatial tests; later-year performance required separate evaluation."
+    ]
+  ],
+  "keywords": "Crop development; Observation harmonization; Thermal time; Hybrid modelling; Spatial validation; Temporal validation",
+  "sections": [
+    [
+      "1. Introduction",
+      [
+        "Crop development determines when weather affects reproductive processes, when field operations are effective and how long crops can use the growing season. Predictions of development stages therefore support sowing decisions, crop protection and the interpretation of climate risks across production regions. Changes in growing periods can alter crop performance and the value of management adaptation (Minoli et al., 2022). Useful stage predictions require observations that constrain development through the season and validation that matches the intended application (Jones et al., 2017; Wallach et al., 2021).",
+        "Temperature-response functions provide a compact representation of development, but alternative responses can produce different predictions when temperatures approach or exceed their optimum (Kim et al., 2012; Kumudini et al., 2014; Wang et al., 2015). Machine-learning corrections and process-guided neural models offer additional flexibility (Reichstein et al., 2019; Ou et al., 2025). Their value depends on the observations used to fit them. A recorded onset date identifies when a stage was reached under a provider-specific criterion; a development score at a field visit identifies the stage on that date. These measurements constrain the same seasonal sequence through different observation relationships.",
+        "A model can consequently fit an onset-date network well while representing intermediate visit stages poorly. Converting every visit date into an onset date would add timing information that was not observed. A second unresolved issue concerns validation: random groups share more locations and periods with calibration records than spatial or later-year tests. Structured validation is needed when observations share spatial, temporal or hierarchical dependence (Roberts et al., 2017), and ecological mapping studies demonstrate that spatial tests can reveal errors obscured by random tests (Ploton et al., 2020). For stage models, the combined effects of observation type, stage coverage and validation design require a comparison with the same outputs and matched target observations.",
+        "The study combines DWD onset-date records and C2D2 stages at visits into a source-tagged European dataset, with approximate point conversions to 17 retained Iowa categories. Six model families share those outputs: a linear thermal model, a nonlinear thermal model, random-forest and multilayer-perceptron corrections, a thermal Transformer and a climate-distance blend. All six models are jointly calibrated on dates and visit stages, then tested under grouped random, buffered spatial and two temporal holdouts. The comparisons assess how model structure affects MAE for both observation types, and whether model rankings persist when locations or later years are withheld. Matched-label contrasts hold target observations fixed, separating changes in test composition from differences between calibration designs."
+      ]
+    ],
+    [
+      "2. Materials and methods",
+      []
+    ],
+    [
+      "2.1. Overall workflow",
+      [
+        "The analysis links a common observation table, six stage models and three validation designs (Fig. 1). The curated source table contains 230,630 observations. Calendar, coordinate and weather qualification leaves 219,210 observations in 53,014 planting sequences at 4,283 weather cells across 22 countries. Every model returns the arrival time of each retained stage. DWD dates constrain Iowa stage arrival times; C2D2 scores constrain the stage predicted on their visit date.",
+        "Every model is calibrated jointly on DWD dates and C2D2 visit stages. Random and spatial tests each have five outer folds; temporal tests use cutoffs at the start of 2011 and 2016. This gives 12 jointly calibrated six-family bundles. Model settings are selected with held-out calibration records before refitting on the eligible calibration observations. Independent test predictions support overall, stage-wise, climate-wise and matched-label comparisons."
+      ]
+    ],
+    [
+      "2.2. Phenological observations and stage conversion",
+      [
+        "Maize records from DWD and C2D2 provide complementary observation types (Table 1). The qualified cohort contains 191,941 DWD Iowa stage dates and 27,269 C2D2 visit stages. DWD planting seasons span 1981–2025 and C2D2 planting seasons span 2002–2021. The curated-source coverage, observation-year counts at each reported location, stage support and sowing-date distribution are shown in Fig. 2. That descriptive figure includes records retained for documentation even when sowing dates, coordinates or complete weather are unavailable for modelling.",
+        "For C2D2 evaluation records, the stage is the maximum of available maximum-stage fields. A numeric mean or the final major/mean stage supplied by the provider is used when no maximum exists; dated application stages and provider-final stages provide further fallbacks. Planting records provide sowing dates and do not transfer a future evaluation stage to the planting date. Evaluation stages retain their GSDateFinal date, while dated application stages retain their application date; original source fields remain traceable. The source table records site, latitude, longitude, year, planting date, observation date, stage and source (Hughes et al., 2023; Deutscher Wetterdienst, n.d.).",
+        "The crosswalk assigns approximate Iowa point categories using BBCH development order and published stage comparisons (ARVALIS, 2014; Licht, 2026). All conversions are flagged. Leaf counts, stem elongation, tassel emergence and male flowering do not establish exact leaf-collar counts, full tassel emergence or female silking. In particular, the DWD stem-elongation record is assigned to V9 and male flowering to R1 as proxies. Chronological cumulative maxima prevent backward stage sequences; the earliest observation of a repeated derived stage is retained for each source, site and year. PRE, POST and V10–V18 are excluded, leaving VE, V1–V9, VT and R1–R6. Original codes, later repeats, adjusted stages and exclusion reasons remain in the audit. Fig. 3 shows the observation relationships and processing rules.",
+        "The sowing-date quality-control window is 1 March–31 July, a study restriction rather than a universal European agronomic limit. It removes 415 source rows. Modelling additionally requires coordinates, a sowing date, a valid observation 0–366 days after sowing and complete weather. These checks remove 11,248 rows before weather qualification; another 172 observations in 47 planting sequences lack complete weather or reference climate. The C2D2 model cohort contains 17,892 records explicitly marked as field observations and 9,377 with unspecified trial settings. Unspecified settings remain flagged; explicit nonfield records are ineligible."
+      ]
+    ],
+    [
+      "2.3. Weather, sowing context and temperature classes",
+      [
+        "Daily minimum and maximum air temperatures are taken from the containing 0.1° ERA5-Land cell, using UTC daily aggregates (Muñoz-Sabater et al., 2021). Each sequence has 367 consecutive days from sowing, with sowing assigned day zero. Astronomical daylength is calculated from latitude and day of year. Static context comprises 1981–2010 mean annual temperature, mean diurnal temperature range, sine and cosine of sowing day of year, and daylength at sowing. All models use the same forcing for a given sequence. The full-season weather makes the comparison a hindcast evaluation.",
+        "Temperature classes describe environmental support for error analysis (Fig. 4). Each of the 4,283 qualified weather cells contributes one 1981–2010 mean annual temperature. Its quintile boundaries are 8.69, 9.24, 9.82 and 11.50 °C, with ties assigned using unrounded boundaries to the warmer class. These classes characterize the observed footprint and are not national boundaries. Weather-grid uncertainty and observation-site representativeness remain relevant (Mourtzinis et al., 2017).",
+        "The published European Environmental Zones provide an additional geographic stratification (EnZ; EnS v8; Metzger, 2018). The classification comprises 13 zones and 84 finer strata. Exact polygon coverage assigns 4,282 weather-cell centers; one coastal center uses the nearest zone polygon, 282 m away. All 4,283 centers therefore belong to ten zones. Assignment method, original coverage status and distance remain in the geographic audit. Environmental zones group saved simulations for error analysis."
+      ]
+    ],
+    [
+      "2.4. Seventeen-stage models",
+      [
+        "The six model structures are shown in Fig. 5. The linear thermal model uses a piecewise linear cardinal-temperature response: development increases linearly from 8 to 30 °C daily mean temperature, declines linearly from 30 to 44 °C and is zero outside this interval. One vector of 17 positive, ordered thermal thresholds is calibrated from source observations and shared across sites and years in each calibration fold. Each threshold corresponds to an Iowa stage; test sequences have no individually fitted thresholds. Initialization interpolates source DWD thermal-time anchors through the archived stage-threshold template. The nonlinear thermal model applies one source-selected exponent from 0.125, 0.25, 0.5, 0.75 and 1 to the normalized response. No target-stage anchors or season-end normalization enter these simulations. Fig. S1 illustrates the candidate responses.",
+        "Random forest (RF) and multilayer perceptron (MLP) models correct baseline stage times using stage identity, linear thermal dates from disjoint calibration groups, sowing and reference-climate context, and weather summaries up to the baseline event time. Three calibration-group folds provide baseline predictions for correction-model training, with each response withheld from its baseline fit. The MLP has hidden layers of 48 and 32 units. Forest updates fit gradients of the same date-and-visit loss used by the other models. Both correction models project stage times into nondecreasing order.",
+        "The Transformer uses causal weekly attention with two layers, width 32 and four heads to adjust the positive daily thermal rate. Accumulated progress crosses 17 nondecreasing learned demands. The blend combines MLP and nonlinear thermal times, reducing the MLP weight as standardized reference-climate distance exceeds source support (Meyer and Pebesma, 2021). All outputs are projected into nondecreasing time order. A stage not reached within the supplied weather window remains unresolved. The retained-stage sequence spans the excluded V10–V18 interval directly from V9 to VT; an ordinal category step is consequently not a constant biological interval."
+      ]
+    ],
+    [
+      "2.5. Date and visit supervision",
+      [
+        "The date loss is hierarchical mean absolute error divided by 10 days. The visit loss is the negative log probability of the selected point stage on its recorded visit date. A logistic arrival function at each predicted stage time gives nonnegative differences between adjacent arrival probabilities, yielding 18 states: before VE and the 17 retained categories. One source-fitted uncertainty scale ranges from 0.5 to 15 days. There are no reporting-statistic timing offsets. Dates and visits are weighted separately to balance represented stages, locations and years (Eqs. S4–S7). The joint loss uses visit weight λ = 0.25. Source visits calibrate the uncertainty scale after fitting, without changing stage times or hard stage classifications.",
+        "Model selection gives priority to a lower fraction of unresolved validation predictions, followed by lower MAE/10 + λ × visit negative log likelihood. Candidate optimization budgets start at 0, 80, 160 and 320 updates. A maximum-budget MLP or Transformer winner receives extensions to 640, 1,280 and 2,560 updates when availability improves or loss improves by more than 0.001 at unchanged availability. The fixed final cap limits optimization. Selected budgets and full source-validation histories are retained (Fig. S2)."
+      ]
+    ],
+    [
+      "2.6. Random validation",
+      [
+        "The primary analysis assigns whole weather-cell planting-year groups randomly to five test folds with seed 17. All stages, sowing sequences and varieties sharing a cell-year stay together. Groups connected by an original C2D2 trial identifier also stay together across locations or years. Each eligible observation is tested once in random validation and once in spatial validation. Within each outer source set, an independently seeded 20% of source groups provide validation for model selection; final fitting uses training plus validation records. Random validation tests new grouped sequences within the sampled network, where other years from the same location can occur in calibration."
+      ]
+    ],
+    [
+      "2.7. Spatial and temporal validation",
+      [
+        "Spatial validation randomly assigns 50-km equal-area blocks to five folds and withholds all their years. Source cells within 25 km of any target cell are excluded, as are source groups linked to target trial identifiers. Temporal tests calibrate on planting years before 2011 or 2016 and predict years at or after the cutoff. Source observation dates and weather prefixes must also end before 1 January of the cutoff year. The 1981–2010 reference climate is fully historical for both cutoffs. These designs and the interpretation of their targets are summarized in Table 2.",
+        "Spatial-minus-random and temporal-minus-random contrasts join predictions by observation identity. Thus later-year contrasts use the random-test predictions of exactly the same later-year records. All comparisons use the jointly calibrated models. The protocols differ in source sample size, period and geographic coverage as well as separation; their differences describe prediction tasks under the stated designs rather than an isolated causal effect of the splitting rule."
+      ]
+    ],
+    [
+      "2.8. Performance indicators and uncertainty",
+      [
+        "Mean absolute error (MAE) is the main indicator of prediction accuracy; signed bias describes systematic error (Eqs. 1–2). N is the number of evaluated observations, yᵢ is the recorded quantity and ŷᵢ is its simulated value. Error is simulated − observed; MAE averages its absolute value and bias averages its signed value. For DWD, yᵢ is the stage date expressed as days after sowing. MAE and bias use finite predictions, and date availability is the fraction of target dates reached within the weather window. For C2D2, yᵢ is the retained-stage index on the observation date: VE = 0, V1–V9 = 1–9, VT = 10 and R1–R6 = 11–16. A before-VE prediction has index −1. MAE and bias are expressed in retained-stage steps. An exact stage match has error zero. Every observation has equal weight within each source-specific indicator; all C2D2 observations are evaluated, including before-VE predictions. One retained-stage step is not a fixed duration or leaf increment.",
+        "Positive date bias indicates a prediction later than the recorded stage date; positive stage bias indicates predicted development ahead of the recorded stage on that date. The two sources have different units and observation populations, so their MAEs are reported separately. Overall and paired intervals use 2,000 bootstrap samples of whole weather-grid locations, retaining all their years and stages together. Stage-wise intervals use 1,000 samples. The intervals condition on the fitted models and folds and omit refitting uncertainty and multiplicity correction. Country, temperature-class, published environmental-zone, year, reporting-statistic and trial-setting strata provide exploratory point estimates with observation counts. Environmental-zone means weight observations equally within each zone; location-level scores pool all held-out years in a weather cell. Common-support comparisons retain identical observations with finite simulations from all six models. Predictions, availability, additional diagnostics and plotting data remain available as machine-readable records."
+      ]
+    ],
+    [
+      "3. Results",
+      []
+    ],
+    [
+      "3.1. Overall performance across validation designs",
+      [
+        "The jointly calibrated MLP had MAEs for DWD of 6.77 and 6.84 days under random and spatial validation, with MAEs for C2D2 of 1.24 and 1.21 steps, respectively (Fig. 6). Its date availability was 99.14% and 99.13%. Each MAE conditions on that model’s finite predictions. On common finite targets for all six models, MLP and Blend both had random-test MAE of 6.77 days; MLP had the lowest spatial-test MAE, 6.84 days, compared with 6.85 days for Blend.",
+        "Random-test MLP bias for DWD was 0.34 days and bias for C2D2 was 0.50 steps. The spatial values were 0.74 days and 0.47 steps. For the linear thermal model, random-test MAE was 9.95 days and MAE was 2.01 steps; the nonlinear thermal values were 7.74 days and 1.42 steps.",
+        "Transformer MAEs were 7.43 and 7.36 days, with MAEs for C2D2 of 1.25 and 1.25 steps. The temporal tests from 2011 and 2016 gave Transformer MAEs of 7.20 and 7.09 days, with MAEs for C2D2 of 1.23 and 1.21 steps. These target periods and supports differ, so pooled values alone do not identify a validation penalty."
+      ]
+    ],
+    [
+      "3.2. Stage-date prediction accuracy",
+      [
+        "The DWD date test covers VE, V9, VT, R1, R3, R4 and R6 (Fig. 7). It does not supply independent onset-date targets for V1–V8, R2 or R5. Those ten stage times are initialized from the reference template and subsequently fitted through the stage-observation likelihood. Consequently, a complete 17-output schedule and a complete 17-stage date validation are different levels of evidence. The stage-wise display separates early, flowering and reproductive timing errors without treating the DWD reporting criteria as newly observed Iowa criteria.",
+        "Under spatial validation, Transformer Iowa MAE ranged from 3.87 days at VE to 11.52 days at V9."
+      ]
+    ],
+    [
+      "3.3. Stage prediction accuracy on observation dates",
+      [
+        "The C2D2 cohort covers all 17 retained stages (Fig. 8). Support is uneven: R2 and R5 have 456 and 429 observations, respectively. Stage-wise MAE separates errors for these sparse categories from errors for the more common stages. For the jointly calibrated Transformer, random-test MAE was 1.25 steps and bias was 0.29 steps. A prediction matching the recorded stage contributes zero to MAE. The confusion matrices show the directions and distances of stage errors (Fig. S3).",
+        "Spatial Transformer MAE ranged from 0.30 steps at R6 (n = 1,523) to 2.01 steps at V5 (n = 1,511)."
+      ]
+    ],
+    [
+      "3.4. Matched validation contrasts",
+      [
+        "For identical targets, spatial validation changed Transformer MAE by -0.07 (95% interval, -0.11 to -0.03) days and MAE by -0.01 (95% interval, -0.02 to +0.01) steps relative to random validation (Fig. 9). The 2016 temporal holdout changed MAE by +0.06 (95% interval, +0.01 to +0.12) days and MAE by +0.02 (95% interval, -0.01 to +0.04) steps on its matched later-year records. The contrasts describe performance under different calibration support; negative changes indicate lower MAE.",
+        "Across the six model families, matched spatial changes ranged from -0.07 to +0.12 days for MAE and -0.02 to +0.02 steps for MAE. The 2011 temporal holdout increased MAE by +0.09 to +0.82 days. Random validation was not uniformly optimistic for spatial targets. The temporal MAE changes were larger than the spatial changes for each model family."
+      ]
+    ],
+    [
+      "3.5. Climate and trial-setting strata",
+      [
+        "Date targets occur in temperature classes 1–4; class 5 contains C2D2 visits only. Spatial Transformer MAE was 7.67 days in class 1 (n = 56,338 finite dates) and 7.27 days in class 4 (n = 16,664). In class 5, MAE was 1.16 steps (n = 11,504 visits), without independent onset-date targets. These are error strata from the full spatial fits, not separate climate-class calibration experiments.",
+        "For C2D2 under spatial validation, Transformer MAE was 1.32 steps among explicitly identified field visits (n = 17,892) and 1.12 steps among visits with unspecified trial settings (n = 9,377). These sets differ in locations, periods and stage support; their difference does not identify a trial-setting effect."
+      ]
+    ],
+    [
+      "3.6. Seasonal stage schedules",
+      [
+        "Complete seasonal outputs connect the numerical comparisons to the actual observation types (Fig. 10). The DWD example constrains selected Iowa stage dates; the independent C2D2 example constrains stages recorded at visits. Both models emit the intermediate stages that are absent from DWD date supervision. An arrival simulation can agree with an observation without locating the true onset of that category, because the category may persist between consecutive visits. The selection rule maximizes observed-stage coverage and uses reference climate, without selecting on prediction error.",
+        "The held-out DWD sequence in 1991 contains 7 Iowa stage dates. Its linear thermal and Transformer MAEs were 10.44 and 6.25 days. The independent C2D2 sequence (IT, 2011) contains 11 stages on observation dates; Linear thermal MAE was 2.27 steps and Transformer MAE was 0.91 steps. Both examples remain outside calibration, and neither has zero error. One threshold vector is shared by the linear thermal model across the calibration sites and years; no sequence-specific threshold fitting occurs."
+      ]
+    ],
+    [
+      "3.7. Performance across environmental zones",
+      [
+        "MAE and bias are aggregated within the ten represented European Environmental Zones for all six jointly calibrated models (Fig. 11). The five spatial folds are pooled; each observation contributes once. DWD dates occur in five zones, while C2D2 observations cover all ten. The finer environmental-stratum summaries, observation counts and finite-simulation availability remain in the numerical workbook.",
+        "For DWD, MLP had lower MAE than linear thermal in 5 of 5 zones on common finite observations. MLP-minus-linear-thermal differences ranged from -8.75 to -2.19 days. MLP bias across zones ranged from +0.53 to +1.74 days. These within-zone comparisons hold target observations fixed; zone contrasts retain differences in stage, year and location support.",
+        "For C2D2, MLP had lower MAE than linear thermal in 7 of 10 zones on common finite observations. MLP-minus-linear-thermal differences ranged from -2.10 to +0.60 steps. MLP bias across zones ranged from +0.02 to +1.97 steps. These within-zone comparisons hold target observations fixed; zone contrasts retain differences in stage, year and location support.",
+        "The 47 DWD observations in coastal weather cell 1886_353 enter Atlantic North after nearest-polygon assignment. Environmental-zone grouping changes the geographic summaries and leaves the overall model scores unchanged. Sparse strata provide descriptive evidence rather than independent estimates of an environmental effect."
+      ]
+    ],
+    [
+      "3.8. Geographic distribution of model errors",
+      [
+        "MAE and bias are mapped for the spatial-test MLP simulations in 50 km spatial blocks (Fig. 12). MAE is the mean absolute simulated-minus-observed difference, while bias retains its sign. Weather-cell scores combine all held-out observations and years at each cell. Maps pool their signed and absolute error sums within 50 km blocks and divide by the corresponding observation counts. MAE maps for the five other models are provided separately for DWD and C2D2 (Figs. S4–S5).",
+        "Across 2,232 scored DWD cells, median MLP MAE was 6.37 days, with an interquartile range of 5.10–7.84 days. 247 cells had fewer than five finite observations. Cell-level contrasts therefore require their observation counts; isolated large errors are not evidence of a regional mechanism.",
+        "Across 2,223 scored C2D2 cells, median MLP MAE was 1.00 steps, with an interquartile range of 0.71–1.54 steps. 882 cells had fewer than five finite observations. Cell-level contrasts therefore require their observation counts; isolated large errors are not evidence of a regional mechanism.",
+        "Map colour limits use the 98th percentile of block-level MAE and the 98th percentile of absolute block bias, with extended colour bars marking values outside the displayed range. All unrounded errors remain in the plotting data. These maps locate errors within the sampled footprint and do not interpolate accuracy to unobserved areas."
+      ]
+    ],
+    [
+      "4. Discussion",
+      []
+    ],
+    [
+      "4.1. Complementary observation constraints",
+      [
+        "All six models use DWD dates and C2D2 visit stages in one joint calibration. Keeping separate date and visit observation operators preserves the information supplied by each source. MAE measures timing discrepancies for DWD and development discrepancies on observation dates for C2D2. The sources differ in geographic coverage, stage support and reporting criteria, so the two outcome types describe different observation populations.",
+        "The max-first C2D2 rule has a clear interpretation and a clear limitation. When a maximum is available, the selected point describes the most advanced reported development, whereas fallback means, majority scores and application scores can describe different populations. A common point crosswalk makes them computable as shared outputs but does not make their observation criteria identical. No statistic-dependent timing shift is learned. Reporting-field audits and exploratory score strata therefore remain necessary when interpreting a stage-specific error.",
+        "The approximate Iowa conversions also constrain interpretation. The V9 stem-elongation and R1 male-flowering proxies do not validate ninth-leaf collars or female silking. Forward monotonic adjustment imposes chronological consistency, and earliest-repeat selection changes the sampling of persistent stages. The benchmark describes predictions against these processed point labels. It cannot identify errors in unobserved biological criteria independently of conversion and recording differences."
+      ]
+    ],
+    [
+      "4.2. What the three validation designs measure",
+      [
+        "Grouped random validation is useful for estimating performance on new sequences drawn from the sampled network. It keeps shared weather-cell years and linked trials together, while allowing other years at the same location into calibration. Buffered spatial tests remove those local histories and nearby weather cells. Temporal tests restrict calibration observations and weather to the past, while allowing earlier records from a target location when available. These are different prediction tasks, so a random estimate is not a substitute for new-location or later-year evidence (Roberts et al., 2017; Ploton et al., 2020).",
+        "The observed spatial MAE changes were small (-0.07 to +0.12 days) relative to the 2011 temporal changes (+0.09 to +0.82 days). A general spatial penalty is therefore unsupported for this cohort. The temporal comparison restricts the calibration period and sample as well as moving the target period forward. The larger temporal changes cannot be assigned solely to warming or management trends.",
+        "The matched-label analysis makes this distinction observable without changing the target labels. It also exposes an unavoidable design difference: a buffered spatial fold can discard many more source sequences than a random fold. A temporal model has fewer years and different crop, weather and recording histories. The measured changes include these support differences. They support decisions about the stated calibration and application settings, rather than a universal correction factor for random validation."
+      ]
+    ],
+    [
+      "4.3. Process response, flexible models and scope",
+      [
+        "The calibrated linear thermal response provides a transparent reference with the same 17 outputs as the flexible models. The nonlinear response changes thermal sensitivity, while RF and MLP corrections use sowing and climate context and the Transformer uses recent and accumulated weather summaries. Their comparison tests these fitted prediction structures; it does not identify a physiological temperature response from heterogeneous observational records (Kumudini et al., 2014; Reichstein et al., 2019).",
+        "Model capacity and optimization remain part of the comparison. Source-only selection prevents target labels from choosing budgets, but the 2,560-update cap can stop continuing improvement. Ordered projection permits coincident adjacent arrivals, so 17 outputs do not guarantee positive duration in every intermediate category. Such coincidences are retained in the schedule diagnostics. The blend limits corrections away from source climate support, although climate distance cannot summarize cultivar, management, soil or recording differences. Stage-wise, country-wise and climate-wise numerical results are available to locate specific failures, with sparse strata kept distinct from the principal pooled estimates."
+      ]
+    ],
+    [
+      "4.4. Limitations and practical interpretation",
+      [
+        "The empirical tests concern maize. The observations cover 22 countries unevenly and do not represent a probability sample of European production. DWD supplies all onset-date targets; C2D2 adds wider geographic and intermediate-stage support, with some unspecified trial settings. Cultivar maturity groups, water stress, soil temperature and management are not consistently available as predictors. Differences attributed descriptively to space or time can therefore combine environmental, genetic, management and recording changes.",
+        "The full-season weather input and baseline-event weather summaries define a hindcast study. They do not establish operational forecasting skill when future weather is unknown. Causal attention constrains the Transformer sequence calculation but does not establish physiological causation, and event-based correction features can include weather after a particular visit. No date residual is assigned to a C2D2 visit, and no 17-stage date-accuracy claim extends beyond the seven DWD-supported proxies.",
+        "Whole-location bootstrap intervals retain repeated years and stages within weather-grid locations, but condition on the selected fits and folds. They do not include uncertainty from alternative split seeds, refitting, approximate stage conversion or model structure. Unresolved date predictions are reported separately from finite-error estimates; availability and error are both needed to assess a usable seasonal schedule."
+      ]
+    ],
+    [
+      "5. Conclusions",
+      [
+        "The combined DWD–C2D2 benchmark compares six jointly calibrated models on 17 ordered stage outputs and scores recorded stage dates and stages on observation dates separately. MLP MAE was 6.77 days randomly and 6.84 days spatially, with 99.1% date availability. On common finite date targets, MLP and Blend were approximately tied randomly; MLP had the lowest spatial MAE. The matched spatial test changed Transformer MAE by -0.07 days and MAE by -0.01 steps. MAE identifies prediction discrepancies, while bias describes their direction. Grouped random, buffered spatial and history-only temporal tests quantify performance for their respective prediction settings. MLP outperformed linear thermal in 7 of 10 C2D2 environmental zones; location-level errors remained uneven. The conclusions apply to the processed point-stage definitions and observed European footprint; stage support, conversion assumptions and finite-date availability delimit the evidence."
+      ]
+    ],
+    [
+      "CRediT authorship contribution statement",
+      [
+        "Linjia Yao: Data curation, Formal analysis, Investigation, Visualization, Writing – original draft. Bin Chen: Methodology, Validation, Writing – review & editing. Dingrong Wu: Data curation, Methodology, Writing – review & editing. Liang He: Validation, Writing – review & editing. Amit Kumar Srivastava: Conceptualization, Methodology, Writing – review & editing. Linchao Li: Validation, Writing – review & editing. Gang Zhao: Conceptualization, Methodology, Supervision, Project administration, Writing – review & editing."
+      ]
+    ],
+    [
+      "Data and code availability",
+      [
+        "The reproducibility archive contains the source-tagged observation CSV and Excel files, original-code and conversion audits, qualified modelling cohort, archived weather inputs, 12 jointly calibrated six-family bundles, independent test predictions, split memberships and figure-specific Excel workbooks. The reference source snapshot and its file hashes document the implemented response and threshold template. Each model family has a portable artifact index and a prediction interface.",
+        "The offline reproduction entry point rebuilds numerical summaries, figures and manuscript files from the frozen inputs and saved models. Source retrieval is documented separately from offline reconstruction. Bootstrap intervals and fitted-code signatures are retained with the release."
+      ]
+    ],
+    [
+      "Declaration of generative AI and AI-assisted technologies in manuscript preparation",
+      [
+        "AI-assisted tools supported manuscript drafting and editing, code development, data analysis and figure preparation. Responsibility for the scientific content, verification and final approval rests with the authors."
+      ]
+    ]
+  ],
+  "references": [
+    "ARVALIS, 2014. Les stades du maïs: échelles ARVALIS, BBCH et Iowa. ARVALIS–Institut du végétal and AGPM-GIE. https://www.arvalis.fr/file-download/download/public/256985",
+    "Coulter, J., Hicks, D.R., Naeve, S.L., Nicolai, D., 2021. Corn growth and development. University of Minnesota Extension. Reviewed in 2021. https://extension.umn.edu/agriculture/crop-production/corn/growth-and-development",
+    "Deutscher Wetterdienst, n.d. Phenological observations: annual reporters, crops. Climate Data Center. Source versions and retrieval receipts are retained in the archived data manifest. https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/",
+    "Field, C.A., Welsh, A.H., 2007. Bootstrapping clustered data. Journal of the Royal Statistical Society: Series B (Statistical Methodology) 69(3), 369–390. https://doi.org/10.1111/j.1467-9868.2007.00593.x",
+    "Fox, D.G., 1981. Judging air quality model performance: A summary of the AMS workshop on dispersion model performance, Woods Hole, Mass., 8–11 September 1980. Bulletin of the American Meteorological Society 62(5), 599–609. https://doi.org/10.1175/1520-0477(1981)062<0599:JAQMP>2.0.CO;2",
+    "Hughes, G.O., Eatherall, A., Bird, M., Blake, J., Branford, P.R., Gebler, S., Lozano, A., Massey, P.A., Reinken, G., Terry, A.S., Whitworth, E.H., 2023. C2D2: An Open-Source, Pan-European, Harmonised Crop Development Database for Use in Regulatory Pesticide Exposure Modelling and Risk Assessment. Version 2.0.0. Zenodo. https://doi.org/10.5281/zenodo.8393135",
+    "Jones, J.W., Antle, J.M., Basso, B., et al., 2017. Toward a new generation of agricultural system data, models, and knowledge products: State of agricultural systems science. Agricultural Systems 155, 269-288. https://doi.org/10.1016/j.agsy.2016.09.021",
+    "Kim, S.H., Yang, Y., Timlin, D.J., et al., 2012. Modeling Temperature Responses of Leaf Growth, Development, and Biomass in Maize with MAIZSIM. Agronomy Journal 104, 1523-1537. https://doi.org/10.2134/agronj2011.0321",
+    "Kumudini, S., Andrade, F.H., Boote, K.J., et al., 2014. Predicting Maize Phenology: Intercomparison of Functions for Developmental Response to Temperature. Agronomy Journal 106, 2087-2097. https://doi.org/10.2134/agronj14.0200",
+    "Kusmec, A., Schnable, P.S., 2024. Phenological adaptation is insufficient to offset climate change-induced yield losses in US hybrid maize. Global Change Biology 30(10), e17539. https://doi.org/10.1111/gcb.17539",
+    "Licht, M., 2026. Corn growth stages. Iowa State University Extension and Outreach, Integrated Crop Management. Reviewed 15 June 2026. https://crops.extension.iastate.edu/encyclopedia/corn-growth-stages",
+    "Metzger, M.J., 2018. The Environmental Stratification of Europe [dataset]. University of Edinburgh. https://doi.org/10.7488/ds/2356.",
+    "Meyer, H., Pebesma, E., 2021. Predicting into unknown space? Estimating the area of applicability of spatial prediction models. Methods in Ecology and Evolution 12, 1620-1633. https://doi.org/10.1111/2041-210X.13650",
+    "Minoli, S., Jägermeyr, J., Asseng, S., Urfels, A., Müller, C., 2022. Global crop yields can be lifted by timely adaptation of growing periods to climate change. Nature Communications 13, 7079. https://doi.org/10.1038/s41467-022-34411-5",
+    "Mourtzinis, S., Rattalino Edreira, J.I., Conley, S.P., Grassini, P., 2017. From grid to field: Assessing quality of gridded weather data for agricultural applications. European Journal of Agronomy 82, 163-172. https://doi.org/10.1016/j.eja.2016.10.013",
+    "Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., et al., 2021. ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. Earth System Science Data 13, 4349-4383. https://doi.org/10.5194/essd-13-4349-2021",
+    "Nielsen, B., 2002. Corn Root Development. Pest & Crop Newsletter, June 7, Issue 12. Purdue University Cooperative Extension Service. https://extension.entm.purdue.edu/pestcrop/2002/issue12/#development",
+    "Ou, J., Chen, F., Zhang, M., et al., 2025. A continuous learning framework based on physics-guided deep learning for crop phenology simulation. Agricultural and Forest Meteorology 368, 110562. https://doi.org/10.1016/j.agrformet.2025.110562",
+    "Ploton, P., Mortier, F., Réjou-Méchain, M., et al., 2020. Spatial validation reveals poor predictive performance of large-scale ecological mapping models. Nature Communications 11, 4540. https://doi.org/10.1038/s41467-020-18321-y",
+    "Reichstein, M., Camps-Valls, G., Stevens, B., et al., 2019. Deep learning and process understanding for data-driven Earth system science. Nature 566, 195-204. https://doi.org/10.1038/s41586-019-0912-1",
+    "Roberts, D.R., Bahn, V., Ciuti, S., et al., 2017. Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography 40, 913-929. https://doi.org/10.1111/ecog.02881",
+    "Tao, F., Zhang, S., Zhang, Z., Rötter, R.P., 2014. Maize growing duration was prolonged across China in the past three decades under the combined effects of temperature, agronomic management, and cultivar shift. Global Change Biology 20(12), 3686–3699. https://doi.org/10.1111/gcb.12684",
+    "Wallach, D., Palosuo, T., Thorburn, P., et al., 2021. How well do crop modeling groups predict wheat phenology, given calibration data from the target population?. European Journal of Agronomy 124, 126195. https://doi.org/10.1016/j.eja.2020.126195",
+    "Wang, N., Wang, J., Wang, E., Yu, Q., Shi, Y., He, D., 2015. Increased uncertainty in simulated maize phenology with more frequent supra-optimal temperature under climate warming. European Journal of Agronomy 71, 19-33. https://doi.org/10.1016/j.eja.2015.08.005",
+    "Willmott, C.J., Ackleson, S.G., Davis, R.E., Feddema, J.J., Klink, K.M., Legates, D.R., O'Donnell, J., Rowe, C.M., 1985. Statistics for the evaluation and comparison of models. Journal of Geophysical Research 90(C5), 8995–9005. https://doi.org/10.1029/JC090iC05p08995",
+    "Yin, X., Kropff, M.J., McLaren, G., Visperas, R.M., 1995. A nonlinear model for crop development as a function of temperature. Agricultural and Forest Meteorology 77(1–2), 1–16. https://doi.org/10.1016/0168-1923(95)02236-Q"
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Observation definitions in the shared stage table. DWD criteria define stage-date targets. C2D2 entries are selected point stages at dated application or evaluation visits, using the maximum-first rule. All Iowa assignments are approximate proxies.",
+      "headers": [
+        "Retained stage",
+        "DWD",
+        "C2D2"
+      ],
+      "rows": [
+        [
+          "VE",
+          "Emergence (BBCH 10): emerging plants approximately 1 cm high.",
+          "VE point stage at a visit"
+        ],
+        [
+          "V9",
+          "Stem elongation (31): first detectable node in approximately half of the stand; V9 is a leaf-collar proxy.",
+          "V9 point stage at a visit"
+        ],
+        [
+          "VT",
+          "Tasseling (53): tassel tip visible in approximately half of the stand; full tassel emergence is unconfirmed.",
+          "VT point stage at a visit"
+        ],
+        [
+          "R1",
+          "Flowering onset (61−): male flowering starts in approximately 5% of plants; female silking is unconfirmed.",
+          "R1 point stage at a visit"
+        ],
+        [
+          "R3",
+          "Milk stage (75): provider milk-stage criterion for kernels in the middle of the ear.",
+          "R3 point stage at a visit"
+        ],
+        [
+          "R4",
+          "Early dough (83−): provider early-dough criterion, distinct from full dough development.",
+          "R4 point stage at a visit"
+        ],
+        [
+          "R6",
+          "Maturity (87−): kernels hard externally and doughy internally, with a visible black point at the base; middle-ear kernels in approximately half of plants.",
+          "R6 point stage at a visit"
+        ],
+        [
+          "V1–V8; R2; R5",
+          "No stage-date targets.",
+          "Point stages at visits"
+        ]
+      ],
+      "after_section": "2.2. Phenological observations and stage conversion",
+      "column_widths_cm": [
+        2.7,
+        8.6,
+        4.7
+      ]
+    },
+    {
+      "caption": "Table 2. Calibration and test separation. All designs use source-only random-group validation for model selection, followed by refitting on eligible source records.",
+      "headers": [
+        "Design",
+        "Calibration restriction",
+        "Test interpretation"
+      ],
+      "rows": [
+        [
+          "Random; five folds",
+          "Whole location–years and connected trial groups kept together",
+          "New sequences within the sampled network"
+        ],
+        [
+          "Spatial; five folds",
+          "50-km target blocks; all target years and a 25-km source buffer withheld",
+          "New locations beyond nearby source cells"
+        ],
+        [
+          "Temporal; two cutoffs",
+          "Planting years, observed dates and fitting weather before 2011 or 2016",
+          "Later planting years; historical local records allowed"
+        ]
+      ],
+      "after_section": "2.7. Spatial and temporal validation",
+      "column_widths_cm": [
+        3.0,
+        7.0,
+        6.0
+      ]
+    }
+  ],
+  "include_metric_equations": true,
+  "figure_stems": [
+    "fig1",
+    "fig2",
+    "fig3",
+    "fig4",
+    "fig5",
+    "fig6",
+    "fig7",
+    "fig8",
+    "fig9",
+    "fig10",
+    "fig11",
+    "fig12"
+  ]
+}

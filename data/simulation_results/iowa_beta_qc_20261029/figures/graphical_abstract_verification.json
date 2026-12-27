@@ -1,0 +1,175 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 7.6000000000000005,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": null,
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        19.0
+      ],
+      "y_limits": [
+        0.0,
+        7.6
+      ],
+      "x_ticks": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0,
+        12.5,
+        15.0,
+        17.5,
+        20.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/scientific_graphical_abstract.py": "57dc57ccef247dbdcc4e2cc6d3483b7d446f190ab95a03be8d8f0a50b64fa7cf",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/manifest.json": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/day_overall.csv": "148003d0fe27693874190633c444e243bd6ac56f3c356d72e415568a30e8a5df",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_site_accuracy_20261031/support_sensitivity.csv": "eea736b0952bd344da87528bf8adf73444e518c7ddd06bfde5d9963f6e684a6f",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/ensemble_responses.csv": "bb0d337b7e7bdbbe0bd8f7d09fbb9ce045afbdd6653dbaf526913d42de6d7cfa",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/published_models.py": "cb636c3332ffebbe4a50f36476ebdd5a2f61cb362e734e0d948fe0bf78a2ed06",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 87,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer"
+  },
+  "pixels": [
+    2244,
+    897
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "Spatial validation\nMAE (d)\nLinear 9.52 · Beta 7.19\nMLP 6.70",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.03722982456140348,
+        0.5593333333333333,
+        0.257119298245614,
+        0.26291228070175443
+      ]
+    },
+    {
+      "text": "Spatial transfer\nMLP lower MAE\n64.9% of locations\n72.6% with ≥10 records",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3645263706140351,
+        0.5593333333333333,
+        0.27094725877192977,
+        0.26291228070175443
+      ]
+    },
+    {
+      "text": "SSP5-8.5, 2041–2060\nR6 advancement (d)\nLinear 17.7 · Beta 8.2\nMLP 8.2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7127807017543858,
+        0.5593333333333333,
+        0.242859649122807,
+        0.26291228070175443
+      ]
+    },
+    {
+      "text": "Historical skill and climate responses inform phenology model choice\nObservation constraints · developmental duration · climate forcing\nEuropean validation and SSP climate projections",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.11119479166666665,
+        0.09877631578947368,
+        0.7776104166666666,
+        0.19718421052631577
+      ]
+    }
+  ],
+  "figure_sha256": "11258ad4388b74af4a32baae5fd12f0eab8a463b2651f9b8cfdabced75f42569",
+  "plot_data_sha256": "e4667b48613bc8b2f231bcbda1d7ab7217df4d0cb0f6b63bab4681d77d327cf8"
+}

@@ -1,0 +1,222 @@
+{
+  "complete": true,
+  "version": "iowa_beta_qc_20261029",
+  "protocols": [
+    "spatial",
+    "temporal_2011",
+    "temporal_2016"
+  ],
+  "input_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/day_predictions.csv.gz": "a00effb42470a621fe879332ff32428736496d3d094f9a8237cf139dffc8e175",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/labels.csv.gz": "f767b20c14acc5895e5522c8e717e91f535db3105ec8b584240c3ecd73c8c1fd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/manifest.json": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f0_w0.25/stage_schedules.npz": "ac3b6266dcdbaf85e4cc61d90e136ef9fb2a6b702b58c47d8fdf2c6f8c0b3168",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f0_w0.25/complete.json": "f1625d5b2453c5588260588165b124aa688a5e9a902e7b63c8b0ebcb47490377",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f0_w0.25/fit_receipt.json": "fe70060ed2db5a660c6cd7054f92d999d85144f7e0b64ed0ad4dba0d00f20e0f",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f1_w0.25/stage_schedules.npz": "9ca19bc0dce8ff85b4cbf5643e97df4a9b902bd1448c7d6df8c4798465048ff4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f1_w0.25/complete.json": "ef127513d24086f6ba6339458287d183ede040bf54ef2ba3d38ce534a6efc6bd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f1_w0.25/fit_receipt.json": "139454e05cf8bac715316483994a3ad7ebc5d690a1c5f3ae3fa67183d8af624a",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f2_w0.25/stage_schedules.npz": "59b0aee591ccade66cb8fb896fec0fb2e2b36685d10dcc4977f02a53bc1816cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f2_w0.25/complete.json": "ee96b896792690ec65e2f72fc2e7a982e70ddc796734b60d7539a47364702671",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f2_w0.25/fit_receipt.json": "452a764f184983d9f3bb6ccc97900cfadf20ed574655c011ae3bbd959576e21f",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f3_w0.25/stage_schedules.npz": "8424d2b64d8a07d7e217c40b76ea47ccc027a845cd50e4e2218819bd0f9f2fff",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f3_w0.25/complete.json": "f1319aa4dfb36af4dd2028cb0724bcb5f1979f51151c044fcc9bd8a29f6f8f86",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f3_w0.25/fit_receipt.json": "5592e744019ed2c12eff5a403b3450dffd3c447e3050ac18d60f1ea419806a71",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/stage_schedules.npz": "2358b8fb68e36ef5a3df87c8c564ad96b168b2805f15fcb9088ef6b7534616c6",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/complete.json": "9a4786431e7c774b1af6c545d83e51811187bfb38d096591cacdc0cadd0d9144",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/fit_receipt.json": "1b18c4575c36f6b8a72826067404b522933e531bfc72b2b5336936bd7ab427cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2011/stage_schedules.npz": "75e5f9f9fa10f69324885009dd1dc3cdc61f25d900351aef8e6e761bdb09f57c",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2011/complete.json": "1cac6aa0c65bf9dbcb34ea334767995fc8d6a657ef2eb2d15e661fc6445f1c27",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2011/fit_receipt.json": "a2818b8d7cfde716381eabbdac46325cfedacd6d3373f6532ca2589fa91b0ca5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2016/stage_schedules.npz": "983c863607df5293e3a953b348c06966d5825c2904c4c9055325fd4fc4f2fdd9",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2016/complete.json": "24dd8bb283fe7a8061badb21565069662d6cf4885710dbcf5e3dc58fe0fafa86",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2016/fit_receipt.json": "39107c62b2b28b0d75632e8d0bff1e9a392d45e841763597b8deb52298525964",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/precision_audit.py": "6805b0af533a1ffa1f6243dd5be9c29f92a64025a6077f47bcd20d3049cd80d6"
+  },
+  "outputs": {
+    "precision_source_scores.csv": "a123f8f2785c72cbaa52266411d9822a465e2561279805cb7c56b9cb75e318b5",
+    "precision_mlp_minus_beta.csv": "1e7c26e467935923444ca0811db83a907501035fcf6325857a056969fe5795b6",
+    "precision_source_cohorts.csv": "9704688f7848d87015a72aa991945eea7afd804686b3f23962f4f2899feffbdd",
+    "precision_zero_errors.csv": "f3feb71a74eea49cd20aaa5902c5acdc8f5d53bedaea5a9fc2c0854fa368e907",
+    "precision_reporting_statistics.csv": "d2b21cf39bf7e9ec79b8d56ab38b1fd8b4415dba397371150fa1cf252eaa24d1",
+    "precision_interval_widths.csv": "8ddea1cccd00697afa62f089faa85e0de85256985b441fc97d17e5533f320665",
+    "precision_width_support.csv.gz": "dee4ce2b0c12704b9f473391807dcfbf4400618312033e7b667c4d3a2226fca2",
+    "precision_country_coverage.csv": "8957dbb8e5f08e18295fbef94f9044ad51e76a1dd8e2897b9e8fcf0dcf45fd41",
+    "precision_zone_coverage.csv": "16df7eb4af7383d78fabc155cff787424e45d8083668e98bdaf7da4f277ef276",
+    "precision_conversion_flags.csv": "def18ed82cf0ccd99815afd235ad7cd38e8268b5bd66aab82dfe7a1ec5bc35cb",
+    "precision_fitted_baselines.csv": "16e92d6eae2e25f1f0de19d8b844269844a93e6899d12eb2e411d44d5f7a216f"
+  },
+  "source_counts": {
+    "DWD": 191941,
+    "C2D2": 28340
+  },
+  "source_composition": [
+    {
+      "source": "C2D2",
+      "observations": 28340,
+      "weather_cells": 2225,
+      "planting_sequences": 8291,
+      "sites": 2225,
+      "site_years": 4777,
+      "original_C2D2_trial_groups": 7761,
+      "countries": 22,
+      "environmental_zones": 10,
+      "fraction_records": 0.12865385575696497
+    },
+    {
+      "source": "DWD",
+      "observations": 191941,
+      "weather_cells": 2232,
+      "planting_sequences": 44758,
+      "sites": 2232,
+      "site_years": 41517,
+      "original_C2D2_trial_groups": 0,
+      "countries": 1,
+      "environmental_zones": 5,
+      "fraction_records": 0.871346144243035
+    }
+  ],
+  "common_finite_source_cohorts": [
+    {
+      "protocol": "spatial",
+      "source": "C2D2",
+      "observations": 28323,
+      "weather_cells": 2225,
+      "planting_sequences": 8290,
+      "sites": 2225,
+      "site_years": 4776,
+      "original_C2D2_trial_groups": 7760,
+      "countries": 22,
+      "environmental_zones": 10
+    },
+    {
+      "protocol": "spatial",
+      "source": "DWD",
+      "observations": 190405,
+      "weather_cells": 2232,
+      "planting_sequences": 44754,
+      "sites": 2232,
+      "site_years": 41517,
+      "original_C2D2_trial_groups": 0,
+      "countries": 1,
+      "environmental_zones": 5
+    },
+    {
+      "protocol": "temporal_2011",
+      "source": "C2D2",
+      "observations": 26051,
+      "weather_cells": 2051,
+      "planting_sequences": 7493,
+      "sites": 2051,
+      "site_years": 4234,
+      "original_C2D2_trial_groups": 7016,
+      "countries": 22,
+      "environmental_zones": 10
+    },
+    {
+      "protocol": "temporal_2011",
+      "source": "DWD",
+      "observations": 54222,
+      "weather_cells": 1029,
+      "planting_sequences": 9561,
+      "sites": 1029,
+      "site_years": 9177,
+      "original_C2D2_trial_groups": 0,
+      "countries": 1,
+      "environmental_zones": 5
+    },
+    {
+      "protocol": "temporal_2016",
+      "source": "C2D2",
+      "observations": 11276,
+      "weather_cells": 1165,
+      "planting_sequences": 3354,
+      "sites": 1165,
+      "site_years": 1930,
+      "original_C2D2_trial_groups": 3148,
+      "countries": 21,
+      "environmental_zones": 10
+    },
+    {
+      "protocol": "temporal_2016",
+      "source": "DWD",
+      "observations": 33369,
+      "weather_cells": 838,
+      "planting_sequences": 5878,
+      "sites": 838,
+      "site_years": 5671,
+      "original_C2D2_trial_groups": 0,
+      "countries": 1,
+      "environmental_zones": 5
+    }
+  ],
+  "release_observations": 220281,
+  "release_weather_cells": 4285,
+  "release_planting_sequences": 53049,
+  "release_connected_location_year_groups": 45932,
+  "germany_observations": 195578,
+  "germany_record_fraction": 0.8878568737203845,
+  "dwd_countries": [
+    "DE"
+  ],
+  "dwd_germany_only": true,
+  "represented_stages": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VE",
+    "VT"
+  ],
+  "all_17_stages_represented": true,
+  "conversion_flags": {
+    "observations": 220281,
+    "all_true": true,
+    "true": 220281,
+    "false": 0,
+    "missing": 0
+  },
+  "monotonic_adjustment": {
+    "any_true": false,
+    "true": 0,
+    "false": 220281,
+    "missing": 0
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 17029,
+    "confidence_level": 0.95,
+    "method": "Percentile whole-weather-cell resampling with replacement",
+    "estimand": "Equal-record mean within each protocol/source common-finite cohort",
+    "physical_resampling_groups": "Unique weather cells; all within-cell years, stages and records stay together",
+    "common_draws": "All six models, both metrics and both MLP-minus-Beta contrasts use identical draws within each source/protocol",
+    "minimum_reported_points": 1,
+    "minimum_reported_weather_cells": 1,
+    "minimum_source_cohort_observations": 11276,
+    "minimum_source_cohort_weather_cells": 838,
+    "one_cell_interval": "Degenerate; cannot quantify between-location uncertainty",
+    "conditioning": "Fixed fitted model, selected hyperparameters, stage conversion and observed source cohort; no refitting or conversion uncertainty"
+  },
+  "zero_fraction_denominator": "All common-finite C2D2 visits, including R6 and censored upper boundaries",
+  "width_denominator": "Identical nonterminal common-finite C2D2 visits with finite next-stage boundaries under all six models",
+  "width_availability": "Model-specific finite-width counts retained separately; medians always share visit IDs",
+  "reporting_statistics": "Equal-record descriptive subgroup scores; no bootstrap intervals",
+  "fitted_beta_curvatures": [
+    0.25
+  ],
+  "scientific_scope": "DWD onset residuals and C2D2 stage-interval distances are not interchangeable errors. Zero interval distance is compatibility, not onset accuracy. Source differences combine country, stage, period, reporting statistic and observational precision; they do not isolate a precision effect. The German-heavy release and Germany-only DWD support limit geographic generalization. Existing selected Beta baseline is the comparator; richer physiological baselines require a separate model experiment.",
+  "model_training_performed": false,
+  "prior_analysis_modified": false
+}

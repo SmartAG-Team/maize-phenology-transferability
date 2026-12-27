@@ -1,0 +1,85 @@
+{
+  "analysis": "Historical DWD flowering-to-milk weather-exposure consequence of frozen test stage timing",
+  "version": "iowa_beta_qc_20261029",
+  "primary_window": "[DWD BBCH 61 male-flowering proxy (Iowa R1), DWD BBCH 75 milk (Iowa R3))",
+  "primary_threshold_c": 30,
+  "sensitivity_thresholds_c": [
+    25,
+    35
+  ],
+  "primary_exposure": "Fractionally weighted count of daily Tmax >= 30 °C, in days",
+  "overlap_weight": "max(0, min(q+1,end)-max(q,start)); q is integer day after recorded sowing",
+  "window_closedness": "Left closed, right open; boundaries remain continuous",
+  "weather_channel": "raw[:, :, 1]: ERA5-Land daily Tmax in degrees Celsius",
+  "primary_metric": "MAE of simulated minus observed-window threshold-exposure days",
+  "bias": "Simulated exposure minus observed-window exposure; positive means excess hot-day exposure",
+  "sources": "DWD Germany only; provider-dated male-flowering and milk stages; no C2D2 inferred onsets",
+  "common_support": "Identical units with paired observed dates and finite, strictly ordered, in-weather windows for all six models",
+  "protocols": "Five spatial test folds pooled; separate later-period tests from 2011 and 2016",
+  "cases": [
+    {
+      "protocol": "spatial",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 0,
+      "case": "spatial_f0_w0.25"
+    },
+    {
+      "protocol": "spatial",
+      "fold": 1,
+      "joint_weight": 0.25,
+      "cutoff": 0,
+      "case": "spatial_f1_w0.25"
+    },
+    {
+      "protocol": "spatial",
+      "fold": 2,
+      "joint_weight": 0.25,
+      "cutoff": 0,
+      "case": "spatial_f2_w0.25"
+    },
+    {
+      "protocol": "spatial",
+      "fold": 3,
+      "joint_weight": 0.25,
+      "cutoff": 0,
+      "case": "spatial_f3_w0.25"
+    },
+    {
+      "protocol": "spatial",
+      "fold": 4,
+      "joint_weight": 0.25,
+      "cutoff": 0,
+      "case": "spatial_f4_w0.25"
+    },
+    {
+      "protocol": "temporal",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 2011,
+      "case": "temporal_f0_w0.25_before2011"
+    },
+    {
+      "protocol": "temporal",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 2016,
+      "case": "temporal_f0_w0.25_before2016"
+    }
+  ],
+  "bootstrap_replicates": 2000,
+  "bootstrap_unit": "Whole weather-grid cell; all years and models kept together",
+  "bootstrap_seed": 17029,
+  "intervals": "95% percentile; conditional on fixed fits, folds and threshold definitions",
+  "paired_comparison": "MLP minus Beta exposure MAE on the common cohort using the same cluster draws",
+  "descriptive_metrics": [
+    "Observed and simulated window duration",
+    "Window mean Tmax"
+  ],
+  "example_selection": "Among common spatial DWD units, maximum observed unique-stage coverage, then nearest median reference MAT among maximum-coverage candidates, then unit identifier",
+  "exclusions": "Missing observed R1/R3 pair; any model window missing, tied, reversed or out of weather range",
+  "zero_length_observed_window": "Exclude intrinsically zero-duration intervals and retain original dates in an explicit audit",
+  "reversed_observed_window": "Stop and report; do not repair provider onset dates",
+  "interpretation": "Threshold exposure indicator only; no heat-damage, yield or future-projection inference",
+  "definition_fixed_before_outcome_computation": true
+}

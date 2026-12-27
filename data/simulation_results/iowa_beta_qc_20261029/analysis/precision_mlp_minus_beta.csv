@@ -1,0 +1,13 @@
+protocol,source,family,baseline,metric,difference_is,unit,value,low,high,observations,locations
+spatial,C2D2,residual_MLP,nonlinear_T,mae_days,MLP minus Beta thermal,days,-0.314178428411509,-0.3942264814756731,-0.23099266223268927,28323,2225
+spatial,C2D2,residual_MLP,nonlinear_T,bias_days,MLP minus Beta thermal,days,0.7483705322238149,0.621467612360575,0.8735066162840692,28323,2225
+spatial,DWD,residual_MLP,nonlinear_T,mae_days,MLP minus Beta thermal,days,-0.5122296829458539,-0.5525815733508052,-0.4725366536610021,190405,2232
+spatial,DWD,residual_MLP,nonlinear_T,bias_days,MLP minus Beta thermal,days,0.03607561460629077,-0.05705339112709337,0.12833250986059452,190405,2232
+temporal_2011,C2D2,residual_MLP,nonlinear_T,mae_days,MLP minus Beta thermal,days,0.21466732759136353,0.12379802346843795,0.30659105746902604,26051,2051
+temporal_2011,C2D2,residual_MLP,nonlinear_T,bias_days,MLP minus Beta thermal,days,-0.9894240112534586,-1.1116820401173073,-0.8665742321218608,26051,2051
+temporal_2011,DWD,residual_MLP,nonlinear_T,mae_days,MLP minus Beta thermal,days,-0.22415273554766307,-0.28271032510721184,-0.16973021740372493,54222,1029
+temporal_2011,DWD,residual_MLP,nonlinear_T,bias_days,MLP minus Beta thermal,days,-0.4901577261662009,-0.6086275893144605,-0.3671799686356554,54222,1029
+temporal_2016,C2D2,residual_MLP,nonlinear_T,mae_days,MLP minus Beta thermal,days,-0.49253656167263427,-0.6214603736187747,-0.3693878899651908,11276,1165
+temporal_2016,C2D2,residual_MLP,nonlinear_T,bias_days,MLP minus Beta thermal,days,-0.060520088685324276,-0.23198587835158987,0.10715722775015059,11276,1165
+temporal_2016,DWD,residual_MLP,nonlinear_T,mae_days,MLP minus Beta thermal,days,-0.012199875034431847,-0.08947473158010653,0.058777896697455284,33369,838
+temporal_2016,DWD,residual_MLP,nonlinear_T,bias_days,MLP minus Beta thermal,days,-0.8117907982469301,-0.979959237399286,-0.6477487661390698,33369,838

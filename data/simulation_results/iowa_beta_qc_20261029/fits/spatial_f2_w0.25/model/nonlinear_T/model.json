@@ -1,0 +1,25 @@
+{
+  "format": "iowa_beta_qc_20261029",
+  "family": "nonlinear_T",
+  "stage_order": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "bundle": "../../bundle.pkl",
+  "bundle_sha256": "0432d46d8c492a7b1531b2f422f2cbbe76198571f954b7c78b94292839267a26"
+}

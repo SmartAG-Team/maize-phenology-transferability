@@ -1,0 +1,987 @@
+{
+  "complete": true,
+  "study_version": "iowa_beta_20261029",
+  "model_families": 6,
+  "fitted_bundles": 12,
+  "main_presentation": "Jointly calibrated models",
+  "primary_joint_weight": 0.25,
+  "stage_order": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "source_observations": 231968,
+  "model_observations": 220295,
+  "DWD_dates": 191941,
+  "C2D2_visits": 28354,
+  "weather_cells": 4285,
+  "countries": 22,
+  "saved_artifact_replay": {
+    "complete": true,
+    "version": "iowa_beta_20261029",
+    "cases": 12,
+    "expected_cases": 12,
+    "missing": [],
+    "checks": [
+      {
+        "case": "random_f0_w0.25",
+        "group_overlap": 0,
+        "source_units": 42434,
+        "test_units": 10624,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 33995,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 42434,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 3.552713678800501e-15,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "2d613b036ab6d67ef1f03e13443c7cf02eef7887483fa2c153285b6f4623432a",
+        "complete_sha256": "db1c55f642f09dc15d684887b9c0d92bb451eeb8521668d32f4826ec70cb434d"
+      },
+      {
+        "case": "random_f1_w0.25",
+        "group_overlap": 0,
+        "source_units": 42471,
+        "test_units": 10587,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 34000,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 42471,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 2.842170943040401e-14,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "131a4733edee5f19bda7d042d975ede7c9c77cee4e8cb2d4a017358f416f38b8",
+        "complete_sha256": "1811d18fa8fb34c8675ab70dfc1ff19fb3bc32ca6fb0d604fd9cef12c348d64a"
+      },
+      {
+        "case": "random_f2_w0.25",
+        "group_overlap": 0,
+        "source_units": 42395,
+        "test_units": 10663,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 33839,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 42395,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 7.105427357601002e-15,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "b85ea7efbd5afec769aaccc08b8edf3e329224b6426bbef94b0bc6fffc53d914",
+        "complete_sha256": "6d5d72f995ca418dec3cc5e7d4544c18a2aba2e240340b5186ebe330d4b31660"
+      },
+      {
+        "case": "random_f3_w0.25",
+        "group_overlap": 0,
+        "source_units": 42402,
+        "test_units": 10656,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 33911,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 42402,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 3.552713678800501e-15,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "75c135e14d161cecbdd297950b09bc3b88bf5d5b31063e22d5464db22e141d2e",
+        "complete_sha256": "a1c2b68ee1dd36404a78abb1d77d8578f086e6eaa8b6273ce1f10a7529434b7d"
+      },
+      {
+        "case": "random_f4_w0.25",
+        "group_overlap": 0,
+        "source_units": 42530,
+        "test_units": 10528,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 34046,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 42530,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 1.4210854715202004e-14,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "8c35482086fc2dd5110a694b9f0d5d786d362e098ba13717ae916eddcf0304b9",
+        "complete_sha256": "f004431e69d425f5305bc69e0506ff774ce2053f708bb682c466abd1a7708413"
+      },
+      {
+        "case": "spatial_f0_w0.25",
+        "group_overlap": 0,
+        "source_units": 31578,
+        "test_units": 8696,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "minimum_source_target_distance_m": 25004.81700561044,
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 25279,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 31578,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 7.105427357601002e-15,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "ee3baf6ba32c8b0a8b5f46e08a63dd799ae7fc1309d81de5849f591cc994015a",
+        "complete_sha256": "44888c2156de3e7fb02256c5f875bb61763aa64d8209bfdc63b427caa8e36f48"
+      },
+      {
+        "case": "spatial_f1_w0.25",
+        "group_overlap": 0,
+        "source_units": 26190,
+        "test_units": 12257,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "minimum_source_target_distance_m": 25005.132634510144,
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 20946,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 26190,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 1.7763568394002505e-15,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "9e4cc4ecf258c5366399a1f0f4a215a8c9e00d433aac8f1f8cd5ced11e8baad8",
+        "complete_sha256": "196803b924fc4a21937c7d34f014900700f8fac475b0d1f98a9fc28c22665b0e"
+      },
+      {
+        "case": "spatial_f2_w0.25",
+        "group_overlap": 0,
+        "source_units": 27336,
+        "test_units": 11246,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "minimum_source_target_distance_m": 25014.320593545075,
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 21838,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 27336,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 3.552713678800501e-15,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "a9599539422db81eb4a02d5b7a7085f2c62d428eb307098fc3f3666c4fa1d420",
+        "complete_sha256": "de106a853a87ca6f6a619b6b4a91bc1f384269e3d0e778ce90c519a0c681f72b"
+      },
+      {
+        "case": "spatial_f3_w0.25",
+        "group_overlap": 0,
+        "source_units": 27731,
+        "test_units": 10791,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "minimum_source_target_distance_m": 25003.07579995744,
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 22150,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 27731,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 1.4210854715202004e-14,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "0519188fd878108f45afbe3f010e6a72b0376fa95412b5f385fca5fc3f01087e",
+        "complete_sha256": "70820a3254388abd7b578acd4178aa489291c6987c1f935d13b48c3cf9418b7b"
+      },
+      {
+        "case": "spatial_f4_w0.25",
+        "group_overlap": 0,
+        "source_units": 30661,
+        "test_units": 10068,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "minimum_source_target_distance_m": 25014.78166611439,
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 24558,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 30661,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 1.4210854715202004e-14,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "8b12cb9f70117f09cde97c7ff6d6a0d6e8bb5a18d32e8436a3481200107550b9",
+        "complete_sha256": "891234819529bf357b1598878da315841083a72b2be45845a0fac4a53a721ee5"
+      },
+      {
+        "case": "temporal_f0_w0.25_before2011",
+        "group_overlap": 0,
+        "source_units": 35975,
+        "test_units": 17057,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "temporal_cutoff": 2011,
+        "temporal_event_counts_checked": true,
+        "temporal_normalization_prefix_checked": true,
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 28800,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 35974,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 7.105427357601002e-15,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "d781228eaa3f7222ddceb73c08f22bff652c41dba4e5f27b03e06354a1429427",
+        "complete_sha256": "66026f7a0f3c2961ffd05853436d1a253a2c52c1db17356f92225e9c13fd4e64"
+      },
+      {
+        "case": "temporal_f0_w0.25_before2016",
+        "group_overlap": 0,
+        "source_units": 43769,
+        "test_units": 9233,
+        "fitting_device": "mps",
+        "replay_device": "mps",
+        "temporal_cutoff": 2016,
+        "temporal_event_counts_checked": true,
+        "temporal_normalization_prefix_checked": true,
+        "source_only_normalizer_checked": true,
+        "teacher_checks": {
+          "inner": {
+            "teachers": 3,
+            "eligible_units": 34925,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          },
+          "final": {
+            "teachers": 3,
+            "eligible_units": 43769,
+            "pairwise_disjoint_selection_and_held_units": true,
+            "pairwise_disjoint_selection_and_held_blocks": true,
+            "selection_union_equals_teacher_training": true,
+            "held_partitions_cover_phase_source": true,
+            "curvature_and_update_selection_exclude_held": true,
+            "declared_budget_independent_of_held": true
+          }
+        },
+        "residual_baseline_check": {
+          "families": [
+            "residual_RF",
+            "residual_MLP"
+          ],
+          "baseline_family": "nonlinear_T",
+          "curvature": 0.25,
+          "identical_fitted_curvature_and_thresholds": true,
+          "positive_calibration_updates": true
+        },
+        "replayed_units": 32,
+        "families": 6,
+        "all_stages": 17,
+        "max_absolute_day_differences": {
+          "T": 0.0,
+          "nonlinear_T": 0.0,
+          "residual_RF": 3.552713678800501e-15,
+          "residual_MLP": 0.0,
+          "thermal_transformer": 0.0,
+          "support_blend": 0.0
+        },
+        "bundle_sha256": "4178b3466f754c2c0c3c3a99590baa3af26f8b253123f6b3f3f6e12865ecad32",
+        "complete_sha256": "b00e6c9a6593a10eae86a3840722b348e69a604ee97a63729f2fb801d107c173"
+      }
+    ],
+    "model_families": 6,
+    "stage_order": [
+      "VE",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "VT",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "no_training_performed": true,
+    "source_data_manifest_sha256": "2c2573ad14c49110dd09dfaed1a191ec458ef8dba22faa25c0a10e44c1d93cae"
+  },
+  "independent_metric_comparisons": 2732,
+  "primary_temporal_evaluation_sha256": "5e10e390f777c7240a84110afcbc7202932dba4caaaca2f596e56639ff60e37d",
+  "regional_contrasts_sha256": "d6946a487c430b7fa7ad306a43cf3ca82f26f79df3272e8d99450bd16aa56111",
+  "regional_summary_sha256": "084a31fabf7b5c1ecc5c462fe4e6374ab1e73efd0677f84b6e13b024829c9d18",
+  "primary_temporal_units": "days; sources pooled; common finite support",
+  "claim_evidence_sha256": "a09de952c294f561f502990c833c27c1db0dfd745c2b1474d49d65a27194b8a0",
+  "case_complete_sha256": {
+    "random_f0_w0.25": "db1c55f642f09dc15d684887b9c0d92bb451eeb8521668d32f4826ec70cb434d",
+    "random_f1_w0.25": "1811d18fa8fb34c8675ab70dfc1ff19fb3bc32ca6fb0d604fd9cef12c348d64a",
+    "random_f2_w0.25": "6d5d72f995ca418dec3cc5e7d4544c18a2aba2e240340b5186ebe330d4b31660",
+    "random_f3_w0.25": "a1c2b68ee1dd36404a78abb1d77d8578f086e6eaa8b6273ce1f10a7529434b7d",
+    "random_f4_w0.25": "f004431e69d425f5305bc69e0506ff774ce2053f708bb682c466abd1a7708413",
+    "spatial_f0_w0.25": "44888c2156de3e7fb02256c5f875bb61763aa64d8209bfdc63b427caa8e36f48",
+    "spatial_f1_w0.25": "196803b924fc4a21937c7d34f014900700f8fac475b0d1f98a9fc28c22665b0e",
+    "spatial_f2_w0.25": "de106a853a87ca6f6a619b6b4a91bc1f384269e3d0e778ce90c519a0c681f72b",
+    "spatial_f3_w0.25": "70820a3254388abd7b578acd4178aa489291c6987c1f935d13b48c3cf9418b7b",
+    "spatial_f4_w0.25": "891234819529bf357b1598878da315841083a72b2be45845a0fac4a53a721ee5",
+    "temporal_f0_w0.25_before2011": "66026f7a0f3c2961ffd05853436d1a253a2c52c1db17356f92225e9c13fd4e64",
+    "temporal_f0_w0.25_before2016": "b00e6c9a6593a10eae86a3840722b348e69a604ee97a63729f2fb801d107c173"
+  },
+  "source_crosswalk_sha256": "ee25ae448d274f43a8397c413233880cd60e59962da51bd126871bc66efe30f9",
+  "no_C2D2_onset_dates_invented": true,
+  "approximate_crosswalk_flagged": true,
+  "corrected_beta_RF_MLP_baseline": true,
+  "thermal_response": "beta",
+  "frozen_beta_release": {
+    "complete": true,
+    "version": "iowa_beta_20261029",
+    "cases": 12,
+    "verified_files": 157,
+    "manifest_sha256": "2c2573ad14c49110dd09dfaed1a191ec458ef8dba22faa25c0a10e44c1d93cae"
+  },
+  "delivered_figure_inventory": {
+    "main_figures": 12,
+    "supplementary_figures": 3,
+    "plotting_workbooks_reconstructed": 16,
+    "plotting_workbook_stems": [
+      "fig1",
+      "fig2",
+      "fig3",
+      "fig4",
+      "fig5",
+      "fig6",
+      "fig7",
+      "fig8",
+      "fig9",
+      "fig10",
+      "fig11",
+      "fig12",
+      "figs1",
+      "figs2",
+      "figs3",
+      "graphical_abstract"
+    ],
+    "methods_subsections": [
+      "2.1. Overall workflow",
+      "2.2. Phenological observations and stage conversion",
+      "2.3. Weather, sowing context and environmental zones",
+      "2.4. Phenological models",
+      "2.5. Joint calibration and source-only model selection",
+      "2.6. Validation designs",
+      "2.7. Performance indicators and uncertainty",
+      "2.8. Analysis of prediction gains and regional consistency",
+      "2.9. Calibration scale and thermal-comparator adequacy",
+      "2.10. Weather-exposure consequences of stage timing"
+    ],
+    "results_subsections": [
+      "3.1. Gains over thermal baselines",
+      "3.2. Stage-wise accuracy and bias",
+      "3.3. Performance in later periods",
+      "3.4. Weather-exposure consequences of stage timing",
+      "3.5. Regional consistency of accuracy and bias"
+    ],
+    "metrics_equation_section": "2.7. Performance indicators and uncertainty",
+    "primary_regional_comparison": "Fig.11 compares the four learners with beta thermal using ΔMAE and Δ|bias| across environmental zones; negative values indicate improvement for both metrics",
+    "regional_score_maps": "Fig.12 shows spatial-test MAE for all six models in panels (a–f) and signed bias for all six models in panels (g–l), with two shared colourbars",
+    "regional_map_panels": 12,
+    "regional_map_colourbars": 2,
+    "regional_map_geographic_scale_bar": false,
+    "regional_contrast_model_families": [
+      "residual_RF",
+      "residual_MLP",
+      "thermal_transformer",
+      "support_blend"
+    ],
+    "supplementary_figure_purposes": {
+      "figs1": "Thermal-response kernels",
+      "figs2": "Source-only model selection",
+      "figs3": "Signed temporal-error distributions"
+    },
+    "descriptive_figure_titles": {
+      "fig1": "Research question and study design",
+      "fig2": "Observation coverage and sowing dates",
+      "fig3": "Harmonization of phenological observations",
+      "fig4": "European Environmental Zones",
+      "fig5": "Phenological model structures",
+      "fig6": "Model performance across validation settings",
+      "fig7": "Spatial-test MAE across Iowa stages",
+      "fig8": "Spatial-test bias across Iowa stages",
+      "fig9": "Changes in performance during later periods",
+      "fig10": "Flowering-to-milk temperature exposure in Germany",
+      "fig11": "Regional gains from learned corrections",
+      "fig12": "Regional MAE and bias",
+      "figs1": "Thermal response functions",
+      "figs2": "Model selection within calibration data",
+      "figs3": "Distributions of prediction errors"
+    },
+    "caption_title_style": "Bold opening sentence; 12 pt",
+    "model_structure_display": "Six compact model schematics, panels (a–f)",
+    "overall_score_display": "Six aligned forest plots; common axes within MAE and bias rows",
+    "editable_supplementary_tables": 2
+  },
+  "research_question": "When do weather- and climate-dependent corrections improve crop-stage timing beyond a calibrated thermal model?",
+  "application_context": "Historical evaluation of crop-stage timing inputs for field operations and crop protection across European locations, periods and environmental zones",
+  "study_extensions": "Existing historical simulations; no global climate-impact experiment",
+  "performance_results_not_duplicated_between_tables_and_figures": true,
+  "additional_calibration": {
+    "complete": true,
+    "cases": 7,
+    "saved_predictors_replayed": 49,
+    "independent_error_reconstruction": true,
+    "aggregate_point_estimates_verified": 1521,
+    "fitting_invoked": false,
+    "original_frozen_files_written": false,
+    "case_receipt_sha256": {
+      "spatial_f0_w0.25": "50cb285bfccf3e903973f09aaaed74bd9902231d1d67add29f9e1215f106b079",
+      "spatial_f1_w0.25": "cc9d562705c654355c5662d8d0eca8e63ffb3c6865e79f742ac166e138284a4f",
+      "spatial_f2_w0.25": "936e9458e9c0ec7e7e7f6bf95f165a83214e6375a997a0079854e899cd449264",
+      "spatial_f3_w0.25": "f74eb1fe930789656a63eaf8ab8d7d65bb70af627232e6b00a81dc975a1105e4",
+      "spatial_f4_w0.25": "c2f8b72e86db0e3a39e96f94095796800882b1e4735d8effdc996203b1c95e19",
+      "temporal_f0_w0.25_before2011": "903b823096ce55be99582da233bdf28e20e09359befae02aa09094127200b3e5",
+      "temporal_f0_w0.25_before2016": "2e17989c7816ca02f155d1b95bc211e6af9e3a56f99982bc271c1146792f20ed"
+    },
+    "verifier_sha256": "afb0f94125f0dd90c52d390e781f034cd856596e6cded19dd623d9171fdecd3c",
+    "cases_detail": [
+      {
+        "case": "spatial_f0_w0.25",
+        "predictions_replayed": 7,
+        "target_units": 8696,
+        "observations": 36201,
+        "common_finite": 36195,
+        "maximum_replay_difference_days": {
+          "extended_pooled": 0.0,
+          "curvature_0.125": 0.0,
+          "curvature_0.0625": 0.0,
+          "zone_specific": 0.0,
+          "partial_pooled": 0.0,
+          "frozen_beta": 0.0,
+          "frozen_MLP": 0.0
+        },
+        "source_selection_and_calendar_prefixes_verified": true
+      },
+      {
+        "case": "spatial_f1_w0.25",
+        "predictions_replayed": 7,
+        "target_units": 12257,
+        "observations": 51017,
+        "common_finite": 51006,
+        "maximum_replay_difference_days": {
+          "extended_pooled": 0.0,
+          "curvature_0.125": 0.0,
+          "curvature_0.0625": 0.0,
+          "zone_specific": 0.0,
+          "partial_pooled": 0.0,
+          "frozen_beta": 0.0,
+          "frozen_MLP": 0.0
+        },
+        "source_selection_and_calendar_prefixes_verified": true
+      },
+      {
+        "case": "spatial_f2_w0.25",
+        "predictions_replayed": 7,
+        "target_units": 11246,
+        "observations": 47811,
+        "common_finite": 47798,
+        "maximum_replay_difference_days": {
+          "extended_pooled": 0.0,
+          "curvature_0.125": 0.0,
+          "curvature_0.0625": 0.0,
+          "zone_specific": 0.0,
+          "partial_pooled": 0.0,
+          "frozen_beta": 0.0,
+          "frozen_MLP": 0.0
+        },
+        "source_selection_and_calendar_prefixes_verified": true
+      },
+      {
+        "case": "spatial_f3_w0.25",
+        "predictions_replayed": 7,
+        "target_units": 10791,
+        "observations": 44490,
+        "common_finite": 44482,
+        "maximum_replay_difference_days": {
+          "extended_pooled": 0.0,
+          "curvature_0.125": 0.0,
+          "curvature_0.0625": 0.0,
+          "zone_specific": 0.0,
+          "partial_pooled": 0.0,
+          "frozen_beta": 0.0,
+          "frozen_MLP": 0.0
+        },
+        "source_selection_and_calendar_prefixes_verified": true
+      },
+      {
+        "case": "spatial_f4_w0.25",
+        "predictions_replayed": 7,
+        "target_units": 10068,
+        "observations": 40776,
+        "common_finite": 40769,
+        "maximum_replay_difference_days": {
+          "extended_pooled": 0.0,
+          "curvature_0.125": 0.0,
+          "curvature_0.0625": 0.0,
+          "zone_specific": 0.0,
+          "partial_pooled": 0.0,
+          "frozen_beta": 0.0,
+          "frozen_MLP": 0.0
+        },
+        "source_selection_and_calendar_prefixes_verified": true
+      },
+      {
+        "case": "temporal_f0_w0.25_before2011",
+        "predictions_replayed": 7,
+        "target_units": 17057,
+        "observations": 80325,
+        "common_finite": 80322,
+        "maximum_replay_difference_days": {
+          "extended_pooled": 0.0,
+          "curvature_0.125": 0.0,
+          "curvature_0.0625": 0.0,
+          "zone_specific": 0.0,
+          "partial_pooled": 0.0,
+          "frozen_beta": 0.0,
+          "frozen_MLP": 0.0
+        },
+        "source_selection_and_calendar_prefixes_verified": true
+      },
+      {
+        "case": "temporal_f0_w0.25_before2016",
+        "predictions_replayed": 7,
+        "target_units": 9233,
+        "observations": 44660,
+        "common_finite": 44659,
+        "maximum_replay_difference_days": {
+          "extended_pooled": 0.0,
+          "curvature_0.125": 0.0,
+          "curvature_0.0625": 0.0,
+          "zone_specific": 0.0,
+          "partial_pooled": 0.0,
+          "frozen_beta": 0.0,
+          "frozen_MLP": 0.0
+        },
+        "source_selection_and_calendar_prefixes_verified": true
+      }
+    ]
+  },
+  "study_extension_evidence": {
+    "precision_summary_sha256": "8160da5ce786c90d81d686ea3bfe7dc02e9453a9c8831941a0f669f2068447d7",
+    "exposure_summary_sha256": "629b6cf7fe7813e107313f756711c54ee807d1503706c5dcab193719fead13a6",
+    "exposure_boundary_summary_sha256": "e27e9ab9dc594015dbfcc650c25b8806cb14c8f53232eccca862c019385b7375",
+    "calibration_summary_sha256": "2e042fa701d9e0c7a16a134ac6017694042ca283871f96c3636c54f3b769f338"
+  },
+  "primary_calibration_cases": 7,
+  "original_random_cases_reference_only": 5
+}

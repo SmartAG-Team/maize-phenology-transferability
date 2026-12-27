@@ -1,0 +1,8 @@
+case,protocol,beta_response,beta_curvature,residual_baseline_family,residual_baseline_curvature
+spatial_f0_w0.25,spatial,beta,0.25,nonlinear_T,0.25
+spatial_f1_w0.25,spatial,beta,0.25,nonlinear_T,0.25
+spatial_f2_w0.25,spatial,beta,0.25,nonlinear_T,0.25
+spatial_f3_w0.25,spatial,beta,0.25,nonlinear_T,0.25
+spatial_f4_w0.25,spatial,beta,0.25,nonlinear_T,0.25
+temporal_f0_w0.25_before2011,temporal_2011,beta,0.25,nonlinear_T,0.25
+temporal_f0_w0.25_before2016,temporal_2016,beta,0.25,nonlinear_T,0.25

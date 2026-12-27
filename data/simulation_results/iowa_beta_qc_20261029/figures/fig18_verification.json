@@ -1,0 +1,548 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 21.499999999999996,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        2206186.3968686773,
+        6263813.565765547
+      ],
+      "y_limits": [
+        1434999.9469448074,
+        4094999.9798883116
+      ],
+      "x_ticks": [],
+      "y_ticks": []
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        2206186.3968686773,
+        6263813.565765547
+      ],
+      "y_limits": [
+        1434999.9469448074,
+        4094999.9798883116
+      ],
+      "x_ticks": [],
+      "y_ticks": []
+    },
+    {
+      "panel": "(c)",
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        2206186.3968686773,
+        6263813.565765547
+      ],
+      "y_limits": [
+        1434999.9469448074,
+        4094999.9798883116
+      ],
+      "x_ticks": [],
+      "y_ticks": []
+    },
+    {
+      "panel": "(d)",
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        2206186.3968686773,
+        6263813.565765547
+      ],
+      "y_limits": [
+        1434999.9469448074,
+        4094999.9798883116
+      ],
+      "x_ticks": [],
+      "y_ticks": []
+    },
+    {
+      "panel": "(e)",
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        2206186.3968686773,
+        6263813.565765547
+      ],
+      "y_limits": [
+        1434999.9469448074,
+        4094999.9798883116
+      ],
+      "x_ticks": [],
+      "y_ticks": []
+    },
+    {
+      "panel": "(f)",
+      "xlabel": "MAE (d)",
+      "ylabel": "Cumulative probability",
+      "x_limits": [
+        0.0,
+        30.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ],
+      "x_ticks": [
+        0.0,
+        10.0,
+        20.0,
+        30.0
+      ],
+      "y_ticks": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    {
+      "panel": null,
+      "xlabel": "MAE (d)",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        10.0
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ],
+      "x_ticks": [
+        0.0,
+        5.0,
+        10.0
+      ],
+      "y_ticks": []
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_site_accuracy_20261031/site_scores.csv": "587a9f5832a7ea9dfb2f193260d0e595be004df48a36eef80ca2a946caaa063e",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_site_accuracy_20261031/location_contrasts.csv": "6157c210b1497070ca0971fb489937a8ea0fed9cb3f07ee09e71a643d8aa736d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_site_accuracy_20261031/verification.json": "dfc03a81071c3578a239542aad045abd04a1c962097f711125a52294686c7b59",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/site_accuracy_figure.py": "41dc64cc63941562940ed74930a0ec2c6fda13da4c4c376b175ca5ade024fed4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/published_models.py": "cb636c3332ffebbe4a50f36476ebdd5a2f61cb362e734e0d948fe0bf78a2ed06",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 74,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer"
+  },
+  "panels": 6,
+  "protocols": [
+    "spatial"
+  ],
+  "colour_limits_mae_d": [
+    0,
+    10
+  ],
+  "mae_colourbar_extension": "max",
+  "coordinate_definition": "DWD packaged mapped coordinates; C2D2 reported EEA 10-km grid centres; not field GPS",
+  "shared_geographic_scale": false,
+  "geographic_scale_bar": false,
+  "layout_columns": 2,
+  "source_marker_encoding": false,
+  "column_gap_cm": 0.5000000000000016,
+  "map_panel_bounds_cm": [
+    {
+      "panel": "(a)",
+      "x_cm": 0.25,
+      "y_cm": 14.95,
+      "width_cm": 9.0,
+      "height_cm": 5.900000000000001
+    },
+    {
+      "panel": "(b)",
+      "x_cm": 9.75,
+      "y_cm": 14.95,
+      "width_cm": 9.0,
+      "height_cm": 5.900000000000001
+    },
+    {
+      "panel": "(c)",
+      "x_cm": 0.25000000000000155,
+      "y_cm": 8.399999999999999,
+      "width_cm": 8.999999999999995,
+      "height_cm": 5.899999999999999
+    },
+    {
+      "panel": "(d)",
+      "x_cm": 9.750000000000004,
+      "y_cm": 8.399999999999999,
+      "width_cm": 8.999999999999996,
+      "height_cm": 5.899999999999999
+    },
+    {
+      "panel": "(e)",
+      "x_cm": 0.25000000000000105,
+      "y_cm": 1.8499999999999994,
+      "width_cm": 8.999999999999998,
+      "height_cm": 5.9
+    }
+  ],
+  "map_aspect_ratio": "equal",
+  "panel_f": "empirical_cumulative_distribution",
+  "cdf_display_limits_d": [
+    0,
+    30
+  ],
+  "cdf_probability_definition": "P(location MAE <= x)",
+  "cdf_weighting": "Equal weight for every archived location",
+  "cdf_tail_preserved": true,
+  "cdf_models": [
+    "T",
+    "nonlinear_T",
+    "residual_RF",
+    "residual_MLP",
+    "thermal_transformer"
+  ],
+  "cdf_ylabel_map_clearance_cm": 0.39024522569444314,
+  "pixels": [
+    2244,
+    2539
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.013157894736842105,
+        0.9738837209302326,
+        0.03163859649122807,
+        0.01969453730620163
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5131578947368421,
+        0.9738837209302326,
+        0.032084210526315826,
+        0.01969453730620163
+      ]
+    },
+    {
+      "text": "(c)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.013157894736842188,
+        0.6692325581395346,
+        0.0298561403508772,
+        0.01969453730620163
+      ]
+    },
+    {
+      "text": "(d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5131578947368423,
+        0.6692325581395346,
+        0.032084210526315826,
+        0.01969453730620163
+      ]
+    },
+    {
+      "text": "(e)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.01315789473684216,
+        0.3645813953488371,
+        0.03163859649122807,
+        0.019694537306201576
+      ]
+    },
+    {
+      "text": "(f)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.513157894736842,
+        0.3645813953488372,
+        0.025845614035087672,
+        0.019694537306201576
+      ]
+    },
+    {
+      "text": "MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7455807017543858,
+        0.04954318879198966,
+        0.08778596491228075,
+        0.019694537306201555
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5928701754385964,
+        0.07580103359173126,
+        0.014259649122806972,
+        0.019689922480620153
+      ]
+    },
+    {
+      "text": "10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.712056140350877,
+        0.07580103359173126,
+        0.028519298245614055,
+        0.019689922480620153
+      ]
+    },
+    {
+      "text": "20",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8383719298245612,
+        0.07580103359173126,
+        0.028519298245614055,
+        0.019689922480620153
+      ]
+    },
+    {
+      "text": "30",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.9646877192982455,
+        0.07580103359173126,
+        0.028519298245614055,
+        0.019689922480620153
+      ]
+    },
+    {
+      "text": "Cumulative probability",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5073813276681285,
+        0.120719234496124,
+        0.02228592379385974,
+        0.22600339147286824
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.572743274853801,
+        0.09476668483527131,
+        0.014259649122807083,
+        0.019689922480620153
+      ]
+    },
+    {
+      "text": "0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5370941520467836,
+        0.15813877785852715,
+        0.04990877192982457,
+        0.019689922480620153
+      ]
+    },
+    {
+      "text": "0.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5513538011695905,
+        0.22151087088178292,
+        0.0356491228070176,
+        0.019689922480620153
+      ]
+    },
+    {
+      "text": "0.75",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5370941520467836,
+        0.28488296390503876,
+        0.04990877192982457,
+        0.019689922480620126
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.572743274853801,
+        0.34825505692829456,
+        0.014259649122807083,
+        0.01968992248062018
+      ]
+    },
+    {
+      "text": "Linear thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7939618421052631,
+        0.23104171511627908,
+        0.16493289473684203,
+        0.019694537306201576
+      ]
+    },
+    {
+      "text": "Beta thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7939618421052631,
+        0.20445570494186047,
+        0.1466627192982456,
+        0.01969453730620155
+      ]
+    },
+    {
+      "text": "RF",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7939618421052631,
+        0.17786969476744185,
+        0.028519298245613944,
+        0.019689922480620153
+      ]
+    },
+    {
+      "text": "MLP",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7939618421052631,
+        0.15128368459302324,
+        0.045007017543859607,
+        0.01968992248062018
+      ]
+    },
+    {
+      "text": "Transformer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7939618421052631,
+        0.12469767441860465,
+        0.13536918859649116,
+        0.019694537306201562
+      ]
+    },
+    {
+      "text": "MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.18981629072681705,
+        0.00013104408914727837,
+        0.08778596491228069,
+        0.019694537306201555
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.058659649122807016,
+        0.026388888888888885,
+        0.01425964912280702,
+        0.019689922480620153
+      ]
+    },
+    {
+      "text": "5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.22657944862155388,
+        0.026388888888888885,
+        0.014259649122807028,
+        0.019689922480620153
+      ]
+    },
+    {
+      "text": "10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.38736942355889725,
+        0.026388888888888885,
+        0.028519298245614055,
+        0.019689922480620153
+      ]
+    }
+  ],
+  "figure_sha256": "4543f3ce53366769121e4c2cb1789ccff97b08716d04b2e321aaeb9e1206d2ce",
+  "plot_data_sha256": "f6adc16957a4d9e95f4104483ec25112513bface63ab83d3efc65e30f6cc28db"
+}

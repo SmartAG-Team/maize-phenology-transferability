@@ -1,0 +1,223 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 10.8,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": null,
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        2544262.293981634,
+        5926193.87793367
+      ],
+      "y_limits": [
+        1462489.6016604905,
+        4064045.6001775996
+      ],
+      "x_ticks": [],
+      "y_ticks": []
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/en_reference_cells.csv": "6499d6e0614ecba5a5a07be0f2aa164fb1440a56451d86fa5bf5b8e5f70a6eee",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/labels.csv.gz": "f767b20c14acc5895e5522c8e717e91f535db3105ec8b584240c3ecd73c8c1fd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/published_models.py": "cb636c3332ffebbe4a50f36476ebdd5a2f61cb362e734e0d948fe0bf78a2ed06",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 57,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer"
+  },
+  "primary_environmental_grouping": "Published European Environmental Zones only",
+  "pixels": [
+    2244,
+    1275
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "500 km",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.25675959898062584,
+        0.09761641939388949,
+        0.08466666666666667,
+        0.03920671778549381
+      ]
+    },
+    {
+      "text": "NEM: Nemoral",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.707719298245614,
+        0.7534009452160494,
+        0.15997543859649122,
+        0.03920671778549378
+      ]
+    },
+    {
+      "text": "ATN: Atlantic North",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.707719298245614,
+        0.690675708912037,
+        0.21356052631578948,
+        0.03920671778549378
+      ]
+    },
+    {
+      "text": "ALS: Alpine South",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.707719298245614,
+        0.6279504726080246,
+        0.19918947368421058,
+        0.039206717785493894
+      ]
+    },
+    {
+      "text": "CON: Continental",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.707719298245614,
+        0.5652252363040123,
+        0.19428771929824562,
+        0.03920671778549378
+      ]
+    },
+    {
+      "text": "ATC: Atlantic Central",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.707719298245614,
+        0.5025,
+        0.2305286732456141,
+        0.039206717785493894
+      ]
+    },
+    {
+      "text": "PAN: Pannonian",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.707719298245614,
+        0.4397747636959876,
+        0.17537001096491234,
+        0.03920671778549384
+      ]
+    },
+    {
+      "text": "LUS: Lusitanian",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.707719298245614,
+        0.3770495273919753,
+        0.17229248903508776,
+        0.03920671778549384
+      ]
+    },
+    {
+      "text": "MDM: Med. mountains",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.707719298245614,
+        0.31432429108796295,
+        0.25088070175438604,
+        0.03920671778549384
+      ]
+    },
+    {
+      "text": "MDN: Med. North",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.707719298245614,
+        0.2515990547839506,
+        0.19205964912280704,
+        0.03920671778549384
+      ]
+    },
+    {
+      "text": "MDS: Med. South",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.707719298245614,
+        0.18887381847993825,
+        0.19250526315789473,
+        0.03920671778549384
+      ]
+    }
+  ],
+  "figure_sha256": "7f7a895e2c4c6cd336a7b4c453900756f941c1fcfed2b39693d0c70c653d348f",
+  "plot_data_sha256": "491eefb9f46c940fe234e9aa890abad8d393cf5b32b3e943d59c6854dc0934f0"
+}

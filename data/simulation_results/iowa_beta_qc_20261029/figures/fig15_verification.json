@@ -1,0 +1,480 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 17.9,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "",
+      "ylabel": "Change in R6 date (d)",
+      "x_limits": [
+        -0.6,
+        4.6
+      ],
+      "y_limits": [
+        -22.321635412626804,
+        1.9930031618416792
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "y_ticks": [
+        -25.0,
+        -20.0,
+        -15.0,
+        -10.0,
+        -5.0,
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "",
+      "ylabel": "Change in VT–R6 duration (d)",
+      "x_limits": [
+        -0.6,
+        4.6
+      ],
+      "y_limits": [
+        -10.602975232967292,
+        1.1018474219039818
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "y_ticks": [
+        -12.5,
+        -10.0,
+        -7.5,
+        -5.0,
+        -2.5,
+        0.0,
+        2.5
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/ensemble_responses.csv": "bb0d337b7e7bdbbe0bd8f7d09fbb9ce045afbdd6653dbaf526913d42de6d7cfa",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/gcm_responses.csv": "d5cc8a89e0313e99d3af3fc9acb604c2c02d9b9204769c8fb801847bf159327c",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/prediction_availability.csv": "cfaf54d8bd8c8ceb6a632c807812b959487de297321d1d2f2040ab5c18a79adb",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/zone_coverage.csv": "45856fb631d295ca8dfe17a1588b724c311c52fdb1c555224325b2cd0b65a2a4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/climate_summary.csv": "946b7be711baf95bcc46dff76f747679bcb12c2c6bfc933d644c03e4b9d95313",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/same_year_sensitivity.csv": "5c569cb6d1b5b29cff5c76abe97def12497a71faf8dbab4a5e2af1b87bb1e7d6",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/ssp_figure.py": "6b9c4498d1c824f16a1e4f9884d0a342820e732df1d3f29768735a37cba36074",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/published_models.py": "cb636c3332ffebbe4a50f36476ebdd5a2f61cb362e734e0d948fe0bf78a2ed06",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 104,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer"
+  },
+  "climate_models": [
+    "ACCESS-CM2",
+    "CNRM-CM6-1",
+    "IPSL-CM6A-LR",
+    "MIROC6",
+    "MPI-ESM1-2-HR"
+  ],
+  "scenarios": [
+    "ssp245",
+    "ssp585"
+  ],
+  "baseline_period": [
+    1995,
+    2014
+  ],
+  "future_period": [
+    2041,
+    2060
+  ],
+  "ensemble_interval": "Minimum to maximum across five GCMs; not a confidence interval",
+  "pixels": [
+    2244,
+    2114
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.12105263157894736,
+        0.905391061452514,
+        0.03163859649122808,
+        0.023655449837057696
+      ]
+    },
+    {
+      "text": "Linear\nthermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.17551236504723344,
+        0.49366993036157664,
+        0.08784166666666665,
+        0.05678010067504663
+      ]
+    },
+    {
+      "text": "Beta\nthermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.33947997638326577,
+        0.49367547330850403,
+        0.0878416666666667,
+        0.056774557728119235
+      ]
+    },
+    {
+      "text": "RF",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5331087719298245,
+        0.5268001241464928,
+        0.028519298245614055,
+        0.023649906890130468
+      ]
+    },
+    {
+      "text": "MLP",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6888325236167341,
+        0.5268001241464928,
+        0.04500701754385972,
+        0.023649906890130468
+      ]
+    },
+    {
+      "text": "Transformer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8076190494264507,
+        0.5267945811995655,
+        0.13536918859649127,
+        0.023655449837057807
+      ]
+    },
+    {
+      "text": "Change in R6 date (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.031107643457602318,
+        0.5975567970204841,
+        0.02228592379385966,
+        0.26298696461824966
+      ]
+    },
+    {
+      "text": "−25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.060820467836257296,
+        0.5132722192271972,
+        0.04723508771929825,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "−20",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.060820467836257296,
+        0.5810521571312693,
+        0.04723508771929825,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "−15",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.060820467836257296,
+        0.6488320950353414,
+        0.04723508771929825,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "−10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.060820467836257296,
+        0.7166120329394136,
+        0.04723508771929825,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "−5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07508011695906432,
+        0.7843919708434857,
+        0.03297543859649123,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.09379590643274853,
+        0.8521719087475578,
+        0.014259649122807014,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.09379590643274853,
+        0.9199518466516299,
+        0.014259649122807014,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.12105263157894736,
+        0.4696368715083799,
+        0.03208421052631577,
+        0.023655449837057807
+      ]
+    },
+    {
+      "text": "Linear\nthermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.17551236504723344,
+        0.05791574041744258,
+        0.08784166666666665,
+        0.05678010067504657
+      ]
+    },
+    {
+      "text": "Beta\nthermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.33947997638326577,
+        0.057921283364369955,
+        0.0878416666666667,
+        0.05677455772811919
+      ]
+    },
+    {
+      "text": "RF",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5331087719298245,
+        0.09104593420235879,
+        0.028519298245614055,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "MLP",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6888325236167341,
+        0.09104593420235879,
+        0.04500701754385972,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "Transformer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8076190494264507,
+        0.09104039125543142,
+        0.13536918859649127,
+        0.023655449837057724
+      ]
+    },
+    {
+      "text": "Change in VT–R6 duration (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.00971816977339179,
+        0.11710428305400375,
+        0.02228592379385966,
+        0.3523836126629424
+      ]
+    },
+    {
+      "text": "−12.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.039430994152046775,
+        0.06040550536614519,
+        0.06862456140350877,
+        0.023649906890130364
+      ]
+    },
+    {
+      "text": "−10.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.039430994152046775,
+        0.13080574727205532,
+        0.06862456140350877,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "−7.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05369064327485379,
+        0.2012059891779655,
+        0.054364912280701755,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "−5.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05369064327485379,
+        0.27160623108387566,
+        0.054364912280701755,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "−2.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05369064327485379,
+        0.34200647298978576,
+        0.054364912280701755,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "0.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.072406432748538,
+        0.41240671489569597,
+        0.03564912280701754,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "2.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.072406432748538,
+        0.4828069568016061,
+        0.03564912280701754,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "SSP2-4.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.41790175438596494,
+        0.9500596339618248,
+        0.09981754385964908,
+        0.023649906890130357
+      ]
+    },
+    {
+      "text": "SSP5-8.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6246666666666667,
+        0.9500596339618248,
+        0.09981754385964914,
+        0.023649906890130357
+      ]
+    }
+  ],
+  "figure_sha256": "2353bdf5995c9743c85ba5d211840687dc27f3d263d3c0e8c2b8c24bb46993f6",
+  "plot_data_sha256": "59d5e203c238442bf41ed4f23d6d7a0073ed6460ba8ea6e8c9bb527dc7c3c96d"
+}

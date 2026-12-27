@@ -1,0 +1,17 @@
+{
+  "fig1": "Research question and study design",
+  "fig2": "Observation coverage and sowing dates",
+  "fig3": "Harmonization of phenological observations",
+  "fig4": "European Environmental Zones",
+  "fig5": "Phenological model structures",
+  "fig6": "Model performance across validation settings",
+  "fig7": "Spatial-test MAE across Iowa stages",
+  "fig8": "Spatial-test bias across Iowa stages",
+  "fig9": "Changes in performance during later periods",
+  "fig10": "Flowering-to-milk temperature exposure in Germany",
+  "fig11": "Regional gains from learned corrections",
+  "fig12": "Regional MAE and bias",
+  "figs1": "Thermal response functions",
+  "figs2": "Model selection within calibration data",
+  "figs3": "Distributions of prediction errors"
+}

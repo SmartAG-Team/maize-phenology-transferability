@@ -1,0 +1,138 @@
+{
+  "version": "iowa_beta_qc_20261029",
+  "cases": [
+    {
+      "name": "random_f0_w0.25",
+      "protocol": "random",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "random_f1_w0.25",
+      "protocol": "random",
+      "fold": 1,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "random_f2_w0.25",
+      "protocol": "random",
+      "fold": 2,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "random_f3_w0.25",
+      "protocol": "random",
+      "fold": 3,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "random_f4_w0.25",
+      "protocol": "random",
+      "fold": 4,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "spatial_f0_w0.25",
+      "protocol": "spatial",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "spatial_f1_w0.25",
+      "protocol": "spatial",
+      "fold": 1,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "spatial_f2_w0.25",
+      "protocol": "spatial",
+      "fold": 2,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "spatial_f3_w0.25",
+      "protocol": "spatial",
+      "fold": 3,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "spatial_f4_w0.25",
+      "protocol": "spatial",
+      "fold": 4,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "temporal_f0_w0.25_before2011",
+      "protocol": "temporal",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 2011
+    },
+    {
+      "name": "temporal_f0_w0.25_before2016",
+      "protocol": "temporal",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 2016
+    }
+  ],
+  "primary_protocol": "Five-fold random assignment of whole location-year/trial connected groups",
+  "spatial_protocol": "Five-fold 50-km blocks with 25-km source buffer",
+  "temporal_protocol": "Fit source planting years and observed events/weather strictly before 2011 or 2016",
+  "validation": "Independently randomized complete source groups, 20% of source groups",
+  "stages": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "families": [
+    "T",
+    "nonlinear_T",
+    "residual_RF",
+    "residual_MLP",
+    "thermal_transformer",
+    "support_blend"
+  ],
+  "initial_steps": 320,
+  "source_validation_budget_extensions": [
+    640,
+    1280,
+    2560
+  ],
+  "thermal_response": "beta",
+  "beta_curvature_grid": [
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "beta_source_doi": "10.1016/0168-1923(95)02236-Q",
+  "threshold_calibration": "Joint mixed-loss Adam; DWD medians initialize only",
+  "thermal_transformer_rate": "linear triangular",
+  "residual_baseline": "calibrated beta nonlinear_T"
+}

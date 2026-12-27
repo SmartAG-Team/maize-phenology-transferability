@@ -1,0 +1,11 @@
+{
+  "study_version": "iowa_beta_20261029",
+  "highlights": [
+    "Six jointly calibrated models predict 17 Iowa stages.",
+    "MLP pooled MAE was 6.71 days randomly and 6.73 spatially.",
+    "RF and MLP correct directly calibrated beta thermal stage times.",
+    "Stage-interval scores quantify minimum temporal inconsistency.",
+    "MLP lowered MAE versus beta thermal in 9 of 10 zones."
+  ],
+  "role": "Author-review summary; exact current Agricultural Systems file requirements remain unverified"
+}

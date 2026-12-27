@@ -1,0 +1,690 @@
+{
+  "complete": true,
+  "version": "iowa_beta_qc_20261029",
+  "cases": 12,
+  "expected_cases": 12,
+  "missing": [],
+  "checks": [
+    {
+      "case": "random_f0_w0.25",
+      "group_overlap": 0,
+      "source_units": 42430,
+      "test_units": 10619,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 33991,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 42430,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 3.552713678800501e-15,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "c1c421110a07de7887cb7a0ea12f2f0e2e8acd6865f209f8bd9ed7a8819c4092",
+      "complete_sha256": "1a0292df4e79f07077ecc0cd59ea8f389dfb120e6961540dfce89995683d2bd8"
+    },
+    {
+      "case": "random_f1_w0.25",
+      "group_overlap": 0,
+      "source_units": 42463,
+      "test_units": 10586,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 33997,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 42463,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 3.552713678800501e-15,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "ae2ae81077d438e0587c9eab6577bd81860214eef03fc9829c4e106cde9579ca",
+      "complete_sha256": "e3cc3979ce14600e031a76e1dc0cfcaf2ac0d4bbc11112596fa7639b7ebfb657"
+    },
+    {
+      "case": "random_f2_w0.25",
+      "group_overlap": 0,
+      "source_units": 42387,
+      "test_units": 10662,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 33835,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 42387,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 1.4210854715202004e-14,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "c026db4857acc1f3c9a7b9736397298e682139278d11edca4a8080cd5aa8b7f6",
+      "complete_sha256": "b9706d507dd317c73bfed45beb1bb00df2632dacce4d9b67c0f34d17e65ef307"
+    },
+    {
+      "case": "random_f3_w0.25",
+      "group_overlap": 0,
+      "source_units": 42393,
+      "test_units": 10656,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 33907,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 42393,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 3.552713678800501e-15,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "146a8f5b728cd461b671da67028e282529132570e3e73015fca17d579f86676d",
+      "complete_sha256": "a90cdcd67e83b72fe9494380438d401378572dee07e7268861b7b2619fa1d8f3"
+    },
+    {
+      "case": "random_f4_w0.25",
+      "group_overlap": 0,
+      "source_units": 42523,
+      "test_units": 10526,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 34044,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 42523,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 1.4210854715202004e-14,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "7e1c923cf958cd3948366b28f8acda07c066280b198b1dcb6921a109d556486c",
+      "complete_sha256": "3e8be604e676eb470a5d074a9e19ae493643557d7fcf7a6adf62499410f85431"
+    },
+    {
+      "case": "spatial_f0_w0.25",
+      "group_overlap": 0,
+      "source_units": 31569,
+      "test_units": 8696,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "minimum_source_target_distance_m": 25004.81700561044,
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 25273,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 31569,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 3.552713678800501e-15,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "f2ca0653c7abd177eb58afd33e5e26052704101b0defa203274a10c79dd1d7f3",
+      "complete_sha256": "f1625d5b2453c5588260588165b124aa688a5e9a902e7b63c8b0ebcb47490377"
+    },
+    {
+      "case": "spatial_f1_w0.25",
+      "group_overlap": 0,
+      "source_units": 26183,
+      "test_units": 12255,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "minimum_source_target_distance_m": 25005.132634510144,
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 20939,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 26183,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 1.4210854715202004e-14,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "90e59a2d219c29692587450051a611a234662333e5b6c0724322b029cedb7499",
+      "complete_sha256": "ef127513d24086f6ba6339458287d183ede040bf54ef2ba3d38ce534a6efc6bd"
+    },
+    {
+      "case": "spatial_f2_w0.25",
+      "group_overlap": 0,
+      "source_units": 27334,
+      "test_units": 11241,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "minimum_source_target_distance_m": 25014.320593545075,
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 21836,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 27334,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 3.552713678800501e-15,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "0432d46d8c492a7b1531b2f422f2cbbe76198571f954b7c78b94292839267a26",
+      "complete_sha256": "ee96b896792690ec65e2f72fc2e7a982e70ddc796734b60d7539a47364702671"
+    },
+    {
+      "case": "spatial_f3_w0.25",
+      "group_overlap": 0,
+      "source_units": 27723,
+      "test_units": 10791,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "minimum_source_target_distance_m": 25003.07579995744,
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 22144,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 27723,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 1.4210854715202004e-14,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "88273eab34234762b3a9bd8348b8c1c0649471acbe54df96c7f4fa8dc29ed364",
+      "complete_sha256": "f1319aa4dfb36af4dd2028cb0724bcb5f1979f51151c044fcc9bd8a29f6f8f86"
+    },
+    {
+      "case": "spatial_f4_w0.25",
+      "group_overlap": 0,
+      "source_units": 30655,
+      "test_units": 10066,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "minimum_source_target_distance_m": 25014.78166611439,
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 24552,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 30655,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 1.4210854715202004e-14,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "0ab832fe6529a5e2f5ef93820d6db4c2fca73f54e3beccc5101e738b793f9aac",
+      "complete_sha256": "9a4786431e7c774b1af6c545d83e51811187bfb38d096591cacdc0cadd0d9144"
+    },
+    {
+      "case": "temporal_f0_w0.25_before2011",
+      "group_overlap": 0,
+      "source_units": 35974,
+      "test_units": 17055,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "temporal_cutoff": 2011,
+      "temporal_event_counts_checked": true,
+      "temporal_normalization_prefix_checked": true,
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 28799,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 35973,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 1.4210854715202004e-14,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "4a0369052ad5fb582335b5d3f8006cf1d150e4fa93903c9583a8b4fb7f41288a",
+      "complete_sha256": "1cac6aa0c65bf9dbcb34ea334767995fc8d6a657ef2eb2d15e661fc6445f1c27"
+    },
+    {
+      "case": "temporal_f0_w0.25_before2016",
+      "group_overlap": 0,
+      "source_units": 43760,
+      "test_units": 9233,
+      "fitting_device": "mps",
+      "replay_device": "mps",
+      "temporal_cutoff": 2016,
+      "temporal_event_counts_checked": true,
+      "temporal_normalization_prefix_checked": true,
+      "source_only_normalizer_checked": true,
+      "teacher_checks": {
+        "inner": {
+          "teachers": 3,
+          "eligible_units": 34922,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        },
+        "final": {
+          "teachers": 3,
+          "eligible_units": 43760,
+          "pairwise_disjoint_selection_and_held_units": true,
+          "pairwise_disjoint_selection_and_held_blocks": true,
+          "selection_union_equals_teacher_training": true,
+          "held_partitions_cover_phase_source": true,
+          "curvature_and_update_selection_exclude_held": true,
+          "declared_budget_independent_of_held": true
+        }
+      },
+      "residual_baseline_check": {
+        "families": [
+          "residual_RF",
+          "residual_MLP"
+        ],
+        "baseline_family": "nonlinear_T",
+        "curvature": 0.25,
+        "identical_fitted_curvature_and_thresholds": true,
+        "positive_calibration_updates": true
+      },
+      "replayed_units": 32,
+      "families": 6,
+      "all_stages": 17,
+      "max_absolute_day_differences": {
+        "T": 0.0,
+        "nonlinear_T": 0.0,
+        "residual_RF": 3.552713678800501e-15,
+        "residual_MLP": 0.0,
+        "thermal_transformer": 0.0,
+        "support_blend": 0.0
+      },
+      "bundle_sha256": "279600a0963d54c1bcaf638dbeba8449abda3f992297e913b319b05ce535ecf2",
+      "complete_sha256": "24dd8bb283fe7a8061badb21565069662d6cf4885710dbcf5e3dc58fe0fafa86"
+    }
+  ],
+  "model_families": 6,
+  "stage_order": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "no_training_performed": true,
+  "source_data_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187"
+}
