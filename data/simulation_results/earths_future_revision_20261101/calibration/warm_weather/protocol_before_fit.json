@@ -1,0 +1,48 @@
+{
+  "definition": "Mean of daily (Tmin+Tmax)/2 over first 120 days after sowing >=19 C; no response-derived threshold",
+  "threshold_c": 19.0,
+  "window_days": 120,
+  "seed": 171101,
+  "target_policy": "Whole connected weather-cell/year/trial group containing any directly warm sequence",
+  "source_policy": "All groups with no directly warm sequence; independent 20% source-group tuning",
+  "interpretation": "Warm-weather hindcast holdout within observed European data; not validation of future counterfactual responses",
+  "source_units": 48084,
+  "training_units": 38441,
+  "tuning_units": 9643,
+  "target_group_units": 4965,
+  "direct_warm_units": 4670,
+  "covariate_support": {
+    "training": {
+      "min_c": 7.536211967468262,
+      "max_c": 18.99925422668457,
+      "source_counts": {
+        "DWD": 35363,
+        "C2D2": 3078
+      }
+    },
+    "tuning": {
+      "min_c": 6.789069175720215,
+      "max_c": 18.999292373657227,
+      "source_counts": {
+        "DWD": 8910,
+        "C2D2": 733
+      }
+    },
+    "target_group": {
+      "min_c": 13.9852876663208,
+      "max_c": 27.989046096801758,
+      "source_counts": {
+        "C2D2": 4480,
+        "DWD": 485
+      }
+    },
+    "direct_warm": {
+      "min_c": 19.00052833557129,
+      "max_c": 27.989046096801758,
+      "source_counts": {
+        "C2D2": 4203,
+        "DWD": 467
+      }
+    }
+  }
+}

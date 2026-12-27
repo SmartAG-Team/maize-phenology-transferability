@@ -1,0 +1,83 @@
+{
+  "complete": true,
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/heat_exposure_arrays.npz": "dff4072f96e26c56cc01dc9ec05fcf88b197435030324abb5fe450ea739401aa",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/heat_site_support.csv": "43191a389656f856069306cbfc5658891e15149d10058bc4749e3f1acfc396cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/heat_gcm_responses.csv": "6405d3b66f1cda2c95e1a6280b105598b170b6e1fa1f18dd5f6c33a31be70533",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/heat_ensemble_responses.csv": "f952f65f4848aaf5b1a51a6c365a6cce43a3d978cf4783028586ae1b4f072f70",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/heat_partition.py": "b25dbae70ffca6ba208183bdafb167e115336f87d0e4f1e6c270da5323a3ac6e",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/climate.py": "7b99c50bcc1045fad7b0191c23b1927cd3c0692011beb0d2f8bdf4bc0e523a69"
+  },
+  "output_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/heat_partition/factorial_components.csv": "68d46fd023401aaa03e99cc86c426f0e4ecaae34b8a72fde55938ee53555e0df",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/heat_partition/regional_gcm_responses.csv": "7e62a904240f2ba95ff68db7cb732a4663df54d1b899673448c85aab043e2c51",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/heat_partition/regional_ensemble_responses.csv": "37d4c6234a71597ddcd97abe39ed0b707017ec99ef4e484058816348f0ba27df",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/heat_partition/composition_sensitivity.csv": "2e5108699c196e0ec8722164148a7cc4869a4926b10bcc62d251543b127a12b4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/heat_partition/support_sensitivity.csv": "c6c8d5300f5a78fea481048ed6d7a91398a60b8be7efe748b887d3eaf6cdd885",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/heat_partition/regional_support.csv": "2902ac6a52c916b518d538e921e7e8a16c0700b7660b50318883e4c396349aba",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/heat_partition/site_support.csv": "43191a389656f856069306cbfc5658891e15149d10058bc4749e3f1acfc396cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/heat_partition/summary.json": "1c7283c346b0ecc22cc94f0d714a770402ddadd0893cab68b668d903aa88e175"
+  },
+  "checks": {
+    "axis_identities": {
+      "passed": true,
+      "axes": [
+        "GCM",
+        "period",
+        "year",
+        "weather_cell",
+        "family",
+        "threshold"
+      ],
+      "shape": [
+        5,
+        3,
+        20,
+        4285,
+        5,
+        3
+      ],
+      "metadata_and_site_order_exact": true
+    },
+    "support": {
+      "passed": true,
+      "recomputed_from_every_annual_value": true,
+      "primary_sites": 4279,
+      "common_sites": 4030
+    },
+    "period_differences": {
+      "passed": true,
+      "all_cells_checked": true,
+      "max_absolute_difference": 0.0
+    },
+    "regional_axis_order": {
+      "passed": true,
+      "matrices_checked": 198,
+      "max_absolute_difference": 1.509903313490213e-14
+    },
+    "source_regional_gcm_responses": {
+      "passed": true,
+      "matched_rows": 2970,
+      "max_absolute_difference": 3.552713678800501e-15
+    },
+    "source_regional_ensemble_responses": {
+      "passed": true,
+      "matched_rows": 594,
+      "max_absolute_difference": 3.552713678800501e-15
+    },
+    "factorial_identity": {
+      "passed": true,
+      "matrices_checked": 198,
+      "max_absolute_difference": 2.842170943040401e-14
+    },
+    "fixed_support_composition": {
+      "passed": true,
+      "comparisons": 66,
+      "site_counts_identical": true
+    }
+  },
+  "numerical_tolerance": {
+    "atol": 1e-10,
+    "rtol": 1e-12
+  }
+}

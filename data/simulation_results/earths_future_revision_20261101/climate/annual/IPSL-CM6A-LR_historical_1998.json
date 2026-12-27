@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "method": "ef_heat_and_season_v1",
+  "prediction_sha256": "db33850986379a571b864b209fdd55f69eb8673ce7af6e9e6ed1597603c71c34",
+  "climate_source_sha256": [
+    "ca21e2c64ecf9e877bad208abc5271cbc37f875e150f32b4ccf7d6b27aaa5390",
+    "f535df5189464df97483c0fa654bf91f536b65fa3b863b1a0bd50ccbe4edbaa9"
+  ],
+  "sha256": "a09e038d07a2e96b6e808ddcdd82fdf0b09060775628beea5c315206e143560c",
+  "gcm": "IPSL-CM6A-LR",
+  "period": "historical",
+  "year": 1998,
+  "interval": "Native flowering-proxy category R1 to milk category R3; not observed silking",
+  "screen": "Earlier of first Tmin threshold day on/after July1 and end of December31; never before sowing"
+}

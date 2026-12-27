@@ -1,0 +1,118 @@
+{
+  "complete": true,
+  "parameters_sha256": "4a6b34d01c168b2cac2725e5d991e60f769ca5545546f268f92b38f2f0bcfd79",
+  "sha256": "936cb13298f92075b0a0eca9cb8a237d560096c9a71a3256fdb6ce8f4c7f28f9",
+  "original_prediction_sha256": "386460ac70e65b9f7601ca4dfddcccb6ed1c4901f9850a9c3fd72f2fe8143244",
+  "climate_source_sha256": [
+    "16d784d637a3ed43501779bef1b591ad62c12b6041bb54ccf6f09603d8e21b43",
+    "fb4542ed01bd93a6696c7ae6da9edc196f1fffa8f6dbb8139f9e0cda2da75f8b"
+  ],
+  "original_beta_max_replay_error_d": 0.0,
+  "cache_identity": {
+    "schema": "expanded_beta_annual_cache_v2",
+    "job": {
+      "gcm": "CNRM-CM6-1",
+      "period": "historical",
+      "year": 1996,
+      "variants": [
+        "beta_expanded_320",
+        "beta_expanded_1280"
+      ],
+      "heat_threshold_c": [
+        25.0,
+        30.0,
+        35.0
+      ],
+      "horizon_d": 367
+    },
+    "runtime": {
+      "python": "3.12.14 (main, Aug 14 2026, 15:24:41) [Clang 22.1.3 ]",
+      "numpy": "2.5.3",
+      "pandas": "3.0.6",
+      "torch": "2.14.1"
+    },
+    "dependencies": {
+      "implementation:code/observations/daylength.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/observations/daylength.py",
+        "sha256": "d8e042321a9e5bdb7b3cc9d507bf1cfe2c6622da54f7dfb1924abef24f1ffd29"
+      },
+      "implementation:code/research/earths_future_revision/climate.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/climate.py",
+        "sha256": "7b99c50bcc1045fad7b0191c23b1927cd3c0692011beb0d2f8bdf4bc0e523a69"
+      },
+      "implementation:code/research/earths_future_revision/climate_beta.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/climate_beta.py",
+        "sha256": "63ead947a4411c603b11babac03b84ae92b766497347032b1cbe37c3e53a2cf4"
+      },
+      "implementation:data_paths.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data_paths.py",
+        "sha256": "677f09f0280b4b5bd70629ae53adec0a6451f18e1ee7923a1212de085158c765"
+      },
+      "implementation:model/beta_thermal/model.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/beta_thermal/model.py",
+        "sha256": "b03fa6c131ceb1a9e3de6e8fc3c874e69b67077e4d0881023ac854d630b620ae"
+      },
+      "implementation:model/common/reference.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/common/reference.py",
+        "sha256": "b7fcb02669ac2620cb4d1efc3e0c63d7fd30ea04ad77f765f1925e8dec3116af"
+      },
+      "implementation:model/common/reference_parameters.json": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/common/reference_parameters.json",
+        "sha256": "1b1eb4b9dba73c062afb90623bbc63782daad9be52454fa3d88a3cec4b797473"
+      },
+      "implementation:model/common/schedules.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/common/schedules.py",
+        "sha256": "a725268e62d952dc083ce1105b5b53e3604ffe49883f98839c2f9f208773e093"
+      },
+      "implementation:model/common/schema.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/common/schema.py",
+        "sha256": "69d5aa212ed15fb8d286d66826ae46e0885d47313822050dc0e404d8c2e1d5cf"
+      },
+      "implementation:model/common/thermal.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/common/thermal.py",
+        "sha256": "866a9660e3767f8b1c653a8fe8041077560964da103ae6ec39d3f30be76a90fb"
+      },
+      "implementation:model/common/thermal_parameters.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/common/thermal_parameters.py",
+        "sha256": "29f22bebb29db5d6bbf2d57215114ff4ff8e1e9f95ee2e2a4c57ec98c43d8422"
+      },
+      "implementation:simulation/common/climate.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/simulation/common/climate.py",
+        "sha256": "41612f932b08ee0552419acacf8bb09cfd1605e8a18558b21dc5f784eb457994"
+      },
+      "implementation:simulation/common/climate_inputs.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/simulation/common/climate_inputs.py",
+        "sha256": "7beb1041c531965280cb91517ecdb9af2d197a58646d94b9894f90d450eaa466"
+      },
+      "implementation:simulation/common/weather_store.py": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/simulation/common/weather_store.py",
+        "sha256": "91b3a254370588e64e43eb73da3a39445094eba962094b977bc02c8ae55726ea"
+      },
+      "original_beta_parameters": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/beta_thermal/parameters.json",
+        "sha256": "131122039c6504875cdba224ef0cd3bc431c21c7031f52e527641a2b38f24688"
+      },
+      "original_prediction": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_ssp_20261030/predictions/CNRM-CM6-1_historical_1996.npz",
+        "sha256": "386460ac70e65b9f7601ca4dfddcccb6ed1c4901f9850a9c3fd72f2fe8143244"
+      },
+      "original_prediction_receipt": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_ssp_20261030/predictions/CNRM-CM6-1_historical_1996.json",
+        "sha256": "1534e92c0b323204f28a1964043ddae11135ffc31c735de39851f8150383c54d"
+      },
+      "selected_parameters": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/calibration/selected_beta_parameters.json",
+        "sha256": "4a6b34d01c168b2cac2725e5d991e60f769ca5545546f268f92b38f2f0bcfd79"
+      },
+      "sites_and_fold_assignment": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_ssp_20261030/sites.csv",
+        "sha256": "06b1b1e4de7857148722206dec3d0211906d012bd4d6cb5e1ffac3db6806bb45"
+      },
+      "weather_manifest": {
+        "path": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/other/weather_manifest.json",
+        "sha256": "b31a0d0fc30e778c4f4c1a3a8c4879feeb7970b1b879c665997be274c9a75dc1"
+      }
+    }
+  },
+  "cache_upgrade": "Verified original byte-identical inputs, recorded provider receipts, original dependency manifest and original output manifest; no numerical recalculation"
+}

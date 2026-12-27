@@ -1,0 +1,17 @@
+{
+  "migration": "Explicit binding of independently audited pre-contract artifacts; no parameters or memberships changed",
+  "previous_summary_sha256": "567285f1ad684d19100bc643d1b166d655eb8c48234174845bd0d161d3a9c3f6",
+  "previous_source_sha256": {
+    "code/research/earths_future_revision/calibration.py": "6c6b5c186f5f26ee77bdde805dc42561d538870c1692192f77a70854bcef4fe4",
+    "model/common/reference_parameters.json": "1b1eb4b9dba73c062afb90623bbc63782daad9be52454fa3d88a3cec4b797473",
+    "simulation/calibration.py": "9e2b8aa6905cfbe7725a93b164e4d857180132a087d20c9ad79215e6aec74418",
+    "simulation/common/thermal.py": "da47e2a57f8861ea73034dbbda5410107fd800974c352c95773587025c016183",
+    "simulation/common/teachers.py": "80f6f12b2070c09c6215cf6526577c5fa10cac1e6e4d45ff0a351d855bc0b4d2",
+    "data/phen_ob/iowa_beta_qc_20261029/manifest.json": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+    "data/phen_ob/iowa_beta_qc_20261029/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "data/phen_ob/iowa_beta_qc_20261029/labels.csv.gz": "f767b20c14acc5895e5522c8e717e91f535db3105ec8b584240c3ecd73c8c1fd",
+    "data/simulation_results/iowa_beta_qc_20261029/analysis/day_predictions.csv.gz": "a00effb42470a621fe879332ff32428736496d3d094f9a8237cf139dffc8e175",
+    "data/simulation_results/iowa_large_area_20261030/window_response_scores.csv": "b46243bc6a922a78d264ea1f91615d133899514128b5e1cf03156aca623b9acd"
+  },
+  "verified_legacy_outputs": 97
+}

@@ -1,0 +1,55 @@
+{
+  "complete": true,
+  "timing": {
+    "all_sites": 4285,
+    "complete_all_five": 2722,
+    "excluded_sites": 1563,
+    "excluded_percent": 36.47607934655776,
+    "complete_without_linear": 4161,
+    "incomplete_locations_by_family": {
+      "T": 1563,
+      "nonlinear_T": 102,
+      "residual_RF": 102,
+      "residual_MLP": 102,
+      "thermal_transformer": 96
+    },
+    "same_calendar_year_sites": 2432,
+    "source_sha256": {
+      "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_ssp_20261030/sites.csv": "06b1b1e4de7857148722206dec3d0211906d012bd4d6cb5e1ffac3db6806bb45",
+      "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_ssp_20261030/period_schedules.npz": "89d81e5e60d0132795e38ba2576f1c71a3660bd7da28ed0082fa7576d2d612c6",
+      "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_ssp_20261030/response_arrays.npz": "c8e6e2a090111a0654cce352eba0139ebbc5ac17ee77b73b3bea1474506ed006"
+    }
+  },
+  "heat": {
+    "all_sites": 4285,
+    "complete_heat_all_five": 4030,
+    "complete_heat_four": 4279,
+    "complete_by_family": {
+      "T": 4030,
+      "nonlinear_T": 4279,
+      "residual_RF": 4279,
+      "residual_MLP": 4279,
+      "thermal_transformer": 4279
+    },
+    "seasons": 300,
+    "heat_thresholds_c": [
+      25.0,
+      30.0,
+      35.0
+    ],
+    "screen_thresholds_c": [
+      -2.2,
+      0.0
+    ],
+    "screen_source": "https://www.extension.purdue.edu/extmedia/nch/nch-57.html",
+    "screen_interpretation": "Gridded daily-air seasonal screening, not validated crop death or suitability",
+    "window": "Predicted flowering-proxy R1 to milk R3; not verified female silking",
+    "estimand": "Equal 20-year period means, equal locations and equal five-GCM weights on explicitly matched cohorts"
+  },
+  "interpretation": "Conditional finite-ensemble disagreement, not a probabilistic uncertainty distribution",
+  "fixed_inputs": [
+    "Median recorded sowing date",
+    "1981\u20132010 reference climate",
+    "Fitted parameters"
+  ]
+}

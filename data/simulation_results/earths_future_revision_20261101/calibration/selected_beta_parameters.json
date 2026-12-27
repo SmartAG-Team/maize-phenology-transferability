@@ -1,0 +1,352 @@
+{
+  "spatial_f0_w0.25": {
+    "beta_expanded_320": {
+      "kind": "thermal",
+      "response": "beta",
+      "curvature": 0.0625,
+      "cardinal_temperatures_c": {
+        "base": 8.0,
+        "optimum": 30.0,
+        "maximum": 44.0
+      },
+      "peak_rate_equivalent_degree_days_per_day": 22.0,
+      "source_doi": "10.1016/0168-1923(95)02236-Q",
+      "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+      "thresholds": [
+        221.27609252929688,
+        292.3741149902344,
+        376.27557373046875,
+        466.5255432128906,
+        562.0454711914062,
+        664.1468505859375,
+        776.4069213867188,
+        882.8270874023438,
+        990.196044921875,
+        1097.9781494140625,
+        1521.85107421875,
+        1723.3177490234375,
+        1962.78515625,
+        2254.453857421875,
+        2548.4814453125,
+        2705.81640625,
+        2856.272705078125
+      ],
+      "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+      "calibration_updates": 320
+    },
+    "beta_expanded_1280": {
+      "kind": "thermal",
+      "response": "beta",
+      "curvature": 0.0625,
+      "cardinal_temperatures_c": {
+        "base": 8.0,
+        "optimum": 30.0,
+        "maximum": 44.0
+      },
+      "peak_rate_equivalent_degree_days_per_day": 22.0,
+      "source_doi": "10.1016/0168-1923(95)02236-Q",
+      "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+      "thresholds": [
+        222.76214599609375,
+        299.75152587890625,
+        381.2986145019531,
+        470.31060791015625,
+        564.8974609375,
+        668.064453125,
+        776.743408203125,
+        891.2351684570312,
+        1013.703857421875,
+        1148.0889892578125,
+        1505.145751953125,
+        1709.369384765625,
+        1949.168701171875,
+        2256.44189453125,
+        2546.340576171875,
+        2698.94189453125,
+        2848.91259765625
+      ],
+      "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+      "calibration_updates": 640
+    }
+  },
+  "spatial_f1_w0.25": {
+    "beta_expanded_320": {
+      "kind": "thermal",
+      "response": "beta",
+      "curvature": 0.125,
+      "cardinal_temperatures_c": {
+        "base": 8.0,
+        "optimum": 30.0,
+        "maximum": 44.0
+      },
+      "peak_rate_equivalent_degree_days_per_day": 22.0,
+      "source_doi": "10.1016/0168-1923(95)02236-Q",
+      "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+      "thresholds": [
+        204.08999633789062,
+        269.77825927734375,
+        345.26617431640625,
+        427.875,
+        516.7150268554688,
+        614.3146362304688,
+        716.1986694335938,
+        814.0579223632812,
+        912.39453125,
+        1014.235595703125,
+        1409.10107421875,
+        1593.6168212890625,
+        1838.37646484375,
+        2106.42529296875,
+        2372.6298828125,
+        2520.001953125,
+        2651.27490234375
+      ],
+      "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+      "calibration_updates": 320
+    },
+    "beta_expanded_1280": {
+      "kind": "thermal",
+      "response": "beta",
+      "curvature": 0.125,
+      "cardinal_temperatures_c": {
+        "base": 8.0,
+        "optimum": 30.0,
+        "maximum": 44.0
+      },
+      "peak_rate_equivalent_degree_days_per_day": 22.0,
+      "source_doi": "10.1016/0168-1923(95)02236-Q",
+      "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+      "thresholds": [
+        199.75611877441406,
+        269.6266784667969,
+        344.2188720703125,
+        425.5831604003906,
+        514.787353515625,
+        608.6273803710938,
+        708.4650268554688,
+        816.6752319335938,
+        941.7549438476562,
+        1091.7269287109375,
+        1402.55615234375,
+        1596.377685546875,
+        1847.535888671875,
+        2122.552978515625,
+        2380.949462890625,
+        2525.527099609375,
+        2650.568603515625
+      ],
+      "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+      "calibration_updates": 1280
+    }
+  },
+  "spatial_f2_w0.25": {
+    "beta_expanded_320": {
+      "kind": "thermal",
+      "response": "beta",
+      "curvature": 0.125,
+      "cardinal_temperatures_c": {
+        "base": 8.0,
+        "optimum": 30.0,
+        "maximum": 44.0
+      },
+      "peak_rate_equivalent_degree_days_per_day": 22.0,
+      "source_doi": "10.1016/0168-1923(95)02236-Q",
+      "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+      "thresholds": [
+        200.8162078857422,
+        269.00555419921875,
+        345.037109375,
+        427.18768310546875,
+        516.4554443359375,
+        611.1337890625,
+        711.03515625,
+        814.4927368164062,
+        917.2886962890625,
+        1021.3313598632812,
+        1419.7496337890625,
+        1609.7144775390625,
+        1858.410888671875,
+        2134.766357421875,
+        2415.091796875,
+        2565.750732421875,
+        2692.68603515625
+      ],
+      "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+      "calibration_updates": 320
+    },
+    "beta_expanded_1280": {
+      "kind": "thermal",
+      "response": "beta",
+      "curvature": 0.125,
+      "cardinal_temperatures_c": {
+        "base": 8.0,
+        "optimum": 30.0,
+        "maximum": 44.0
+      },
+      "peak_rate_equivalent_degree_days_per_day": 22.0,
+      "source_doi": "10.1016/0168-1923(95)02236-Q",
+      "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+      "thresholds": [
+        202.47520446777344,
+        273.5688781738281,
+        347.13275146484375,
+        426.6224060058594,
+        512.8919677734375,
+        605.1567993164062,
+        703.107177734375,
+        818.0062866210938,
+        936.9449462890625,
+        1069.37451171875,
+        1406.77685546875,
+        1604.0625,
+        1847.7735595703125,
+        2121.276611328125,
+        2386.19580078125,
+        2535.427734375,
+        2659.959228515625
+      ],
+      "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+      "calibration_updates": 640
+    }
+  },
+  "spatial_f3_w0.25": {
+    "beta_expanded_320": {
+      "kind": "thermal",
+      "response": "beta",
+      "curvature": 0.125,
+      "cardinal_temperatures_c": {
+        "base": 8.0,
+        "optimum": 30.0,
+        "maximum": 44.0
+      },
+      "peak_rate_equivalent_degree_days_per_day": 22.0,
+      "source_doi": "10.1016/0168-1923(95)02236-Q",
+      "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+      "thresholds": [
+        199.691650390625,
+        264.79486083984375,
+        338.41668701171875,
+        416.3971862792969,
+        503.9774169921875,
+        597.8854370117188,
+        697.3132934570312,
+        798.7405395507812,
+        900.5306396484375,
+        1006.6802978515625,
+        1409.0921630859375,
+        1598.0069580078125,
+        1853.621337890625,
+        2131.827392578125,
+        2403.253662109375,
+        2553.8251953125,
+        2683.938232421875
+      ],
+      "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+      "calibration_updates": 320
+    },
+    "beta_expanded_1280": {
+      "kind": "thermal",
+      "response": "beta",
+      "curvature": 0.125,
+      "cardinal_temperatures_c": {
+        "base": 8.0,
+        "optimum": 30.0,
+        "maximum": 44.0
+      },
+      "peak_rate_equivalent_degree_days_per_day": 22.0,
+      "source_doi": "10.1016/0168-1923(95)02236-Q",
+      "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+      "thresholds": [
+        197.37005615234375,
+        269.0064392089844,
+        344.695556640625,
+        424.1723327636719,
+        513.486572265625,
+        606.7675170898438,
+        704.9708862304688,
+        814.7874755859375,
+        932.4096069335938,
+        1062.0994873046875,
+        1402.632080078125,
+        1593.121337890625,
+        1830.0775146484375,
+        2101.830078125,
+        2377.840576171875,
+        2522.367919921875,
+        2645.4970703125
+      ],
+      "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+      "calibration_updates": 640
+    }
+  },
+  "spatial_f4_w0.25": {
+    "beta_expanded_320": {
+      "kind": "thermal",
+      "response": "beta",
+      "curvature": 0.125,
+      "cardinal_temperatures_c": {
+        "base": 8.0,
+        "optimum": 30.0,
+        "maximum": 44.0
+      },
+      "peak_rate_equivalent_degree_days_per_day": 22.0,
+      "source_doi": "10.1016/0168-1923(95)02236-Q",
+      "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+      "thresholds": [
+        197.39462280273438,
+        261.93756103515625,
+        337.91705322265625,
+        418.19732666015625,
+        505.96044921875,
+        601.2595825195312,
+        703.71142578125,
+        807.1016235351562,
+        908.1995849609375,
+        1011.64306640625,
+        1399.021728515625,
+        1589.0830078125,
+        1838.668212890625,
+        2112.308349609375,
+        2372.974853515625,
+        2526.45263671875,
+        2657.536376953125
+      ],
+      "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+      "calibration_updates": 320
+    },
+    "beta_expanded_1280": {
+      "kind": "thermal",
+      "response": "beta",
+      "curvature": 0.125,
+      "cardinal_temperatures_c": {
+        "base": 8.0,
+        "optimum": 30.0,
+        "maximum": 44.0
+      },
+      "peak_rate_equivalent_degree_days_per_day": 22.0,
+      "source_doi": "10.1016/0168-1923(95)02236-Q",
+      "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+      "thresholds": [
+        197.79940795898438,
+        267.5189514160156,
+        341.9823913574219,
+        420.12548828125,
+        505.4449768066406,
+        599.8342895507812,
+        701.6702880859375,
+        813.954345703125,
+        938.5535888671875,
+        1089.7322998046875,
+        1394.1552734375,
+        1593.115478515625,
+        1834.5645751953125,
+        2108.6513671875,
+        2368.7431640625,
+        2519.951904296875,
+        2647.247314453125
+      ],
+      "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+      "calibration_updates": 1280
+    }
+  }
+}

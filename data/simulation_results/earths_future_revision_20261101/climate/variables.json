@@ -1,0 +1,23 @@
+{
+  "timing_units": "days; future minus historical; negative indicates advancement or shortening",
+  "exposure_units": "fractional days with daily Tmax at or above threshold",
+  "exposure_change": "Future period minus historical period; historical and future years are not paired",
+  "screen_units": "days after sowing; endpoint day excluded from before-screen status",
+  "screen_start": "max(sowing date, July1); excludes presowing and spring freezing",
+  "missing": "NaN; never replaced by zero or extrapolated dates",
+  "factorial_units": "Sums of squares in squared days; shares are fractions of total finite-ensemble SS",
+  "factorial_model_dependence": "RF and MLP share beta thermal parameters; group-mean sensitivity is descriptive",
+  "heat_array_axes": [
+    "gcm",
+    "period",
+    "year_index",
+    "weather_cell",
+    "phenology_model",
+    "threshold"
+  ],
+  "stage_boundaries": [
+    "Flowering-proxy category R1",
+    "Milk category R3"
+  ],
+  "seed": "No stochastic resampling in finite-ensemble climate summaries"
+}

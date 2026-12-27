@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "method": "ef_heat_and_season_v1",
+  "prediction_sha256": "af9b70ad9b98a5ef2580b51ae084972dd9fcbdebec122437e04d13b04b7bf55f",
+  "climate_source_sha256": [
+    "45027c377bfbe086981f4606fde4452b9bef1133929577c3fceacd1a00155336",
+    "abc724a55db5cdd3b2de3efcbb2f74cebe0bf0525d5a025439c18810c77ed42c"
+  ],
+  "sha256": "3609004e12f0a6e37bf11672e4a750865bd78b78e4f14d17bd78102c1e9237f6",
+  "gcm": "MIROC6",
+  "period": "ssp585",
+  "year": 2055,
+  "interval": "Native flowering-proxy category R1 to milk category R3; not observed silking",
+  "screen": "Earlier of first Tmin threshold day on/after July1 and end of December31; never before sowing"
+}

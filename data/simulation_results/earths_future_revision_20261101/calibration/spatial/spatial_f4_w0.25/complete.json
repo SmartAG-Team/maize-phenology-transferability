@@ -1,0 +1,70 @@
+{
+  "complete": true,
+  "case": "spatial_f4_w0.25",
+  "selected": [
+    {
+      "case": "spatial_f4_w0.25",
+      "model": "beta_expanded_320",
+      "budget": 320,
+      "curvature": 0.125,
+      "step": 320,
+      "invalid_fraction": 0.0,
+      "combined_selection_loss": 1.3104973543544536,
+      "date_mae": 8.117752688828391,
+      "visit_nll": 1.994888341886458
+    },
+    {
+      "case": "spatial_f4_w0.25",
+      "model": "calendar_320",
+      "budget": 320,
+      "curvature": null,
+      "step": 320,
+      "invalid_fraction": 0.0,
+      "combined_selection_loss": 1.5042178903847987,
+      "date_mae": 9.609160708347682,
+      "visit_nll": 2.173207278200122
+    },
+    {
+      "case": "spatial_f4_w0.25",
+      "model": "beta_expanded_1280",
+      "budget": 1280,
+      "curvature": 0.125,
+      "step": 1280,
+      "invalid_fraction": 0.0,
+      "combined_selection_loss": 1.30705105481393,
+      "date_mae": 8.091326081590138,
+      "visit_nll": 1.991673786619665
+    },
+    {
+      "case": "spatial_f4_w0.25",
+      "model": "calendar_1280",
+      "budget": 1280,
+      "curvature": null,
+      "step": 1280,
+      "invalid_fraction": 0.0,
+      "combined_selection_loss": 1.4974415381424782,
+      "date_mae": 9.56218575530557,
+      "visit_nll": 2.1648918504476846
+    }
+  ],
+  "source_units": 30655,
+  "test_units": 10066,
+  "fitting_units": 24552,
+  "tuning_units": 6103,
+  "selection": "Source-only lexicographic unavailable fraction then mixed weighted loss",
+  "source_target_groups_disjoint": true,
+  "curvature_grid": [
+    0.03125,
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "budgets": [
+    320,
+    1280
+  ]
+}

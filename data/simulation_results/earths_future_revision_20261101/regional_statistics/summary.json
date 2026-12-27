@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "sequences": 52669,
+  "observation_locations": 4521,
+  "regional_family_size": 120,
+  "interaction_family_size": 108,
+  "bootstrap": "Shared whole-weather-cell Exp(1) multipliers; fixed-SE max-standardized-deviation simultaneous 95% bands",
+  "aggregation": "Sequence means within source-specific observation location, then equal-location regional means",
+  "interaction": "Each model-minus-beta regional effect minus its corresponding Atlantic Central effect",
+  "spatial_sensitivity": "50/100 km EPSG:3035 blocks at two diagonal grid origins; whole weather cells stay together",
+  "scope": "Conditional on frozen fitted models and observed regional compositions; blocks are sensitivity choices, not estimated independence ranges",
+  "independently_replayed_regional_means": true,
+  "minimum_primary_regional_cells": 16
+}

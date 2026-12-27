@@ -1,0 +1,17 @@
+{
+  "calibration": "Five original buffered spatial outer splits, with original train/validation/test identities preserved. New artifacts are separate from primary fits.",
+  "beta_curvature": "Dimensionless exponent; candidates 0.03125,0.0625,0.125,0.25,0.5,1,2,4; fixed cardinal temperatures8,30,44 C and peak22 equivalent degree-days/day.",
+  "beta_thresholds": "Seventeen positive ordered cumulative thresholds in equivalent thermal-time units, jointly refitted on all eligible source rows after source-only selection.",
+  "calendar_thresholds": "Seventeen positive ordered days after sowing, jointly estimated with the same hierarchical date-MAE/10 +0.25 assessment-NLL objective; weather invariant.",
+  "optimization": "Identical candidate budgets through1,280 Adam updates; checkpoints0,80,160,320,640,1280; zero-step diagnostic ineligible for thermal and calendar positive-budget fits.",
+  "selection": "Lexicographic source-validation missing dated-prediction fraction, then hierarchical date-MAE/10 +0.25 assessment NLL. Availability-first selection can worsen equal-record held-out MAE.",
+  "spatial_primary_matched_scores": "Equal-record errors on identical label IDs finite under all compared sensitivity and frozen models; bootstrap resamples entire weather cells2,000times.",
+  "error_d": "d; simulated minus observed arrival for stage_onset_date; nearest predicted occupancy-interval point minus assessment day for stage_at_visit; missing arrivals remainNaN.",
+  "mae_minus_frozen_beta_d": "Paired difference in absolute errors on the matched original spatial cohort; positive values mean worse than frozen original beta.",
+  "warm_first120_mean_temperature_c": "C; mean daily(Tmin+Tmax)/2 during the first120days after sowing. Fixed19C boundary declared before refitting and never estimated from response values.",
+  "warm_group_membership": "All linked weather-cell/year/trial groups containing any >=19C unit are excluded from source training,tuning,normalization and nested beta teachers.",
+  "warm_direct": "Only directly >=19C units scored; linked-group additions scored separately. Historical realized-weather hindcast task.",
+  "uncertainty": "95%whole-weather-cell bootstrap intervals conditional on fixed fitted models; omit source reprocessing,parametric refitting and between-cell residual dependence.",
+  "reference_climate_sensitivity": "Saved independent intervention from original spatial folds; dailyweather+2C with fixed1981\u20132010MAT versus dailyweather+2C andMAT+2C. A fitted geographic climate association is not physiological adaptation.",
+  "reproduction": "PYTHONPATH=code:. JOINT_EUROPE_DEVICE=cpu .venv/bin/python -m research.earths_future_revision.calibration --part all"
+}

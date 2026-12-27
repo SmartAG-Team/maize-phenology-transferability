@@ -1,0 +1,42 @@
+[
+  {
+    "step": 0,
+    "selected_steps": 0,
+    "selection_eligible": false,
+    "date_mae": 9.29342379991909,
+    "visit_nll": 3.5480629938870556,
+    "invalid_fraction": 0.0,
+    "combined_selection_loss": 1.8163581284636727,
+    "labels": 40516
+  },
+  {
+    "step": 80,
+    "selected_steps": 80,
+    "selection_eligible": true,
+    "date_mae": 9.40789250955174,
+    "visit_nll": 2.4322620218456983,
+    "invalid_fraction": 0.0,
+    "combined_selection_loss": 1.5488547564165986,
+    "labels": 40516
+  },
+  {
+    "step": 160,
+    "selected_steps": 160,
+    "selection_eligible": true,
+    "date_mae": 9.379380184848255,
+    "visit_nll": 2.1556505725492334,
+    "invalid_fraction": 0.0,
+    "combined_selection_loss": 1.4768506616221337,
+    "labels": 40516
+  },
+  {
+    "step": 320,
+    "selected_steps": 320,
+    "selection_eligible": true,
+    "date_mae": 9.35921727728351,
+    "visit_nll": 2.0799008318181107,
+    "invalid_fraction": 0.0,
+    "combined_selection_loss": 1.4558969356828786,
+    "labels": 40516
+  }
+]

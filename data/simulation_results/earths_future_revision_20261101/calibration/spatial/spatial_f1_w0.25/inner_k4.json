@@ -1,0 +1,68 @@
+[
+  {
+    "step": 0,
+    "response": "beta",
+    "curvature": 4.0,
+    "selection_eligible": false,
+    "date_mae": 15.823554445688865,
+    "visit_nll": 9.155263509213288,
+    "invalid_fraction": 0.10766160842730521,
+    "labels": 21549,
+    "combined_selection_loss": 3.8711713218722084
+  },
+  {
+    "step": 80,
+    "response": "beta",
+    "curvature": 4.0,
+    "selection_eligible": true,
+    "date_mae": 20.63747761327128,
+    "visit_nll": 7.427284506325498,
+    "invalid_fraction": 0.03526845793308274,
+    "labels": 21549,
+    "combined_selection_loss": 3.9205688879085026
+  },
+  {
+    "step": 160,
+    "response": "beta",
+    "curvature": 4.0,
+    "selection_eligible": true,
+    "date_mae": 21.88006559841129,
+    "visit_nll": 5.599363243807532,
+    "invalid_fraction": 0.02626571998700636,
+    "labels": 21549,
+    "combined_selection_loss": 3.5878473707930114
+  },
+  {
+    "step": 320,
+    "response": "beta",
+    "curvature": 4.0,
+    "selection_eligible": true,
+    "date_mae": 22.316711569076304,
+    "visit_nll": 4.710848641031124,
+    "invalid_fraction": 0.021857162745371014,
+    "labels": 21549,
+    "combined_selection_loss": 3.4093833171654113
+  },
+  {
+    "step": 640,
+    "response": "beta",
+    "curvature": 4.0,
+    "selection_eligible": true,
+    "date_mae": 22.8560613216044,
+    "visit_nll": 4.567743782162125,
+    "invalid_fraction": 0.018469534549167013,
+    "labels": 21549,
+    "combined_selection_loss": 3.4275420777009713
+  },
+  {
+    "step": 1280,
+    "response": "beta",
+    "curvature": 4.0,
+    "selection_eligible": true,
+    "date_mae": 23.772213759758984,
+    "visit_nll": 4.531523926794548,
+    "invalid_fraction": 0.015592370875678685,
+    "labels": 21549,
+    "combined_selection_loss": 3.510102357674535
+  }
+]

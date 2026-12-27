@@ -1,0 +1,46 @@
+{
+  "complete": true,
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/unit_exposures.csv.gz": "e99f857ab6b42cc9860946746b373c7165dad4192a620b0a0eebc2045ad53ae8",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/model_choice.py": "9420602e46cacf1285b5b6156168673288f8bfe739453fa25a233dc5afbc5fc7",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/regional_statistics.py": "dec1d3c91800562e6c5563b49d3eacd60933af24ef0db120245025977499a19c"
+  },
+  "config": {
+    "replicates": 4000,
+    "seed": 20261110,
+    "methods": [
+      [
+        "weather_cell",
+        0.0,
+        0.0
+      ],
+      [
+        "block50_origin0",
+        50.0,
+        0.0
+      ],
+      [
+        "block50_origin25",
+        50.0,
+        0.5
+      ],
+      [
+        "block100_origin0",
+        100.0,
+        0.0
+      ],
+      [
+        "block100_origin50",
+        100.0,
+        0.5
+      ]
+    ]
+  },
+  "output_sha256": {
+    "regional_interactions.csv": "a2920d43f56332be3109956215922af75a11ed826019b1be9fe131507e3ac051",
+    "regional_effects.csv": "751d6912334aa7e4e5daa57171fe6b94f8561e9be0cc944e02f4d5577e5173a6",
+    "location_contrasts.csv": "cf3a0663e0fdd818ddb14db150e8223904b4b1aa68179f218fcb0c36084f55b8",
+    "primary_draws.npz": "bd05242310b8959e39b0f4df868c5582eb6243b7069caf94101e1223f4da0acd",
+    "summary.json": "315aa0f3d7af7098d07b0ff412b1106c93056e7ecbd72adabefea65225703bce"
+  }
+}
