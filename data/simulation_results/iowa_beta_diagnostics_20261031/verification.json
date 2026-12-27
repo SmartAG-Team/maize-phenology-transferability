@@ -1,0 +1,47 @@
+{
+  "complete": true,
+  "spatial_records": 218728,
+  "R6_records": 19581,
+  "reproductive_stage_share_of_MAE_reduction": 0.7284936085146652,
+  "reference_mat_quartile_cutpoints_c": [
+    6.001334377728256,
+    8.706969304294502,
+    9.191385810456614,
+    9.612388130005384,
+    18.837449726038507
+  ],
+  "relative_progress_at15_c": {
+    "linear": 0.4117647058823529,
+    "beta_k025": 0.7843741147006961
+  },
+  "all_spatial_beta_curvatures_equal025": true,
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/day_stages.csv": "093b6fc35c65e50bd7ad81ac77c2e62cf41c559a3218cff44c8e5b7cb9d94770",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/day_overall.csv": "148003d0fe27693874190633c444e243bd6ac56f3c356d72e415568a30e8a5df",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/day_predictions.csv.gz": "a00effb42470a621fe879332ff32428736496d3d094f9a8237cf139dffc8e175",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/beta_diagnostics.py": "5f27d4bf876849f19e367a532308e08a5a98aba5ecda16db7fa081a386773b3e",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/ocm.py": "729ede58fd3314459c5b84dc06d0f3fa0856d23092677e75ac4ae1af43fcb678",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f0_w0.25/fit_receipt.json": "fe70060ed2db5a660c6cd7054f92d999d85144f7e0b64ed0ad4dba0d00f20e0f",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f0_w0.25/bundle.pkl": "f2ca0653c7abd177eb58afd33e5e26052704101b0defa203274a10c79dd1d7f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f1_w0.25/fit_receipt.json": "139454e05cf8bac715316483994a3ad7ebc5d690a1c5f3ae3fa67183d8af624a",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f1_w0.25/bundle.pkl": "90e59a2d219c29692587450051a611a234662333e5b6c0724322b029cedb7499",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f2_w0.25/fit_receipt.json": "452a764f184983d9f3bb6ccc97900cfadf20ed574655c011ae3bbd959576e21f",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f2_w0.25/bundle.pkl": "0432d46d8c492a7b1531b2f422f2cbbe76198571f954b7c78b94292839267a26",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f3_w0.25/fit_receipt.json": "5592e744019ed2c12eff5a403b3450dffd3c447e3050ac18d60f1ea419806a71",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f3_w0.25/bundle.pkl": "88273eab34234762b3a9bd8348b8c1c0649471acbe54df96c7f4fa8dc29ed364",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/fit_receipt.json": "1b18c4575c36f6b8a72826067404b522933e531bfc72b2b5336936bd7ab427cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/bundle.pkl": "0ab832fe6529a5e2f5ef93820d6db4c2fca73f54e3beccc5101e738b793f9aac"
+  },
+  "output_sha256": {
+    "fitted_parameters.csv": "d200b7f2e807db9e2243c7e5649bf54181c2bab7d993c3d8d5897c9e64707e02",
+    "internal_curvature_candidates.csv": "593a40e64abbaf6748be071e51d0a83f024c8783954a79bbc96759a26504908d",
+    "r6_climate_quartiles.csv": "f305a0967880d387347a59c280a2e910ad8235336affe25d40b4613ec617b942",
+    "r6_records.csv.gz": "64b602af0cfdfa49f9b81854f976c49e30c34b6ceb5582c6198cd145141b5e62",
+    "response_comparison.csv": "be302d3a84e736654d8185e92b58d196d714ecb62e038e39d5fcc8fb3eedf695",
+    "stage_contributions.csv": "a61cd6298df42a4d232873fcfdb2ed592320eb4b7c0495a64106d58d8cbac31d",
+    "variables.json": "e26547ea1556f13f115200d680c678d673184624a6150bac003d12364f461cb4"
+  },
+  "model_training_performed": false,
+  "interpretation": "Selected curvature and refitted thresholds jointly change predictions. The lowest curvature candidate is a search boundary, not an identified interior optimum. Reference-climate strata preserve the mixed observation operators and unresolved source-calendar uncertainty."
+}

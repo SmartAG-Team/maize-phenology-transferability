@@ -1,0 +1,9 @@
+# Transformer temporal-resolution review
+
+The fitted model attends to the complete causal weather-token history, sampled at days 0, 7, …, 364 after sowing. Eighteen token channels contain sampled current conditions, cumulative quantities and trailing 7- and 30-day means; one channel is a constant placeholder. Five additional static-context channels are set to zero. The two-layer, four-head encoder has width 32 and 17,906 network parameters, excluding the separate observation-link scale. Its positive factor is updated every seven days and multiplies daily linear thermal rates. Daily accumulated progress crosses seventeen learned, nondecreasing thresholds.
+
+Seven-day sampling reduces a 367-day sequence to 53 tokens and the dense attention-matrix entry count by approximately 48-fold. This ratio describes the attention matrices, not total training cost. The stored experiments do not compare daily, three-day or multi-resolution representations; optimal temporal resolution is unestablished.
+
+A controlled synthetic permutation of days 2 and 3 changes the within-week temperature order while leaving every token feature unchanged. This establishes a specific loss of within-week ordering information in the learned controller. Daily thermal increments remain a separate input and can still respond to the weather sequence.
+
+The present Transformer differs from RF and MLP in its linear thermal backbone, direct weather representation and absence of static reference-climate inputs. Model rankings therefore compare complete implementations rather than isolating attention architecture. A resolution comparison requires identical group memberships, a matched thermal backbone and covariates, calibration-only selection, and common test MAE/bias and prediction-availability checks. Source-calendar conflicts remain a separate qualification issue.

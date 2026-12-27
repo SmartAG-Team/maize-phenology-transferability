@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "locations": 4530,
+  "asset": "COPERNICUS/DEM/GLO30_2024_1",
+  "source": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_DEM_GLO30_2024_1",
+  "sampling_crs": "EPSG:3035",
+  "sampling_scale_m": 250,
+  "context_radius_m": 5000,
+  "coordinate_limit": "Archived mapped or 10-km centre coordinates, not field GPS; terrain association cannot establish weather error",
+  "acquired_utc": "2026-10-31T11:46:01Z",
+  "output_sha256": "1b44eb9e400fc6b12350defe75340d76db08308e8a9d78d2c394e1517d932e59",
+  "attribution": "produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "disclaimer": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30"
+}

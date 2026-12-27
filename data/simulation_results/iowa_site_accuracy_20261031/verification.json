@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "records": 218728,
+  "locations": 4530,
+  "families": [
+    "T",
+    "nonlinear_T",
+    "residual_RF",
+    "residual_MLP",
+    "thermal_transformer"
+  ],
+  "protocol": "spatial",
+  "grouping": "Observation source and archived latitude/longitude rounded to six decimals; coincident records pooled",
+  "coordinate_precision": "DWD packaged mapped coordinates; C2D2 reported EEA 10-km grid centres; not field GPS",
+  "estimand": "Equal-record MAE within each location, pooling its available stages and years; location comparisons use identical records",
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/day_predictions.csv.gz": "a00effb42470a621fe879332ff32428736496d3d094f9a8237cf139dffc8e175",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/labels.csv.gz": "f767b20c14acc5895e5522c8e717e91f535db3105ec8b584240c3ecd73c8c1fd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/day_overall.csv": "148003d0fe27693874190633c444e243bd6ac56f3c356d72e415568a30e8a5df",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/site_accuracy.py": "a5d540602d167560720f11c8b29171246c0d19d77d6206cbd64c0a83d5fae07e"
+  },
+  "output_sha256": {
+    "source_support.csv": "53f4aea9a693a7df76f2fc75d21b0c5757d9a5988ff8412af32cbbc0f6340e2a",
+    "site_scores.csv": "587a9f5832a7ea9dfb2f193260d0e595be004df48a36eef80ca2a946caaa063e",
+    "pooled_reconstruction.csv": "a062711ce1842d409f48baa9b01aa40c089ffeeb88883a3c6bdafa137e803078",
+    "support_sensitivity.csv": "eea736b0952bd344da87528bf8adf73444e518c7ddd06bfde5d9963f6e684a6f",
+    "location_contrasts.csv": "6157c210b1497070ca0971fb489937a8ea0fed9cb3f07ee09e71a643d8aa736d"
+  }
+}

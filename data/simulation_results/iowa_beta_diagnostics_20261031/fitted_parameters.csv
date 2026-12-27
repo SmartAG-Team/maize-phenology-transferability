@@ -1,0 +1,11 @@
+case,family,curvature,updates,R6_threshold
+spatial_f0_w0.25,T,1.0,320,1102.8105
+spatial_f0_w0.25,nonlinear_T,0.25,160,2357.6904
+spatial_f1_w0.25,T,1.0,320,1066.5428
+spatial_f1_w0.25,nonlinear_T,0.25,320,2329.5984
+spatial_f2_w0.25,T,1.0,320,1098.5905
+spatial_f2_w0.25,nonlinear_T,0.25,320,2383.6455
+spatial_f3_w0.25,T,1.0,160,1077.736
+spatial_f3_w0.25,nonlinear_T,0.25,320,2362.5847
+spatial_f4_w0.25,T,1.0,80,1086.1171
+spatial_f4_w0.25,nonlinear_T,0.25,320,2357.7546

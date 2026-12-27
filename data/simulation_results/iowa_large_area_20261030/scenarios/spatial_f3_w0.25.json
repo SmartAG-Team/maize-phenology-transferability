@@ -1,0 +1,43 @@
+{
+  "complete": true,
+  "case": "spatial_f3_w0.25",
+  "sequences": 10791,
+  "signature": {
+    "bundle_sha256": "88273eab34234762b3a9bd8348b8c1c0649471acbe54df96c7f4fa8dc29ed364",
+    "native_sha256": "5cd1cc5528e83f4df7d154de223fd44fc369cee857616f1b215e1e196c8b5fb5",
+    "memberships_sha256": "5c0aa4d63b5fd4bef99beb36ba1fda62ceaa20b89c4c4915e40c1f00d94e6872",
+    "module_sha256": "bd9face41ea7e031d476348f975d8f8d75ad4ab5ba1f244f306b75140adc6f79",
+    "scenarios": {
+      "baseline": [
+        0.0,
+        0.0
+      ],
+      "weather_minus2": [
+        -2.0,
+        0.0
+      ],
+      "weather_minus1": [
+        -1.0,
+        0.0
+      ],
+      "weather_plus1": [
+        1.0,
+        0.0
+      ],
+      "weather_plus2": [
+        2.0,
+        0.0
+      ],
+      "context_plus2": [
+        0.0,
+        2.0
+      ],
+      "both_plus2": [
+        2.0,
+        2.0
+      ]
+    }
+  },
+  "sha256": "b786efa4afc182fefed4adb150e9b8a4b35d79de8fd902f33af5d92a9c7ad575",
+  "baseline_replay_max_abs": 5.684341886080802e-14
+}

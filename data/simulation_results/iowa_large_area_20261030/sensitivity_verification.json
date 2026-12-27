@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "exploratory": true,
+  "scenario_inputs_reused": true,
+  "script_sha256": "6b768d7758a9d3163642450b922eceb6499c83aafaf05e097fb53d6363ef6b38",
+  "climate_hull": "Convex hull of distinct final-source weather-cell MAT/DTR, computed separately per spatial fold; a range check, not proof of dense local support.",
+  "seasonal_check": "All six baseline R6 predictions before 1 January after the recorded sowing year; sensitivity subset only.",
+  "phase_support": "Identical common-finite R6-observed planting sequences; VE, VT and R6 are simulated endpoints; no counterfactual duration accuracy claim.",
+  "primary_records": 218728,
+  "climate_hull_supported_records": 217465,
+  "R6_records": 19581,
+  "same_year_R6_records": 18982,
+  "input_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/labels.csv.gz": "f767b20c14acc5895e5522c8e717e91f535db3105ec8b584240c3ecd73c8c1fd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_large_area_20261030/temperature_records.csv.gz": "564bab5afd7a84dc31ce17de4c288bee010c3c36f24accba66b4be12506a168c"
+  }
+}

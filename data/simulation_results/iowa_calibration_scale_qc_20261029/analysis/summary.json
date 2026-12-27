@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "completed_cases": 7,
+  "expected_cases": 7,
+  "missing_cases": [],
+  "families": [
+    "frozen_beta",
+    "frozen_MLP",
+    "extended_pooled",
+    "zone_specific",
+    "partial_pooled",
+    "curvature_0.125",
+    "curvature_0.0625"
+  ],
+  "fixed_main_curvature": 0.25,
+  "curvatures": [
+    0.25,
+    0.125,
+    0.0625
+  ],
+  "main_support": "Identical finite records across all seven frozen/new/sensitivity predictors; full per-model availability separate.",
+  "uncertainty": "2000 paired whole-weather-cell draws for pooled/source scores and contrasts and 1000 for EnZ contrasts, conditional on fixed models and folds. Absolute EnZ scores are point-only.",
+  "interpretation": "Historical timing agreement only. Arrival-date errors and growth stage assessment interval errors retain different precision. Frozen MLP uses the original beta teacher; no residual refitting is implied.",
+  "partial_null_control": "An exact pooled fallback competes with finite regional shrinkage on source validation only; null penalty encodes this candidate.",
+  "original_frozen_files_written": false,
+  "output_sha256": {
+    "predictions.csv.gz": "dbc806bfc9a12be436a63cb71b5ce1e0ab77be295419f4477d8ffc87b5349f69",
+    "scores.csv": "27ed240f13f9ef0155cab974fb18cab99fd121090ac6fe5fd17fce280119d7af",
+    "contrasts.csv": "afad1b7dd6fc6419795777fcf371d0efc46302ba27355b2acdfa02c7817f5602"
+  }
+}

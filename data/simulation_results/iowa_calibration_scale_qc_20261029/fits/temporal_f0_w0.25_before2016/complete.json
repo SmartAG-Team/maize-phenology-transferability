@@ -1,0 +1,70 @@
+{
+  "signature": {
+    "version": "iowa_calibration_scale_qc_20261029",
+    "case": "temporal_f0_w0.25_before2016",
+    "start_budget": 320,
+    "max_budget": 2560,
+    "curvatures": [
+      0.25,
+      0.125,
+      0.0625
+    ],
+    "penalties": [
+      0.0,
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "joint_weight": 0.25,
+    "partial_null_control": "Exact training-only pooled fit; encoded by null penalty and zero regional updates",
+    "sha256": {
+      "code/research/iowa_beta_qc/calibration_scale.py": "92ff0e224b9f4c9c792fec1ba9425d05b122ba6c5a7d5c159287ab32f33682de",
+      "code/research/iowa_beta_qc/learning.py": "b061fc21986d8dac85f0b852437fb98fc9887513a91f1cbff3733d5202837641",
+      "code/research/iowa_beta_qc/ocm.py": "729ede58fd3314459c5b84dc06d0f3fa0856d23092677e75ac4ae1af43fcb678",
+      "code/research/iowa_beta_qc/run.py": "bb3ad638b263e918c28c4529b8890b0520640cf7a1e5deb069ca6eafe0413034",
+      "data/results/iowa_beta_qc_20261029/data/manifest.json": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+      "data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2016/complete.json": "24dd8bb283fe7a8061badb21565069662d6cf4885710dbcf5e3dc58fe0fafa86",
+      "data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2016/fit_receipt.json": "39107c62b2b28b0d75632e8d0bff1e9a392d45e841763597b8deb52298525964",
+      "data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2016/memberships.csv.gz": "1916dfb3a6ef4aee59ef1e71ba605f3a210ea9da5fe6cf88125b84d3374506d1",
+      "data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2016/stage_schedules.npz": "983c863607df5293e3a953b348c06966d5825c2904c4c9055325fd4fc4f2fdd9",
+      "data/results/iowa_beta_qc_20261029/fits/temporal_f0_w0.25_before2016/predictions.csv.gz": "90bf73b0fab7fecc638575193d8a40b593314cec4ac6344d9834a8659e53824c"
+    }
+  },
+  "complete": true,
+  "case": "temporal_f0_w0.25_before2016",
+  "selection": {
+    "partial_penalty": 0.01,
+    "partial_updates": 320,
+    "partial_pooled_fallback": false,
+    "region_updates": 320,
+    "pooled_updates": 320,
+    "fixed_main_curvature": 0.25,
+    "lower_curvature_selected_source_only": 0.125
+  },
+  "source_membership_matches_frozen": true,
+  "target_labels_used_for_selection": false,
+  "calibration_weather_cutoff": "2016-01-01",
+  "observations": 44660,
+  "common_finite": 44659,
+  "seconds": 55.48489924997557,
+  "output_sha256": {
+    "stage_schedules.npz": "602644c59517b8278779743b9da08e9b850b1c2f4e00998b5f85d0a6f3c6e8d6",
+    "pooled_curvature_0.125.json": "cf7407f4bc54a89c7fe871f4a042422a6349980f58b47d7805ef63b7f9f62e1a",
+    "pooled_curvature_0.25.json": "6b39f2e2d244198f0ef0d7b8a75fa17b7ddc86021068663dc9f5d65a31b82459",
+    "memberships.csv.gz": "1916dfb3a6ef4aee59ef1e71ba605f3a210ea9da5fe6cf88125b84d3374506d1",
+    "predictions.csv.gz": "75b9f2ccaccb4ee577cff0ee28a5b67607f15475adf9df25657231dbe35beaab",
+    "source_support.csv": "a241d803e2c2ea0e57efd1030c1f00c03bbbbd39220f9afdcd964c39c0b6c49a",
+    "regional_penalty_0.001.json": "e846af8b4e49b974754f49da09944630856fc8da7456c3270e37435f3f10a153",
+    "zone_specific_final.json": "1f3768398d6a9041c49a20db428655ed351262ab319d54c89d86e9e5607aa787",
+    "regional_penalty_1.json": "f1fed2ecaa6aa1cb0fc1bac672f4eafffce8e17f4a055d78f29a487f06ab8bc6",
+    "regional_penalty_0.01.json": "3c3411c8fe228899eb2f9a46e93892e31b1312f74c84935f7bfcff956fb673f9",
+    "regional_penalty_10.json": "96c7c7741284457f389ba1be546f25c1a2c528fcbe071a38f738ee71fcfc1427",
+    "selection.json": "208b7430e7eeb934d2de7ddf6b5c987a039fe409b3bf7d75ae46de2133df7754",
+    "regional_penalty_0.json": "176641dedee3274b42ec5dd84a445b693d30a3a3d1dc822cc63305234d1fc467",
+    "pooled_curvature_0.0625.json": "a25ea60cc62938b9f5437cfebb96c2b40fb96e136b2b5617b3ec186ecf3f6749",
+    "regional_penalty_0.1.json": "14fa314d37fb8b365daf9c6de4fe45fdc40f4473ea0f73a5d60fe77c8b458803",
+    "partial_pooled_final.json": "406e2891aff25596fdd1f62f6f5a81e073e92dc36fd013925fde41b91a40e610"
+  }
+}

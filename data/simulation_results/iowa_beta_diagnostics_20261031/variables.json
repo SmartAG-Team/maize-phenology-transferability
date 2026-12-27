@@ -1,0 +1,12 @@
+{
+  "temperature_c": "Daily temperature, \u00b0C",
+  "rates": "Equivalent thermal accumulation, \u00b0C d per day; fixed peak 22, cardinal temperatures 8, 30, 44 \u00b0C",
+  "relative_progress": "Daily accumulation divided by accumulation at 25 \u00b0C, dimensionless",
+  "reference_mat_c": "1981\u20132010 reference mean annual temperature, \u00b0C; not growing-season temperature",
+  "climate_quartiles": "Equal-record R6 quartiles; right-closed with the minimum included; ties retained together",
+  "errors": "d; simulated minus observed time under each record's original observation operator",
+  "r6_records": "One common-finite spatial-test R6 observation per label_id; both sources retained",
+  "stage_contributions": "Sum of paired absolute-error reductions, d; can be negative",
+  "internal_candidates": "Calibration selection only; not an independent outer-test ablation",
+  "inference": "Descriptive strata without causal attribution or uncertainty intervals; source and geography can differ"
+}

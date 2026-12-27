@@ -1,0 +1,9 @@
+{
+  "partial_penalty": 0.001,
+  "partial_updates": 1280,
+  "partial_pooled_fallback": false,
+  "region_updates": 320,
+  "pooled_updates": 160,
+  "fixed_main_curvature": 0.25,
+  "lower_curvature_selected_source_only": 0.0625
+}

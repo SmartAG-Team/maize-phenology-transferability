@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "model_refitting_performed": false,
+  "source_sha256": {
+    "data/results/iowa_beta_qc_20261029/analysis/day_predictions.csv.gz": "a00effb42470a621fe879332ff32428736496d3d094f9a8237cf139dffc8e175",
+    "data/results/iowa_beta_qc_20261029/data/labels.csv.gz": "f767b20c14acc5895e5522c8e717e91f535db3105ec8b584240c3ecd73c8c1fd",
+    "data/results/iowa_beta_qc_20261029/data/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "data/results/iowa_site_accuracy_20261031/location_contrasts.csv": "6157c210b1497070ca0971fb489937a8ea0fed9cb3f07ee09e71a643d8aa736d",
+    "data/derived/dwd_c2d2_iowa_qc_20261029/c2d2_source_audit.csv.gz": "c61693a0ed017779c395d3ec8ea929ea59a4c461b2c8e54b9c1fa7543a382d5e"
+  },
+  "output_sha256": {
+    "terrain_analysis.py": "a67001eece35f12d5772be8e6739ac1cba40531ca72bfb0fa25395f8bca6d178",
+    "diagnosis_summary.json": "04cc377455ddb48bf727eaa264c5c8fa8aed71c69a2c21a2e90656e5b25ba69e",
+    "extreme_record_source_trace.csv": "5736364d09345bf48dc13312307fe4542d5a314957e83f886664da9c2fa0839b",
+    "locations_with_terrain.csv": "7ed5f9803e0c7fa1b9b46a2a3c5b53499d198a5dfdde33103622914bfe5476c2",
+    "terrain.py": "5fce6a7e9002e9cabee9d908901d327fe44d4325c322b8b83770ebaacc9e0bd9",
+    "date_conflict_score_sensitivity.csv": "9285a629342304e20a5bf4f65c9343aa61c2988c28fbc4945c8c265945e1c3ff",
+    "record_diagnostics.csv.gz": "ad8e41168e893ee06c3d32795ac7a63de699bb832788f11d95fa18689810e146",
+    "terrain_associations.csv": "bead1e40d970805b9df9edc8fcbc644a89c2e3be8c226b8582c3f7d4c62aee7b",
+    "terrain_check.py": "05b62e84cc5d359465b35b43ab81b5de3b06df6745b1214845bff52d72bd5b6e",
+    "README.md": "9ada0e3b6591ae68fc61525cf7c8eb13ce0672d19d6ce5c5ba2271bbe3fd1cc4",
+    "diagnose.py": "dfa8eb3039e6dbc5c00e3f38eb0eb99d5b104a118b4a7c3c9b2359638e238edb",
+    "source_calendar_conflicts.csv": "b1bad76444b706d1e95deb36cfa4aca53ee60bb8e63f9bad9b465936cc47ba2e",
+    "terrain.csv": "1b44eb9e400fc6b12350defe75340d76db08308e8a9d78d2c394e1517d932e59",
+    "terrain_provenance.json": "e3f180b51f916b1048c2af21a961e33f4d94de025b116bc5184f1a396bf32cee"
+  }
+}

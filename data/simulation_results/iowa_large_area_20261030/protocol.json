@@ -1,0 +1,26 @@
+{
+  "purpose": "Exploratory diagnosis of large-area maize phenology reliability, with frozen primary fits and data",
+  "status": "Exploratory; hypotheses and implementation refined after retained pilots; not preregistered",
+  "primary_questions": [
+    "How do seasonal-temperature and climate-context inputs alter stage responses, conditional on unchanged fitted models?",
+    "Does agreement among six model families exclude shared large timing errors?"
+  ],
+  "temperature": {
+    "population": "All 53049 qualified planting sequences in their original spatial holdout; analysis at actually observed unit-stage combinations",
+    "scenarios": {"baseline": [0,0], "weather_minus2": [-2,0], "weather_minus1": [-1,0], "weather_plus1": [1,0], "weather_plus2": [2,0], "context_plus2": [0,2], "both_plus2": [2,2]},
+    "increment_definition": "[increment to Tmin and Tmax each day, increment to 1981-2010 mean annual temperature context], degrees C; DTR, photoperiod, sowing and fitted parameters fixed",
+    "primary_support": "Identical observed unit-stage records finite under all six models in baseline, weather_plus2, context_plus2 and both_plus2; cooling availability reported separately",
+    "weighting": "Primary equal weather cell after averaging retained sequences within each cell and stage; equal-record and observation-source sensitivities retained",
+    "decomposition": "Symmetric two-order decomposition of combined +2 response into daily-weather and long-term-temperature context contributions",
+    "uncertainty": "2000 weather-cell bootstrap draws; fixed model fits and observed weather sequences",
+    "interpretation": "Input sensitivity, not causal adaptation, validated climate response or future projection"
+  },
+  "agreement": {
+    "population": "Original common-finite observations, separately for DWD dated stages and C2D2 growth stage assessments, across spatial and two temporal protocols",
+    "primary": "DWD date spread=max(simulated dates)-min(simulated dates); common same-direction error exceeds 7 d under every family; narrow agreement <=3 d",
+    "sensitivity": "Spread cutoffs 1,2,3,5 d; shared error thresholds 3,5,7,10 d; all-six and five-without-linear sets",
+    "C2D2": "Interval-distance spread is not predicted-date spread and is not used as a date-agreement diagnostic",
+    "uncertainty": "Whole-weather-cell bootstrap; exploratory conditional probabilities"
+  },
+  "retained_pilots": "Distance-to-source climate and geography; early-record local offsets; stage-specific bias persistence. No model selection or primary-fit replacement based on these pilots."
+}

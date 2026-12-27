@@ -1,0 +1,70 @@
+{
+  "signature": {
+    "version": "iowa_calibration_scale_qc_20261029",
+    "case": "spatial_f4_w0.25",
+    "start_budget": 320,
+    "max_budget": 2560,
+    "curvatures": [
+      0.25,
+      0.125,
+      0.0625
+    ],
+    "penalties": [
+      0.0,
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "joint_weight": 0.25,
+    "partial_null_control": "Exact training-only pooled fit; encoded by null penalty and zero regional updates",
+    "sha256": {
+      "code/research/iowa_beta_qc/calibration_scale.py": "92ff0e224b9f4c9c792fec1ba9425d05b122ba6c5a7d5c159287ab32f33682de",
+      "code/research/iowa_beta_qc/learning.py": "b061fc21986d8dac85f0b852437fb98fc9887513a91f1cbff3733d5202837641",
+      "code/research/iowa_beta_qc/ocm.py": "729ede58fd3314459c5b84dc06d0f3fa0856d23092677e75ac4ae1af43fcb678",
+      "code/research/iowa_beta_qc/run.py": "bb3ad638b263e918c28c4529b8890b0520640cf7a1e5deb069ca6eafe0413034",
+      "data/results/iowa_beta_qc_20261029/data/manifest.json": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+      "data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/complete.json": "9a4786431e7c774b1af6c545d83e51811187bfb38d096591cacdc0cadd0d9144",
+      "data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/fit_receipt.json": "1b18c4575c36f6b8a72826067404b522933e531bfc72b2b5336936bd7ab427cd",
+      "data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/memberships.csv.gz": "d8f489fa0125a78d134a026ac069c9918048a507749633af0285cd3bc69c4e43",
+      "data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/stage_schedules.npz": "2358b8fb68e36ef5a3df87c8c564ad96b168b2805f15fcb9088ef6b7534616c6",
+      "data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/predictions.csv.gz": "992667071000a997a8518f21bc07053795e0bdf1666379c4336cbb3555ddd9f2"
+    }
+  },
+  "complete": true,
+  "case": "spatial_f4_w0.25",
+  "selection": {
+    "partial_penalty": 0.01,
+    "partial_updates": 1280,
+    "partial_pooled_fallback": false,
+    "region_updates": 1280,
+    "pooled_updates": 320,
+    "fixed_main_curvature": 0.25,
+    "lower_curvature_selected_source_only": 0.125
+  },
+  "source_membership_matches_frozen": true,
+  "target_labels_used_for_selection": false,
+  "calibration_weather_cutoff": null,
+  "observations": 40773,
+  "common_finite": 40766,
+  "seconds": 88.00773333400139,
+  "output_sha256": {
+    "stage_schedules.npz": "e22c6c0dcb888f07945d50dd61524756db39d21dc3cd47bfcfe39ddb9da75623",
+    "pooled_curvature_0.125.json": "b930b91aad82b423eb7aa25f7773aba0041d52fa9a3fafd3071b477b7acd382b",
+    "pooled_curvature_0.25.json": "40ef914cff7931d0e37f1231915e301fc4b91e6600027bc7296298765e03e9bb",
+    "memberships.csv.gz": "d8f489fa0125a78d134a026ac069c9918048a507749633af0285cd3bc69c4e43",
+    "predictions.csv.gz": "e6f4f5d13df7558140acedd58a1d25c2f06ab3b06d90c97b74d344e614733466",
+    "source_support.csv": "147037fa6df318f2ede7f1f817902b23bc114d1215aba61c1f353f10d9231508",
+    "regional_penalty_0.001.json": "074ee5825d24934c92da8578aeb94c34fa1d23d2cc75f678027e91cc6b42b334",
+    "zone_specific_final.json": "daea491249d314883cb69c6bf35bc9c0b3f8a9361c46b7c9944f380f247cd5e5",
+    "regional_penalty_1.json": "f2d0d6e762106cfdadf8076762e9a35a08ad6ba903e27b09082fbb9eef021a96",
+    "regional_penalty_0.01.json": "a9309ab83ab7e4f7e6d47ccd820bb760f45e7dc8fdbd169190c4900dd134938e",
+    "regional_penalty_10.json": "c5ffac4eb556ffe2506889dec3e615a55e965e32c577aed1c1b1612909d9dc62",
+    "selection.json": "5c1485ed69de3793111e0dd721336979baa2015f1989c791e4303fb7920faa4d",
+    "regional_penalty_0.json": "dcadeca93164edcb5ab8bbacce223e8b4cf5ff77069a57232a22d36843296e2e",
+    "pooled_curvature_0.0625.json": "fb39e5f2b98c2adc579c5d27d7d901d6c354d6d50ce5d9e633be3aff0ba27ba5",
+    "regional_penalty_0.1.json": "6c8827e87cb25e52813e7f5fd407c0da8b0116875e3d815d7744f652083072ca",
+    "partial_pooled_final.json": "08379188456d79cac520bdeb65be2f6330a16580106a538c64f0dc7d536a59c9"
+  }
+}

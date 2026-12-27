@@ -1,0 +1,434 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 16.9,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "Change in simulated R6 date (d)",
+      "ylabel": "",
+      "x_limits": [
+        -33.12503123128619,
+        3.0113664755714713
+      ],
+      "y_limits": [
+        5.6,
+        -0.6
+      ],
+      "x_ticks": [
+        -32.0,
+        -24.0,
+        -16.0,
+        -8.0,
+        0.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "Change in simulated VT–R6 duration (d)",
+      "ylabel": "",
+      "x_limits": [
+        -20.413214670909444,
+        4.210083275439555
+      ],
+      "y_limits": [
+        5.6,
+        -0.6
+      ],
+      "x_ticks": [
+        -20.0,
+        -15.0,
+        -10.0,
+        -5.0,
+        0.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_large_area_20261030/temperature_scores.csv": "50956b70fb6ea85a67c401938547f679226efedede65a6da94c46bd886955000",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_large_area_20261030/window_response_scores.csv": "b46243bc6a922a78d264ea1f91615d133899514128b5e1cf03156aca623b9acd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/large_area_report.py": "de37043532e0245aebc89ed831c98814a44eea77468e629ea03d544114314095",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 123,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer",
+    "support_blend": "Blend"
+  },
+  "pixels": [
+    2244,
+    1996
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2263157894736842,
+        0.8687573964497041,
+        0.03163859649122808,
+        0.02505518059664702
+      ]
+    },
+    {
+      "text": "Change in simulated R6 date (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4118122807017543,
+        0.47722950053418806,
+        0.3658491228070176,
+        0.025055180596646964
+      ]
+    },
+    {
+      "text": "−32",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.22563828484186335,
+        0.5106344510190665,
+        0.04723508771929821,
+        0.025049309664694208
+      ]
+    },
+    {
+      "text": "−24",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3887629241577133,
+        0.5106344510190665,
+        0.04723508771929824,
+        0.025049309664694208
+      ]
+    },
+    {
+      "text": "−16",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5518875634735632,
+        0.5106344510190665,
+        0.047235087719298297,
+        0.025049309664694208
+      ]
+    },
+    {
+      "text": "−8",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7221420273508167,
+        0.5106344510190665,
+        0.03297543859649121,
+        0.025049309664694208
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8946245614035087,
+        0.5106344510190665,
+        0.014259649122807083,
+        0.025049309664694208
+      ]
+    },
+    {
+      "text": "Linear thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.04838581871345027,
+        0.8126750478184451,
+        0.1649328947368421,
+        0.02505518059664691
+      ]
+    },
+    {
+      "text": "Beta thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06665599415204676,
+        0.7630472562551697,
+        0.14666271929824562,
+        0.02505518059664691
+      ]
+    },
+    {
+      "text": "RF",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.18479941520467832,
+        0.7134224001578705,
+        0.028519298245614055,
+        0.02504930966469432
+      ]
+    },
+    {
+      "text": "MLP",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.16831169590643272,
+        0.6637946085945952,
+        0.04500701754385966,
+        0.02504930966469432
+      ]
+    },
+    {
+      "text": "Transformer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07794952485380115,
+        0.6141638815653434,
+        0.13536918859649122,
+        0.02505518059664691
+      ]
+    },
+    {
+      "text": "Blend",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1495959064327485,
+        0.564536090002068,
+        0.06372280701754388,
+        0.02505518059664691
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2263157894736842,
+        0.4072189349112426,
+        0.032084210526315826,
+        0.025055180596646964
+      ]
+    },
+    {
+      "text": "Change in simulated VT–R6 duration (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.36970175438596486,
+        0.01569103899572651,
+        0.4500701754385965,
+        0.02505518059664694
+      ]
+    },
+    {
+      "text": "−20",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.21506352538695372,
+        0.04909598948060488,
+        0.04723508771929824,
+        0.025049309664694278
+      ]
+    },
+    {
+      "text": "−15",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.36468647737101406,
+        0.04909598948060488,
+        0.04723508771929824,
+        0.025049309664694278
+      ]
+    },
+    {
+      "text": "−10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5143094293550744,
+        0.04909598948060488,
+        0.047235087719298297,
+        0.025049309664694278
+      ]
+    },
+    {
+      "text": "−5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6710622059005383,
+        0.04909598948060488,
+        0.03297543859649121,
+        0.025049309664694278
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8300430526214407,
+        0.04909598948060488,
+        0.014259649122807083,
+        0.025049309664694278
+      ]
+    },
+    {
+      "text": "Linear thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.04838581871345027,
+        0.3511365862799835,
+        0.1649328947368421,
+        0.025055180596646964
+      ]
+    },
+    {
+      "text": "Beta thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06665599415204676,
+        0.30150879471670805,
+        0.14666271929824562,
+        0.02505518059664691
+      ]
+    },
+    {
+      "text": "RF",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.18479941520467832,
+        0.25188393861940894,
+        0.028519298245614055,
+        0.02504930966469432
+      ]
+    },
+    {
+      "text": "MLP",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.16831169590643272,
+        0.2022561470561335,
+        0.04500701754385966,
+        0.02504930966469429
+      ]
+    },
+    {
+      "text": "Transformer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07794952485380115,
+        0.15262542002688176,
+        0.13536918859649122,
+        0.025055180596646937
+      ]
+    },
+    {
+      "text": "Blend",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1495959064327485,
+        0.10299762846360631,
+        0.06372280701754388,
+        0.02505518059664695
+      ]
+    },
+    {
+      "text": "Daily weather +2 °C",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3568665570175439,
+        0.9424004407051282,
+        0.2303824561403509,
+        0.02505518059664691
+      ]
+    },
+    {
+      "text": "Daily weather + reference MAT +2 °C",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3568665570175439,
+        0.9060730707593688,
+        0.4241967105263158,
+        0.02505518059664691
+      ]
+    }
+  ],
+  "figure_sha256": "b147a5598e5ca7c65bc1630b422762670a8a0af18fe09d32ccc16bf1a641d32a",
+  "plot_data_sha256": "bac13316787c5b623008f68301413e4e808d93f0c8475f0df25132311ed72307"
+}

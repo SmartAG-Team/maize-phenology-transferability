@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "protocol": "spatial",
+  "families": [
+    "T",
+    "nonlinear_T",
+    "residual_RF",
+    "residual_MLP",
+    "thermal_transformer"
+  ],
+  "eligible_units": 53049,
+  "complete_units": 52669,
+  "locations": 4521,
+  "countries": 22,
+  "environmental_zones": 10,
+  "estimand": "Fractional Tmax >=30 deg C days during simulated R1-R3; identical common-finite units under five spatial-test models, averaged within archived location then equally across locations",
+  "interpretation": "Model disagreement under historical weather, not exposure MAE or validation against observed crop exposure",
+  "median_location_range_d": 0.7041606095902342,
+  "percentile90_location_range_d": 6.761390686035156,
+  "zero_range_locations": 814,
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/native_inputs.npz": "5cd1cc5528e83f4df7d154de223fd44fc369cee857616f1b215e1e196c8b5fb5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f0_w0.25/stage_schedules.npz": "ac3b6266dcdbaf85e4cc61d90e136ef9fb2a6b702b58c47d8fdf2c6f8c0b3168",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f1_w0.25/stage_schedules.npz": "9ca19bc0dce8ff85b4cbf5643e97df4a9b902bd1448c7d6df8c4798465048ff4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f2_w0.25/stage_schedules.npz": "59b0aee591ccade66cb8fb896fec0fb2e2b36685d10dcc4977f02a53bc1816cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f3_w0.25/stage_schedules.npz": "8424d2b64d8a07d7e217c40b76ea47ccc027a845cd50e4e2218819bd0f9f2fff",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/stage_schedules.npz": "2358b8fb68e36ef5a3df87c8c564ad96b168b2805f15fcb9088ef6b7534616c6",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/europe_exposure.py": "5f19c3d78ee4d65915133461c88e9c9945282dc16919a61ce802151aae66e78a"
+  },
+  "output_sha256": {
+    "location_exposures.csv": "b2285950540dd050af9518c724e1c51916c1619e3ba442545f39472c4cd308b2",
+    "location_model_ranges.csv": "8b32b79cae1ebcc3db5ae124f3d8a616104016cd712d5ee82d7afb97a71482bb",
+    "unit_availability.csv.gz": "241a5e1bc444fef8877e7f4616213b381a2861f18fd73c4e10e48a5b5d938cb9",
+    "overall_exposures.csv": "559342883b1775359c87904bac7a272d311864d7c1932d178eaf3921e8277b25",
+    "availability.csv": "9e52b130cb40f0bceeff386d1b5a64e68cff6c5f63a689e4d7a1b5a411f14dc3",
+    "unit_model_ranges.csv.gz": "e121d23dc4178cc2c2ff7dd98d30ba377820d91daebdd40f193f86b1da24a7d5",
+    "zone_exposures.csv": "3eb95b3fa8edf2df2bc0a7290a17aee93fa9b1ea2186f4e6ef5a0db05328fd55",
+    "unit_exposures.csv.gz": "e99f857ab6b42cc9860946746b373c7165dad4192a620b0a0eebc2045ad53ae8"
+  }
+}

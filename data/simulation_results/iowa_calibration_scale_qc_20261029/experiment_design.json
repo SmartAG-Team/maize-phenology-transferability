@@ -1,0 +1,83 @@
+{
+  "version": "iowa_calibration_scale_qc_20261029",
+  "source_version": "iowa_beta_qc_20261029",
+  "source_dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+  "cases": [
+    {
+      "protocol": "spatial",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 0,
+      "name": "spatial_f0_w0.25"
+    },
+    {
+      "protocol": "spatial",
+      "fold": 1,
+      "joint_weight": 0.25,
+      "cutoff": 0,
+      "name": "spatial_f1_w0.25"
+    },
+    {
+      "protocol": "spatial",
+      "fold": 2,
+      "joint_weight": 0.25,
+      "cutoff": 0,
+      "name": "spatial_f2_w0.25"
+    },
+    {
+      "protocol": "spatial",
+      "fold": 3,
+      "joint_weight": 0.25,
+      "cutoff": 0,
+      "name": "spatial_f3_w0.25"
+    },
+    {
+      "protocol": "spatial",
+      "fold": 4,
+      "joint_weight": 0.25,
+      "cutoff": 0,
+      "name": "spatial_f4_w0.25"
+    },
+    {
+      "protocol": "temporal",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 2011,
+      "name": "temporal_f0_w0.25_before2011"
+    },
+    {
+      "protocol": "temporal",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 2016,
+      "name": "temporal_f0_w0.25_before2016"
+    }
+  ],
+  "families": [
+    "frozen_beta",
+    "frozen_MLP",
+    "extended_pooled",
+    "zone_specific",
+    "partial_pooled",
+    "curvature_0.125",
+    "curvature_0.0625"
+  ],
+  "curvatures": [
+    0.25,
+    0.125,
+    0.0625
+  ],
+  "penalties": [
+    0.0,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "initial_updates": 320,
+  "max_updates": 2560,
+  "source_selection": "Calibration-only eligibility-first mixed loss; exact pooled null competes with regional shrinkage",
+  "parent_memberships_preserved": true,
+  "calendar_exclusions": 14
+}

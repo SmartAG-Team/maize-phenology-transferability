@@ -1,0 +1,140 @@
+{
+  "complete": true,
+  "cases": 7,
+  "saved_predictors_replayed": 49,
+  "independent_error_reconstruction": true,
+  "aggregate_point_estimates_verified": 1521,
+  "fitting_invoked": false,
+  "original_frozen_files_written": false,
+  "case_receipt_sha256": {
+    "spatial_f0_w0.25": "5c132127d32f728c874183e127360552a6aa05c1fdec2d383bdab0173f02a5b8",
+    "spatial_f1_w0.25": "d1d8217c173415dfb87e9f377f44e0361594c0d9300f1f36a436efc9e8c52ae5",
+    "spatial_f2_w0.25": "830da349428fabc73f64a6c6a11ae181e6ce5172c0987ceea132638d415a823b",
+    "spatial_f3_w0.25": "2b9b7e194e255a52d18c3c70743fd4480146d9a15c1a8f049c8dd98273806d2c",
+    "spatial_f4_w0.25": "bcd803b6230481ce515317d692bcb4e4a88638bbd9443cdc6edf6d07974ca1f0",
+    "temporal_f0_w0.25_before2011": "aea673b6404f493c8f84864facfdc00f7d4eff595f313305b35c134559a8ec15",
+    "temporal_f0_w0.25_before2016": "03eb8db477f3c10b7d5f229f7ee081d640b9a3d8d7addb4203b4a6f25606142d"
+  },
+  "verifier_sha256": "afb0f94125f0dd90c52d390e781f034cd856596e6cded19dd623d9171fdecd3c",
+  "cases_detail": [
+    {
+      "case": "spatial_f0_w0.25",
+      "predictions_replayed": 7,
+      "target_units": 8696,
+      "observations": 36201,
+      "common_finite": 36195,
+      "maximum_replay_difference_days": {
+        "extended_pooled": 0.0,
+        "curvature_0.125": 0.0,
+        "curvature_0.0625": 0.0,
+        "zone_specific": 0.0,
+        "partial_pooled": 0.0,
+        "frozen_beta": 0.0,
+        "frozen_MLP": 0.0
+      },
+      "source_selection_and_calendar_prefixes_verified": true
+    },
+    {
+      "case": "spatial_f1_w0.25",
+      "predictions_replayed": 7,
+      "target_units": 12255,
+      "observations": 51015,
+      "common_finite": 51004,
+      "maximum_replay_difference_days": {
+        "extended_pooled": 0.0,
+        "curvature_0.125": 0.0,
+        "curvature_0.0625": 0.0,
+        "zone_specific": 0.0,
+        "partial_pooled": 0.0,
+        "frozen_beta": 0.0,
+        "frozen_MLP": 0.0
+      },
+      "source_selection_and_calendar_prefixes_verified": true
+    },
+    {
+      "case": "spatial_f2_w0.25",
+      "predictions_replayed": 7,
+      "target_units": 11241,
+      "observations": 47802,
+      "common_finite": 47790,
+      "maximum_replay_difference_days": {
+        "extended_pooled": 0.0,
+        "curvature_0.125": 0.0,
+        "curvature_0.0625": 0.0,
+        "zone_specific": 0.0,
+        "partial_pooled": 0.0,
+        "frozen_beta": 0.0,
+        "frozen_MLP": 0.0
+      },
+      "source_selection_and_calendar_prefixes_verified": true
+    },
+    {
+      "case": "spatial_f3_w0.25",
+      "predictions_replayed": 7,
+      "target_units": 10791,
+      "observations": 44490,
+      "common_finite": 44482,
+      "maximum_replay_difference_days": {
+        "extended_pooled": 0.0,
+        "curvature_0.125": 0.0,
+        "curvature_0.0625": 0.0,
+        "zone_specific": 0.0,
+        "partial_pooled": 0.0,
+        "frozen_beta": 0.0,
+        "frozen_MLP": 0.0
+      },
+      "source_selection_and_calendar_prefixes_verified": true
+    },
+    {
+      "case": "spatial_f4_w0.25",
+      "predictions_replayed": 7,
+      "target_units": 10066,
+      "observations": 40773,
+      "common_finite": 40766,
+      "maximum_replay_difference_days": {
+        "extended_pooled": 0.0,
+        "curvature_0.125": 0.0,
+        "curvature_0.0625": 0.0,
+        "zone_specific": 0.0,
+        "partial_pooled": 0.0,
+        "frozen_beta": 0.0,
+        "frozen_MLP": 0.0
+      },
+      "source_selection_and_calendar_prefixes_verified": true
+    },
+    {
+      "case": "temporal_f0_w0.25_before2011",
+      "predictions_replayed": 7,
+      "target_units": 17055,
+      "observations": 80323,
+      "common_finite": 80320,
+      "maximum_replay_difference_days": {
+        "extended_pooled": 0.0,
+        "curvature_0.125": 0.0,
+        "curvature_0.0625": 0.0,
+        "zone_specific": 0.0,
+        "partial_pooled": 0.0,
+        "frozen_beta": 0.0,
+        "frozen_MLP": 0.0
+      },
+      "source_selection_and_calendar_prefixes_verified": true
+    },
+    {
+      "case": "temporal_f0_w0.25_before2016",
+      "predictions_replayed": 7,
+      "target_units": 9233,
+      "observations": 44660,
+      "common_finite": 44659,
+      "maximum_replay_difference_days": {
+        "extended_pooled": 0.0,
+        "curvature_0.125": 0.0,
+        "curvature_0.0625": 0.0,
+        "zone_specific": 0.0,
+        "partial_pooled": 0.0,
+        "frozen_beta": 0.0,
+        "frozen_MLP": 0.0
+      },
+      "source_selection_and_calendar_prefixes_verified": true
+    }
+  ]
+}

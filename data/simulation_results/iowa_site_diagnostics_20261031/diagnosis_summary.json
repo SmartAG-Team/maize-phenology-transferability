@@ -1,0 +1,26 @@
+{
+  "complete": true,
+  "cohort": "4530 source-specific archived observation locations, common-finite spatial-test records",
+  "high_error_definition": "Median of five models' location-level MAEs >=30 d",
+  "high_error_locations": 96,
+  "high_error_locations_with_source_sowing_year_conflicts": 84,
+  "source_calendar_conflict_records": 318,
+  "calendar_sensitivity": {
+    "model_refitting_performed": false,
+    "rule": "Exclude scoring records whose raw sowing date is later than assessment and whose harmonized sowing year has shifted to the preceding year",
+    "high_error_locations_before": 96,
+    "high_error_locations_after": 17,
+    "meaning": "Scoring sensitivity only; it does not remove contamination of existing calibration samples"
+  },
+  "terrain": {
+    "asset": "COPERNICUS/DEM/GLO30_2024_1",
+    "native_projection_preserved_before_resampling": true,
+    "sampling_scale_m": 250,
+    "surrounding_radius_m": 5000,
+    "primary_measure": "Elevation standard deviation within a 5-km radius",
+    "C2D2_spearman_rho": 0.009601,
+    "C2D2_at_least_10_records_spearman_rho": -0.007594,
+    "interpretation": "No meaningful monotonic association within C2D2; exact field terrain and independent weather bias remain unresolved"
+  },
+  "follow_up_required_for_final_model_inference": "Resolve raw and harmonized calendar conflicts using outcome-independent source criteria, rebuild calibration and validation cohorts, refit all models, and propagate the revision to downstream historical and SSP results"
+}

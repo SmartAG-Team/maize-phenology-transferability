@@ -1,0 +1,34 @@
+{
+  "complete": true,
+  "exploratory": true,
+  "primary_fits_unchanged": true,
+  "primary_records": 218728,
+  "source_records": 220281,
+  "input_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/labels.csv.gz": "f767b20c14acc5895e5522c8e717e91f535db3105ec8b584240c3ecd73c8c1fd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/data/native_inputs.npz": "5cd1cc5528e83f4df7d154de223fd44fc369cee857616f1b215e1e196c8b5fb5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/day_predictions.csv.gz": "a00effb42470a621fe879332ff32428736496d3d094f9a8237cf139dffc8e175",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/large_area.py": "bd9face41ea7e031d476348f975d8f8d75ad4ab5ba1f244f306b75140adc6f79"
+  },
+  "output_sha256": {
+    "agreement_records.csv.gz": "ce9007d8fb0ff314273829d92fa5354f4d013b68360e72d2421645cbd38d717e",
+    "agreement_scores.csv": "f85e07c0c4b6727ca528581a0b75343600e46f78544e3873b8527f22a9721548",
+    "scenario_verification.json": "f762a83e4c3301c0987095d7792a8d87244a733477dbeda104df84afdde5985e",
+    "scenarios/spatial_f0_w0.25.json": "bd99e3ced6daf507c70f42cf07380b5dbe8cecd5752c38e9ccdfd1cfbdb3bb7e",
+    "scenarios/spatial_f0_w0.25.npz": "d57754aa6a32859f304991c52a93e730806e788bbc30aff4bee3c8b03a6372a4",
+    "scenarios/spatial_f1_w0.25.json": "d56ad630d3646bd76a230d28b3af28cad579c1d3a12710461c0d2366d51c085a",
+    "scenarios/spatial_f1_w0.25.npz": "a34afa508670ef3e761746637c38bbc1272616f6214eefec2e80baa13fd2de21",
+    "scenarios/spatial_f2_w0.25.json": "5701461f2a4fb4d40dd35dc4d3eb2746177f7fd61c0a0fd383cc3b300d74f219",
+    "scenarios/spatial_f2_w0.25.npz": "16ec34ae402c2cad21021f2915e3a2a7ac3759b38916e1ad7eebf81a3b210716",
+    "scenarios/spatial_f3_w0.25.json": "5e907494874576db7fda109c4e4551731d7bbf2cf40628fe961266f3bfdd1003",
+    "scenarios/spatial_f3_w0.25.npz": "b786efa4afc182fefed4adb150e9b8a4b35d79de8fd902f33af5d92a9c7ad575",
+    "scenarios/spatial_f4_w0.25.json": "8be462b9e77b23c71432007259820c9b787483ce13f26f87b18c26cee06da8cf",
+    "scenarios/spatial_f4_w0.25.npz": "c59fcdf14a12f42c1de95313e60d7b0e67a61c34aac99b4cce7099e8c352ebb8",
+    "temperature_availability.csv": "3b672e7d182aed4b78f295f8b9b8982c350ba97588a1dad743ed6cf0b7320686",
+    "temperature_cells.csv.gz": "159c77b1d4052a71a771f01d9f07493edd18f5b2fdad9e0ac3c8231d526a39b6",
+    "temperature_records.csv.gz": "564bab5afd7a84dc31ce17de4c288bee010c3c36f24accba66b4be12506a168c",
+    "temperature_scores.csv": "50956b70fb6ea85a67c401938547f679226efedede65a6da94c46bd886955000"
+  },
+  "bootstrap_replicates": 2000
+}
