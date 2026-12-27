@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "climate_files": 315,
+  "prediction_files": 300,
+  "independent_response_estimates": 1200,
+  "complete_sites": 2722,
+  "original_temperature_pairs": 211116750,
+  "reversed_temperature_pairs": 4278,
+  "maximum_reversal_C": 3.9339599609375,
+  "replayed_sequences": 225,
+  "replay_maximum_difference_d": 1.52587890625e-05,
+  "source_verification_sha256": {
+    "climate_download_verification.json": "93f7fa0197969d571a637dedbad5371f91275b7426f1bbf517e137a8197ac133",
+    "simulation_verification.json": "c9397c6f8d70f3f83668ce0442fe457365bfb428f2f7b9926aabaa4748e03881",
+    "results_verification.json": "ec32f3755046a8cc0f383a04921784b7da9e5a4b116997c9e88efe4f394209b9"
+  },
+  "code_sha256": {
+    "ssp_verify.py": "d9502b957725c4dd9bcebe9e81d0150404bb901d96c183a420f14067c9cb8a78",
+    "ssp_analysis.py": "c39fa46f3bb20a82bb009054d02f0341c81eab4cf873475568892c422d0088f2",
+    "ssp_results.py": "e1e42d84ae2814458effd689af029f11b37b666c3a13516010453dea09168776",
+    "ssp_climate.py": "f259b846282ef4c8eb128b8e7437002a753841fdbb44b2528eca6f95a577bfa3",
+    "ssp_sites.py": "c6d270a5d893d78088e5d8408acb7c58fa2c0ccedcfdb7c58247bbc9656b05c0"
+  }
+}

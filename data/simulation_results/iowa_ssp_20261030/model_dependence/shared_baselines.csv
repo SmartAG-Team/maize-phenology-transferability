@@ -1,0 +1,11 @@
+case,family,shared_beta_baseline,curvature,stage_thresholds
+spatial_f0_w0.25,residual_RF,True,0.25,17
+spatial_f0_w0.25,residual_MLP,True,0.25,17
+spatial_f1_w0.25,residual_RF,True,0.25,17
+spatial_f1_w0.25,residual_MLP,True,0.25,17
+spatial_f2_w0.25,residual_RF,True,0.25,17
+spatial_f2_w0.25,residual_MLP,True,0.25,17
+spatial_f3_w0.25,residual_RF,True,0.25,17
+spatial_f3_w0.25,residual_MLP,True,0.25,17
+spatial_f4_w0.25,residual_RF,True,0.25,17
+spatial_f4_w0.25,residual_MLP,True,0.25,17

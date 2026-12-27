@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "sites": 2722,
+  "spatial_folds": 5,
+  "maximum_change_identity_error_d": 3.552713678800501e-14,
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/period_schedules.npz": "89d81e5e60d0132795e38ba2576f1c71a3660bd7da28ed0082fa7576d2d612c6",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/response_arrays.npz": "c8e6e2a090111a0654cce352eba0139ebbc5ac17ee77b73b3bea1474506ed006",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/complete_sites.csv": "c929e06b32c7b3655ec025e0c84234974f9ef70c3a8cf92440d0b3b610fc497c",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_ssp_20261030/ensemble_responses.csv": "bb0d337b7e7bdbbe0bd8f7d09fbb9ce045afbdd6653dbaf526913d42de6d7cfa",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f0_w0.25/bundle.pkl": "f2ca0653c7abd177eb58afd33e5e26052704101b0defa203274a10c79dd1d7f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f1_w0.25/bundle.pkl": "90e59a2d219c29692587450051a611a234662333e5b6c0724322b029cedb7499",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f2_w0.25/bundle.pkl": "0432d46d8c492a7b1531b2f422f2cbbe76198571f954b7c78b94292839267a26",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f3_w0.25/bundle.pkl": "88273eab34234762b3a9bd8348b8c1c0649471acbe54df96c7f4fa8dc29ed364",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25/bundle.pkl": "0ab832fe6529a5e2f5ef93820d6db4c2fca73f54e3beccc5101e738b793f9aac",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/ssp_model_dependence.py": "c28fad8a63397a5b2a244abc83e769a5513b5fd8952247b2f3dd47db86210f20",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/learning.py": "b061fc21986d8dac85f0b852437fb98fc9887513a91f1cbff3733d5202837641",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/ocm.py": "729ede58fd3314459c5b84dc06d0f3fa0856d23092677e75ac4ae1af43fcb678",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/features.py": "43486646d2a039f76aebbeaa8164e32751e91a40a3d72604058793aa2ede95bb"
+  },
+  "output_sha256": {
+    "temperature_response.csv": "759e62504647f527e72453d46c4fe01766211afbfb29d93011dae6d9ee0bc80d",
+    "shared_baselines.csv": "e729a7ae347814cf0f878d14e4defbcac9d185655763a8f061e24dc987d363f4",
+    "change_contrasts.csv": "3beabef66c672df6343aaf2190d4531f2120c927c1197e679e08f8b7f6f866c3",
+    "period_arrival_means.csv": "e7b2ba94aa969eb7606d284a556567ad726a39633eafdb15a2a6197a9ec66dc1"
+  },
+  "contrast": "Future-minus-historical change in effective model-minus-beta arrival offsets",
+  "percentiles": "Descriptive distribution across retained locations, not confidence limits"
+}

@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "signature": {
+    "climate_sha256": [
+      "e0daa731a299e2bc6b7f6ffe6092094bb7d34a10b2addb6717fe0b2706aabddb",
+      "01d16eaf999761fe8fcf0585bfb5358056aa7bfb41315e3a7db64e780e65f36d"
+    ],
+    "sites_sha256": "06b1b1e4de7857148722206dec3d0211906d012bd4d6cb5e1ffac3db6806bb45",
+    "code_sha256": "c39fa46f3bb20a82bb009054d02f0341c81eab4cf873475568892c422d0088f2",
+    "fit_sha256": {
+      "spatial_f1_w0.25": "90e59a2d219c29692587450051a611a234662333e5b6c0724322b029cedb7499",
+      "spatial_f3_w0.25": "88273eab34234762b3a9bd8348b8c1c0649471acbe54df96c7f4fa8dc29ed364",
+      "spatial_f2_w0.25": "0432d46d8c492a7b1531b2f422f2cbbe76198571f954b7c78b94292839267a26",
+      "spatial_f0_w0.25": "f2ca0653c7abd177eb58afd33e5e26052704101b0defa203274a10c79dd1d7f3",
+      "spatial_f4_w0.25": "0ab832fe6529a5e2f5ef93820d6db4c2fca73f54e3beccc5101e738b793f9aac"
+    }
+  },
+  "sha256": "7704e86c535e470bb74a8231743607946f0dcbc4488b452ad46aaccda578efb9",
+  "climate_valid_sites": 4285,
+  "gcm": "MIROC6",
+  "scenario": "ssp585",
+  "year": 2044,
+  "sites": 4285
+}
