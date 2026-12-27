@@ -1,0 +1,130 @@
+{
+  "complete": true,
+  "families": [
+    "T",
+    "linear_MLP",
+    "nonlinear_T",
+    "residual_MLP"
+  ],
+  "common_locations": 4030,
+  "original_three_complete_locations": 4030,
+  "original_selected_model_heat_arrays_unchanged": true,
+  "years_per_period": 20,
+  "gcms": [
+    "ACCESS-CM2",
+    "CNRM-CM6-1",
+    "IPSL-CM6A-LR",
+    "MIROC6",
+    "MPI-ESM1-2-HR"
+  ],
+  "periods": [
+    "historical",
+    "ssp245",
+    "ssp585"
+  ],
+  "thresholds_c": [
+    25.0,
+    30.0,
+    35.0
+  ],
+  "management": "Original fixed sowing, fitted parameters and historical reference-climate predictors",
+  "support": "Identical finite four-model cohort across GCMs, periods, years and thresholds",
+  "all_region_means": [
+    {
+      "scenario": "ssp245",
+      "en_zone": "all",
+      "threshold_c": 30.0,
+      "family": "T",
+      "sites": 4030,
+      "baseline_exposure_d": 3.1818771908,
+      "future_exposure_d": 4.9692028333,
+      "change_d": 1.7873256425,
+      "change_gcm_min_d": 1.2737018765,
+      "change_gcm_max_d": 2.8255079131
+    },
+    {
+      "scenario": "ssp245",
+      "en_zone": "all",
+      "threshold_c": 30.0,
+      "family": "linear_MLP",
+      "sites": 4030,
+      "baseline_exposure_d": 4.4194121271,
+      "future_exposure_d": 7.371054969,
+      "change_d": 2.9516428419,
+      "change_gcm_min_d": 2.0268181988,
+      "change_gcm_max_d": 4.4777476219
+    },
+    {
+      "scenario": "ssp245",
+      "en_zone": "all",
+      "threshold_c": 30.0,
+      "family": "nonlinear_T",
+      "sites": 4030,
+      "baseline_exposure_d": 4.3665443715,
+      "future_exposure_d": 7.6559834115,
+      "change_d": 3.2894390399,
+      "change_gcm_min_d": 2.110272791,
+      "change_gcm_max_d": 5.0403621703
+    },
+    {
+      "scenario": "ssp245",
+      "en_zone": "all",
+      "threshold_c": 30.0,
+      "family": "residual_MLP",
+      "sites": 4030,
+      "baseline_exposure_d": 4.4577601616,
+      "future_exposure_d": 7.5325485989,
+      "change_d": 3.0747884373,
+      "change_gcm_min_d": 1.9253877589,
+      "change_gcm_max_d": 4.6896119685
+    },
+    {
+      "scenario": "ssp585",
+      "en_zone": "all",
+      "threshold_c": 30.0,
+      "family": "T",
+      "sites": 4030,
+      "baseline_exposure_d": 3.1818771908,
+      "future_exposure_d": 5.4281972542,
+      "change_d": 2.2463200634,
+      "change_gcm_min_d": 1.6496278496,
+      "change_gcm_max_d": 2.7840756408
+    },
+    {
+      "scenario": "ssp585",
+      "en_zone": "all",
+      "threshold_c": 30.0,
+      "family": "linear_MLP",
+      "sites": 4030,
+      "baseline_exposure_d": 4.4194121271,
+      "future_exposure_d": 8.1621165289,
+      "change_d": 3.7427044018,
+      "change_gcm_min_d": 3.1200078453,
+      "change_gcm_max_d": 4.4963812184
+    },
+    {
+      "scenario": "ssp585",
+      "en_zone": "all",
+      "threshold_c": 30.0,
+      "family": "nonlinear_T",
+      "sites": 4030,
+      "baseline_exposure_d": 4.3665443715,
+      "future_exposure_d": 8.5843457378,
+      "change_d": 4.2178013662,
+      "change_gcm_min_d": 3.6249985872,
+      "change_gcm_max_d": 4.5802013989
+    },
+    {
+      "scenario": "ssp585",
+      "en_zone": "all",
+      "threshold_c": 30.0,
+      "family": "residual_MLP",
+      "sites": 4030,
+      "baseline_exposure_d": 4.4577601616,
+      "future_exposure_d": 8.3801836929,
+      "change_d": 3.9224235313,
+      "change_gcm_min_d": 3.3883122815,
+      "change_gcm_max_d": 4.4847114632
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+protocol,eligible_records,common_three,common_four,T_available,linear_MLP_available,nonlinear_T_available,residual_MLP_available
+random,220281,218901,218901,218901,218901,220231,220231
+spatial,220281,218728,218728,218728,218728,220239,220239
+temporal_2011,80323,80273,80273,80273,80273,80320,80320

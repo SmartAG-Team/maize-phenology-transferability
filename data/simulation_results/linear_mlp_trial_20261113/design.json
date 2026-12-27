@@ -1,0 +1,91 @@
+{
+  "families": [
+    "T",
+    "linear_MLP",
+    "nonlinear_T",
+    "residual_MLP"
+  ],
+  "primary_hypothesis": "MLP held-out MAE gain is larger on linear than beta base",
+  "cases": [
+    {
+      "name": "random_f0_w0.25",
+      "protocol": "random",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "random_f1_w0.25",
+      "protocol": "random",
+      "fold": 1,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "random_f2_w0.25",
+      "protocol": "random",
+      "fold": 2,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "random_f3_w0.25",
+      "protocol": "random",
+      "fold": 3,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "random_f4_w0.25",
+      "protocol": "random",
+      "fold": 4,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "spatial_f0_w0.25",
+      "protocol": "spatial",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "spatial_f1_w0.25",
+      "protocol": "spatial",
+      "fold": 1,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "spatial_f2_w0.25",
+      "protocol": "spatial",
+      "fold": 2,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "spatial_f3_w0.25",
+      "protocol": "spatial",
+      "fold": 3,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "spatial_f4_w0.25",
+      "protocol": "spatial",
+      "fold": 4,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    {
+      "name": "temporal_f0_w0.25_before2011",
+      "protocol": "temporal",
+      "fold": 0,
+      "joint_weight": 0.25,
+      "cutoff": 2011
+    }
+  ],
+  "max_updates": 320,
+  "original_base_parameters_frozen": true,
+  "active_manuscript_changed": false
+}

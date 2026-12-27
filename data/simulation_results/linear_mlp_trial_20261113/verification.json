@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "completed_fits": 11,
+  "full_tests_passed": 381,
+  "source_output_hashes_checked": 1361,
+  "original_baseline_schedule_replay_max_abs_d": 0.0,
+  "strict_climate_rebuild_bitwise_equal": true,
+  "original_study_verification_complete": true,
+  "report_pages": 3,
+  "report_sha256": "cd398a1ca65881fec52c1d5245dcc72cafeb9e7b4f2d648aee8f682f3d208380",
+  "climate_common_locations": 4030,
+  "primary_inference": "Three predeclared protocols; paired whole-weather-cell bootstrap; conditional fitted models",
+  "source_code_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/linear_mlp_learning.py": "6a23bf7fca554dfe9a7fea4c8a39087435af93fe2726fc14ae37dad1e7427013",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/linear_mlp_climate.py": "e6b3db5b4703eb4d078525c6214c6bc342e0141e5a8ce60ce6925f4e7371a661",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/linear_mlp_evaluation.py": "f2d69815a70eab13f6529ec8d5da772a7c34dba2191c7fb3ba64d71a49a58e23",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/linear_mlp_report.py": "17f268bdb4bf25732fe1f8ab2dfa64e58989f2d071c9e0efc94fe67e722ec952",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/linear_mlp_trial.py": "54e9f1d1a0f6a1d08920b7dc21e4e9acca7c2a6e7493de7b05a484f0ce70773a",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/simulation/runner.py": "bf38bc66ac3033540459fae216fc286954ba9916cad3d042388710f7610bce69"
+  },
+  "minor_notes": [
+    "Individual fit cache fingerprints omit general simulation/runner.py; recorded cases/memberships are bound and checked exactly. This final trial receipt additionally binds the runner source."
+  ]
+}
