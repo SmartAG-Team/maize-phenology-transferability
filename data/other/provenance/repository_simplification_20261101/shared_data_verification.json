@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "sites": 4530,
+  "observations": 220281,
+  "daily_weather_rows": 19540085,
+  "unique_model_site_dates_verified": 16861355,
+  "original_model_weather_days": 19468983,
+  "weather_primary_keys_unique": true,
+  "all_foreign_keys_valid": true,
+  "meanT_float32_values_match_all_model_inputs": true,
+  "shared_tables": {
+    "site": "data/phen_ob/site.csv",
+    "phen_ob": "data/phen_ob/phen_ob.csv.gz",
+    "weather": "data/weather/weather.csv.gz",
+    "manifest": "data/other/shared_data_manifest.json"
+  }
+}

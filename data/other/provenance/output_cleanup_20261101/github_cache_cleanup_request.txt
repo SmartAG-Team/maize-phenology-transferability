@@ -1,0 +1,26 @@
+Subject: Request to remove cached commit containing unpublished manuscript text
+
+Repository: SmartAG-Team/maize-phenology-transferability
+Repository URL: https://github.com/SmartAG-Team/maize-phenology-transferability
+
+An unpublished manuscript authoring helper was inadvertently included in a newly created publication commit. That commit was immediately replaced, and the helper is absent from the current main branch and v1.1.0 tag. Existing earlier public history was preserved.
+
+Affected file:
+code/research/annual_temperature_transfer/discussion.py
+
+Affected superseded commit:
+2f58b6727d0c700c171eeb9bcc8c3519d2efc08a
+
+Cached commit URL:
+https://github.com/SmartAG-Team/maize-phenology-transferability/commit/2f58b6727d0c700c171eeb9bcc8c3519d2efc08a
+
+The unauthenticated GitHub Git-commit API returned HTTP 200 for this superseded commit after the branch/tag cleanup, on 2026-10-27.
+
+Current publication commit:
+ccd1454578168584912ee282ec68e05227000fa7
+
+No pull request was created for this publication. No Git LFS objects were introduced. Please inspect retained references and assess whether the unpublished research text qualifies for removal of cached views and server-side garbage collection. The material is unpublished research prose rather than a credential; no credential rotation can address its exposure.
+
+This request is a draft and has not been submitted.
+GitHub guidance: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+Support portal: https://support.github.com/

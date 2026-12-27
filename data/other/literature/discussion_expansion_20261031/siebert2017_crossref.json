@@ -1,0 +1,758 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          1
+        ]
+      ],
+      "date-time": "2026-10-01T02:43:19Z",
+      "timestamp": 1790822599772,
+      "version": "4.1.0"
+    },
+    "reference-count": 62,
+    "publisher": "IOP Publishing",
+    "issue": "5",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              5,
+              19
+            ]
+          ],
+          "date-time": "2017-05-19T00:00:00Z",
+          "timestamp": 1495152000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 18,
+        "URL": "http://iopscience.iop.org/info/page/text-and-data-mining"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              5,
+              19
+            ]
+          ],
+          "date-time": "2017-05-19T00:00:00Z",
+          "timestamp": 1495152000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 18,
+        "URL": "http://creativecommons.org/licenses/by/3.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "German Federal Ministry of Education and Research",
+        "award": [
+          "01LL1304A"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "01LL1304A"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "German Federal Ministry of Education and Research",
+        "award": [
+          "01LG1202A"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "01LG1202A"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "German Science Foundation",
+        "award": [
+          "EW 119/5-1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "EW 119/5-1"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "German Federal Ministry of Food and Agriculture",
+        "award": [
+          "2812ERA115"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2812ERA115"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACCE JPI MACSUR",
+        "award": [
+          "031A103B"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "031A103B"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "iopscience.iop.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Environ. Res. Lett."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          5,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1088/1748-9326/aa702f",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          4,
+          28
+        ]
+      ],
+      "date-time": "2017-04-28T11:15:23Z",
+      "timestamp": 1493378123000
+    },
+    "page": "054023",
+    "update-policy": "https://doi.org/10.1088/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 130,
+    "title": [
+      "Heat stress is overestimated in climate impact studies for irrigated agriculture"
+    ],
+    "prefix": "10.1088",
+    "volume": "12",
+    "author": [
+      {
+        "given": "Stefan",
+        "family": "Siebert",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Heidi",
+        "family": "Webber",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gang",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Ewert",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "266",
+    "published-online": {
+      "date-parts": [
+        [
+          2017,
+          5,
+          19
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ecolmodel.2010.09.001"
+      },
+      {
+        "key": "2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nclimate2470"
+      },
+      {
+        "key": "3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nclimate1916"
+      },
+      {
+        "key": "4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.fcr.2014.11.010"
+      },
+      {
+        "key": "5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/gcb.12520"
+      },
+      {
+        "key": "6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0168-1923(88)90015-9"
+      },
+      {
+        "key": "7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1071/ar9910325"
+      },
+      {
+        "key": "8",
+        "author": "Boon-Prins E R",
+        "year": "1993",
+        "journal-title": "Agricultural Information Systems, Institute for Remote Sensing Applications, Joint Research Centre of the Commission of the European Community 272512"
+      },
+      {
+        "key": "9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00382-004-0402-4"
+      },
+      {
+        "key": "10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.fcr.2016.08.015"
+      },
+      {
+        "key": "11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1748-9326/11/9/094012",
+        "volume": "11",
+        "author": "Carter E K",
+        "year": "2016",
+        "journal-title": "Environ. Res. Lett.",
+        "ISSN": "https://id.crossref.org/issn/1748-9326",
+        "issn-type": "print"
+      },
+      {
+        "key": "12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2134/agronj1989.00021962008100060004x"
+      },
+      {
+        "key": "13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1748-9326/9/3/034011",
+        "volume": "9",
+        "author": "Deryng D",
+        "year": "2014",
+        "journal-title": "Environ. Res. Lett.",
+        "ISSN": "https://id.crossref.org/issn/1748-9326",
+        "issn-type": "print"
+      },
+      {
+        "key": "14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.agwat.2013.05.014"
+      },
+      {
+        "key": "15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1365-2486.2007.01374.x"
+      },
+      {
+        "key": "16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/s1161-0301(00)00051-4"
+      },
+      {
+        "key": "17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.fcr.2016.08.013"
+      },
+      {
+        "key": "18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ecolmodel.2013.02.016"
+      },
+      {
+        "key": "19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1098/rspb.2012.2190"
+      },
+      {
+        "key": "20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1748-9326/8/2/024041",
+        "volume": "8",
+        "author": "Gourdji S M",
+        "year": "2013",
+        "journal-title": "Environ. Res. Lett.",
+        "ISSN": "https://id.crossref.org/issn/1748-9326",
+        "issn-type": "print"
+      },
+      {
+        "key": "21",
+        "first-page": "47",
+        "author": "Hiederer R",
+        "year": "2013",
+        "journal-title": "Mapping Soil Properties for Europe\u2014Spatial Representation of Soil Database Attributes. EUR26082EN Scientific and Technical Research series"
+      },
+      {
+        "key": "22",
+        "author": "Hiederer R",
+        "year": "2013",
+        "journal-title": "Mapping Soil Typologies\u2014Spatial Decision Support Applied to European Soil Database. EUR25932EN Scientific and Technical Research Series"
+      },
+      {
+        "key": "23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/wr017i004p01133"
+      },
+      {
+        "key": "24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2134/agronj14.0109"
+      },
+      {
+        "key": "25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1175/2007JCLI1755.1"
+      },
+      {
+        "key": "26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/gcb.13022"
+      },
+      {
+        "key": "27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/jac.12150"
+      },
+      {
+        "key": "28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/gcb.12768"
+      },
+      {
+        "key": "29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1466-822x.2005.00190.x"
+      },
+      {
+        "key": "30",
+        "first-page": "163",
+        "volume": "151",
+        "author": "Monin A",
+        "year": "1954",
+        "journal-title": "Contrib. Geophys. Inst. Acad. Sci. USSR"
+      },
+      {
+        "key": "31",
+        "author": "Monteith J",
+        "year": "2013",
+        "journal-title": "Principles of Environmental Physics"
+      },
+      {
+        "key": "32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.agrformet.2013.11.009"
+      },
+      {
+        "key": "33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nclimate2825"
+      },
+      {
+        "key": "34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10584-015-1363-9"
+      },
+      {
+        "key": "35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1098/rspa.1948.0037"
+      },
+      {
+        "key": "36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00122-010-1351-4"
+      },
+      {
+        "key": "37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00122-015-2453-9"
+      },
+      {
+        "key": "38",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/s1161-0301(98)00047-1"
+      },
+      {
+        "key": "39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2010jd014122"
+      },
+      {
+        "key": "40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.fcr.2011.04.015"
+      },
+      {
+        "key": "41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1748-9326/10/2/024012",
+        "volume": "10",
+        "author": "Rezaei E E",
+        "year": "2015",
+        "journal-title": "Environ. Res. Lett.",
+        "ISSN": "https://id.crossref.org/issn/1748-9326",
+        "issn-type": "print"
+      },
+      {
+        "key": "42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.eja.2014.10.003"
+      },
+      {
+        "key": "43",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1142/9781783265640_0003"
+      },
+      {
+        "key": "44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00382-012-1480-3"
+      },
+      {
+        "key": "45",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/gcb.12389"
+      },
+      {
+        "key": "46",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nature02300"
+      },
+      {
+        "key": "47",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/srep00066"
+      },
+      {
+        "key": "48",
+        "volume": "9",
+        "author": "Siebert S",
+        "year": "2014",
+        "journal-title": "Environ. Res. Lett.",
+        "ISSN": "https://id.crossref.org/issn/1748-9326",
+        "issn-type": "print"
+      },
+      {
+        "key": "49",
+        "volume": "9",
+        "author": "Siebert S",
+        "year": "2014",
+        "journal-title": "Environ. Res. Lett.",
+        "ISSN": "https://id.crossref.org/issn/1748-9326",
+        "issn-type": "print"
+      },
+      {
+        "key": "50",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-94-009-2053-8_24"
+      },
+      {
+        "key": "51",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nclimate2242"
+      },
+      {
+        "key": "52",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1748-9326/10/5/054013",
+        "volume": "10",
+        "author": "Troy T",
+        "year": "2015",
+        "journal-title": "Environ. Res. Lett.",
+        "ISSN": "https://id.crossref.org/issn/1748-9326",
+        "issn-type": "print"
+      },
+      {
+        "key": "53",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/geb.12351"
+      },
+      {
+        "key": "54",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/qj.49709640708"
+      },
+      {
+        "key": "55",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1748-9326/11/7/074007",
+        "volume": "11",
+        "author": "Webber H",
+        "year": "2016",
+        "journal-title": "Environ. Res. Lett.",
+        "ISSN": "https://id.crossref.org/issn/1748-9326",
+        "issn-type": "print"
+      },
+      {
+        "key": "56",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.fcr.2015.10.009"
+      },
+      {
+        "key": "57",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.eja.2015.09.002"
+      },
+      {
+        "key": "58",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.envsoft.2015.12.003"
+      },
+      {
+        "key": "59",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/s0021859600077352"
+      },
+      {
+        "key": "60",
+        "author": "Wolf J",
+        "year": "2012",
+        "journal-title": "Plant Production Systems Group"
+      },
+      {
+        "key": "61",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.agrformet.2014.09.026"
+      },
+      {
+        "key": "62",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/gcb.13008"
+      }
+    ],
+    "container-title": [
+      "Environmental Research Letters"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-9326/aa702f",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-9326/aa702f/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-9326/aa702f/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-9326/aa702f",
+        "content-type": "text/html",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-9326/aa702f/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-9326/aa702f/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "similarity-checking"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-9326/aa702f/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-9326/aa702f",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2020,
+          3,
+          13
+        ]
+      ],
+      "date-time": "2020-03-13T11:38:42Z",
+      "timestamp": 1584099522000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-9326/aa702f"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          5,
+          1
+        ]
+      ]
+    },
+    "references-count": 62,
+    "journal-issue": {
+      "issue": "5",
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            5,
+            1
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1088/1748-9326/aa702f",
+    "relation": {},
+    "ISSN": [
+      "1748-9326"
+    ],
+    "issn-type": [
+      {
+        "value": "1748-9326",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          5,
+          1
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Environmental Research Letters",
+        "name": "journal_title",
+        "label": "Journal title"
+      },
+      {
+        "value": "misc",
+        "name": "article_type",
+        "label": "Article type"
+      },
+      {
+        "value": "Heat stress is overestimated in climate impact studies for irrigated agriculture",
+        "name": "article_title",
+        "label": "Article title"
+      },
+      {
+        "value": "\u00a9 2017 IOP Publishing Ltd",
+        "name": "copyright_information",
+        "label": "Copyright information"
+      },
+      {
+        "value": "cc-by Original content from this work may be used under the terms of the Creative Commons Attribution 3.0 licence. Any further distribution of this work must maintain attribution to the author(s) and the title of the work, journal citation and DOI.",
+        "name": "license_information",
+        "label": "License information"
+      },
+      {
+        "value": "2016-12-30",
+        "name": "date_received",
+        "label": "Date received",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      },
+      {
+        "value": "2017-04-28",
+        "name": "date_accepted",
+        "label": "Date accepted",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      },
+      {
+        "value": "2017-05-19",
+        "name": "date_epub",
+        "label": "Online publication date",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      }
+    ]
+  }
+}

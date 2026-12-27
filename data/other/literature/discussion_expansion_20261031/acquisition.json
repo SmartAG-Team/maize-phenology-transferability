@@ -1,0 +1,1491 @@
+[
+  {
+    "key": "bonhomme2000",
+    "doi": "10.1016/S1161-0301(00)00058-7",
+    "url": "https://api.crossref.org/works/10.1016%2FS1161-0301%2800%2900058-7",
+    "title": [
+      "Bases and limits to using \u2018degree.day\u2019 units"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2000,
+          7
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1-10",
+    "authors": [
+      {
+        "given": "Raymond",
+        "family": "Bonhomme",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "key": "wu2020",
+    "doi": "10.1016/j.agrformet.2019.107770",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.agrformet.2019.107770",
+    "title": [
+      "Use of a plastic temperature response function reduces simulation error of crop maturity date by half"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2020,
+          1
+        ]
+      ]
+    },
+    "volume": "280",
+    "page": "107770",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-1400-9108",
+        "authenticated-orcid": false,
+        "given": "Dingrong",
+        "family": "Wu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Peijuan",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7529-8783",
+        "authenticated-orcid": false,
+        "given": "Chaoyang",
+        "family": "Jiang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jianying",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Zhiguo",
+        "family": "Huo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Kuiqiao",
+        "family": "Shi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yang",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6950-1821",
+        "authenticated-orcid": false,
+        "given": "Qiang",
+        "family": "Yu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "key": "angulo2013",
+    "doi": "10.1016/j.agrformet.2012.11.017",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.agrformet.2012.11.017",
+    "title": [
+      "Implication of crop model calibration strategies for assessing regional impacts of climate change in Europe"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2013,
+          3
+        ]
+      ]
+    },
+    "volume": "170",
+    "page": "32-46",
+    "authors": [
+      {
+        "given": "Carlos",
+        "family": "Angulo",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Reimund",
+        "family": "R\u00f6tter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Reiner",
+        "family": "Lock",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andreas",
+        "family": "Enders",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefan",
+        "family": "Fronzek",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Ewert",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "key": "eyshi2015",
+    "doi": "10.1016/j.eja.2015.02.003",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.eja.2015.02.003",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "lizaso2018",
+    "doi": "10.1016/j.fcr.2017.11.013",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.fcr.2017.11.013",
+    "title": [
+      "Impact of high temperatures in maize: Phenology and yield components"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2018,
+          2
+        ]
+      ]
+    },
+    "volume": "216",
+    "page": "129-140",
+    "authors": [
+      {
+        "given": "J.I.",
+        "family": "Lizaso",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Ruiz-Ramos",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "L.",
+        "family": "Rodr\u00edguez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "C.",
+        "family": "Gabaldon-Leal",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J.A.",
+        "family": "Oliveira",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "I.J.",
+        "family": "Lorite",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "D.",
+        "family": "S\u00e1nchez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "E.",
+        "family": "Garc\u00eda",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "A.",
+        "family": "Rodr\u00edguez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "key": "bassu2014",
+    "doi": "10.1111/gcb.12520",
+    "url": "https://api.crossref.org/works/10.1111%2Fgcb.12520",
+    "title": [
+      "How do various maize crop models vary in their responses to climate change factors?"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2014,
+          4,
+          26
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "2301-2320",
+    "authors": [
+      {
+        "given": "Simona",
+        "family": "Bassu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Unit\u00e9 d'Agronomie INRA\u2010AgroParisTech BP 01 Thiverval\u2010Grignon 78850 France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nadine",
+        "family": "Brisson",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Unit\u00e9 d'Agronomie INRA\u2010AgroParisTech BP 01 Thiverval\u2010Grignon 78850 France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jean\u2010Louis",
+        "family": "Durand",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Unit\u00e9 de Recherche Pluridisciplinaire sur la Prairie et les Plantes Fourrag\u00e8res INRA BP 80006 Lusignan 86600 France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kenneth",
+        "family": "Boote",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Agronomy University of Florida P.O. Box 110500 Gainesville FL 32611 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jon",
+        "family": "Lizaso",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department Producci\u00f3n Vegetal, Fitotecnia University Polit\u00e9cnica of Madrid Madrid 28040 Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "James W.",
+        "family": "Jones",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Agricultural &amp; Biological Engineering University of Florida P.O. Box 110570 Gainesville FL 32611 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cynthia",
+        "family": "Rosenzweig",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Climate Impacts Group NASA Goddard Institute for Space Studies 2880 Broadway New York NY 10025 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alex C.",
+        "family": "Ruane",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Climate Impacts Group NASA Goddard Institute for Space Studies 2880 Broadway New York NY 10025 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Myriam",
+        "family": "Adam",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "UMR AGAP/PAM CIRAD Av. Agropolis Montpellier France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christian",
+        "family": "Baron",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "CIRAD UMR TETIS 500 rue J\u2010F. Breton Montpellier F\u201034093 France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bruno",
+        "family": "Basso",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Geological Sciences Michigan State University East Lansing MI USA"
+          },
+          {
+            "name": "Department Crop Systems, Forestry and Environmental Sciences University of Basilicata Potenza Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christian",
+        "family": "Biernath",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute f\u00fcr Boden\u00f6kologie Helmholtz Zentrum M\u00fcnchen Ingolst\u00e4dter Landstra\u00dfe 1 D\u201085764 Neuherberg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hendrik",
+        "family": "Boogaard",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Centre for Geo\u2010Information Alterra P.O. Box 47 Wageningen 6700AA The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sjaak",
+        "family": "Conijn",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "WUR\u2010Plant Research International Wageningen University and Research Centre P.O. Box 16 6700AA Wageningen The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marc",
+        "family": "Corbeels",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "CIRAD\u2010Annual Cropping Systems C/O Embrapa\u2010Cerrados Km 18, BR 020 \u2010 Rodovia Bras\u00edlia/Fortaleza, CP 08223, CEP 73310\u2010970 Planaltina DF Brazil"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Delphine",
+        "family": "Deryng",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Tyndall Centre for Climate Change research and School of Environmental Sciences University of East Anglia Norwich NR4 7TJ UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giacomo",
+        "family": "De Sanctis",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Unit\u00e9 AGROCLIM INRA Domaine st Paul Site Agroparc Avignon Cedex 9 Avignon 84914 France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sebastian",
+        "family": "Gayler",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Water &amp; Earth System Science (WESS) Competence Cluster c/o University of T\u00fcbingen T\u00fcbingen 72074 Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Patricio",
+        "family": "Grassini",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Agronomy and Horticulture University of Nebraska\u2010Lincoln 178 Keim Hall\u2010East Campus Lincoln NE 68503\u20100915 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jerry",
+        "family": "Hatfield",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "USDA\u2010ARS National Soil Tilth Laboratory for Agriculture and the Environment 2110 University Boulevard Ames IA 50011 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Steven",
+        "family": "Hoek",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Centre for Geo\u2010Information Alterra P.O. Box 47 Wageningen 6700AA The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cesar",
+        "family": "Izaurralde",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Pacific Northwest National Laboratory and University of Maryland 5825 University Research Court Suite 3500 College Park MD 20740 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Raymond",
+        "family": "Jongschaap",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "WUR\u2010Plant Research International Wageningen University and Research Centre P.O. Box 16 6700AA Wageningen The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Armen R.",
+        "family": "Kemanian",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Plant Science The Pennsylvania State University 247 Agricultural Sciences and Industries Building University Park PA 16802 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "K. Christian",
+        "family": "Kersebaum",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Landscape Systems Analysis ZALF Leibniz\u2010Centre for Agricultural Landscape Research Eberswalder Str. 84 D\u201015374 Muencheberg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Soo\u2010Hyung",
+        "family": "Kim",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Environmental and Forest Sciences University of Washington Seattle WA 98195\u20104115 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Naresh S.",
+        "family": "Kumar",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Indian Agricultural Research Institute Centre for Environment Science and Climate Resilient Agriculture New Delhi 110012 India"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Makowski",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Unit\u00e9 d'Agronomie INRA\u2010AgroParisTech BP 01 Thiverval\u2010Grignon 78850 France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christoph",
+        "family": "M\u00fcller",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Potsdam Institute for Climate Impact Research Telegraphenberg A 31 P.O. Box 60 12 03 D\u201014412 Potsdam Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Claas",
+        "family": "Nendel",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Landscape Systems Analysis ZALF Leibniz\u2010Centre for Agricultural Landscape Research Eberswalder Str. 84 D\u201015374 Muencheberg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Eckart",
+        "family": "Priesack",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute f\u00fcr Boden\u00f6kologie Helmholtz Zentrum M\u00fcnchen Ingolst\u00e4dter Landstra\u00dfe 1 D\u201085764 Neuherberg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maria Virginia",
+        "family": "Pravia",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Plant Science The Pennsylvania State University 247 Agricultural Sciences and Industries Building University Park PA 16802 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Federico",
+        "family": "Sau",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department Producci\u00f3n Vegetal, Fitotecnia University Polit\u00e9cnica of Madrid Madrid 28040 Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Iurii",
+        "family": "Shcherbak",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Geological Sciences Michigan State University East Lansing MI USA"
+          },
+          {
+            "name": "Department Crop Systems, Forestry and Environmental Sciences University of Basilicata Potenza Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fulu",
+        "family": "Tao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Geographical Sciences and Natural Resources Research Chinese Academy of Sciences Beijing 100101 China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Edmar",
+        "family": "Teixeira",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Sustainable Production The New Zealand Institute for Plant &amp; Food Research Limited Lincoln Canterbury New Zealand"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dennis",
+        "family": "Timlin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Crop Systems and Global Change Laboratory USDA/ARS 10300 Baltimore avenue BLDG 001 BARC\u2010WEST Beltsville 20705\u20102350 MD USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Katharina",
+        "family": "Waha",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Indian Agricultural Research Institute Centre for Environment Science and Climate Resilient Agriculture New Delhi 110012 India"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "key": "maiorano2017",
+    "doi": "10.1016/j.fcr.2016.05.001",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.fcr.2016.05.001",
+    "title": [
+      "Crop model improvement reduces the uncertainty of the response to temperature of multi-model ensembles"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2017,
+          2
+        ]
+      ]
+    },
+    "volume": "202",
+    "page": "5-20",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-0497-9303",
+        "authenticated-orcid": false,
+        "given": "Andrea",
+        "family": "Maiorano",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pierre",
+        "family": "Martre",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Senthold",
+        "family": "Asseng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Ewert",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9491-3550",
+        "authenticated-orcid": false,
+        "given": "Christoph",
+        "family": "M\u00fcller",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Reimund P.",
+        "family": "R\u00f6tter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alex C.",
+        "family": "Ruane",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mikhail A.",
+        "family": "Semenov",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel",
+        "family": "Wallach",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Enli",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Phillip D.",
+        "family": "Alderman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Belay T.",
+        "family": "Kassie",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christian",
+        "family": "Biernath",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bruno",
+        "family": "Basso",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Davide",
+        "family": "Cammarano",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew J.",
+        "family": "Challinor",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jordi",
+        "family": "Doltra",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Benjamin",
+        "family": "Dumont",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ehsan Eyshi",
+        "family": "Rezaei",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sebastian",
+        "family": "Gayler",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kurt Christian",
+        "family": "Kersebaum",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bruce A.",
+        "family": "Kimball",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ann-Kristin",
+        "family": "Koehler",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bing",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Garry J.",
+        "family": "O\u2019Leary",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J\u00f8rgen E.",
+        "family": "Olesen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael J.",
+        "family": "Ottman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Eckart",
+        "family": "Priesack",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Matthew",
+        "family": "Reynolds",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pierre",
+        "family": "Stratonovitch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thilo",
+        "family": "Streck",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Peter J.",
+        "family": "Thorburn",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Katharina",
+        "family": "Waha",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gerard W.",
+        "family": "Wall",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jeffrey W.",
+        "family": "White",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhigan",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yan",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "status": "verified"
+  }
+]

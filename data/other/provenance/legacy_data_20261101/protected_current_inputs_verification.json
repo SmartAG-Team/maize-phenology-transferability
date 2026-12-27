@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "protected_current_input_directories": [
+    "data/phen_ob/iowa_beta_qc_20261029/",
+    "data/phen_ob/dwd_c2d2_iowa_qc_20261029/",
+    "data/weather/iowa_beta_qc_20261029/"
+  ],
+  "recorded_files_verified": 186,
+  "recorded_bytes_verified": 392764656,
+  "all_sizes_and_sha256_unchanged": true
+}

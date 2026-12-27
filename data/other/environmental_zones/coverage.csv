@@ -1,0 +1,11 @@
+en_zone_status,en_zone,en_zone_name,weather_cells
+assigned,ALS,Alpine South,52
+assigned,ATC,Atlantic Central,675
+assigned,ATN,Atlantic North,654
+assigned,CON,Continental,1679
+assigned,LUS,Lusitanian,175
+assigned,MDM,Mediterranean Mountains,124
+assigned,MDN,Mediterranean North,352
+assigned,MDS,Mediterranean South,140
+assigned,NEM,Nemoral,16
+assigned,PAN,Pannonian,416

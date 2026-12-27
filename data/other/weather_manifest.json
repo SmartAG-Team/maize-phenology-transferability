@@ -1,0 +1,72 @@
+{
+  "complete": true,
+  "files": {
+    "historical": {
+      "path": "data/weather/historical.h5",
+      "bytes": 777454741,
+      "sha256": "e6ead62b5255219d71ba92b785b2bb3d4fe4e4b3a1d71d26a4f0bafdd54cb574",
+      "first_date": "1981-01-01",
+      "last_date": "2026-05-22",
+      "days": 16578,
+      "temperature_shape": [
+        4285,
+        16578,
+        2
+      ],
+      "primary_period": "1981-01-01/2025-12-31",
+      "continuation": "2026 days required by the existing 367-day planting windows"
+    },
+    "baseline": {
+      "path": "data/weather/baseline.h5",
+      "bytes": 663416019,
+      "sha256": "8a4af9a6b9058a7e2bca9f3d74a8b85a40ecf082b4abce55b33e129d560f7375",
+      "first_date": "1995-01-01",
+      "last_date": "2015-12-31",
+      "days": 7670,
+      "temperature_shape": [
+        5,
+        1835,
+        7670,
+        2
+      ],
+      "primary_period": "1995-01-01/2014-12-31",
+      "continuation": "2015 uses SSP2-4.5; these days are not historical experiment data"
+    },
+    "ssp": {
+      "path": "data/weather/ssp.h5",
+      "bytes": 1320982746,
+      "sha256": "0d3898487f2884f877d396997ed585ed8ba583a1ead3c4745a5263322a48cedd",
+      "first_date": "2041-01-01",
+      "last_date": "2061-12-31",
+      "days": 7670,
+      "temperature_shape": [
+        5,
+        2,
+        1835,
+        7670,
+        2
+      ],
+      "primary_period": "2041-01-01/2060-12-31",
+      "continuation": "2061 continues the same SSP pathway"
+    }
+  },
+  "original_climate_years_verified": 315,
+  "original_historical_cell_days_verified": 19401284,
+  "model_weather_days_verified": 19468983,
+  "sites": 4530,
+  "historical_cells": 4285,
+  "historical_days": 16578,
+  "historical_cell_day_records": 71036730,
+  "historical_site_day_records": 75098340,
+  "historical_added_cell_day_records": 51635446,
+  "original_native_cache_sha256": "5cd1cc5528e83f4df7d154de223fd44fc369cee857616f1b215e1e196c8b5fb5",
+  "schema": "maize_weather_manifest_v1",
+  "original_provider_values_unchanged": true,
+  "all_weather_days_finite": true,
+  "historical_collection": "ECMWF/ERA5_LAND/DAILY_AGGR",
+  "climate_collection": "NASA/GDDP-CMIP6",
+  "historical_original_values": "Existing finite source values preserved; only previously absent cell-days acquired",
+  "temperature_units": "degree_Celsius",
+  "date_units": "days since 1970-01-01",
+  "original_archive": "data/other/provenance/weather_consolidation_20261101/source.zip"
+}

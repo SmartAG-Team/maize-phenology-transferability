@@ -1,0 +1,26 @@
+{
+  "command": "MPLBACKEND=Agg OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m pytest -q",
+  "passed": 228,
+  "failed": 3,
+  "elapsed_seconds": 99.81,
+  "failures": [
+    "code/tests/test_model_simulation_layout.py::test_all_saved_fits_match_the_reference_after_reorganization",
+    "code/tests/test_model_weights.py::test_all_published_checkpoints_reproduce_original_predictions",
+    "code/tests/test_simulation_workflows.py::test_historical_workflow_calls_its_model_and_matches_saved_dates[transformer-thermal_transformer]"
+  ],
+  "failure_pattern": "Transformer float32 differences against byte-exact reference predictions; max absolute differences 3.0517578e-05 and 5.722046e-05. No missing historical-file failures.",
+  "concurrent_parent_edits": true,
+  "follow_up": "Parent will run the final complete suite with JOINT_EUROPE_DEVICE=cpu after shared tables and canonical paper paths are finalized.",
+  "normal_environment_recheck": {
+    "failed": 3,
+    "elapsed_seconds": 8.64,
+    "hypothesis_thread_overrides_not_supported": true
+  },
+  "device_diagnostic": "Changing only JOINT_EUROPE_DEVICE=cpu resolves all three numerical regression failures. The default device on this Mac is MPS; the fixed prediction reference requires CPU for byte-level comparison.",
+  "cpu_device_recheck": {
+    "command": "JOINT_EUROPE_DEVICE=cpu .venv/bin/python -m pytest <the same three failing tests> -q",
+    "passed": 3,
+    "failed": 0,
+    "elapsed_seconds": 12.69
+  }
+}

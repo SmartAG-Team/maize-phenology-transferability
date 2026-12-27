@@ -1,0 +1,81 @@
+{
+  "dataset_title": "The Environmental Stratification of Europe",
+  "dataset_creator": "Metzger, Marc J.",
+  "dataset_year": 2018,
+  "version": "EnSv8",
+  "version_readme_date": "2009-01-15",
+  "dataset_doi": "https://doi.org/10.7488/ds/2356",
+  "dataset_citation": "Metzger, Marc J. (2018). The Environmental Stratification of Europe [dataset]. University of Edinburgh. https://doi.org/10.7488/ds/2356.",
+  "method_doi": "https://doi.org/10.1111/j.1466-822X.2005.00190.x",
+  "repository_item": "https://datashare.ed.ac.uk/items/fbb099c2-c083-408a-beeb-57e63f0be132/full",
+  "download_url": "https://datashare.ed.ac.uk/bitstreams/f77b7b56-58a3-4d77-aa72-b8cf4b648a4f/download",
+  "license": "Creative Commons Attribution 4.0 International Public License",
+  "license_evidence": "dc.rights in metadata.html; license.txt is the separate depositor agreement",
+  "nominal_spatial_resolution_m": 1000,
+  "zone_count": 13,
+  "stratum_count": 84,
+  "source_crs": "EPSG:3035 (ETRS89 / LAEA Europe)",
+  "point_crs": "EPSG:4326",
+  "archive_md5": "9eb7338d8ead90b086f2cf1de4507cf8",
+  "archive_sha256": "40864992e6815cbcb616e93ffe394ac338634614a41ea5856473ce7e4c5cbf96",
+  "input_cells_sha256": "c30f7a78530115652183d354921e4e15546e134997bf7b7533d25f89b9b7e733",
+  "reference_cells": 4283,
+  "assigned_cells": 4283,
+  "directly_covered_cells": 4282,
+  "nearest_polygon_cells": 1,
+  "nearest_polygon_records": [
+    {
+      "weather_cell": "1886_353",
+      "weather_latitude": 54.7,
+      "weather_longitude": 8.6,
+      "en_zone": "ATN",
+      "en_stratum": "ATN4",
+      "en_zone_original_status": "no_coverage",
+      "en_zone_distance_m": 282.1155223939568
+    }
+  ],
+  "status_counts": {
+    "assigned": 4283
+  },
+  "assignment": "Exact polygon covers of weather-cell center; valid uncovered centers assigned to the nearest EnZ polygon by EPSG:3035 distance and then nearest EnS polygon within that zone. Original coverage status, assignment method and distance retained. Ties use zone/stratum ID; ambiguous covered boundaries remain explicit.",
+  "scope": "Post-hoc geographical stratification; existing MAT zone retained; no refitting.",
+  "geometry_processing": "shapely.make_valid for invalid original rings; area changes recorded; raw and repaired polygon covers required to agree at every input point.",
+  "known_source_updates": "v8 reprojects/resamples to EEA 1-km grid, adjusts coast to CLC/LEAC, and adds Cyprus; official readme retained.",
+  "software": {
+    "pyproj": "3.8.0",
+    "pyshp": "3.1.6",
+    "shapely": "2.2.0",
+    "pandas": "3.0.6"
+  },
+  "generated_utc": "2026-10-29T06:14:08.050527+00:00",
+  "raw_files": {
+    "EnSv8/EnSv8/ens_v8.dbf": "918615228514b3ba0b73fd487530e991c4ba4746146491b68c714b422082b7ec",
+    "EnSv8/EnSv8/ens_v8.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+    "EnSv8/EnSv8/ens_v8.sbn": "26ec4ab11a60e05860b5177a7895bc861af930199078cdf8f5a8bfb524fde3dd",
+    "EnSv8/EnSv8/ens_v8.sbx": "d2133b5393df26badff2b2144202ccca573c738539fbf9dcd918d8ded3eaa457",
+    "EnSv8/EnSv8/ens_v8.shp": "55f1c072445fa49d1993b373c2b6140b5aaf6503eafbe46a7fc66c6632afacb5",
+    "EnSv8/EnSv8/ens_v8.shp.xml": "8f7c659b7e51629a9106b18294f88ff631969e71d11a275b01dafd3b1d8ca612",
+    "EnSv8/EnSv8/ens_v8.shx": "8497c4f6836f972125926a527dccbe473c4dd9062e6f2a6584540d796a09a525",
+    "EnSv8/EnSv8/enz.avl": "6d7c5583e704efebad26c39ecc28ebc970fde38da0388ed8b38f668e0e5f09f7",
+    "EnSv8/EnSv8/enz_v8.dbf": "f577fea6b79652feb246d296dbe6210b016a7f70e7d00d19b33e354ff0c53d68",
+    "EnSv8/EnSv8/enz_v8.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+    "EnSv8/EnSv8/enz_v8.sbn": "04491fcf68d6bf9cf8649b5026f5df95e9f8c555779e6c1c06c84a7df5707404",
+    "EnSv8/EnSv8/enz_v8.sbx": "9e56a54cc52e69666c8d33b8f874b8601bd070431ab0de2e3741c46d3c31cec5",
+    "EnSv8/EnSv8/enz_v8.shp": "3a1f03417627d30fff71208030461a6cb7b83b7056c401f9ec1a495ef9b9b3bb",
+    "EnSv8/EnSv8/enz_v8.shp.xml": "8c51099f16fa15bc6dc7f3144c4ec4466b51635be6d12a0002463ccb178d6228",
+    "EnSv8/EnSv8/enz_v8.shx": "90cdccf18e7a87cf83d815b39a7a2bfc7301042d2e4a7e2375afa8fe9ff32874",
+    "EnSv8/EnSv8/readme_EnSv8.pdf": "37d86d18bcc5e87c5199a0c15bdb5c6b30aa68a442cc89738c3ec8a2ec1d6c68",
+    "EnSv8.zip": "40864992e6815cbcb616e93ffe394ac338634614a41ea5856473ce7e4c5cbf96",
+    "README.md": "e5d765cf8e804e228bc77cdf28a4cc56c0a1fa7ada58ab4540c62e330ee7dd01",
+    "depositor_license.txt": "033dc7e86160c22b0b6aeede5d6dc8ae76560981bfa2e99d3422992cc5c634e8",
+    "metadata.html": "9f3ebcc650f4d5cdfe45900b86c5abc209b392003ab433882ec7d4092064d6f5",
+    "readme_EnSv8.txt": "7a622bdfe1e559f179b3cce240ecea7e65542a9f5eae0cdfb2fa1baa2e850c30"
+  },
+  "derived_files": {
+    "README.md": "f2e7082d0e9153d74b1fb1d3237325950e24ec28c854c8d1d9f7b5acc9409d6c",
+    "coverage.csv": "7c81d8a6dc6b53234f710c01f0df84848228748e2deddf3e074360a4252b99ac",
+    "geometry_audit.json": "3b66f2054d87257ffbe029b1e6a1b835971246e48638a9fe810eab856cb9b92e",
+    "reference_cell_en_zones.csv": "185821a2729a3ee3b41a88277ff23f49e135e9b36e32af39ecae7c08e3386a21",
+    "zone_catalog.csv": "13ce41cf8fdea0942592b86c2abf3d725fbf27cf524842095ac0420e5e04b78a"
+  }
+}

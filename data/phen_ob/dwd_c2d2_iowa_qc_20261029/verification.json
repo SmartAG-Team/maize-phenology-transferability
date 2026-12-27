@@ -1,0 +1,158 @@
+{
+  "complete": true,
+  "source_rows": 172770,
+  "revision": "source_calendar_exclusions_20261029",
+  "combined_observations": 231954,
+  "counts_by_source": {
+    "DWD": 191941,
+    "C2D2": 40013
+  },
+  "observations_before_first_stage_rule": 264292,
+  "observations_after_first_stage_rule": 239398,
+  "excluded_stages": [
+    "POST",
+    "PRE",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18"
+  ],
+  "excluded_first_stage_records": 7012,
+  "excluded_first_stage_records_by_source": {
+    "C2D2": 7012
+  },
+  "retained_stage_rule": "VE, V1–V9, VT and R1–R6; PRE, POST and V10–V18 excluded after chronology and earliest-date selection",
+  "sowing_date_window": "1 March–31 July, inclusive, using month and day in the recorded year",
+  "sowing_date_window_role": "Study quality-control window, not a universal European agronomic limit",
+  "excluded_sowing_date_records": 418,
+  "excluded_sowing_date_records_by_source": {
+    "C2D2": 418
+  },
+  "unknown_sowing_date_rule": "Retain stage observations with missing planting dates; omit them from sowing-date distributions",
+  "repeated_stages_removed_by_source": {
+    "DWD": 15384,
+    "C2D2": 9510
+  },
+  "first_stage_rule": "Earliest observation_date per source/site/year/derived Iowa stage, after monotonic conversion",
+  "c2d2_dated_source_stage_rows": 116751,
+  "c2d2_daily_observations": 56967,
+  "c2d2_undated_stage_rows": 3466,
+  "c2d2_planting_context_rows": 23055,
+  "c2d2_no_usable_stage_rows": 29498,
+  "c2d2_daily_source_priority": {
+    "CropStageMeanEvalRaw": 31530,
+    "CropStageMaxEvalFinal": 17748,
+    "CropStageAppFinal": 6325,
+    "CropStageMajorEvalFinal": 830,
+    "CropStageMaxEvalRaw": 275,
+    "CropStageMaxEval2Final": 246,
+    "CropStageAtAppRaw": 11,
+    "GSFinal": 2
+  },
+  "c2d2_source_metadata_recovered": {
+    "location_recovered_from_group": 206,
+    "planting_recovered_from_group": 204,
+    "cultivar_recovered_from_group": 365
+  },
+  "monotonic_adjusted_by_source": {
+    "DWD": 390,
+    "C2D2": 3671
+  },
+  "missing_coordinates_by_source": {
+    "C2D2": 10387,
+    "DWD": 0
+  },
+  "c2d2_missing_planting_dates": 871,
+  "c2d2_outside_367_day_window": 2367,
+  "stages": {
+    "VE": 42115,
+    "VT": 36417,
+    "V6": 29887,
+    "R1": 29833,
+    "R3": 25747,
+    "R4": 23469,
+    "R6": 20993,
+    "V8": 3630,
+    "V4": 3557,
+    "V5": 3091,
+    "V7": 2943,
+    "V9": 2825,
+    "V3": 2609,
+    "V2": 2389,
+    "V1": 1133,
+    "R5": 684,
+    "R2": 632
+  },
+  "monotonic_rule": "Nondecreasing cumulative maximum within source/site/year/planting-date sequence, followed by earliest-stage retention per source/site/year",
+  "daily_rule": "C2D2: lowest source-priority number, then highest point score; DWD: all onset-date records retained",
+  "coordinate_note": "C2D2 coordinates are reported 10-km cell centres; missing coordinates retained",
+  "calendar_note": "Original dates remain in the parent audit. Known sowing dates outside March–July and identified stage–calendar conflicts are excluded; no dates are reassigned.",
+  "conversion_note": "All Iowa labels are flagged derived point proxies, not newly observed leaf collars or female silking",
+  "boundary_states": "PRE and POST remain in the audit only; the final table excludes both boundary states and V10–V18",
+  "sources": {
+    "Iowa State University": "https://crops.extension.iastate.edu/encyclopedia/corn-growth-stages",
+    "ARVALIS comparison of ARVALIS, BBCH and Iowa scales": "https://www.arvalis.fr/file-download/download/public/256985",
+    "DWD observation criteria": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+    "JKI official BBCH e-paper": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20en/page.pdf",
+    "JKI BBCH monograph": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00010428/BBCH-Skala_en.pdf"
+  },
+  "input_sha256": {
+    "data/raw/c2d2/c2d2_maize_processed_native.csv.gz": "71b3e03f1d195eb4b80e8f0b185bdedb247f7b5ccc309d16af4ce792dc1077de",
+    "data/results/joint_europe_20261027/data/dates.csv.gz": "f30eca6d4191d8c75c41a99699111d8b8e7a238e1ca5151163e5752dd142be3b",
+    "data/results/joint_europe_20261027/data/units.csv.gz": "e9909cde866978d7e09d3778b9a3976876c3c86d6bfca7b3ef64a0d7151c555a"
+  },
+  "code_sha256": "f5417e1294acf2efeca109a71ad7904ecdb151bfc010e6bb4592bdd99d97ed93",
+  "crosswalk_code_sha256": "58467b8e7d4fdbf2f22c2c2f4ea57b61d757b6f7fa0feac10b459370f7e2db67",
+  "output_sha256": {
+    "stage_exclusions.csv.gz": "a8093380ec74117d357e124c39f6c02400b80f4a27a17c5faa65b64d78d2ed9c",
+    "observation_audit.csv.gz": "741fbf837b4ae1c0bc26f48ec12fe820f60020e1296a2274adc71077635ad411",
+    "phenology_observations.xlsx": "5749df61a033dce56969b1b16d24be9978f2cc292a811aa185bc79d5b7a8f917",
+    "c2d2_source_audit.csv.gz": "c61693a0ed017779c395d3ec8ea929ea59a4c461b2c8e54b9c1fa7543a382d5e",
+    "c2d2_observations.csv": "411696c4bee0433727d1b95f5abaa2cec439ff0566de975beeb80cfcf12184a4",
+    "bbch_iowa_crosswalk.csv": "ee25ae448d274f43a8397c413233880cd60e59962da51bd126871bc66efe30f9",
+    "excluded_sowing_dates.csv.gz": "f88f81478a52267ccceff9e01b08f78fb43c84cdc9165ff8202f6320ab2cba31",
+    "c2d2_unresolved_stages.csv.gz": "37cb3a245c61877895a3de646c8518deb726f6e920f5d404f8f82aad72780955",
+    "repeated_stages_removed.csv.gz": "db36f9fb493c815597bc9c235f60fb6dce3ffb0c874038da0153a3bcbf111197",
+    "crosswalk_references.json": "97dce0a9f932d3bc75b02ed0a8f06623c2cf1b92d8712bc0fce773f7f32b9c5f",
+    "README.md": "ef09da00c9651dbdcca51dd427ca831aa3476ad4a6691da8654c2248beb1f300",
+    "c2d2_daily_audit.csv.gz": "3befb328557e949b0476cfa8f5ddce245ab3698e5a8160e5c4dee1152d32f80d",
+    "excluded_calendar_records.csv": "2cd8db9ad4dc0efd2afbc5ae00042832c6302fc6eb6d060b414d001a9be69cee",
+    "dwd_stage_audit.csv.gz": "d2b7940c091269d6ec5a2e63c28e8ea0d33acb6fa1d97f943f80c153693e558b",
+    "phenology_observations.csv": "6e08a402e4ea7392967691327aa75868e349fb5ebab668c822a3bd892f063b7a"
+  },
+  "previous_source_verification_sha256": "d59c6670fce2433cc93a28a06920696971ab7ef9327dc83ba0cef02dfefd212f",
+  "calendar_qc_code_sha256": "f8d543b6f7f26d3f573a0170671c5831d6766f76355869b4be7c5f707c361176",
+  "calendar_exclusions": 14,
+  "calendar_exclusions_by_stage": {
+    "R5": 9,
+    "V4": 4,
+    "V6": 1
+  },
+  "calendar_exclusions_by_reason": {
+    "provider_planting_year_shift_calendar_conflict": 12,
+    "R5_assessment_13_days_after_sowing": 2
+  },
+  "excluded_native_ids": [
+    632534,
+    632539,
+    633259,
+    633260,
+    635499,
+    665984,
+    2515976,
+    2515977,
+    2515978,
+    2515979,
+    2515980,
+    2515981,
+    2515982,
+    2515983
+  ],
+  "calendar_rule": "Exclude diagnosed native source identifiers: nine R5 records and five linked vegetative records with the same invalid calendar context. Selection is independent of model errors.",
+  "observations_after_calendar_qc": 231954
+}

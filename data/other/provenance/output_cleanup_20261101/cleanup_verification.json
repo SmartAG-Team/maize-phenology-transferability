@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "removed_files": 17364,
+  "removed_symlinks": 48,
+  "previous_output_bytes": 38378723116,
+  "retained_archive_bytes": 645374996,
+  "preserved_files": 3912,
+  "output_files_remaining": [
+    "README.md"
+  ],
+  "approximate_net_bytes_released": 37727246367
+}

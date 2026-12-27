@@ -1,0 +1,18 @@
+[
+  {
+    "file": "tan2024_crossref.json",
+    "url": "https://api.crossref.org/works/10.1016/j.agrformet.2024.110167",
+    "status": 200,
+    "bytes": 36493
+  },
+  {
+    "file": "zhao2015_crossref.json",
+    "url": "https://api.crossref.org/works/10.1016/j.agrformet.2014.09.026",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "file": "tan2024.pdf",
+    "url": "https://agrivy.oss-cn-zhangjiakou.aliyuncs.com/papers_agrivy/webfiles/papers/2024-AFM-110167.pdf",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

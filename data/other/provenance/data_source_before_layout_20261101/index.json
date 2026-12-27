@@ -1,0 +1,22 @@
+{
+  "archive": "source.zip",
+  "archive_sha256": "5ebc3f080032ae50e8f2bc6f26299d121b26fe15b4567f1a872c9bed19dbb402",
+  "files": {
+    "data/simulation_results/iowa_site_diagnostics_20261031/diagnose.py": "dfa8eb3039e6dbc5c00e3f38eb0eb99d5b104a118b4a7c3c9b2359638e238edb",
+    "data/simulation_results/iowa_site_diagnostics_20261031/terrain.py": "5fce6a7e9002e9cabee9d908901d327fe44d4325c322b8b83770ebaacc9e0bd9",
+    "data/simulation_results/iowa_site_diagnostics_20261031/terrain_analysis.py": "a67001eece35f12d5772be8e6739ac1cba40531ca72bfb0fa25395f8bca6d178",
+    "data/simulation_results/iowa_site_diagnostics_20261031/terrain_check.py": "05b62e84cc5d359465b35b43ab81b5de3b06df6745b1214845bff52d72bd5b6e",
+    "data/simulation_results/iowa_stage_20261028/provenance/initial_budget_policy/learning.py": "2b5b2935a05fd3602a01ae579d30394ceb774760dfae31efab1709934c8398ea",
+    "data/simulation_results/iowa_stage_20261028/provenance/initial_budget_policy/run.py": "a941001b333ddad26041161810497b7b7040498259c9aa6f145a1336c32ba659",
+    "data/simulation_results/joint_europe_20261027/input_audit/audit.py": "500936ec9b4e30c381e4f069b046a012bf9d05ceef9fa389a96357eccb6deb95",
+    "data/simulation_results/joint_europe_20261027/input_audit/prepare_units.py": "94546790c626e92e7cc9a54b81adcdd0c351422728b0f5f6fb74ddfc0e09feb0",
+    "data/simulation_results/joint_europe_20261027/provenance/date_only_migration/learning.py": "4115b3d3e3ac2f0d2d88eb3c2ea07502a59ac0c25638f2825f1f0f68455971b9",
+    "data/simulation_results/joint_europe_20261027/provenance/date_only_migration/verification_code/migrate_date_baseline.py": "4c41fe9f7b3a0ca83d83eeea653b1e0e0a5627950ab2a92cef5f270e1569dd65",
+    "data/simulation_results/joint_europe_20261027/provenance/date_only_migration/verify.py": "fd6f147b629807f93a2cbd9d4c3d6be0ef7be07c8b9549b249d7dd065b5156e4",
+    "data/simulation_results/joint_europe_20261027/provenance/european_zoning_20261028/original_manuscript_inputs/build_content.py": "89672bd4a81ae7e6d0ef9f7e5a5d80f42f562980707e1b6c071c1f294b6f76ff",
+    "data/simulation_results/phenology_exploration_20261023/year_matched/development_code/diagnostics_unequal_inputs.py": "14b8b95ec7b0ee9a312a64da7f99016d3626da8e26acd25ebd411d9fb081fa1c",
+    "data/simulation_results/phenology_exploration_20261023/year_matched/development_code/local_extensions_unequal_inputs.py": "5b8191b0cc7dbdaa8b11efaa174b7df12590611e0b7c0055329c7592f78451c6",
+    "data/simulation_results/phenology_exploration_20261023/year_matched/development_code/neural_unequal_inputs.py": "7851d7ce4c8c31fb336ce3183946291dc06c321c7e89df1814d72d10ad5e067e",
+    "data/weather/joint_europe_20261027/primary_acquisition_code.py": "05a82aabc15881478d5fca07c80137cdf84f366764db214d1d0a84ec2f6d50c0"
+  }
+}

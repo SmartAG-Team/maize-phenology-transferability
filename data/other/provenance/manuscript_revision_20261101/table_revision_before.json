@@ -1,0 +1,482 @@
+{
+  "main_tables": [
+    {
+      "caption": "Table 1. Observation definitions in the shared stage table. DWD criteria define stage-date targets. C2D2 entries are selected point stages at dated application or evaluation growth stage assessments, using the maximum-first rule. All Iowa assignments are approximate proxies. Initial assignments precede chronological cumulative maxima, which can promote individual records.",
+      "headers": [
+        "Initial Iowa category",
+        "DWD",
+        "C2D2"
+      ],
+      "rows": [
+        [
+          "VE",
+          "BBCH 10: Emergence: emerging plants approximately 1 cm high; provider code 10 is distinct from the BBCH 09 anchor.",
+          "Point category at a dated growth stage assessment"
+        ],
+        [
+          "V6",
+          "BBCH 31: First detectable aboveground stem node in approximately half of the stand; approximately the sixth leaf-bearing node, with exact collar count unconfirmed.",
+          "Point category at a dated growth stage assessment"
+        ],
+        [
+          "VT",
+          "BBCH 53: Tassel tip visible in approximately half of the stand; full tassel emergence is unconfirmed.",
+          "Point category at a dated growth stage assessment"
+        ],
+        [
+          "R1",
+          "BBCH 61: Male flowering starts in approximately 5% of plants; female silking is unconfirmed.",
+          "Point category at a dated growth stage assessment"
+        ],
+        [
+          "R3",
+          "BBCH 75: Provider milk-stage criterion for kernels in the middle of the ear.",
+          "Point category at a dated growth stage assessment"
+        ],
+        [
+          "R4",
+          "BBCH 83: Provider early-dough criterion, distinct from full dough development.",
+          "Point category at a dated growth stage assessment"
+        ],
+        [
+          "R6",
+          "BBCH 87: Kernels hard externally and doughy internally, with a visible black point at the base; middle-ear kernels in approximately half of plants.",
+          "Point category at a dated growth stage assessment"
+        ],
+        [
+          "V1, V2, V3, V4, V5, V7, V8, V9, R2, R5",
+          "No stage-date target.",
+          "Point categories at dated growth stage assessments"
+        ]
+      ],
+      "after_section": "2.2. Phenological observations and stage conversion",
+      "column_widths_cm": [
+        2.7,
+        8.6,
+        4.7
+      ]
+    },
+    {
+      "caption": "Table 2. Calibration and test separation. Each split fits one model per family on its calibration samples. Internal calibration groups select settings before final refitting; test observations remain excluded.",
+      "headers": [
+        "Design",
+        "Calibration restriction",
+        "Test interpretation"
+      ],
+      "rows": [
+        [
+          "Random; five folds",
+          "Whole location–years and connected trial groups kept together",
+          "New sequences within the sampled network"
+        ],
+        [
+          "Spatial; five folds",
+          "50-km target blocks; all target years and a 25-km calibration exclusion buffer withheld",
+          "New locations beyond nearby calibration cells"
+        ],
+        [
+          "Temporal; 2011 cutoff",
+          "Planting years, observation dates and fitting weather before 1 January 2011",
+          "Planting years from 2011 onward; historical local records allowed"
+        ]
+      ],
+      "after_section": "2.6. Validation designs",
+      "column_widths_cm": [
+        3.0,
+        7.0,
+        6.0
+      ]
+    }
+  ],
+  "supplementary_tables": [
+    {
+      "caption": "Table S1. Individual retained BBCH-to-Iowa point assignments before chronological cumulative maxima. All assignments retain their conversion flags; the complete dictionary also records excluded states. Chronological processing can promote an individual record above its initial category. Leaf, stem-node, tassel and flowering proxies do not establish identical biological criteria.",
+      "headers": [
+        "Original BBCH code",
+        "Retained Iowa category",
+        "Interpretation and limits"
+      ],
+      "rows": [
+        [
+          "09",
+          "VE",
+          "Coleoptile penetrates the soil surface; approximate VE point; provider timing criteria differ."
+        ],
+        [
+          "10",
+          "VE",
+          "First leaf emerges through coleoptile; approximate VE point; provider timing criteria differ."
+        ],
+        [
+          "11",
+          "V1",
+          "First leaf unfolded; approximate collar correspondence."
+        ],
+        [
+          "12",
+          "V2",
+          "Two leaves unfolded; approximate collar correspondence."
+        ],
+        [
+          "13",
+          "V3",
+          "Three leaves unfolded; approximate collar correspondence."
+        ],
+        [
+          "14",
+          "V4",
+          "Four leaves unfolded; approximate collar correspondence."
+        ],
+        [
+          "15",
+          "V5",
+          "Five leaves unfolded; approximate collar correspondence."
+        ],
+        [
+          "16",
+          "V6",
+          "Six leaves unfolded; approximate collar correspondence."
+        ],
+        [
+          "17",
+          "V7",
+          "Seven leaves unfolded; approximate collar correspondence."
+        ],
+        [
+          "18",
+          "V8",
+          "Eight leaves unfolded; approximate collar correspondence."
+        ],
+        [
+          "19",
+          "V9",
+          "Nine or more unfolded leaves; right-censored leaf count; V9 study proxy, collar stage unverified."
+        ],
+        [
+          "20",
+          "V9",
+          "Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified."
+        ],
+        [
+          "21",
+          "V9",
+          "Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified."
+        ],
+        [
+          "22",
+          "V9",
+          "Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified."
+        ],
+        [
+          "23",
+          "V9",
+          "Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified."
+        ],
+        [
+          "24",
+          "V9",
+          "Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified."
+        ],
+        [
+          "25",
+          "V9",
+          "Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified."
+        ],
+        [
+          "28",
+          "V9",
+          "Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified."
+        ],
+        [
+          "29",
+          "V9",
+          "Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified."
+        ],
+        [
+          "30",
+          "V6",
+          "Beginning of stem elongation; V6 anatomical proxy; leaf-collar stage unverified."
+        ],
+        [
+          "31",
+          "V6",
+          "First visible node, between sixth and seventh leaves; V6 anatomical proxy, collars unverified."
+        ],
+        [
+          "32",
+          "V7",
+          "Two nodes detectable; V7 anatomical proxy; leaf-collar stage unverified."
+        ],
+        [
+          "33",
+          "V8",
+          "Three nodes detectable; V8 anatomical proxy; leaf-collar stage unverified."
+        ],
+        [
+          "34",
+          "V9",
+          "Four nodes detectable; V9 anatomical proxy; leaf-collar stage unverified."
+        ],
+        [
+          "51",
+          "VT",
+          "Tassel detectable at top of stem; VT proxy; full tassel emergence unconfirmed."
+        ],
+        [
+          "52",
+          "VT",
+          "Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "53",
+          "VT",
+          "Tassel tip visible; VT proxy; full tassel emergence unconfirmed."
+        ],
+        [
+          "54",
+          "VT",
+          "Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "55",
+          "VT",
+          "Middle of tassel emergence; VT proxy; full tassel emergence unconfirmed."
+        ],
+        [
+          "56",
+          "VT",
+          "Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "57",
+          "VT",
+          "Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "58",
+          "VT",
+          "Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "59",
+          "VT",
+          "Tassel fully emerged and separated; VT proxy; full tassel emergence unconfirmed."
+        ],
+        [
+          "60",
+          "VT",
+          "Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "61",
+          "R1",
+          "Sex-specific flowering criterion; R1 point proxy; female silking onset unconfirmed."
+        ],
+        [
+          "62",
+          "R1",
+          "Nonstandard code; R1 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "63",
+          "R1",
+          "Sex-specific flowering criterion; R1 point proxy; female silking onset unconfirmed."
+        ],
+        [
+          "64",
+          "R1",
+          "Nonstandard code; R1 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "65",
+          "R1",
+          "Sex-specific flowering criterion; R1 point proxy; female silking onset unconfirmed."
+        ],
+        [
+          "66",
+          "R1",
+          "Nonstandard code; R1 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "67",
+          "R1",
+          "Sex-specific flowering criterion; R1 point proxy; female silking onset unconfirmed."
+        ],
+        [
+          "68",
+          "R1",
+          "Nonstandard code; R1 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "69",
+          "R1",
+          "Sex-specific flowering criterion; R1 point proxy; female silking onset unconfirmed."
+        ],
+        [
+          "70",
+          "R1",
+          "Nonstandard code; R1 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "71",
+          "R2",
+          "Grain development begins; approximate R2 point; provider timing criteria differ."
+        ],
+        [
+          "72",
+          "R2",
+          "Nonstandard code; R2 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "73",
+          "R3",
+          "Early milk; approximate R3 point; provider timing criteria differ."
+        ],
+        [
+          "74",
+          "R3",
+          "Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "75",
+          "R3",
+          "Milky contents in yellowish-white central kernels; approximate R3 point; provider timing criteria differ."
+        ],
+        [
+          "76",
+          "R3",
+          "Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "77",
+          "R3",
+          "Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "78",
+          "R3",
+          "Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "79",
+          "R3",
+          "Nearly all kernels reach final size; approximate R3 point; provider timing criteria differ."
+        ],
+        [
+          "80",
+          "R3",
+          "Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "81",
+          "R3",
+          "Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "82",
+          "R3",
+          "Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "83",
+          "R4",
+          "Early dough; approximate R4 point; provider timing criteria differ."
+        ],
+        [
+          "84",
+          "R4",
+          "Nonstandard code; R4 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "85",
+          "R5",
+          "Dough-stage criterion; R5 point proxy; dent formation unconfirmed."
+        ],
+        [
+          "86",
+          "R5",
+          "Nonstandard code; R5 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "87",
+          "R6",
+          "Physiological maturity; approximate R6 point; provider timing criteria differ."
+        ],
+        [
+          "88",
+          "R6",
+          "Nonstandard code; R6 imputed from neighbouring documented criteria; biological equivalence unconfirmed."
+        ],
+        [
+          "89",
+          "R6",
+          "Fully ripe kernels; R6 proxy occurs after physiological-maturity onset."
+        ]
+      ],
+      "after_section": "S2. Point-stage crosswalk and chronological processing",
+      "column_widths_cm": [
+        2.4,
+        2.8,
+        10.8
+      ]
+    },
+    {
+      "caption": "Table S2. Model calibration settings. Hyperparameter selection uses calibration data exclusively.",
+      "headers": [
+        "Component",
+        "Setting"
+      ],
+      "rows": [
+        [
+          "Thermal cardinal temperatures",
+          "Base 8 °C; optimum 30 °C; maximum 44 °C"
+        ],
+        [
+          "Beta curvature candidates",
+          "0.25, 0.5, 1, 2, 4"
+        ],
+        [
+          "Joint calibration weight",
+          "λ = 0.25; date loss scaled by 10 d"
+        ],
+        [
+          "RF and MLP baseline",
+          "Jointly calibrated beta thermal; three-fold groupwise cross-fitting of beta thermal; beta-curvature selection within the calibration data"
+        ],
+        [
+          "Optimization iterations",
+          "Thermal: 80, 160, 320 updates; zero-update initialization diagnostic only. Residual/sequence: 0, 80, 160, 320; MLP/Transformer extensions: 640, 1280, 2560"
+        ],
+        [
+          "Forest",
+          "16 trees per 40-update round; depth 6; feature fraction 0.7; up to 32768 active gradients and 8192 bootstrap rows; correction rate 0.8"
+        ],
+        [
+          "MLP",
+          "48/32 hidden units; GELU; AdamW 0.003; weight decay 0.001"
+        ],
+        [
+          "Transformer",
+          "2 layers; width 32; 4 heads; feed-forward width 64; AdamW 0.001; weight decay 0.0001"
+        ],
+        [
+          "Thermal optimization",
+          "Adam 0.008; gradient norm capped at 5"
+        ],
+        [
+          "Arrival uncertainty",
+          "Initial 2 d; range 0.5–15 d; Adam 0.025; 20–80 calibration iterations using calibration observations only"
+        ],
+        [
+          "Resampling",
+          "2,000 whole-cell draws overall; 2,000 paired; 1,000 per stage"
+        ]
+      ],
+      "after_section": "S4. Model structures, calibration and internal model selection",
+      "column_widths_cm": [
+        4.2,
+        11.8
+      ]
+    }
+  ]
+}

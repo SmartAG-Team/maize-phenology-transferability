@@ -1,0 +1,9 @@
+{
+  "archive": "before_source_balance.zip",
+  "archive_sha256": "0af50e2b2229d517b0a82771ac7a6387816dcb4d40134fc0c3c73068ab0676b4",
+  "files": {
+    "simulation/common/observations.py": "d686cff58c25e7abaa9d4f3a777e7b1a1a05b180c314e50e04e94151a4427db0",
+    "simulation/provenance.py": "fd386cf8c9e8d5b2e64e6898f3406d6ebebf3fdf8ed650fa1f59d59a766901b3",
+    "simulation/common/selection.py": "fb04fabffb3feefe4241a05830e53150582e17961b113b3c1717ac3d59aa43e3"
+  }
+}

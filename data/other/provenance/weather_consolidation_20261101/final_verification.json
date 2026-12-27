@@ -1,0 +1,39 @@
+{
+  "complete": true,
+  "active_weather_files": [
+    "data/weather/historical.h5",
+    "data/weather/baseline.h5",
+    "data/weather/ssp.h5"
+  ],
+  "complete_daily_calendars": true,
+  "all_daily_temperatures_finite": true,
+  "historical_added_cell_days": 51635446,
+  "original_climate_year_arrays_exactly_preserved": 315,
+  "fitted_model_weather_days_exactly_preserved": 19468983,
+  "original_files_archived": 790,
+  "original_archive_sha256": "fe8007fb8c10042d87d0d4984c23241532def81a3c989b45ceb8edfccf0a1e0a",
+  "regression_tests": {
+    "passed": 255,
+    "failed": 0,
+    "device": "cpu"
+  },
+  "self_contained_checkpoints_loaded_from_delivered_code_package": 55,
+  "independent_review_findings_resolved": true,
+  "frozen_release_verification": "frozen_release_verification.json",
+  "weather_manifest": "data/other/weather_manifest.json",
+  "script_audit": {
+    "complete": true,
+    "current_models_calibration_validation_historical_sensitivity_and_ssp_use_shared_stores": true,
+    "current_preparation_helpers_reuse_verified_inputs": true,
+    "csv_export_reads_consolidated_daily_data": true,
+    "current_weather_sharing_creates_no_duplicate_files": true,
+    "canonical_and_legacy_climate_arguments_use_h5_without_provider_acquisition": true,
+    "unrelated_external_datasets_never_silently_use_current_weather": true,
+    "canonical_directory_independent_ssp_verification": {
+      "climate_inputs": 315,
+      "prediction_files": 300,
+      "complete": true
+    },
+    "old_names_retained_for": "Immutable archive identities and explicitly supplied legacy inputs"
+  }
+}

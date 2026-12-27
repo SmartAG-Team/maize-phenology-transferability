@@ -1,0 +1,820 @@
+{
+  "complete": true,
+  "canonical_paper": "paper",
+  "archive": "unique_prior_copies.zip",
+  "archive_sha256": "0cbb2f5b058c0a00b8b2641cd318f83bce89c7f15136cd177e111b2f85f54d2e",
+  "files": [
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/README.md",
+      "canonical": "paper/README.md",
+      "bytes": 3556,
+      "sha256": "5534e75e060d7e20fe079537c42d1118ff5fa3b96e0aeb193e05b32648bd7631",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/abstract.docx",
+      "canonical": "paper/abstract.docx",
+      "bytes": 38392,
+      "sha256": "900a1d452688a6e5178230644d45e8add0a5b61811fcc04fcc4aa9a7b6aeba6d",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/abstract.pdf",
+      "canonical": "paper/abstract.pdf",
+      "bytes": 46879,
+      "sha256": "8e18e4b0c338ceda8cb8f1669547c58e3dc2a95758ddcae3a8d9dc34874ac8e4",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/article_content.json",
+      "canonical": "paper/article_content.json",
+      "bytes": 103832,
+      "sha256": "9bcd035233f080084d11a7c4d5e6cd10abd0666cdb3b395d38a2e499aca9cb4f",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/author_affiliations.json",
+      "canonical": "paper/author_affiliations.json",
+      "bytes": 3223,
+      "sha256": "e43819915c4a38de8d9e900699c9bebd9848e56fac9748e32cdbeab93cabaa85",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/author_contributions.docx",
+      "canonical": "paper/author_contributions.docx",
+      "bytes": 37593,
+      "sha256": "9a73a34c14c4041c16ae0ea74882ceead3875d64b5b910e7cb996368472dd5c3",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/author_contributions.pdf",
+      "canonical": "paper/author_contributions.pdf",
+      "bytes": 45110,
+      "sha256": "2ca25ad41dd8898d95118ff318e6eaae37c1344548186a75a75e015642aed533",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/author_information.docx",
+      "canonical": "paper/author_information.docx",
+      "bytes": 37384,
+      "sha256": "4a7bb01305fe7de376a2ac3fb354c4b542644208725c98ba8bcf98357dc486f8",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/author_information.pdf",
+      "canonical": "paper/author_information.pdf",
+      "bytes": 44818,
+      "sha256": "c148174bfaf0cb81f27a92c505e2d03a6afdfcb1b23515d4e62ec2819ea3e8ef",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/beta_response_evidence.json",
+      "canonical": "paper/beta_response_evidence.json",
+      "bytes": 4940,
+      "sha256": "eced7d1d69963cb46e1447972c4e2d9641b763210b93c6e0503bcb53ee0064e1",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/bundle_manifest.json",
+      "canonical": "paper/bundle_manifest.json",
+      "bytes": 11442,
+      "sha256": "e1fcbecdbc2ae819afb2ee15376c54016947080356a7824b962e49f4dc4bb90b",
+      "retention": "archived_original"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/case_study_evidence.json",
+      "canonical": "paper/case_study_evidence.json",
+      "bytes": 3510,
+      "sha256": "a4614a9c4e3d477f4347d258ca51f2998fa00adba8d6b50ebd1f8f82bbae0a78",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/claim_evidence.json",
+      "canonical": "paper/claim_evidence.json",
+      "bytes": 504618,
+      "sha256": "1fc649f69f76677ab5b8506968559e47d8bbe9bf8959ba80d50b87d1c177f00b",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/cover_letter.docx",
+      "canonical": "paper/cover_letter.docx",
+      "bytes": 38152,
+      "sha256": "72b15358161f71acc0afe619bdd19c737b5f402bd31776074986ed66e4a3b60c",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/cover_letter.pdf",
+      "canonical": "paper/cover_letter.pdf",
+      "bytes": 46257,
+      "sha256": "ec9b3c3eafc7c87d46fbb40331f121b88628e966e0e516a0c5918e08f9ce74f5",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/cover_letter_preparation.json",
+      "canonical": "paper/cover_letter_preparation.json",
+      "bytes": 663,
+      "sha256": "ef05dd6fd8e34d1b78be8cd0b4af89b4ea93984590cad883dad5e7644198867d",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/discussion_reference_verification.json",
+      "canonical": "paper/discussion_reference_verification.json",
+      "bytes": 23649,
+      "sha256": "6bcb345b43afa83924bb403ebd8095d3b722d845ba34bd628a3e3ba456350762",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/europe_exposure_evidence.json",
+      "canonical": "paper/europe_exposure_evidence.json",
+      "bytes": 3311,
+      "sha256": "e99740c35d5fbbcff64d41aad7eee2bef8c06021751d18bda8d795b6528bc196",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figure_lineage.json",
+      "canonical": "paper/figure_lineage.json",
+      "bytes": 6532,
+      "sha256": "bb0ecdee449636869102438c52babdbcb9ba5f82e1f66857284f293d584ccbec",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figure_titles.json",
+      "canonical": "paper/figure_titles.json",
+      "bytes": 905,
+      "sha256": "32ee9fd281aff9ffc34b8e5e2c4b461708bd0d7c07d595eb0049e48148b69e08",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig1.png",
+      "canonical": "paper/figures/fig1.png",
+      "bytes": 309126,
+      "sha256": "2586d845128d16789e0663d1841a85fa6094eb7b5e835dbf785db7902e01318b",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig1.xlsx",
+      "canonical": "paper/figures/fig1.xlsx",
+      "bytes": 18319,
+      "sha256": "4a1874537b55c7d590804c3a8218c964a56161e6ce5a0a62cf583770d2cfc0cd",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig1_caption.txt",
+      "canonical": "paper/figures/fig1_caption.txt",
+      "bytes": 833,
+      "sha256": "b9f41988bd645e1db945fc59817b95c83fee164b304e3f9ce1fa768695d8e6d4",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig1_verification.json",
+      "canonical": "paper/figures/fig1_verification.json",
+      "bytes": 10970,
+      "sha256": "791e3d630cff670a05d38f41edede0b4d7c5ea17aacfc8a6b173a888661cddeb",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig2.png",
+      "canonical": "paper/figures/fig2.png",
+      "bytes": 487118,
+      "sha256": "1c189ffec20b1b574e05f76e7fa51cfd669a5bdae424dad38aa5b0acab3bde9e",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig2.xlsx",
+      "canonical": "paper/figures/fig2.xlsx",
+      "bytes": 2019267,
+      "sha256": "aa3f994ae76225e25ac4d167c3cd547dffc4506e7b0a597dfbe69c1b23350ce5",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig2_caption.txt",
+      "canonical": "paper/figures/fig2_caption.txt",
+      "bytes": 469,
+      "sha256": "fad1ba13a6e2d9fcbfbefd5b768729569f26ceb13bfbe89d8184a029f9e21574",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig2_verification.json",
+      "canonical": "paper/figures/fig2_verification.json",
+      "bytes": 18503,
+      "sha256": "0d0854c4c359c6d11b184e48ac7412d519a3aecb3a5d9733cdf71dc72e417b45",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig3.png",
+      "canonical": "paper/figures/fig3.png",
+      "bytes": 299993,
+      "sha256": "64aadac2781be9ab0f0b5ad804ea41de5500860e4b88ca710add6e0f9d368e28",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig3.xlsx",
+      "canonical": "paper/figures/fig3.xlsx",
+      "bytes": 14129,
+      "sha256": "b275cded8e1fca0828f28ed314f9480b53b7cdb7e93855f16b9508defa989bc3",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig3_caption.txt",
+      "canonical": "paper/figures/fig3_caption.txt",
+      "bytes": 798,
+      "sha256": "5320e9a79c3de912dbda194c80ea7c3ae5b504062907a81f3e4341cd8bb3be97",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig3_verification.json",
+      "canonical": "paper/figures/fig3_verification.json",
+      "bytes": 14535,
+      "sha256": "2aa6542ecf8d7a95f12731563b1e40f814d37f49c7e33f8f2c3109ed212f37ce",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig4.png",
+      "canonical": "paper/figures/fig4.png",
+      "bytes": 204263,
+      "sha256": "35e402d06d050342e6dc3711acf6d119e64651efed6416c955cc92b869a0d30f",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig4.xlsx",
+      "canonical": "paper/figures/fig4.xlsx",
+      "bytes": 14072,
+      "sha256": "590e166aa7fd64c6630f3fe7aec9bf6f2278d8f006926e63336f1c7a2cc61a5b",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig4_caption.txt",
+      "canonical": "paper/figures/fig4_caption.txt",
+      "bytes": 598,
+      "sha256": "eca50684fbf651ce1fdab42aca1761c81f51c2ab950aff3112ea5e017477d332",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig4_verification.json",
+      "canonical": "paper/figures/fig4_verification.json",
+      "bytes": 19141,
+      "sha256": "309a9cdf125785191382d67cb18357dc30c676411f238df81993c18ca6410d9e",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig5.png",
+      "canonical": "paper/figures/fig5.png",
+      "bytes": 262327,
+      "sha256": "edd3dca796c7a304c44a799207cb0174b2bc82f16f9b93214e0e2aa1b2638a0b",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig5.xlsx",
+      "canonical": "paper/figures/fig5.xlsx",
+      "bytes": 60288,
+      "sha256": "edb9c70c70c87032ce45ff5a3abb648d9bfaaa9a455129968b3c085fc5a8e61e",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig5_caption.txt",
+      "canonical": "paper/figures/fig5_caption.txt",
+      "bytes": 331,
+      "sha256": "8473a5d3ce1309e83962b7ae734689d18addff1fa1b87f4c7cf89d7cf7324313",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig5_verification.json",
+      "canonical": "paper/figures/fig5_verification.json",
+      "bytes": 26866,
+      "sha256": "5997c9f8fefc59a8ae78d163d68bf95f2fed8e2ecdaf39cb6225d0efa1011a4d",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig6.png",
+      "canonical": "paper/figures/fig6.png",
+      "bytes": 2001789,
+      "sha256": "4543f3ce53366769121e4c2cb1789ccff97b08716d04b2e321aaeb9e1206d2ce",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig6.xlsx",
+      "canonical": "paper/figures/fig6.xlsx",
+      "bytes": 7549037,
+      "sha256": "f6adc16957a4d9e95f4104483ec25112513bface63ab83d3efc65e30f6cc28db",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig6_caption.txt",
+      "canonical": "paper/figures/fig6_caption.txt",
+      "bytes": 461,
+      "sha256": "239e37578e3231fd77f98c0dd212c29395146a3caa6b59ea11b6e5fae8849844",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig6_verification.json",
+      "canonical": "paper/figures/fig6_verification.json",
+      "bytes": 12005,
+      "sha256": "ef590d82c09ed64a4cf797cea8548b3c3a302e162351b7ffd314ff8479021251",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig7.png",
+      "canonical": "paper/figures/fig7.png",
+      "bytes": 635033,
+      "sha256": "b83aa4c9e483fd686c160423eef43ad2c81f37451a5871ccb559b584bcd24449",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig7.xlsx",
+      "canonical": "paper/figures/fig7.xlsx",
+      "bytes": 384846,
+      "sha256": "13e31fe6038b831c12995e2f6e5aea628a9afbe6ad628d983edeb922401648d2",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig7_caption.txt",
+      "canonical": "paper/figures/fig7_caption.txt",
+      "bytes": 786,
+      "sha256": "65741dd30e09cb57b2b1e96a94a8a765ca7b5eae6731cff26167907538b8f3e1",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig7_verification.json",
+      "canonical": "paper/figures/fig7_verification.json",
+      "bytes": 19645,
+      "sha256": "8a2365338b8efbd6148eebc61a2830a60238b1c401f838160d238bba4bf06e0b",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig8.png",
+      "canonical": "paper/figures/fig8.png",
+      "bytes": 183660,
+      "sha256": "2353bdf5995c9743c85ba5d211840687dc27f3d263d3c0e8c2b8c24bb46993f6",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig8.xlsx",
+      "canonical": "paper/figures/fig8.xlsx",
+      "bytes": 793479,
+      "sha256": "59d5e203c238442bf41ed4f23d6d7a0073ed6460ba8ea6e8c9bb527dc7c3c96d",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig8_caption.txt",
+      "canonical": "paper/figures/fig8_caption.txt",
+      "bytes": 769,
+      "sha256": "1d9c2d4b2b2b3624c0678303cd5185965e47e093ea101ee94e1416653d089229",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/fig8_verification.json",
+      "canonical": "paper/figures/fig8_verification.json",
+      "bytes": 10985,
+      "sha256": "534f5255ebe5ab7c4a7edf3e7fc8f35879fb4e9cba745cf52aedb1ea885e05d6",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs1.png",
+      "canonical": "paper/figures/figs1.png",
+      "bytes": 278634,
+      "sha256": "ddb32eba0adeca7b9004630e8e132d057f1934da1ce863354d2ce8478bd2e6ee",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs1.xlsx",
+      "canonical": "paper/figures/figs1.xlsx",
+      "bytes": 15682,
+      "sha256": "0cc9a787db1b06435447b26d9dc04055ff56a6fbc383b77df5dd252c4cfe5583",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs1_caption.txt",
+      "canonical": "paper/figures/figs1_caption.txt",
+      "bytes": 507,
+      "sha256": "ec9aad2da1de3a59d52d3558e4c78afe82cda69a90c0848abec5e7a334a28bc2",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs1_verification.json",
+      "canonical": "paper/figures/figs1_verification.json",
+      "bytes": 13845,
+      "sha256": "caad7bacc942ddc72bd9320ab4ac157e797ff37ea19099bbc58485bb3c9b070a",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs2.png",
+      "canonical": "paper/figures/figs2.png",
+      "bytes": 418559,
+      "sha256": "7f7a895e2c4c6cd336a7b4c453900756f941c1fcfed2b39693d0c70c653d348f",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs2.xlsx",
+      "canonical": "paper/figures/figs2.xlsx",
+      "bytes": 437872,
+      "sha256": "491eefb9f46c940fe234e9aa890abad8d393cf5b32b3e943d59c6854dc0934f0",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs2_caption.txt",
+      "canonical": "paper/figures/figs2_caption.txt",
+      "bytes": 428,
+      "sha256": "2bc2f81b44638037fa58b97dc1d34e66a83b852c4c932d7014a51d343a920d8f",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs2_verification.json",
+      "canonical": "paper/figures/figs2_verification.json",
+      "bytes": 5155,
+      "sha256": "0693a2c75ab4a9f126eddd4d33b2a75c758935c40e136065d68e2e564a436ebb",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs3.png",
+      "canonical": "paper/figures/figs3.png",
+      "bytes": 234889,
+      "sha256": "406d3516d605e8046f56c79e9cbed3722789fb997e07f21899cb1406b1d06316",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs3.xlsx",
+      "canonical": "paper/figures/figs3.xlsx",
+      "bytes": 38800,
+      "sha256": "cf20e6a2e07ed0ec624c1cc11fa4217d7a08199049c46735f75d2ea502f380de",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs3_caption.txt",
+      "canonical": "paper/figures/figs3_caption.txt",
+      "bytes": 665,
+      "sha256": "6dfbda9e38671c3345262994c29c94c3ee314a73226d8a9a7a51c7cda315b5d0",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs3_verification.json",
+      "canonical": "paper/figures/figs3_verification.json",
+      "bytes": 6940,
+      "sha256": "c290b3e66f3bfe839caec7ae653ce9da0fd1313cc042651d9e8fe9355f730efe",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs4.png",
+      "canonical": "paper/figures/figs4.png",
+      "bytes": 113290,
+      "sha256": "a9ec46bf9c0adc636c4346fe50b2e09fc3580d711017247e29376306ebc05d9d",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs4.xlsx",
+      "canonical": "paper/figures/figs4.xlsx",
+      "bytes": 48250,
+      "sha256": "d19ccf25c4929a1d0283c03249ecc9da3fde1b295dc6c2a87c8807c90909eb4d",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs4_caption.txt",
+      "canonical": "paper/figures/figs4_caption.txt",
+      "bytes": 493,
+      "sha256": "2e74aad979d5797623e3cb9a18acfddba510846c833c3f0b0d272def940ab7c9",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs4_verification.json",
+      "canonical": "paper/figures/figs4_verification.json",
+      "bytes": 9392,
+      "sha256": "caf896588080993742c37f7f47d3d451171340885598799a772d60a25feda988",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs5.png",
+      "canonical": "paper/figures/figs5.png",
+      "bytes": 107756,
+      "sha256": "1654f3077fcde8e78c465c1476d4055abfd4483b1084d7060d5c75bd897a56de",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs5.xlsx",
+      "canonical": "paper/figures/figs5.xlsx",
+      "bytes": 7365,
+      "sha256": "57828d2bb423935fbf4c51dc5cc98700487f0154645e22535d46ac27e967e65f",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs5_caption.txt",
+      "canonical": "paper/figures/figs5_caption.txt",
+      "bytes": 516,
+      "sha256": "a376f1ab417ce513c21c98be2b531e88e0630c24dc6a043d8dabd8229084c688",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs5_verification.json",
+      "canonical": "paper/figures/figs5_verification.json",
+      "bytes": 7417,
+      "sha256": "4026b2712c43a1f189795e8484ce9c4ed1ddca9e4ec84eee3cbecc9c724c51f3",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs6.png",
+      "canonical": "paper/figures/figs6.png",
+      "bytes": 251675,
+      "sha256": "f050c066a293541b7092a1157d28927ac697d57d7105f8aa1156f9607edfe371",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs6.xlsx",
+      "canonical": "paper/figures/figs6.xlsx",
+      "bytes": 60463,
+      "sha256": "d9b7168649d0c23a4dd94804e799fe9db78b26ba53ca50f22071f39081dc7eb3",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs6_caption.txt",
+      "canonical": "paper/figures/figs6_caption.txt",
+      "bytes": 410,
+      "sha256": "a7c778b1abef5fcaf172f65a25f1e1fcf89e653af66329a39143f8fb23f4b32b",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs6_verification.json",
+      "canonical": "paper/figures/figs6_verification.json",
+      "bytes": 26731,
+      "sha256": "9c3a1a91b533e399ac4713299d3a54ba1c9fd4d86bb40526252bc3b57ee3c7b9",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs7.png",
+      "canonical": "paper/figures/figs7.png",
+      "bytes": 2120956,
+      "sha256": "4e5bd09665febac36609501e6421c8f8d61557155aa0e2fcf085bb5828fe1af7",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs7.xlsx",
+      "canonical": "paper/figures/figs7.xlsx",
+      "bytes": 21739,
+      "sha256": "df8bd83134d0b4c4893014d1e59c32c6491ecabb30104254899eb4325b8bc4fd",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs7_caption.txt",
+      "canonical": "paper/figures/figs7_caption.txt",
+      "bytes": 459,
+      "sha256": "88bfed4f7636c54578160d028f7376dbc72b90061c1112e0ed10e36525f45714",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs7_verification.json",
+      "canonical": "paper/figures/figs7_verification.json",
+      "bytes": 11580,
+      "sha256": "d79579096f1f649b40f036808ab4723387cb629def00ef40e3bf04c8740bf694",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs8.png",
+      "canonical": "paper/figures/figs8.png",
+      "bytes": 139109,
+      "sha256": "eca85de9961d6b9fc567e64960891e94083ebd45fb95a7d2cfe1b13a1e193762",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs8.xlsx",
+      "canonical": "paper/figures/figs8.xlsx",
+      "bytes": 699871,
+      "sha256": "477744f72b685aa61e67fcf61965c40615c5939933da95b4f241692528deeec6",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs8_caption.txt",
+      "canonical": "paper/figures/figs8_caption.txt",
+      "bytes": 677,
+      "sha256": "3b0b1911534157474e78aa8085b3a5e85e084813de800cf6991aef6edb4d6111",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs8_verification.json",
+      "canonical": "paper/figures/figs8_verification.json",
+      "bytes": 9006,
+      "sha256": "1f999948a53804265778c8df1daa75863cac4b48b1f3570b2b738f290e30f5d6",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs9.png",
+      "canonical": "paper/figures/figs9.png",
+      "bytes": 167193,
+      "sha256": "e10bd0ce391e9cb2e183695c5b1b2f73f86916d78a22a3702e01f32705776f2c",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs9.xlsx",
+      "canonical": "paper/figures/figs9.xlsx",
+      "bytes": 10850,
+      "sha256": "619db82844a871fa3191f19144796f4c81b6bee52361129650005ec2578ae7b6",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs9_caption.txt",
+      "canonical": "paper/figures/figs9_caption.txt",
+      "bytes": 882,
+      "sha256": "a76c5ef7e25cf462bd9db13e19e81f2409fa52484c236398d6faaa4d737c999f",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/figs9_verification.json",
+      "canonical": "paper/figures/figs9_verification.json",
+      "bytes": 9647,
+      "sha256": "124bd522742db11137f3f5198c51d415deb5a0c7e4b0ba2b04b0dfe2c1c9912c",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/graphical_abstract.png",
+      "canonical": "paper/figures/graphical_abstract.png",
+      "bytes": 137402,
+      "sha256": "11258ad4388b74af4a32baae5fd12f0eab8a463b2651f9b8cfdabced75f42569",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/graphical_abstract.xlsx",
+      "canonical": "paper/figures/graphical_abstract.xlsx",
+      "bytes": 27670,
+      "sha256": "e4667b48613bc8b2f231bcbda1d7ab7217df4d0cb0f6b63bab4681d77d327cf8",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/graphical_abstract_caption.txt",
+      "canonical": "paper/figures/graphical_abstract_caption.txt",
+      "bytes": 687,
+      "sha256": "afd6abacc1cd9230d906406873fcd1c3a09bb28ce5ca962d34502e4f0d7621e7",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/figures/graphical_abstract_verification.json",
+      "canonical": "paper/figures/graphical_abstract_verification.json",
+      "bytes": 4752,
+      "sha256": "954d72304faf386a99fbaa26a2420f3f7db3074814f676c1a7d32978681a2bae",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/graphical_abstract.png",
+      "canonical": "paper/graphical_abstract.png",
+      "bytes": 137402,
+      "sha256": "11258ad4388b74af4a32baae5fd12f0eab8a463b2651f9b8cfdabced75f42569",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/graphical_abstract.xlsx",
+      "canonical": "paper/graphical_abstract.xlsx",
+      "bytes": 27670,
+      "sha256": "e4667b48613bc8b2f231bcbda1d7ab7217df4d0cb0f6b63bab4681d77d327cf8",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/graphical_abstract_caption.txt",
+      "canonical": "paper/graphical_abstract_caption.txt",
+      "bytes": 687,
+      "sha256": "afd6abacc1cd9230d906406873fcd1c3a09bb28ce5ca962d34502e4f0d7621e7",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/graphical_abstract_verification.json",
+      "canonical": "paper/graphical_abstract_verification.json",
+      "bytes": 4752,
+      "sha256": "954d72304faf386a99fbaa26a2420f3f7db3074814f676c1a7d32978681a2bae",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/highlights.docx",
+      "canonical": "paper/highlights.docx",
+      "bytes": 37028,
+      "sha256": "ba8cb1f04fc3d1afb4e3f35d6b48802f5f5107c3be576d0e86174c071f40dba9",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/highlights.json",
+      "canonical": "paper/highlights.json",
+      "bytes": 567,
+      "sha256": "a11e70e330257e8d4f2db74cceb68a72d274fbe67773f822c73de3c51e029fc4",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/highlights.pdf",
+      "canonical": "paper/highlights.pdf",
+      "bytes": 43912,
+      "sha256": "3830ef8bd77154fa3a6ea01cd619c944c75fcec6a2918a450705c0186558834e",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/journal_preparation.json",
+      "canonical": "paper/journal_preparation.json",
+      "bytes": 12191,
+      "sha256": "d620cde0f765d0bdc12dc1925ff5d0880638fc7f4d73eee5d876f2911386d646",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/manuscript.docx",
+      "canonical": "paper/manuscript.docx",
+      "bytes": 4297122,
+      "sha256": "df362f48b0b044029332fe3e4520dccdfef1a19e0da13055a93b037fb583bb1f",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/manuscript.pdf",
+      "canonical": "paper/manuscript.pdf",
+      "bytes": 4757587,
+      "sha256": "6f5789880873fed172e706a13b142241a37b4e43a64a156c77d256b3a94b4e2c",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/method_reference_verification.json",
+      "canonical": "paper/method_reference_verification.json",
+      "bytes": 36354,
+      "sha256": "f2eb5b6ea919dfc8629d96ff2b5acc0e67d5dc55f46103b50d5cafde7f1c2848",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/references.csl.json",
+      "canonical": "paper/references.csl.json",
+      "bytes": 66691,
+      "sha256": "0bf2000e8a5a7b4a8f1023bcac2809d45d71525b0384eba315b74f30fc7fffaa",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/reproducibility_code.zip",
+      "canonical": "paper/reproducibility_code.zip",
+      "bytes": 8087295,
+      "sha256": "c9f2d79ccd943c7f7db6345d9a0a27888c98858bd54d39e549f2ab8ea373184d",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/scientific_verification.json",
+      "canonical": "paper/scientific_verification.json",
+      "bytes": 33176,
+      "sha256": "e717b68ec6c710301754546359ebe37d70099d88030358bb9ce5edc903a5ebb4",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/site_accuracy_evidence.json",
+      "canonical": "paper/site_accuracy_evidence.json",
+      "bytes": 2132,
+      "sha256": "dfc03a81071c3578a239542aad045abd04a1c962097f711125a52294686c7b59",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/ssp_claim_evidence.json",
+      "canonical": "paper/ssp_claim_evidence.json",
+      "bytes": 3597,
+      "sha256": "c871addc0dee433313c53dc48dbaf1405f9759dcd791db882c4590c6abf9537b",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/supplementary_citation_verification.json",
+      "canonical": "paper/supplementary_citation_verification.json",
+      "bytes": 25424,
+      "sha256": "a99711c71e2046f73714cd15eb0d9735899c86d3450e6cc86560017d1ac7d81d",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/supplementary_content.json",
+      "canonical": "paper/supplementary_content.json",
+      "bytes": 100463,
+      "sha256": "6f9b2d8cf340b5a9ba50b43caacbec219087f6ee8e2588553e8dfaf4494ddbd8",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/supplementary_data_1.zip",
+      "canonical": "paper/supplementary_data_1.zip",
+      "bytes": 917637494,
+      "sha256": "8a72dce34644b988952cb4cf23eb438787774c5d9897535bede507b0e74e9810",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/supplementary_material.docx",
+      "canonical": "paper/supplementary_material.docx",
+      "bytes": 3737977,
+      "sha256": "a7115ca43ddd830adbc7977dc35d312e5b37b529017a3128541301e359c47339",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/supplementary_material.pdf",
+      "canonical": "paper/supplementary_material.pdf",
+      "bytes": 4125603,
+      "sha256": "16ddfdb84a675fcea6357e3483c5d6641390067357a745fe5f4cfc9d1672d422",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/title_page.docx",
+      "canonical": "paper/title_page.docx",
+      "bytes": 37625,
+      "sha256": "7a1cae4e29c8594b19aa77a33ad44e88f62a58e3185e091914a84cff593a9d55",
+      "retention": "identical_canonical_copy"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/title_page.pdf",
+      "canonical": "paper/title_page.pdf",
+      "bytes": 45169,
+      "sha256": "8ba66bf67e30b36bfbf0a0ba916a9e634b8704d59a466609bd257c89754b80a7",
+      "retention": "archived_original"
+    },
+    {
+      "original": "data/simulation_results/iowa_beta_qc_20261029/paper/verification.json",
+      "canonical": "paper/verification.json",
+      "bytes": 15199,
+      "sha256": "b8aa947a7faac848b6c38613075904782c17a4b8fd84801975fcca873a076eae",
+      "retention": "identical_canonical_copy"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "version": "iowa_beta_qc_20261029",
+  "cases": 12,
+  "verified_files": 158,
+  "manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+  "unchanged_weight_and_parameter_files": 118,
+  "unchanged_numerical_results": 484,
+  "shared_for_all_model_families": [
+    "T",
+    "nonlinear_T",
+    "residual_RF",
+    "residual_MLP",
+    "thermal_transformer"
+  ],
+  "shared_inputs": {
+    "shared_tables_sha256": {
+      "site": "f6d9f7cdd5f8bb3661f4410eb15eedfc6a8b5d4817b2b86b13567258c802eba3",
+      "phen_ob": "d2164e7c785d2074826d869a0fc779bf286f19693950fd4a71b64f3cdbf5d6a2",
+      "weather": "e6ead62b5255219d71ba92b785b2bb3d4fe4e4b3a1d71d26a4f0bafdd54cb574"
+    },
+    "site_key": "site_id",
+    "weather_key": [
+      "site_id",
+      "date"
+    ]
+  }
+}

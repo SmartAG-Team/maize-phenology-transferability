@@ -1,0 +1,38 @@
+{
+  "dataset_title": "The Environmental Stratification of Europe",
+  "version": "EnSv8",
+  "dataset_doi": "https://doi.org/10.7488/ds/2356",
+  "source_archive_sha256": "40864992e6815cbcb616e93ffe394ac338634614a41ea5856473ce7e4c5cbf96",
+  "assignment_code_sha256": "15932359f995cfe7b68e7734a60f7a6c6a8764791878865e5fccd6d4f4301fd1",
+  "study_grouping": "Official EnZ only; zone is the same string code as en_zone",
+  "reference_cells": 4285,
+  "directly_covered_cells": 4284,
+  "nearest_polygon_cells": 1,
+  "zone_counts": {
+    "CON": 1680,
+    "ATC": 675,
+    "ATN": 654,
+    "PAN": 416,
+    "MDN": 353,
+    "LUS": 175,
+    "MDS": 140,
+    "MDM": 124,
+    "ALS": 52,
+    "NEM": 16
+  },
+  "nearest_polygon_records": [
+    {
+      "weather_cell": "1886_353",
+      "weather_latitude": 54.7,
+      "weather_longitude": 8.6,
+      "en_zone": "ATN",
+      "en_stratum": "ATN4",
+      "en_zone_original_status": "no_coverage",
+      "en_zone_assignment": "nearest_polygon",
+      "en_zone_distance_m": 282.1155223939568
+    }
+  ],
+  "assignment": "Exact official polygon covers at weather-cell centers; uncovered valid points use nearest EnZ polygon in EPSG:3035, retaining original coverage, method and distance",
+  "climate_context": "Continuous MAT and DTR retained without discretization or modification",
+  "split_groups": "Weather-cell/year and original-trial connected groups unchanged"
+}

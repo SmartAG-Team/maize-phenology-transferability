@@ -1,0 +1,47 @@
+{
+  "complete": true,
+  "scope": "Repository simplification and shared-input integration",
+  "active_directories": [
+    "paper",
+    "model",
+    "simulation",
+    "data",
+    "code",
+    "outputs"
+  ],
+  "single_active_paper": "paper",
+  "data_categories": [
+    "phen_ob",
+    "weather",
+    "raw",
+    "simulation_results",
+    "other"
+  ],
+  "historical_loose_files_archived": 7546,
+  "historical_directories_removed": 1791,
+  "duplicate_paper_files_removed": 116,
+  "temporary_output_files_removed": 17364,
+  "outputs_remaining": [
+    "README.md"
+  ],
+  "temporary_output_net_bytes_released": 37727246367,
+  "regression_tests": {
+    "passed": 236,
+    "failed": 0,
+    "warnings": 5,
+    "device": "cpu"
+  },
+  "standalone_code_archive": {
+    "members": 356,
+    "fitted_checkpoints_loaded": 55
+  },
+  "evidence": [
+    "shared_data_verification.json",
+    "shared_model_verification.json",
+    "frozen_release_verification.json",
+    "preserved_results_verification.json"
+  ],
+  "document_verification": "paper/verification.json",
+  "integrity_manifest": "manifest.json",
+  "cache_directories_removed": 24
+}

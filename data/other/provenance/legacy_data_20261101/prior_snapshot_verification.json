@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "primary_source_archive": {
+    "complete": true,
+    "original_source_files": 450
+  },
+  "data_source_archive_files": 16,
+  "data_source_members_verified": true,
+  "default_reads_extract_no_archives": true
+}

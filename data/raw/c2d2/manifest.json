@@ -1,0 +1,23 @@
+{
+  "source_record": "https://zenodo.org/records/8393135",
+  "doi": "10.5281/zenodo.8393135",
+  "files": [
+    {
+      "file": "c2d2_maize_processed_native.csv.gz",
+      "bytes": 7018501,
+      "sha256": "71b3e03f1d195eb4b80e8f0b185bdedb247f7b5ccc309d16af4ce792dc1077de"
+    },
+    {
+      "file": "zenodo_8393135.json",
+      "bytes": 7486,
+      "sha256": "cacd95f4f799dcd61cbe6378adcc13022e7b50b96fe5393a49307a817679b0cf"
+    },
+    {
+      "file": "C2D2_Metadata_v2.0.0.pdf",
+      "bytes": 845022,
+      "sha256": "ead6a8ab9f41d31ddc238e34a035f1b56494732afb54226c1c4686df498fbae1"
+    }
+  ],
+  "original_bytes_preserved": true,
+  "raw_csv_contact_columns": []
+}

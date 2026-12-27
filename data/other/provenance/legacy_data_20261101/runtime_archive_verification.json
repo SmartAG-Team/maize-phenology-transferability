@@ -1,0 +1,35 @@
+{
+  "complete": true,
+  "checks": [
+    {
+      "recorded_path": "data/results/iowa_beta_20261029/data/manifest.json",
+      "archive_member": "data/phen_ob/iowa_beta_20261029/manifest.json",
+      "exact_member_sha256_verified": true,
+      "no_extraction": true
+    },
+    {
+      "recorded_path": "data/results/iowa_beta_20261029/fits/random_f0_w0.25/complete.json",
+      "archive_member": "data/simulation_results/iowa_beta_20261029/fits/random_f0_w0.25/complete.json",
+      "exact_member_sha256_verified": true,
+      "no_extraction": true
+    },
+    {
+      "recorded_path": "data/data_manifest.json",
+      "archive_member": "data/other/data_manifest.json",
+      "exact_member_sha256_verified": true,
+      "no_extraction": true
+    },
+    {
+      "recorded_path": "SOURCE_PROVENANCE.json",
+      "archive_member": "SOURCE_PROVENANCE.json",
+      "exact_member_sha256_verified": true,
+      "no_extraction": true
+    },
+    {
+      "recorded_path": "docs/superpowers/plans/2026-11-01-data-layout.md",
+      "archive_member": "docs/superpowers/plans/2026-11-01-data-layout.md",
+      "exact_member_sha256_verified": true,
+      "no_extraction": true
+    }
+  ]
+}

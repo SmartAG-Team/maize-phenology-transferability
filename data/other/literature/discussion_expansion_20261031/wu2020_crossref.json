@@ -1,0 +1,899 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          30
+        ]
+      ],
+      "date-time": "2025-09-30T00:12:16Z",
+      "timestamp": 1759191136443,
+      "version": "3.44.0"
+    },
+    "reference-count": 48,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2020-01-01T00:00:00Z",
+          "timestamp": 1577836800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2020-01-01T00:00:00Z",
+          "timestamp": 1577836800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      }
+    ],
+    "funder": [
+      {
+        "name": "National Key R&D Program of China",
+        "award": [
+          "2018YFC1505605"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2018YFC1505605"
+            ]
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003345",
+        "name": "Chinese Academy of Meteorological Sciences",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2017Z004"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2017Z004"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003345",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "name": "Meteorological Research in the Public Interest",
+        "award": [
+          "GYHY201506019"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "GYHY201506019"
+            ]
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "41730645"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "41730645"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Agricultural and Forest Meteorology"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2020,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.agrformet.2019.107770",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2019,
+          9,
+          27
+        ]
+      ],
+      "date-time": "2019-09-27T06:22:23Z",
+      "timestamp": 1569565343000
+    },
+    "page": "107770",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 4,
+    "special_numbering": "C",
+    "title": [
+      "Use of a plastic temperature response function reduces simulation error of crop maturity date by half"
+    ],
+    "prefix": "10.1016",
+    "volume": "280",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-1400-9108",
+        "authenticated-orcid": false,
+        "given": "Dingrong",
+        "family": "Wu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Peijuan",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7529-8783",
+        "authenticated-orcid": false,
+        "given": "Chaoyang",
+        "family": "Jiang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jianying",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Zhiguo",
+        "family": "Huo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Kuiqiao",
+        "family": "Shi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yang",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6950-1821",
+        "authenticated-orcid": false,
+        "given": "Qiang",
+        "family": "Yu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2019.107770_bib0001",
+        "doi-asserted-by": "crossref",
+        "first-page": "143",
+        "DOI": "10.1038/nclimate2470",
+        "article-title": "Rising temperatures reduce global wheat production",
+        "volume": "5",
+        "author": "Asseng",
+        "year": "2015",
+        "journal-title": "Nat. Clim. Change"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2019.107770_bib0002",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/S1161-0301(00)00058-7",
+        "article-title": "Bases and limits to using \u2018degree.day\u2019 units",
+        "volume": "13",
+        "author": "Bonhomme",
+        "year": "2000",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "year": "2001",
+        "series-title": "ORYZA2000: Modeling Lowland Rice",
+        "author": "Bouman",
+        "key": "10.1016/j.agrformet.2019.107770_bib0003"
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0004",
+        "doi-asserted-by": "crossref",
+        "first-page": "954",
+        "DOI": "10.1038/nclimate3061",
+        "article-title": "Current warming will reduce yields unless maize breeding and seed systems adapt immediately",
+        "volume": "6",
+        "author": "Challinor",
+        "year": "2016",
+        "journal-title": "Nat. Clim. Change."
+      },
+      {
+        "first-page": "4",
+        "year": "1993",
+        "series-title": "Agricultural Meteorological Observation Specification (Volume 1)",
+        "key": "10.1016/j.agrformet.2019.107770_bib0005"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.agrformet.2019.107770_bib0006",
+        "doi-asserted-by": "crossref",
+        "first-page": "357",
+        "DOI": "10.1016/j.tree.2007.04.003",
+        "article-title": "Shifting plant phenology in response to global change",
+        "volume": "22",
+        "author": "Cleland",
+        "year": "2007",
+        "journal-title": "Trends in Ecol. Evol."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2019.107770_bib0007",
+        "doi-asserted-by": "crossref",
+        "first-page": "249",
+        "DOI": "10.1111/j.1469-8137.2010.03603.x",
+        "article-title": "Plasticity and evolution in drought avoidance and escape in the annual plant Brassica rapa",
+        "volume": "190",
+        "author": "Franks",
+        "year": "2011",
+        "journal-title": "New Phytol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0008",
+        "doi-asserted-by": "crossref",
+        "first-page": "7355",
+        "DOI": "10.1073/pnas.1321727111",
+        "article-title": "Variation in leaf flushing date influences autumnal senescence and next year's flushing date in two temperate tree species",
+        "volume": "111",
+        "author": "Fu",
+        "year": "2014",
+        "journal-title": "Proc. Natl. Acad. Sci. U.S.A."
+      },
+      {
+        "issue": "7571",
+        "key": "10.1016/j.agrformet.2019.107770_bib0009",
+        "doi-asserted-by": "crossref",
+        "first-page": "104",
+        "DOI": "10.1038/nature15402",
+        "article-title": "Declining global warming effects on the phenology of spring leaf unfolding",
+        "volume": "526",
+        "author": "Fu",
+        "year": "2015",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0010",
+        "first-page": "197",
+        "article-title": "High temperature affects the activity of enzymes in the committed pathway of starch synthesis in developing wheat endosperm",
+        "volume": "20",
+        "author": "Hawker",
+        "year": "1993",
+        "journal-title": "J. Plant Physiol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0011",
+        "doi-asserted-by": "crossref",
+        "first-page": "163",
+        "DOI": "10.1016/j.agrformet.2016.08.013",
+        "article-title": "Uncertainty in canola phenology modeling induced by cultivar parameterization and its impact on simulated yield",
+        "volume": "232",
+        "author": "He",
+        "year": "2017",
+        "journal-title": "Agric. Forest Meteorol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0012",
+        "doi-asserted-by": "crossref",
+        "first-page": "9",
+        "DOI": "10.1111/j.1469-8137.2004.01015.x",
+        "article-title": "The plastic plant: root responses to heterogeneous supplies of nutrients",
+        "volume": "162",
+        "author": "Hodge",
+        "year": "2004",
+        "journal-title": "New Phytol."
+      },
+      {
+        "year": "1991",
+        "series-title": "The CERES-Wheat Phenology Model",
+        "author": "Hodges",
+        "key": "10.1016/j.agrformet.2019.107770_bib0013"
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0014",
+        "doi-asserted-by": "crossref",
+        "first-page": "55",
+        "DOI": "10.1016/j.fcr.2013.12.021",
+        "article-title": "Temporal and spatial variation in accumulated temperature requirements of maize",
+        "volume": "158",
+        "author": "Hou",
+        "year": "2014",
+        "journal-title": "Field Crops Res."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0015",
+        "series-title": "CERES-Maize: A Simulation Model of Maize Growth and Development",
+        "first-page": "73",
+        "author": "Jones",
+        "year": "1986"
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.agrformet.2019.107770_bib0016",
+        "doi-asserted-by": "crossref",
+        "first-page": "1176",
+        "DOI": "10.1111/j.1365-3040.2007.01690.x",
+        "article-title": "Temperature acclimation in a biochemical model of photosynthesis: a reanalysis of data from 36 species",
+        "volume": "30",
+        "author": "Kattge",
+        "year": "2007",
+        "journal-title": "Plant Cell Environ."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.agrformet.2019.107770_bib0017",
+        "doi-asserted-by": "crossref",
+        "first-page": "2634",
+        "DOI": "10.1111/gcb.12890",
+        "article-title": "The timing of autumn senescence is affected by the timing of spring phenology: implications for predictive models",
+        "volume": "21",
+        "author": "Keenan",
+        "year": "2015",
+        "journal-title": "Global Change Biol."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2019.107770_bib0018",
+        "doi-asserted-by": "crossref",
+        "first-page": "768",
+        "DOI": "10.1111/nph.15668",
+        "article-title": "Acclimation and adaptation components of the temperature dependence of plant photosynthesis at the global scale",
+        "volume": "222",
+        "author": "Kumarathunge",
+        "year": "2019",
+        "journal-title": "New Phytol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0019",
+        "doi-asserted-by": "crossref",
+        "first-page": "1130",
+        "DOI": "10.1038/nclimate3115",
+        "article-title": "Similar estimates of temperature impacts on global wheat yield by three independent methods",
+        "volume": "6",
+        "author": "Liu",
+        "year": "2016",
+        "journal-title": "Nat. Clim. Change."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0020",
+        "first-page": "115",
+        "article-title": "Response mechanism and simulation of winter wheat phonology to soil water stress",
+        "volume": "32",
+        "author": "Liu",
+        "year": "2016",
+        "journal-title": "Trans. Chin. Soc. Agric. Eng."
+      },
+      {
+        "issue": "38",
+        "key": "10.1016/j.agrformet.2019.107770_bib0021",
+        "doi-asserted-by": "crossref",
+        "first-page": "E8110",
+        "DOI": "10.1073/pnas.1712206114",
+        "article-title": "A chloroplast thylakoid lumen protein is required for proper photosynthetic acclimation of plants under fluctuating light environments",
+        "volume": "114",
+        "author": "Liu",
+        "year": "2017",
+        "journal-title": "Proc. Natl. Acad. Sci. U.S.A."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0022",
+        "doi-asserted-by": "crossref",
+        "first-page": "192",
+        "DOI": "10.1016/j.fcr.2013.01.003",
+        "article-title": "Phenological responses of maize to changes in environment when grown at different latitudes in China",
+        "volume": "144",
+        "author": "Liu",
+        "year": "2013",
+        "journal-title": "Field Crops Res."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.agrformet.2019.107770_bib0023",
+        "doi-asserted-by": "crossref",
+        "first-page": "255",
+        "DOI": "10.1016/0308-521X(94)00055-V",
+        "article-title": "APSIM: a novel software system for model development, model testing and simulation in agricultural systems research",
+        "volume": "50",
+        "author": "Mccown",
+        "year": "1996",
+        "journal-title": "Agric. Syst."
+      },
+      {
+        "issue": "02",
+        "key": "10.1016/j.agrformet.2019.107770_bib0024",
+        "doi-asserted-by": "crossref",
+        "first-page": "129",
+        "DOI": "10.1017/S0021859603003460",
+        "article-title": "Phenological responses of wheat and barley to water and temperature: improving simulation models",
+        "volume": "141",
+        "author": "McMaster",
+        "year": "2003",
+        "journal-title": "J. Agric. Sci."
+      },
+      {
+        "issue": "6721",
+        "key": "10.1016/j.agrformet.2019.107770_bib0025",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/17709",
+        "article-title": "Growing season extended in Europe",
+        "volume": "397",
+        "author": "Menzel",
+        "year": "1999",
+        "journal-title": "Nature"
+      },
+      {
+        "issue": "Suppl. S",
+        "key": "10.1016/j.agrformet.2019.107770_bib0026",
+        "doi-asserted-by": "crossref",
+        "first-page": "S111",
+        "DOI": "10.1105/tpc.001362",
+        "article-title": "Control of flowering time: interacting pathways as a basis for diversity",
+        "volume": "14",
+        "author": "Mouradov",
+        "year": "2002",
+        "journal-title": "Plant Cell"
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0027",
+        "doi-asserted-by": "crossref",
+        "first-page": "684",
+        "DOI": "10.1016/j.tplants.2010.09.008",
+        "article-title": "Plant phenotypic plasticity in a changing climate",
+        "volume": "15",
+        "author": "Nicotra",
+        "year": "2010",
+        "journal-title": "Trends Plant Sci."
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.agrformet.2019.107770_bib0028",
+        "doi-asserted-by": "crossref",
+        "first-page": "481",
+        "DOI": "10.1016/j.tree.2005.06.001",
+        "article-title": "Evolution of phenotypic plasticity: where are we going now?",
+        "volume": "20",
+        "author": "Pigliucci",
+        "year": "2005",
+        "journal-title": "Trends Ecol. Evol."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.agrformet.2019.107770_bib0029",
+        "doi-asserted-by": "crossref",
+        "first-page": "565",
+        "DOI": "10.1111/j.1469-8137.2009.02830.x",
+        "article-title": "Causes and consequences of variation in leaf mass per area (LMA): a meta-analysis",
+        "volume": "182",
+        "author": "Poorter",
+        "year": "2009",
+        "journal-title": "New Phytol."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2019.107770_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1016/S1161-0301(98)00047-1",
+        "article-title": "Temperatures and the growth and development of wheat: a review",
+        "volume": "10",
+        "author": "Porter",
+        "year": "1999",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "issue": "6889",
+        "key": "10.1016/j.agrformet.2019.107770_bib0031",
+        "doi-asserted-by": "crossref",
+        "first-page": "618",
+        "DOI": "10.1038/nature749",
+        "article-title": "Hsp90 as a capacitor of phenotypic variation",
+        "volume": "417",
+        "author": "Queitsch",
+        "year": "2002",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0032",
+        "doi-asserted-by": "crossref",
+        "first-page": "17905",
+        "DOI": "10.1073/pnas.1101766108",
+        "article-title": "Increase of extreme events in a warming world",
+        "volume": "108",
+        "author": "Rahmstorf",
+        "year": "2011",
+        "journal-title": "Proc. Natl. Acad. Sci. U.S.A."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2019.107770_bib0033",
+        "doi-asserted-by": "crossref",
+        "first-page": "207",
+        "DOI": "10.1111/j.1365-2435.2006.01105.x",
+        "article-title": "Plasticity in leaf traits of 38 tropical tree species in response to light; relationships with light demand and adult stature",
+        "volume": "20",
+        "author": "Rozendaal",
+        "year": "2006",
+        "journal-title": "Funct. Ecol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0034",
+        "doi-asserted-by": "crossref",
+        "first-page": "429",
+        "DOI": "10.1038/nrg817",
+        "article-title": "Genetics and geography of wild cereal domestication in the near east",
+        "volume": "3",
+        "author": "Salamini",
+        "year": "2002",
+        "journal-title": "Nat. Rev. Genet."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "459",
+        "DOI": "10.1093/icb/43.3.459",
+        "article-title": "The adaptive evolution of plasticity: phytochrome-mediated shade avoidance responses",
+        "volume": "43",
+        "author": "Schmitt",
+        "year": "2003",
+        "journal-title": "Integr. Comput. Biol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0036",
+        "doi-asserted-by": "crossref",
+        "first-page": "44",
+        "DOI": "10.1016/j.agrformet.2011.08.007",
+        "article-title": "Spatio-temporal patterns of phenological development in Germany in relation to temperature and day length",
+        "volume": "152",
+        "author": "Siebert",
+        "year": "2012",
+        "journal-title": "Agric. For. Meteorol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0037",
+        "doi-asserted-by": "crossref",
+        "first-page": "913",
+        "DOI": "10.1071/PP9950913",
+        "article-title": "Rates and cardinal temperatures for processes of development in wheat: effects of temperature and thermal amplitude",
+        "volume": "22",
+        "author": "Slafer",
+        "year": "1995",
+        "journal-title": "Funct. Plant Biol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0038",
+        "doi-asserted-by": "crossref",
+        "first-page": "537",
+        "DOI": "10.1016/S1360-1385(00)01797-0",
+        "article-title": "Phenotypic plasticity for plant development function and life history",
+        "volume": "5",
+        "author": "Sultan",
+        "year": "2000",
+        "journal-title": "Trends Plant Sci."
+      },
+      {
+        "year": "1994",
+        "series-title": "System Description of the WOFOST 6.0 Crop Growth Simulation Model Implemented in CGMS",
+        "author": "Supit",
+        "key": "10.1016/j.agrformet.2019.107770_bib0039"
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "3200",
+        "DOI": "10.1111/gcb.12250",
+        "article-title": "Single rice growth period was prolonged by cultivars shifts, but yield was damaged by climate change during 1981-2009 in China, and late rice was just opposite",
+        "volume": "19",
+        "author": "Tao",
+        "year": "2013",
+        "journal-title": "Global Change Biol."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.agrformet.2019.107770_bib0041",
+        "doi-asserted-by": "crossref",
+        "first-page": "1103",
+        "DOI": "10.1111/j.1365-2745.2006.01176.x",
+        "article-title": "Quantitative estimation of phenotypic plasticity: bridging the gap between the evolutionary concept and its ecological applications",
+        "volume": "94",
+        "author": "Valladares",
+        "year": "2006",
+        "journal-title": "J. Ecoly."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0042",
+        "doi-asserted-by": "crossref",
+        "first-page": "1545",
+        "DOI": "10.1016/j.agrformet.2011.06.012",
+        "article-title": "Correlation between temperature and phenology prediction error in rice ( Oryza sativa L.)",
+        "volume": "151",
+        "author": "Van Oort",
+        "year": "2011",
+        "journal-title": "Agric. For. Meteorol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0043",
+        "doi-asserted-by": "crossref",
+        "first-page": "17102",
+        "DOI": "10.1038/nplants.2017.102",
+        "article-title": "The uncertainty of crop yield projections is reduced by improved temperature response functions",
+        "volume": "3",
+        "author": "Wang",
+        "year": "2017",
+        "journal-title": "Nat. Plants"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2019.107770_bib0044",
+        "doi-asserted-by": "crossref",
+        "first-page": "47",
+        "DOI": "10.1007/s42106-018-0033-z",
+        "article-title": "Measured phenology response of unchanged crop varieties to long-term historical climate change",
+        "volume": "13",
+        "author": "Wu",
+        "year": "2019",
+        "journal-title": "Int. J. Plant Prod."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2019.107770_bib0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/0168-1923(95)02236-Q",
+        "article-title": "A nonlinear model for crop development as a function of temperature",
+        "volume": "77",
+        "author": "Yin",
+        "year": "1995",
+        "journal-title": "Agric. For. Meteorol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0046",
+        "doi-asserted-by": "crossref",
+        "first-page": "1412",
+        "DOI": "10.1016/j.agrformet.2008.04.007",
+        "article-title": "Non-stationary thermal time accumulation reduces the predictability of climate change effects on agriculture",
+        "volume": "148",
+        "author": "Zhang",
+        "year": "2008",
+        "journal-title": "Agric. For. Meteorol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2019.107770_bib0047",
+        "doi-asserted-by": "crossref",
+        "first-page": "215",
+        "DOI": "10.1016/j.agrformet.2015.11.001",
+        "article-title": "Timing of rice maturity in China is affected more by transplanting date than by climate change",
+        "volume": "216",
+        "author": "Zhao",
+        "year": "2016",
+        "journal-title": "Agric. For. Meteorol."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2019.107770_bib0048",
+        "doi-asserted-by": "crossref",
+        "first-page": "313",
+        "DOI": "10.1016/j.cell.2016.08.029",
+        "article-title": "Abiotic Stress Signaling and Responses in Plants",
+        "volume": "167",
+        "author": "Zhu",
+        "year": "2016",
+        "journal-title": "Cell"
+      }
+    ],
+    "container-title": [
+      "Agricultural and Forest Meteorology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0168192319303867?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0168192319303867?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          29
+        ]
+      ],
+      "date-time": "2025-09-29T14:41:18Z",
+      "timestamp": 1759156878000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0168192319303867"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          1
+        ]
+      ]
+    },
+    "references-count": 48,
+    "alternative-id": [
+      "S0168192319303867"
+    ],
+    "URL": "https://doi.org/10.1016/j.agrformet.2019.107770",
+    "relation": {},
+    "ISSN": [
+      "0168-1923"
+    ],
+    "issn-type": [
+      {
+        "type": "print",
+        "value": "0168-1923"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          1
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Use of a plastic temperature response function reduces simulation error of crop maturity date by half",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Agricultural and Forest Meteorology",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.agrformet.2019.107770",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2019 Elsevier B.V. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "107770"
+  }
+}

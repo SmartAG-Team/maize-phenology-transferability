@@ -1,0 +1,1058 @@
+{
+  "checked": 1945,
+  "exact_copies": 1682,
+  "unique_candidates": [
+    {
+      "path": "outputs/joint_callable_model_example.csv",
+      "bytes": 5566203
+    },
+    {
+      "path": "outputs/joint_reproduction/analysis/weather_sensitivity_date_predictions.csv.gz",
+      "bytes": 13945910
+    },
+    {
+      "path": "outputs/joint_reproduction/analysis/local_adaptation_memberships.csv.gz",
+      "bytes": 53351
+    },
+    {
+      "path": "outputs/joint_reproduction/analysis/weather_sensitivity.csv",
+      "bytes": 8977
+    },
+    {
+      "path": "outputs/joint_reproduction/analysis/weather_sensitivity_cohort.csv.gz",
+      "bytes": 425771
+    },
+    {
+      "path": "outputs/joint_reproduction/analysis/local_adaptation_deltas.csv.gz",
+      "bytes": 2960008
+    },
+    {
+      "path": "outputs/metrics/local_summary.csv",
+      "bytes": 1982
+    },
+    {
+      "path": "outputs/metrics/weather_summary.csv",
+      "bytes": 6513
+    },
+    {
+      "path": "outputs/metrics/annual_transfer_matrix.csv",
+      "bytes": 48581
+    },
+    {
+      "path": "outputs/metrics/benchmark.csv",
+      "bytes": 5506
+    },
+    {
+      "path": "outputs/metrics/correction_summary.csv",
+      "bytes": 2753
+    },
+    {
+      "path": "outputs/metrics/weather_paired_contrasts.csv",
+      "bytes": 5589
+    },
+    {
+      "path": "outputs/abstract_revision_20261026/data/illustration_geometry.csv",
+      "bytes": 251770
+    },
+    {
+      "path": "outputs/abstract_revision_20261026/data/phenology_evidence.csv",
+      "bytes": 1043
+    },
+    {
+      "path": "outputs/abstract_revision_20261026/data/conceptual_data.csv",
+      "bytes": 702
+    },
+    {
+      "path": "outputs/abstract_revision_20261026/data/transfer_evidence.csv",
+      "bytes": 2264
+    },
+    {
+      "path": "outputs/abstract_revision_20261026/data/text_layout.csv",
+      "bytes": 2634
+    },
+    {
+      "path": "outputs/iowa_reproduction/analysis/strata.csv",
+      "bytes": 1044273
+    },
+    {
+      "path": "outputs/figure_scope_20261030/linear_budget_diagnostic/source_validation_history.csv",
+      "bytes": 828
+    },
+    {
+      "path": "outputs/figure_scope_20261030/linear_budget_diagnostic/artifact.pkl",
+      "bytes": 1252
+    },
+    {
+      "path": "outputs/figure_scope_20261030/linear_budget_diagnostic/paired_scores.csv",
+      "bytes": 622
+    },
+    {
+      "path": "outputs/figure_scope_20261030/linear_budget_diagnostic/extended_linear_schedule.npz",
+      "bytes": 518220
+    },
+    {
+      "path": "outputs/r5_diagnostic_20261029/fixed_prediction_date_sensitivity.csv",
+      "bytes": 773
+    },
+    {
+      "path": "outputs/r5_diagnostic_20261029/r5_predictions_and_source_records.csv",
+      "bytes": 562826
+    },
+    {
+      "path": "outputs/r5_diagnostic_20261029/flagged_sequence_observations.csv",
+      "bytes": 7769
+    },
+    {
+      "path": "outputs/r5_diagnostic_20261029/flagged_original_source_rows.csv",
+      "bytes": 2976
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f1_w0/visit_predictions.csv.gz",
+      "bytes": 2117293
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f1_w0/date_predictions.csv.gz",
+      "bytes": 11108939
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f1_w0/bundle.pkl",
+      "bytes": 1487037
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f4_w0/visit_predictions.csv.gz",
+      "bytes": 1318030
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f4_w0/date_predictions.csv.gz",
+      "bytes": 9061997
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f4_w0/bundle.pkl",
+      "bytes": 1557767
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f0_w0/visit_predictions.csv.gz",
+      "bytes": 1355918
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f0_w0/date_predictions.csv.gz",
+      "bytes": 13784786
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f0_w0/bundle.pkl",
+      "bytes": 1393032
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f3_w0/visit_predictions.csv.gz",
+      "bytes": 1877819
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f3_w0/date_predictions.csv.gz",
+      "bytes": 11877112
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f3_w0/bundle.pkl",
+      "bytes": 1486427
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f2_w0/visit_predictions.csv.gz",
+      "bytes": 2038116
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f2_w0/date_predictions.csv.gz",
+      "bytes": 8539444
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fingerprint_v1_migrations/primary_f2_w0/bundle.pkl",
+      "bytes": 1565895
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f1_w1/visit_predictions.csv.gz",
+      "bytes": 2108230
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f1_w1/memberships.csv.gz",
+      "bytes": 3594555
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f1_w1/date_predictions.csv.gz",
+      "bytes": 11101846
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f1_w1/bundle.pkl",
+      "bytes": 1221960
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f0_w1/visit_predictions.csv.gz",
+      "bytes": 1343197
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f0_w1/memberships.csv.gz",
+      "bytes": 3417296
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f0_w1/date_predictions.csv.gz",
+      "bytes": 13783311
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f0_w1/bundle.pkl",
+      "bytes": 1211370
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f4_w1/memberships.csv.gz",
+      "bytes": 3753301
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f0_w0.25/visit_predictions.csv.gz",
+      "bytes": 1337063
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f0_w0.25/date_predictions.csv.gz",
+      "bytes": 13785278
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f0_w0.25/bundle.pkl",
+      "bytes": 1280302
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f2_w0.25/visit_predictions.csv.gz",
+      "bytes": 2024219
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f2_w0.25/memberships.csv.gz",
+      "bytes": 3525306
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f2_w0.25/date_predictions.csv.gz",
+      "bytes": 8537027
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f2_w0.25/bundle.pkl",
+      "bytes": 1373553
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f4_w0.25/visit_predictions.csv.gz",
+      "bytes": 1313462
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f4_w0.25/memberships.csv.gz",
+      "bytes": 3753301
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f4_w0.25/date_predictions.csv.gz",
+      "bytes": 9062151
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f4_w0.25/bundle.pkl",
+      "bytes": 1433302
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f3_w1/visit_predictions.csv.gz",
+      "bytes": 1862909
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f3_w1/memberships.csv.gz",
+      "bytes": 3532256
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f3_w1/date_predictions.csv.gz",
+      "bytes": 11872600
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f3_w1/bundle.pkl",
+      "bytes": 1272894
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f3_w0.25/visit_predictions.csv.gz",
+      "bytes": 1853367
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f3_w0.25/memberships.csv.gz",
+      "bytes": 3532256
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f3_w0.25/date_predictions.csv.gz",
+      "bytes": 11877804
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f3_w0.25/bundle.pkl",
+      "bytes": 1373119
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f1_w0.25/visit_predictions.csv.gz",
+      "bytes": 2108380
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f1_w0.25/date_predictions.csv.gz",
+      "bytes": 11107396
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f1_w0.25/bundle.pkl",
+      "bytes": 1340490
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f2_w1/visit_predictions.csv.gz",
+      "bytes": 2028607
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f2_w1/memberships.csv.gz",
+      "bytes": 3525306
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f2_w1/date_predictions.csv.gz",
+      "bytes": 8539551
+    },
+    {
+      "path": "outputs/joint_europe_20261027/superseded_interval_pair_weights/fits/primary_f2_w1/bundle.pkl",
+      "bytes": 1250182
+    },
+    {
+      "path": "outputs/site_error_diagnosis_20261031/stratified_diagnostics.csv",
+      "bytes": 25786
+    },
+    {
+      "path": "outputs/site_error_diagnosis_20261031/locations.csv",
+      "bytes": 911461
+    },
+    {
+      "path": "outputs/point_crosswalk_20261029/c2d2_daily_audit_code_counts.csv",
+      "bytes": 9938
+    },
+    {
+      "path": "outputs/point_crosswalk_20261029/nonleaf_final_crosswalk.csv",
+      "bytes": 60053
+    },
+    {
+      "path": "outputs/point_crosswalk_20261029/dwd_stage_audit_code_counts.csv",
+      "bytes": 85
+    },
+    {
+      "path": "outputs/point_crosswalk_20261029/explicit_crosswalk_proposal.csv",
+      "bytes": 17496
+    },
+    {
+      "path": "outputs/point_crosswalk_20261029/changed_records_leafpoint_legacy_nonleaf.csv.gz",
+      "bytes": 719208
+    },
+    {
+      "path": "outputs/point_crosswalk_20261029/c2d2_source_audit_code_counts.csv",
+      "bytes": 10189
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/exposure_boundary_scores.csv",
+      "bytes": 4505
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/insight_interval_records.csv.gz",
+      "bytes": 18719763
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/day_predictions.csv.gz",
+      "bytes": 30607181
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/precision_interval_widths.csv",
+      "bytes": 4904
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/day_en.csv",
+      "bytes": 37883
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/day_en_contrasts.csv",
+      "bytes": 63874
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/precision_reporting_statistics.csv",
+      "bytes": 16596
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/exposure_descriptives.csv",
+      "bytes": 2725
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/insight_window_scores.csv",
+      "bytes": 6778
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/day_diagnostics.csv",
+      "bytes": 18400
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/model_comparisons.csv",
+      "bytes": 4439
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/insight_window_records.csv.gz",
+      "bytes": 5516156
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/day_overall.csv",
+      "bytes": 5425
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/day_contrasts.csv",
+      "bytes": 4562
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/exposure_cohort_audit.csv",
+      "bytes": 2281
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/exposure_example_windows.csv",
+      "bytes": 938
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/insight_exposure_scores.csv",
+      "bytes": 53239
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/insight_interval_scores.csv",
+      "bytes": 377892
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/precision_source_scores.csv",
+      "bytes": 8058
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/exposure_predictions.csv.gz",
+      "bytes": 8553927
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/day_stages.csv",
+      "bytes": 90477
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/schedule_diagnostics.csv",
+      "bytes": 4585
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/precision_zero_errors.csv",
+      "bytes": 3559
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/insight_exposure_descriptives.csv",
+      "bytes": 5372
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/precision_width_support.csv.gz",
+      "bytes": 2868154
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/exposure_scores.csv",
+      "bytes": 17294
+    },
+    {
+      "path": "outputs/iowa_beta_qc_reproduction/analysis/insight_exposure_records.csv.gz",
+      "bytes": 21216456
+    },
+    {
+      "path": "outputs/calendar_qc_20261029/spatial_R5_refit_check.csv",
+      "bytes": 349
+    },
+    {
+      "path": "outputs/beta_explanation_20261031/r6_climate_quartiles.csv",
+      "bytes": 515
+    },
+    {
+      "path": "outputs/panel_order_year_classes_20261028/early_late_sowing_source_records.csv",
+      "bytes": 227024
+    },
+    {
+      "path": "outputs/model_simulation_workflows_20261101/cli/sensitivity/scenarios.npz",
+      "bytes": 3340
+    },
+    {
+      "path": "outputs/model_simulation_workflows_20261101/cli/historical/stage_dates.npz",
+      "bytes": 852
+    },
+    {
+      "path": "outputs/model_simulation_workflows_20261101/cli/historical/stage_dates.csv.gz",
+      "bytes": 479
+    },
+    {
+      "path": "outputs/iowa_beta_fig78_synthetic_layout_20261029/analysis/day_stages.csv",
+      "bytes": 57944
+    },
+    {
+      "path": "outputs/ssp_and_stage_results_20261030/probe.npz",
+      "bytes": 4415195
+    },
+    {
+      "path": "outputs/large_area_20261030/pilot_local_stage.csv.gz",
+      "bytes": 27769090
+    },
+    {
+      "path": "outputs/large_area_20261030/pilot_local.csv.gz",
+      "bytes": 28384288
+    },
+    {
+      "path": "outputs/large_area_20261030/pilot_support.csv.gz",
+      "bytes": 23878536
+    },
+    {
+      "path": "outputs/large_area_20261030/weather_features.csv",
+      "bytes": 1574460
+    },
+    {
+      "path": "outputs/large_area_20261030/pilot_persistence.csv",
+      "bytes": 3272510
+    },
+    {
+      "path": "outputs/large_area_20261030/temperature/context_pilot.csv.gz",
+      "bytes": 4589307
+    },
+    {
+      "path": "outputs/large_area_20261030/temperature/spatial_f1_w0.25.npz",
+      "bytes": 2150608
+    },
+    {
+      "path": "outputs/large_area_20261030/temperature/sample.csv",
+      "bytes": 1666488
+    },
+    {
+      "path": "outputs/large_area_20261030/temperature/stage_responses.csv.gz",
+      "bytes": 35942323
+    },
+    {
+      "path": "outputs/large_area_20261030/temperature/spatial_f0_w0.25.npz",
+      "bytes": 1698361
+    },
+    {
+      "path": "outputs/large_area_20261030/temperature/spatial_f3_w0.25.npz",
+      "bytes": 1880349
+    },
+    {
+      "path": "outputs/large_area_20261030/temperature/spatial_f4_w0.25.npz",
+      "bytes": 1792998
+    },
+    {
+      "path": "outputs/large_area_20261030/temperature/spatial_f2_w0.25.npz",
+      "bytes": 1983467
+    },
+    {
+      "path": "outputs/sowing_dwd_stage_filtered_20261027/stage_crosswalk.csv",
+      "bytes": 1260
+    },
+    {
+      "path": "outputs/sowing_dwd_stage_filtered_20261027/c2d2/eligible_original_groups.csv",
+      "bytes": 268658
+    },
+    {
+      "path": "outputs/sowing_dwd_stage_filtered_20261027/c2d2/retained_records.csv.gz",
+      "bytes": 727134
+    },
+    {
+      "path": "outputs/sowing_dwd_stage_filtered_20261027/c2d2/matching_stage_records.csv.gz",
+      "bytes": 74072
+    },
+    {
+      "path": "outputs/sowing_dwd_stage_filtered_20261027/tempo/eligible_original_groups.csv",
+      "bytes": 5908
+    },
+    {
+      "path": "outputs/sowing_dwd_stage_filtered_20261027/tempo/matching_stage_records.csv",
+      "bytes": 6185
+    },
+    {
+      "path": "outputs/sowing_dwd_stage_filtered_20261027/tempo/retained_records.csv.gz",
+      "bytes": 2052
+    },
+    {
+      "path": "outputs/iowa_stage_20261028/example_OCM_stage_dates.csv",
+      "bytes": 4043126
+    },
+    {
+      "path": "outputs/iowa_stage_20261028/small_fit.pkl",
+      "bytes": 125558
+    },
+    {
+      "path": "outputs/curation_replay_20261027/input_audit/native_visit_qualification_audit.csv.gz",
+      "bytes": 1092945
+    },
+    {
+      "path": "outputs/curation_replay_20261027/input_audit/unresolved_units_preweather.csv",
+      "bytes": 252349
+    },
+    {
+      "path": "outputs/curation_replay_20261027/input_audit/qualified_units_preweather.csv",
+      "bytes": 624709
+    },
+    {
+      "path": "outputs/curation_replay_20261027/input_audit/native_group_qualification_audit.csv",
+      "bytes": 558137
+    },
+    {
+      "path": "outputs/curation_replay_20261027/input_audit/candidate_group_weather_bridge.csv",
+      "bytes": 491412
+    },
+    {
+      "path": "outputs/fig6_mae_cdf_20261031/independent_probability_checks.csv",
+      "bytes": 1149
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/tempo_existing_weather_cache_availability.csv",
+      "bytes": 338417
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_native_phase_duration_candidates.csv",
+      "bytes": 3653
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/french_legacy_source_parent_inventory.csv",
+      "bytes": 1755
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_76_field_seasons_weather_inventory.csv",
+      "bytes": 42374
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/tempo_group_model_eligibility.csv",
+      "bytes": 1290334
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/tempo_source_model_eligibility_summary.csv",
+      "bytes": 607
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_47_candidate_stage_labels.csv",
+      "bytes": 29796
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_source_plot_coordinate_mapping.csv",
+      "bytes": 5407
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_all_201_native_observations_with_weather_cells.csv",
+      "bytes": 130827
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_exact_cell_cached_annual_receipts.csv",
+      "bytes": 11472
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_excluded_stage_chronology.csv",
+      "bytes": 1172
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_colmar_prefix_qualification.csv",
+      "bytes": 528
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_colmar_native_stage_labels.csv",
+      "bytes": 2601
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_weather_requests_all_tiers.csv",
+      "bytes": 135449
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_colmar_BBCH00_anchored_weather.csv",
+      "bytes": 393678
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/c2d2_french_existing_weather_label_lineage.csv",
+      "bytes": 1227148
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_exact_cell_cached_daily_temperatures.csv.gz",
+      "bytes": 226440
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/ods_reanalysis_era_audit_candidates.csv",
+      "bytes": 316
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/tempo_native_stage_semantics.csv",
+      "bytes": 9908
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_six_sites_native_cell_summary.csv",
+      "bytes": 1136
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_colmar_native_phase_weather_summary.csv",
+      "bytes": 923
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_minimal_missing_model_prefixes.csv",
+      "bytes": 10933
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_minimal_missing_event_date_windows.csv",
+      "bytes": 8778
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_missing_weather_requests_all_tiers.csv",
+      "bytes": 117655
+    },
+    {
+      "path": "outputs/france_integration_20261027/existing_inputs/phetec_minimal_missing_cohort_and_reference_requests.csv",
+      "bytes": 17962
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/ods_source_events.csv",
+      "bytes": 533455
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/phetec_bbch00_anchor_sensitivity.csv",
+      "bytes": 43141
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/phetec_stage_events.csv",
+      "bytes": 74617
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/epiphyt_visit_units.csv.gz",
+      "bytes": 973044
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/source_specific_stage_mapping.csv",
+      "bytes": 11490
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/epiphyt_partner_visit_units.csv.gz",
+      "bytes": 1041143
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/phetec_sowing_source_evidence_76_groups.csv",
+      "bytes": 25191
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/epiphyt_site_day_multiple_stages.csv",
+      "bytes": 16643
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/ods_sowing_event_audit_pairs.csv",
+      "bytes": 101507
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/source_profile.csv",
+      "bytes": 252
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/additional_field_profile.csv",
+      "bytes": 2340
+    },
+    {
+      "path": "outputs/france_integration_20261027/qualification/phetec_sowing_source_evidence_counts.csv",
+      "bytes": 297
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_eligible_map_cell_years.csv",
+      "bytes": 469794
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_numeric_stage_frequencies_by_country.csv",
+      "bytes": 20081
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_eligible_native_grid_group_year_assignments.csv",
+      "bytes": 1755369
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_source_planting_trial_year_discrepancies.csv",
+      "bytes": 33364
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_all_group_year_planting_availability.csv",
+      "bytes": 4816511
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_planting_available_country_summary.csv",
+      "bytes": 1014
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_january1_group_flags.csv",
+      "bytes": 21537
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_multiple_planting_date_groups.csv",
+      "bytes": 23327
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_numeric_stage_frequencies.csv",
+      "bytes": 1030
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_rejected_group_shared_cell_year_leakage_audit.csv",
+      "bytes": 6387
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_eligible_map_cells.csv",
+      "bytes": 188394
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_raw_formatted_date_pattern_audit.csv",
+      "bytes": 204768
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_unknown_country_eligible_source_rows.csv",
+      "bytes": 2213
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_eligible_groups_without_map_grid.csv",
+      "bytes": 1307035
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_eligible_group_years.csv",
+      "bytes": 4692290
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2_audit/c2d2_eligible_numeric_stage_dedup_entries.csv.gz",
+      "bytes": 1319242
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2/eligible_original_group_years.csv",
+      "bytes": 137322
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/c2d2/stage_counts.csv",
+      "bytes": 1194
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/tempo_audit/phetec_plot_case_variation.csv",
+      "bytes": 353
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/tempo_audit/stage_frequencies.csv",
+      "bytes": 1103
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/tempo_audit/eligible_observation_ids.csv",
+      "bytes": 187650
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/tempo_audit/phetec_season_key_comparison.csv",
+      "bytes": 592
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/tempo_audit/sowing_eligible_seasons.csv",
+      "bytes": 147627
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/tempo_audit/eligible_sites.csv",
+      "bytes": 3097
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/tempo_audit/eligible_observations.csv",
+      "bytes": 1141202
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/tempo_audit/all_observation_membership.csv.gz",
+      "bytes": 434625
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/tempo/sowing_evidence.csv",
+      "bytes": 65889
+    },
+    {
+      "path": "outputs/sowing_date_filtered_20261027/tempo/retained_records.csv.gz",
+      "bytes": 35882
+    },
+    {
+      "path": "outputs/joint_europe_unknown_trial_20261027/superseded_interval_pair_weights/fits/unknown_trial_sensitivity_f0_w0.25/visit_predictions.csv.gz",
+      "bytes": 1352763
+    },
+    {
+      "path": "outputs/joint_europe_unknown_trial_20261027/superseded_interval_pair_weights/fits/unknown_trial_sensitivity_f0_w0.25/memberships.csv.gz",
+      "bytes": 3520345
+    },
+    {
+      "path": "outputs/joint_europe_unknown_trial_20261027/superseded_interval_pair_weights/fits/unknown_trial_sensitivity_f0_w0.25/date_predictions.csv.gz",
+      "bytes": 13806705
+    },
+    {
+      "path": "outputs/joint_europe_unknown_trial_20261027/superseded_interval_pair_weights/fits/unknown_trial_sensitivity_f0_w0.25/bundle.pkl",
+      "bytes": 1340652
+    },
+    {
+      "path": "outputs/joint_europe_unknown_trial_20261027/superseded_interval_pair_weights/fits/unknown_trial_sensitivity_f1_w0.25/memberships.csv.gz",
+      "bytes": 3678300
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/analysis/cases.csv",
+      "bytes": 228
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/analysis/day_en.csv",
+      "bytes": 5321
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/analysis/day_en_contrasts.csv",
+      "bytes": 10942
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/analysis/en_coverage.csv",
+      "bytes": 51
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/analysis/day_diagnostics.csv",
+      "bytes": 1654
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/analysis/model_comparisons.csv",
+      "bytes": 134
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/analysis/day_overall.csv",
+      "bytes": 3775
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/analysis/day_contrasts.csv",
+      "bytes": 1993
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/analysis/day_stages.csv",
+      "bytes": 46031
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/fits/random_f0_w0.25/stage_schedules.npz",
+      "bytes": 1832
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/data/units.csv.gz",
+      "bytes": 93
+    },
+    {
+      "path": "outputs/audit_iowa_beta_narrative_20261029_synthetic/data/labels.csv.gz",
+      "bytes": 252
+    },
+    {
+      "path": "outputs/site_accuracy_fig7_20261031/site_prototype.csv",
+      "bytes": 595644
+    },
+    {
+      "path": "outputs/beta_discussion_20261031/calendar_flag_sensitivity.csv",
+      "bytes": 686
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/input_audit/excluded_observations.csv.gz",
+      "bytes": 279013
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/input_audit/labels_preweather.csv.gz",
+      "bytes": 7257424
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/source_observations/stage_exclusions.csv.gz",
+      "bytes": 360064
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/source_observations/observation_audit.csv.gz",
+      "bytes": 7779508
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/source_observations/c2d2_observations.csv",
+      "bytes": 3006119
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/source_observations/bbch_iowa_crosswalk.csv",
+      "bytes": 16039
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/source_observations/excluded_sowing_dates.csv.gz",
+      "bytes": 13050
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/source_observations/repeated_stages_removed.csv.gz",
+      "bytes": 760231
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/source_observations/c2d2_daily_audit.csv.gz",
+      "bytes": 4100505
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/source_observations/dwd_stage_audit.csv.gz",
+      "bytes": 7017587
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/source_observations/phenology_observations.csv",
+      "bytes": 20981668
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/fits/random_f1_w0.25/memberships.csv.gz",
+      "bytes": 710028
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/fits/random_f0_w0.25/memberships.csv.gz",
+      "bytes": 710005
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/site_annual_climate.csv",
+      "bytes": 607221
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2017.npz",
+      "bytes": 3094390
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2016.npz",
+      "bytes": 3273420
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2014.npz",
+      "bytes": 3736730
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2011.npz",
+      "bytes": 3123806
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2010.npz",
+      "bytes": 2850171
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2012.npz",
+      "bytes": 3473139
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2013.npz",
+      "bytes": 3764226
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2021.npz",
+      "bytes": 2555854
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2009.npz",
+      "bytes": 2388690
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2020.npz",
+      "bytes": 3031046
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/weather/daily/2019.npz",
+      "bytes": 2960637
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/data/weather_excluded_observations.csv.gz",
+      "bytes": 6433
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/data/dates.csv.gz",
+      "bytes": 7384069
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/data/reference_cells.csv",
+      "bytes": 268486
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/data/units.csv.gz",
+      "bytes": 1467953
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/data/visits.csv.gz",
+      "bytes": 1014746
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/data/labels.csv.gz",
+      "bytes": 7323823
+    },
+    {
+      "path": "outputs/iowa_nonlinear_20261029/provisional31v9/data/en_reference_cells.csv",
+      "bytes": 701549
+    }
+  ]
+}

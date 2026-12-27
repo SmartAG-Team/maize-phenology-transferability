@@ -1,0 +1,1438 @@
+{
+  "zones": [
+    {
+      "record": {
+        "EnZ": 1,
+        "EnZ_name": "ALN",
+        "Area_km2": 333967.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5228000 5043000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 333967000000.0023,
+      "processed_area_m2": 333967000000.0032,
+      "area_difference_m2": 0.0008544921875
+    },
+    {
+      "record": {
+        "EnZ": 2,
+        "EnZ_name": "BOR",
+        "Area_km2": 844709.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5290000 4284000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 844709000000.0028,
+      "processed_area_m2": 844709000000.002,
+      "area_difference_m2": -0.0008544921875
+    },
+    {
+      "record": {
+        "EnZ": 3,
+        "EnZ_name": "NEM",
+        "Area_km2": 512446.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5147000 4124000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 512445999999.998,
+      "processed_area_m2": 512445999999.999,
+      "area_difference_m2": 0.00103759765625
+    },
+    {
+      "record": {
+        "EnZ": 4,
+        "EnZ_name": "ATN",
+        "Area_km2": 313630.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4329000 3558000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 313630000000.0005,
+      "processed_area_m2": 313630000000.00073,
+      "area_difference_m2": 0.000244140625
+    },
+    {
+      "record": {
+        "EnZ": 5,
+        "EnZ_name": "ALS",
+        "Area_km2": 304579.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5388000 3049000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 304578999999.9999,
+      "processed_area_m2": 304578999999.99976,
+      "area_difference_m2": -0.0001220703125
+    },
+    {
+      "record": {
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 1265908.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5561000 2338000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 1265908000000.0012,
+      "processed_area_m2": 1265907999999.9927,
+      "area_difference_m2": -0.008544921875
+    },
+    {
+      "record": {
+        "EnZ": 7,
+        "EnZ_name": "ATC",
+        "Area_km2": 523735.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4148000 2920000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 523734999999.9999,
+      "processed_area_m2": 523735000000.001,
+      "area_difference_m2": 0.0010986328125
+    },
+    {
+      "record": {
+        "EnZ": 8,
+        "EnZ_name": "PAN",
+        "Area_km2": 420220.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5255000 2088000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 420220000000.0,
+      "processed_area_m2": 420220000000.0003,
+      "area_difference_m2": 0.00030517578125
+    },
+    {
+      "record": {
+        "EnZ": 9,
+        "EnZ_name": "LUS",
+        "Area_km2": 198667.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3699000 2414000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 198666999999.99997,
+      "processed_area_m2": 198667000000.00037,
+      "area_difference_m2": 0.000396728515625
+    },
+    {
+      "record": {
+        "EnZ": 10,
+        "EnZ_name": "ANA",
+        "Area_km2": 43298.0
+      },
+      "original_valid": true,
+      "original_validity_reason": "Valid Geometry",
+      "operation": "none",
+      "original_area_m2": 43298000000.00002,
+      "processed_area_m2": 43298000000.00002,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 548729.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[6471000 1703000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 548728999999.99927,
+      "processed_area_m2": 548729000000.00006,
+      "area_difference_m2": 0.00079345703125
+    },
+    {
+      "record": {
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 534722.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5568000 2075000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 534721999999.99976,
+      "processed_area_m2": 534722000000.00104,
+      "area_difference_m2": 0.00128173828125
+    },
+    {
+      "record": {
+        "EnZ": 13,
+        "EnZ_name": "MDS",
+        "Area_km2": 595219.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[6452000 1692000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 595218999999.999,
+      "processed_area_m2": 595218999999.9999,
+      "area_difference_m2": 0.0008544921875
+    }
+  ],
+  "strata": [
+    {
+      "record": {
+        "EnS": 1,
+        "EnS_name": "ALN1",
+        "EnZ": 1,
+        "EnZ_name": "ALN",
+        "Area_km2": 135213.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5228000 5043000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 135212999999.99979,
+      "processed_area_m2": 135213000000.0001,
+      "area_difference_m2": 0.0003204345703125
+    },
+    {
+      "record": {
+        "EnS": 2,
+        "EnS_name": "BOR1",
+        "EnZ": 2,
+        "EnZ_name": "BOR",
+        "Area_km2": 147149.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5249000 5051000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 147149000000.0,
+      "processed_area_m2": 147149000000.00015,
+      "area_difference_m2": 0.000152587890625
+    },
+    {
+      "record": {
+        "EnS": 3,
+        "EnS_name": "ALN2",
+        "EnZ": 1,
+        "EnZ_name": "ALN",
+        "Area_km2": 107998.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4937000 5328000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 107997999999.99933,
+      "processed_area_m2": 107997999999.99922,
+      "area_difference_m2": -0.0001068115234375
+    },
+    {
+      "record": {
+        "EnS": 4,
+        "EnS_name": "BOR2",
+        "EnZ": 2,
+        "EnZ_name": "BOR",
+        "Area_km2": 111965.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4926000 4860000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 111964999999.9999,
+      "processed_area_m2": 111965000000.00003,
+      "area_difference_m2": 0.0001373291015625
+    },
+    {
+      "record": {
+        "EnS": 5,
+        "EnS_name": "BOR3",
+        "EnZ": 2,
+        "EnZ_name": "BOR",
+        "Area_km2": 116692.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5095000 4839000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 116692000000.001,
+      "processed_area_m2": 116692000000.00037,
+      "area_difference_m2": -0.000640869140625
+    },
+    {
+      "record": {
+        "EnS": 6,
+        "EnS_name": "ALN3",
+        "EnZ": 1,
+        "EnZ_name": "ALN",
+        "Area_km2": 70852.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4501000 4872000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 70851999999.99995,
+      "processed_area_m2": 70851999999.99985,
+      "area_difference_m2": -0.0001068115234375
+    },
+    {
+      "record": {
+        "EnS": 7,
+        "EnS_name": "BOR4",
+        "EnZ": 2,
+        "EnZ_name": "BOR",
+        "Area_km2": 106571.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5141000 4302000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 106570999999.99971,
+      "processed_area_m2": 106570999999.99998,
+      "area_difference_m2": 0.000274658203125
+    },
+    {
+      "record": {
+        "EnS": 8,
+        "EnS_name": "BOR5",
+        "EnZ": 2,
+        "EnZ_name": "BOR",
+        "Area_km2": 102883.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4874000 4645000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 102883000000.00032,
+      "processed_area_m2": 102882999999.99985,
+      "area_difference_m2": -0.0004730224609375
+    },
+    {
+      "record": {
+        "EnS": 9,
+        "EnS_name": "BOR6",
+        "EnZ": 2,
+        "EnZ_name": "BOR",
+        "Area_km2": 80387.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5290000 4284000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 80386999999.99998,
+      "processed_area_m2": 80386999999.99992,
+      "area_difference_m2": -6.103515625e-05
+    },
+    {
+      "record": {
+        "EnS": 10,
+        "EnS_name": "ALN4",
+        "EnZ": 1,
+        "EnZ_name": "ALN",
+        "Area_km2": 19904.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4103000 4108000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 19904000000.00004,
+      "processed_area_m2": 19904000000.00003,
+      "area_difference_m2": -7.62939453125e-06
+    },
+    {
+      "record": {
+        "EnS": 11,
+        "EnS_name": "ALS1",
+        "EnZ": 5,
+        "EnZ_name": "ALS",
+        "Area_km2": 34163.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4578000 2695000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 34162999999.999928,
+      "processed_area_m2": 34162999999.99997,
+      "area_difference_m2": 4.1961669921875e-05
+    },
+    {
+      "record": {
+        "EnS": 12,
+        "EnS_name": "BOR7",
+        "EnZ": 2,
+        "EnZ_name": "BOR",
+        "Area_km2": 113867.0
+      },
+      "original_valid": true,
+      "original_validity_reason": "Valid Geometry",
+      "operation": "none",
+      "original_area_m2": 113866999999.99973,
+      "processed_area_m2": 113866999999.99973,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 13,
+        "EnS_name": "ATN1",
+        "EnZ": 4,
+        "EnZ_name": "ATN",
+        "Area_km2": 37064.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3474000 4024000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 37064000000.00008,
+      "processed_area_m2": 37063999999.99999,
+      "area_difference_m2": -8.392333984375e-05
+    },
+    {
+      "record": {
+        "EnS": 14,
+        "EnS_name": "BOR8",
+        "EnZ": 2,
+        "EnZ_name": "BOR",
+        "Area_km2": 65195.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4739000 4434000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 65194999999.99997,
+      "processed_area_m2": 65194999999.99998,
+      "area_difference_m2": 7.62939453125e-06
+    },
+    {
+      "record": {
+        "EnS": 15,
+        "EnS_name": "NEM1",
+        "EnZ": 3,
+        "EnZ_name": "NEM",
+        "Area_km2": 146208.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5147000 4124000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 146207999999.99997,
+      "processed_area_m2": 146208000000.0001,
+      "area_difference_m2": 0.0001220703125
+    },
+    {
+      "record": {
+        "EnS": 16,
+        "EnS_name": "ALS2",
+        "EnZ": 5,
+        "EnZ_name": "ALS",
+        "Area_km2": 43015.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5442000 2878000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 43015000000.00019,
+      "processed_area_m2": 43015000000.0002,
+      "area_difference_m2": 7.62939453125e-06
+    },
+    {
+      "record": {
+        "EnS": 17,
+        "EnS_name": "NEM2",
+        "EnZ": 3,
+        "EnZ_name": "NEM",
+        "Area_km2": 126843.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5400000 3728000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 126843000000.00023,
+      "processed_area_m2": 126843000000.00029,
+      "area_difference_m2": 6.103515625e-05
+    },
+    {
+      "record": {
+        "EnS": 18,
+        "EnS_name": "ALS3",
+        "EnZ": 5,
+        "EnZ_name": "ALS",
+        "Area_km2": 32406.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4464000 2701000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 32405999999.999874,
+      "processed_area_m2": 32405999999.99985,
+      "area_difference_m2": -2.288818359375e-05
+    },
+    {
+      "record": {
+        "EnS": 19,
+        "EnS_name": "ATN2",
+        "EnZ": 4,
+        "EnZ_name": "ATN",
+        "Area_km2": 18894.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4207000 3962000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 18893999999.9999,
+      "processed_area_m2": 18893999999.999935,
+      "area_difference_m2": 3.4332275390625e-05
+    },
+    {
+      "record": {
+        "EnS": 20,
+        "EnS_name": "NEM3",
+        "EnZ": 3,
+        "EnZ_name": "NEM",
+        "Area_km2": 78728.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4801000 4161000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 78728000000.00017,
+      "processed_area_m2": 78728000000.0,
+      "area_difference_m2": -0.0001678466796875
+    },
+    {
+      "record": {
+        "EnS": 21,
+        "EnS_name": "ATN3",
+        "EnZ": 4,
+        "EnZ_name": "ATN",
+        "Area_km2": 94824.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3727000 4210000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 94824000000.00005,
+      "processed_area_m2": 94823999999.99995,
+      "area_difference_m2": -9.1552734375e-05
+    },
+    {
+      "record": {
+        "EnS": 22,
+        "EnS_name": "NEM5",
+        "EnZ": 3,
+        "EnZ_name": "NEM",
+        "Area_km2": 133305.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4828000 4054000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 133305000000.0003,
+      "processed_area_m2": 133305000000.00043,
+      "area_difference_m2": 0.0001220703125
+    },
+    {
+      "record": {
+        "EnS": 23,
+        "EnS_name": "NEM6",
+        "EnZ": 3,
+        "EnZ_name": "NEM",
+        "Area_km2": 27362.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4610000 3745000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 27361999999.99997,
+      "processed_area_m2": 27361999999.99996,
+      "area_difference_m2": -7.62939453125e-06
+    },
+    {
+      "record": {
+        "EnS": 24,
+        "EnS_name": "ALS4",
+        "EnZ": 5,
+        "EnZ_name": "ALS",
+        "Area_km2": 41728.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5388000 3049000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 41728000000.00002,
+      "processed_area_m2": 41727999999.99991,
+      "area_difference_m2": -0.00011444091796875
+    },
+    {
+      "record": {
+        "EnS": 25,
+        "EnS_name": "ATN4",
+        "EnZ": 4,
+        "EnZ_name": "ATN",
+        "Area_km2": 125306.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4285000 3026000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 125306000000.00021,
+      "processed_area_m2": 125306000000.00006,
+      "area_difference_m2": -0.000152587890625
+    },
+    {
+      "record": {
+        "EnS": 26,
+        "EnS_name": "CON1",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 28491.0
+      },
+      "original_valid": true,
+      "original_validity_reason": "Valid Geometry",
+      "operation": "none",
+      "original_area_m2": 28491000000.00002,
+      "processed_area_m2": 28491000000.00002,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 27,
+        "EnS_name": "CON2",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 69819.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4701000 2598000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 69819000000.00023,
+      "processed_area_m2": 69819000000.00024,
+      "area_difference_m2": 1.52587890625e-05
+    },
+    {
+      "record": {
+        "EnS": 28,
+        "EnS_name": "CON3",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 278295.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5475000 2986000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 278295000000.0001,
+      "processed_area_m2": 278294999999.9995,
+      "area_difference_m2": -0.0006103515625
+    },
+    {
+      "record": {
+        "EnS": 29,
+        "EnS_name": "ATN5",
+        "EnZ": 4,
+        "EnZ_name": "ATN",
+        "Area_km2": 37542.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4338000 3552000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 37542000000.00001,
+      "processed_area_m2": 37542000000.0,
+      "area_difference_m2": -7.62939453125e-06
+    },
+    {
+      "record": {
+        "EnS": 30,
+        "EnS_name": "CON4",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 121897.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5588000 2605000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 121896999999.99994,
+      "processed_area_m2": 121896999999.99995,
+      "area_difference_m2": 1.52587890625e-05
+    },
+    {
+      "record": {
+        "EnS": 31,
+        "EnS_name": "CON5",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 132543.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5615000 2677000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 132542999999.9996,
+      "processed_area_m2": 132542999999.99995,
+      "area_difference_m2": 0.0003509521484375
+    },
+    {
+      "record": {
+        "EnS": 32,
+        "EnS_name": "ATC1",
+        "EnZ": 7,
+        "EnZ_name": "ATC",
+        "Area_km2": 23617.0
+      },
+      "original_valid": true,
+      "original_validity_reason": "Valid Geometry",
+      "operation": "none",
+      "original_area_m2": 23617000000.00002,
+      "processed_area_m2": 23617000000.00002,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 33,
+        "EnS_name": "CON6",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 80713.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4352000 2789000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 80713000000.00006,
+      "processed_area_m2": 80713000000.00006,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 34,
+        "EnS_name": "CON7",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 97252.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5473000 2213000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 97251999999.99982,
+      "processed_area_m2": 97251999999.99979,
+      "area_difference_m2": -3.0517578125e-05
+    },
+    {
+      "record": {
+        "EnS": 35,
+        "EnS_name": "ALS5",
+        "EnZ": 5,
+        "EnZ_name": "ALS",
+        "Area_km2": 53884.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4354000 2581000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 53883999999.99988,
+      "processed_area_m2": 53883999999.99999,
+      "area_difference_m2": 0.00011444091796875
+    },
+    {
+      "record": {
+        "EnS": 36,
+        "EnS_name": "ATC2",
+        "EnZ": 7,
+        "EnZ_name": "ATC",
+        "Area_km2": 126088.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4148000 2920000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 126088000000.00005,
+      "processed_area_m2": 126088000000.00021,
+      "area_difference_m2": 0.0001678466796875
+    },
+    {
+      "record": {
+        "EnS": 37,
+        "EnS_name": "CON8",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 10047.0
+      },
+      "original_valid": true,
+      "original_validity_reason": "Valid Geometry",
+      "operation": "none",
+      "original_area_m2": 10046999999.999998,
+      "processed_area_m2": 10046999999.999998,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 38,
+        "EnS_name": "CON9",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 121364.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5156000 2906000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 121363999999.99997,
+      "processed_area_m2": 121363999999.99992,
+      "area_difference_m2": -4.57763671875e-05
+    },
+    {
+      "record": {
+        "EnS": 39,
+        "EnS_name": "CON10",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 232889.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5041000 3057000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 232889000000.00018,
+      "processed_area_m2": 232889000000.00006,
+      "area_difference_m2": -0.0001220703125
+    },
+    {
+      "record": {
+        "EnS": 40,
+        "EnS_name": "ATC3",
+        "EnZ": 7,
+        "EnZ_name": "ATC",
+        "Area_km2": 64984.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3341000 3268000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 64984000000.00001,
+      "processed_area_m2": 64983999999.99998,
+      "area_difference_m2": -3.0517578125e-05
+    },
+    {
+      "record": {
+        "EnS": 41,
+        "EnS_name": "MDM1",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 13403.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4804000 2391000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 13403000000.000149,
+      "processed_area_m2": 13403000000.000137,
+      "area_difference_m2": -1.1444091796875e-05
+    },
+    {
+      "record": {
+        "EnS": 42,
+        "EnS_name": "ATC4",
+        "EnZ": 7,
+        "EnZ_name": "ATC",
+        "Area_km2": 137344.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4110000 2908000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 137343999999.99884,
+      "processed_area_m2": 137343999999.99944,
+      "area_difference_m2": 0.0005950927734375
+    },
+    {
+      "record": {
+        "EnS": 43,
+        "EnS_name": "CON11",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 29675.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5464000 2310000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 29675000000.00002,
+      "processed_area_m2": 29674999999.999992,
+      "area_difference_m2": -2.6702880859375e-05
+    },
+    {
+      "record": {
+        "EnS": 44,
+        "EnS_name": "PAN1",
+        "EnZ": 8,
+        "EnZ_name": "PAN",
+        "Area_km2": 118359.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4158000 2849000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 118358999999.99992,
+      "processed_area_m2": 118359000000.0,
+      "area_difference_m2": 7.62939453125e-05
+    },
+    {
+      "record": {
+        "EnS": 45,
+        "EnS_name": "ALS6",
+        "EnZ": 5,
+        "EnZ_name": "ALS",
+        "Area_km2": 99383.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4910000 2520000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 99383000000.00003,
+      "processed_area_m2": 99382999999.99997,
+      "area_difference_m2": -6.103515625e-05
+    },
+    {
+      "record": {
+        "EnS": 46,
+        "EnS_name": "PAN2",
+        "EnZ": 8,
+        "EnZ_name": "PAN",
+        "Area_km2": 162200.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5791000 2755000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 162200000000.0,
+      "processed_area_m2": 162199999999.9998,
+      "area_difference_m2": -0.000213623046875
+    },
+    {
+      "record": {
+        "EnS": 47,
+        "EnS_name": "ATC5",
+        "EnZ": 7,
+        "EnZ_name": "ATC",
+        "Area_km2": 171702.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3383000 2918000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 171702000000.00034,
+      "processed_area_m2": 171702000000.00034,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 48,
+        "EnS_name": "CON12",
+        "EnZ": 6,
+        "EnZ_name": "CON",
+        "Area_km2": 62923.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5561000 2338000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 62923000000.00016,
+      "processed_area_m2": 62923000000.0001,
+      "area_difference_m2": -6.103515625e-05
+    },
+    {
+      "record": {
+        "EnS": 49,
+        "EnS_name": "PAN3",
+        "EnZ": 8,
+        "EnZ_name": "PAN",
+        "Area_km2": 139661.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5499000 2255000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 139661000000.0001,
+      "processed_area_m2": 139661000000.00012,
+      "area_difference_m2": 3.0517578125e-05
+    },
+    {
+      "record": {
+        "EnS": 50,
+        "EnS_name": "MDM2",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 41760.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5304000 2070000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 41760000000.00013,
+      "processed_area_m2": 41760000000.00013,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 51,
+        "EnS_name": "MDM3",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 50524.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3792000 2394000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 50523999999.999725,
+      "processed_area_m2": 50523999999.99976,
+      "area_difference_m2": 3.814697265625e-05
+    },
+    {
+      "record": {
+        "EnS": 52,
+        "EnS_name": "LUS1",
+        "EnZ": 9,
+        "EnZ_name": "LUS",
+        "Area_km2": 28306.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3279000 2833000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 28305999999.99992,
+      "processed_area_m2": 28305999999.999973,
+      "area_difference_m2": 5.340576171875e-05
+    },
+    {
+      "record": {
+        "EnS": 53,
+        "EnS_name": "MDM4",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 16615.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4898000 2235000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 16614999999.999962,
+      "processed_area_m2": 16614999999.999899,
+      "area_difference_m2": -6.29425048828125e-05
+    },
+    {
+      "record": {
+        "EnS": 54,
+        "EnS_name": "LUS2",
+        "EnZ": 9,
+        "EnZ_name": "LUS",
+        "Area_km2": 101922.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3699000 2414000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 101921999999.99982,
+      "processed_area_m2": 101922000000.00006,
+      "area_difference_m2": 0.000244140625
+    },
+    {
+      "record": {
+        "EnS": 55,
+        "EnS_name": "MDM5",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 70227.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[6132000 2196000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 70227000000.00012,
+      "processed_area_m2": 70227000000.0003,
+      "area_difference_m2": 0.00018310546875
+    },
+    {
+      "record": {
+        "EnS": 56,
+        "EnS_name": "MDN1",
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 71260.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5299000 2017000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 71260000000.00002,
+      "processed_area_m2": 71260000000.00006,
+      "area_difference_m2": 4.57763671875e-05
+    },
+    {
+      "record": {
+        "EnS": 57,
+        "EnS_name": "LUS3",
+        "EnZ": 9,
+        "EnZ_name": "LUS",
+        "Area_km2": 26533.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[2784000 2363000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 26532999999.999947,
+      "processed_area_m2": 26532999999.999973,
+      "area_difference_m2": 2.6702880859375e-05
+    },
+    {
+      "record": {
+        "EnS": 58,
+        "EnS_name": "MDM6",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 32256.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5288000 1994000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 32256000000.000034,
+      "processed_area_m2": 32256000000.000042,
+      "area_difference_m2": 7.62939453125e-06
+    },
+    {
+      "record": {
+        "EnS": 59,
+        "EnS_name": "ANA1",
+        "EnZ": 10,
+        "EnZ_name": "ANA",
+        "Area_km2": 28577.0
+      },
+      "original_valid": true,
+      "original_validity_reason": "Valid Geometry",
+      "operation": "none",
+      "original_area_m2": 28576999999.999996,
+      "processed_area_m2": 28576999999.999996,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 60,
+        "EnS_name": "LUS4",
+        "EnZ": 9,
+        "EnZ_name": "LUS",
+        "Area_km2": 41906.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[2856000 2428000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 41906000000.00005,
+      "processed_area_m2": 41906000000.00011,
+      "area_difference_m2": 5.340576171875e-05
+    },
+    {
+      "record": {
+        "EnS": 61,
+        "EnS_name": "MDN2",
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 8095.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4957000 2220000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 8095000000.000027,
+      "processed_area_m2": 8095000000.000021,
+      "area_difference_m2": -5.7220458984375e-06
+    },
+    {
+      "record": {
+        "EnS": 62,
+        "EnS_name": "MDN3",
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 70623.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5383000 2113000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 70623000000.00012,
+      "processed_area_m2": 70623000000.00009,
+      "area_difference_m2": -3.0517578125e-05
+    },
+    {
+      "record": {
+        "EnS": 63,
+        "EnS_name": "MDM7",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 42081.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5904000 2003000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 42081000000.00014,
+      "processed_area_m2": 42081000000.000015,
+      "area_difference_m2": -0.0001220703125
+    },
+    {
+      "record": {
+        "EnS": 64,
+        "EnS_name": "MDN4",
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 65417.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[6000000 2173000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 65417000000.0,
+      "processed_area_m2": 65417000000.000015,
+      "area_difference_m2": 1.52587890625e-05
+    },
+    {
+      "record": {
+        "EnS": 65,
+        "EnS_name": "MDN5",
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 72197.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3235000 2073000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 72196999999.99995,
+      "processed_area_m2": 72197000000.00003,
+      "area_difference_m2": 7.62939453125e-05
+    },
+    {
+      "record": {
+        "EnS": 66,
+        "EnS_name": "MDN6",
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 42406.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3897000 2358000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 42406000000.0,
+      "processed_area_m2": 42406000000.000046,
+      "area_difference_m2": 4.57763671875e-05
+    },
+    {
+      "record": {
+        "EnS": 67,
+        "EnS_name": "ANA2",
+        "EnZ": 10,
+        "EnZ_name": "ANA",
+        "Area_km2": 14721.0
+      },
+      "original_valid": true,
+      "original_validity_reason": "Valid Geometry",
+      "operation": "none",
+      "original_area_m2": 14721000000.00005,
+      "processed_area_m2": 14721000000.00005,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 68,
+        "EnS_name": "MDM8",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 43742.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5991000 1982000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 43742000000.00023,
+      "processed_area_m2": 43742000000.000206,
+      "area_difference_m2": -2.288818359375e-05
+    },
+    {
+      "record": {
+        "EnS": 69,
+        "EnS_name": "MDN7",
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 63651.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4855000 2255000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 63651000000.00021,
+      "processed_area_m2": 63651000000.000206,
+      "area_difference_m2": -7.62939453125e-06
+    },
+    {
+      "record": {
+        "EnS": 70,
+        "EnS_name": "MDN8",
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 40353.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4256000 1850000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 40353000000.00007,
+      "processed_area_m2": 40353000000.00005,
+      "area_difference_m2": -1.52587890625e-05
+    },
+    {
+      "record": {
+        "EnS": 71,
+        "EnS_name": "MDN9",
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 76316.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5429000 1791000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 76315999999.99979,
+      "processed_area_m2": 76315999999.99992,
+      "area_difference_m2": 0.0001373291015625
+    },
+    {
+      "record": {
+        "EnS": 72,
+        "EnS_name": "MDN10",
+        "EnZ": 12,
+        "EnZ_name": "MDN",
+        "Area_km2": 24404.0
+      },
+      "original_valid": true,
+      "original_validity_reason": "Valid Geometry",
+      "operation": "none",
+      "original_area_m2": 24404000000.000008,
+      "processed_area_m2": 24404000000.000008,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 73,
+        "EnS_name": "MDS1",
+        "EnZ": 13,
+        "EnZ_name": "MDS",
+        "Area_km2": 83571.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5457000 1880000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 83570999999.99974,
+      "processed_area_m2": 83570999999.99976,
+      "area_difference_m2": 1.52587890625e-05
+    },
+    {
+      "record": {
+        "EnS": 74,
+        "EnS_name": "MDS2",
+        "EnZ": 13,
+        "EnZ_name": "MDS",
+        "Area_km2": 50174.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[4257000 1847000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 50173999999.99983,
+      "processed_area_m2": 50173999999.99988,
+      "area_difference_m2": 4.57763671875e-05
+    },
+    {
+      "record": {
+        "EnS": 75,
+        "EnS_name": "MDM9",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 66449.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[6004000 1835000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 66448999999.99973,
+      "processed_area_m2": 66448999999.99996,
+      "area_difference_m2": 0.0002288818359375
+    },
+    {
+      "record": {
+        "EnS": 76,
+        "EnS_name": "MDS3",
+        "EnZ": 13,
+        "EnZ_name": "MDS",
+        "Area_km2": 53455.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5559000 1801000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 53454999999.99968,
+      "processed_area_m2": 53454999999.999695,
+      "area_difference_m2": 1.52587890625e-05
+    },
+    {
+      "record": {
+        "EnS": 77,
+        "EnS_name": "MDS4",
+        "EnZ": 13,
+        "EnZ_name": "MDS",
+        "Area_km2": 65800.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5866000 1952000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 65800000000.00017,
+      "processed_area_m2": 65799999999.99995,
+      "area_difference_m2": -0.00022125244140625
+    },
+    {
+      "record": {
+        "EnS": 78,
+        "EnS_name": "MDM10",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 63298.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[6471000 1703000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 63298000000.00003,
+      "processed_area_m2": 63297999999.99993,
+      "area_difference_m2": -9.918212890625e-05
+    },
+    {
+      "record": {
+        "EnS": 79,
+        "EnS_name": "MDS5",
+        "EnZ": 13,
+        "EnZ_name": "MDS",
+        "Area_km2": 73281.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5622000 1995000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 73281000000.0001,
+      "processed_area_m2": 73281000000.0001,
+      "area_difference_m2": 0.0
+    },
+    {
+      "record": {
+        "EnS": 80,
+        "EnS_name": "MDM11",
+        "EnZ": 11,
+        "EnZ_name": "MDM",
+        "Area_km2": 108374.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3998000 1340000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 108374000000.00003,
+      "processed_area_m2": 108373999999.99998,
+      "area_difference_m2": -4.57763671875e-05
+    },
+    {
+      "record": {
+        "EnS": 81,
+        "EnS_name": "MDS6",
+        "EnZ": 13,
+        "EnZ_name": "MDS",
+        "Area_km2": 65003.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[6452000 1692000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 65003000000.000145,
+      "processed_area_m2": 65003000000.00013,
+      "area_difference_m2": -1.52587890625e-05
+    },
+    {
+      "record": {
+        "EnS": 82,
+        "EnS_name": "MDS7",
+        "EnZ": 13,
+        "EnZ_name": "MDS",
+        "Area_km2": 56291.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5758000 1502000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 56291000000.00023,
+      "processed_area_m2": 56291000000.00021,
+      "area_difference_m2": -1.52587890625e-05
+    },
+    {
+      "record": {
+        "EnS": 83,
+        "EnS_name": "MDS8",
+        "EnZ": 13,
+        "EnZ_name": "MDS",
+        "Area_km2": 97398.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[5881000 1749000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 97398000000.00009,
+      "processed_area_m2": 97398000000.0,
+      "area_difference_m2": -9.1552734375e-05
+    },
+    {
+      "record": {
+        "EnS": 84,
+        "EnS_name": "MDS9",
+        "EnZ": 13,
+        "EnZ_name": "MDS",
+        "Area_km2": 50246.0
+      },
+      "original_valid": false,
+      "original_validity_reason": "Ring Self-intersection[3999000 1240000]",
+      "operation": "shapely.make_valid",
+      "original_area_m2": 50246000000.00013,
+      "processed_area_m2": 50245999999.999985,
+      "area_difference_m2": -0.00014495849609375
+    }
+  ],
+  "point_membership_changes_after_make_valid": 0,
+  "geometry_crs_wkt": "PROJCRS[\"ETRS89-extended / LAEA Europe\",BASEGEOGCRS[\"ETRS89\",DATUM[\"European Terrestrial Reference System 1989\",ELLIPSOID[\"GRS 1980\",6378137,298.257222101,LENGTHUNIT[\"metre\",1]],ID[\"EPSG\",6258]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"Degree\",0.0174532925199433]]],CONVERSION[\"unnamed\",METHOD[\"Lambert Azimuthal Equal Area\",ID[\"EPSG\",9820]],PARAMETER[\"Latitude of natural origin\",52,ANGLEUNIT[\"Degree\",0.0174532925199433],ID[\"EPSG\",8801]],PARAMETER[\"Longitude of natural origin\",10,ANGLEUNIT[\"Degree\",0.0174532925199433],ID[\"EPSG\",8802]],PARAMETER[\"False easting\",4321000,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8806]],PARAMETER[\"False northing\",3210000,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8807]]],CS[Cartesian,2],AXIS[\"(E)\",east,ORDER[1],LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]],AXIS[\"(N)\",north,ORDER[2],LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]]",
+  "geometry_crs_epsg": 3035
+}

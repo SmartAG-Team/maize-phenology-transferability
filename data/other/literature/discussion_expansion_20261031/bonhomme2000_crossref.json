@@ -1,0 +1,575 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          8
+        ]
+      ],
+      "date-time": "2026-10-08T03:25:14Z",
+      "timestamp": 1791429914561,
+      "version": "4.3.3"
+    },
+    "reference-count": 43,
+    "publisher": "Elsevier BV",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2000,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2000-07-01T00:00:00Z",
+          "timestamp": 962409600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "European Journal of Agronomy"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2000,
+          7
+        ]
+      ]
+    },
+    "DOI": "10.1016/s1161-0301(00)00058-7",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2002,
+          7,
+          25
+        ]
+      ],
+      "date-time": "2002-07-25T13:15:05Z",
+      "timestamp": 1027602905000
+    },
+    "page": "1-10",
+    "source": "Crossref",
+    "is-referenced-by-count": 397,
+    "title": [
+      "Bases and limits to using \u2018degree.day\u2019 units"
+    ],
+    "prefix": "10.1016",
+    "volume": "13",
+    "author": [
+      {
+        "given": "Raymond",
+        "family": "Bonhomme",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB1",
+        "doi-asserted-by": "crossref",
+        "first-page": "459",
+        "DOI": "10.1111/j.1439-0418.1993.tb01222.x",
+        "article-title": "Experimental assessment of a degree-day model for predicting the development of parasites in the field",
+        "volume": "116",
+        "author": "Bernal",
+        "year": "1993",
+        "journal-title": "J. Appl. Ent."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB2",
+        "first-page": "65",
+        "article-title": "Action de la temp\u00e9rature sur l'\u00e9volution des bourgeons de pommiers et comparaison de m\u00e9thodes de contr\u00f4le de l'\u00e9poque de floraison",
+        "volume": "1",
+        "author": "Bidab\u00e9",
+        "year": "1967",
+        "journal-title": "Ann. Physiol. V\u00e9g."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB3",
+        "doi-asserted-by": "crossref",
+        "first-page": "647",
+        "DOI": "10.2135/cropsci1972.0011183X001200050028x",
+        "article-title": "Influence of temperature on germination and elongation of the radicle and shoot of corn (Zea mays L.)",
+        "volume": "12",
+        "author": "Blacklow",
+        "year": "1972",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB4",
+        "first-page": "89",
+        "article-title": "Influence des sommes de temp\u00e9ratures sur la floraison et la maturit\u00e9 du ma\u0131\u0308s",
+        "volume": "28",
+        "author": "Bloc",
+        "year": "1977",
+        "journal-title": "Ann. Am\u00e9lior. Plant."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB5",
+        "doi-asserted-by": "crossref",
+        "first-page": "156",
+        "DOI": "10.2135/cropsci1994.0011183X003400010028x",
+        "article-title": "Flowering of diverse maize cultivars in relation to temperature and photoperiod in multilocation field trials",
+        "volume": "34",
+        "author": "Bonhomme",
+        "year": "1994",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB6",
+        "series-title": "Physiologie du ma\u0131\u0308s",
+        "first-page": "389",
+        "article-title": "Bases physiologiques de l\u2019action des temp\u00e9ratures",
+        "author": "Bourdu",
+        "year": "1984"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB7",
+        "doi-asserted-by": "crossref",
+        "first-page": "253",
+        "DOI": "10.1051/agro:19920305",
+        "article-title": "D\u00e9veloppement et mod\u00e8les de simulation de culture",
+        "volume": "12",
+        "author": "Brisson",
+        "year": "1991",
+        "journal-title": "Agronomie"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB8",
+        "unstructured": "Brown, D.M., 1975. Heat units for corn in Southern Ontario. Ontario Ministry of Agriculture and Food, Agdex Factsheet 111/31."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB9",
+        "doi-asserted-by": "crossref",
+        "first-page": "396",
+        "DOI": "10.2134/agronj1991.00021962008300020027x",
+        "article-title": "Phyllochron change in winter wheat with planting date and environmental changes",
+        "volume": "83",
+        "author": "Cao",
+        "year": "1991",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB10",
+        "unstructured": "Casals, M.L., 1996. Introduction des m\u00e9canismes de r\u00e9sistance \u00e0 la s\u00e9cheresse du bl\u00e9 dur au fonctionnement ph\u00e9nologique et trophique de la plante dans un mod\u00e8le dynamique de croissance. PhD Thesis INA-PG, Paris, France, 130 pp."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB11",
+        "doi-asserted-by": "crossref",
+        "first-page": "35",
+        "DOI": "10.1016/0168-1923(93)90021-9",
+        "article-title": "Estimating the temperature of a maize apex during early growth stages",
+        "volume": "63",
+        "author": "Cellier",
+        "year": "1993",
+        "journal-title": "Agric. For. Meteorol."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB12",
+        "series-title": "Th\u00e9orie et m\u00e9thodes statistiques: applications agronomiques",
+        "first-page": "378",
+        "author": "Dagn\u00e9lie",
+        "year": "1973"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB13",
+        "first-page": "59",
+        "article-title": "Heat unit requirements for maize hybrids in Europe: results of the European FAO sub-network. I: sowing\u2013silking period",
+        "volume": "XXVII",
+        "author": "Derieux",
+        "year": "1982",
+        "journal-title": "Maydica"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB14",
+        "first-page": "79",
+        "article-title": "Heat unit requirements for maize hybrids in Europe: results of the European FAO sub-network. II: period from silking to maturity",
+        "volume": "XXVII",
+        "author": "Derieux",
+        "year": "1982",
+        "journal-title": "Maydica"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB15",
+        "doi-asserted-by": "crossref",
+        "first-page": "941",
+        "DOI": "10.1051/agro:19831001",
+        "article-title": "Dur\u00e9e des phases v\u00e9g\u00e9tative et reproductrice chez le ma\u0131\u0308s: influence du g\u00e9notype et du milieu",
+        "volume": "3",
+        "author": "Duburcq",
+        "year": "1983",
+        "journal-title": "Agronomie"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB16",
+        "doi-asserted-by": "crossref",
+        "first-page": "589",
+        "DOI": "10.1051/agro:19820701",
+        "article-title": "Seuil optimal des sommes de temp\u00e9rature: application au ma\u0131\u0308s (Zea mays L.)",
+        "volume": "7",
+        "author": "Durand",
+        "year": "1982",
+        "journal-title": "Agronomie"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB17",
+        "first-page": "185",
+        "article-title": "Signification et port\u00e9e des sommes de temp\u00e9rature",
+        "volume": "238",
+        "author": "Durand",
+        "year": "1969",
+        "journal-title": "BTI"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB18",
+        "series-title": "Regulation of carbon and nitrogen reduction and utilization in maize",
+        "first-page": "51",
+        "article-title": "Carbon fixation and partitioning in the leaf",
+        "author": "Edwards",
+        "year": "1986"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB19",
+        "doi-asserted-by": "crossref",
+        "first-page": "437",
+        "DOI": "10.1093/oxfordjournals.aob.a088500",
+        "article-title": "A model of the leaf extension rate of tall fescue in response to nitrogen and temperature",
+        "volume": "70",
+        "author": "Gastal",
+        "year": "1992",
+        "journal-title": "Ann. Bot."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB20",
+        "doi-asserted-by": "crossref",
+        "first-page": "123",
+        "DOI": "10.1051/agro:19950204",
+        "article-title": "Genotypic differences for temperature response of leaf appearance rate and leaf elongation rate in field-grown maize",
+        "volume": "15",
+        "author": "Giauffret",
+        "year": "1995",
+        "journal-title": "Agronomie"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB21",
+        "doi-asserted-by": "crossref",
+        "first-page": "611",
+        "DOI": "10.2134/agronj1958.00021962005000100014x",
+        "article-title": "Heat units as a method of measuring maturity in corn",
+        "volume": "50",
+        "author": "Gilmore",
+        "year": "1958",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB22",
+        "first-page": "1533",
+        "article-title": "Les temp\u00e9ratures moyennes nocturnes, diurnes et nycth\u00e9m\u00e9rales exprim\u00e9es en fonction du minimum et du maximum journaliers de temp\u00e9rature",
+        "volume": "231",
+        "author": "Hallaire",
+        "year": "1950",
+        "journal-title": "C.R. Acad. Sci."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB23",
+        "doi-asserted-by": "crossref",
+        "first-page": "431",
+        "DOI": "10.2307/1936570",
+        "article-title": "Extending the \u2018degree day\u2019 concept of plant phenological development to include water stress effects",
+        "volume": "59",
+        "author": "Idso",
+        "year": "1978",
+        "journal-title": "Ecology"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB24",
+        "doi-asserted-by": "crossref",
+        "first-page": "35",
+        "DOI": "10.1016/0378-4290(94)00102-I",
+        "article-title": "Prediction of leaf appearance in wheat: a question of temperature",
+        "volume": "41",
+        "author": "Jamieson",
+        "year": "1995",
+        "journal-title": "Field Crops Res."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB25",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1093/oxfordjournals.aob.a086868",
+        "article-title": "Temperature dependence of plant and crop processes",
+        "volume": "55",
+        "author": "Johnson",
+        "year": "1985",
+        "journal-title": "Ann. Bot."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB26",
+        "first-page": "74",
+        "article-title": "The relationship between heat unit accumulation and the planting and harvesting of canning peas",
+        "volume": "38",
+        "author": "Katz",
+        "year": "1946",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB27",
+        "first-page": "247",
+        "article-title": "Growth of maize seedlings in relation to temperature",
+        "volume": "5",
+        "author": "Lehenbauer",
+        "year": "1914",
+        "journal-title": "Physiol. Res."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB28",
+        "doi-asserted-by": "crossref",
+        "first-page": "137",
+        "DOI": "10.1016/S0168-1923(97)00042-7",
+        "article-title": "Beware of using cumulated variables in growth and development models",
+        "volume": "88",
+        "author": "Malet",
+        "year": "1997",
+        "journal-title": "Agric. For. Meteorol"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB29",
+        "doi-asserted-by": "crossref",
+        "first-page": "277",
+        "DOI": "10.1098/rstb.1977.0140",
+        "article-title": "Climate and the efficiency of crop production in Britain",
+        "volume": "281B",
+        "author": "Monteith",
+        "year": "1977",
+        "journal-title": "Phil. Trans. R. Soc. London"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB30",
+        "first-page": "29",
+        "article-title": "Recherche d'une relation entre pr\u00e9cocit\u00e9 d'\u00e9piaison et temp\u00e9ratures pour quelques vari\u00e9t\u00e9s de gramin\u00e9es fourrag\u00e8res observ\u00e9es en France",
+        "volume": "1",
+        "author": "Niqueux",
+        "year": "1967",
+        "journal-title": "Ann. Physiol. V\u00e9g."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB31",
+        "doi-asserted-by": "crossref",
+        "first-page": "613",
+        "DOI": "10.1093/ee/12.3.613",
+        "article-title": "Day-degree methods for pest management",
+        "volume": "12",
+        "author": "Pruess",
+        "year": "1983",
+        "journal-title": "Environmental Entomology"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB32",
+        "unstructured": "Rageau, R., 1985. Ph\u00e9nom\u00e8ne de croissance: action du climat. In: D\u00e9partement de Bioclimatologie (Ed), Les bases de la Bioclimatologie. 2-Bases biologiques. INRA Grignon, France, pp 135\u2013167."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB33",
+        "unstructured": "R\u00e9aumur, R.A., 1735. Observations du thermom\u00e8tre faites pendant l'ann\u00e9e MDCCXXXV compar\u00e9es \u00e0 celles qui ont \u00e9t\u00e9 faites sous la ligne \u00e0 l'Isle-de-France, \u00e0 Alger et en quelques-unes de nos Isles de l'Am\u00e9rique. M\u00e9moires de l'Acad\u00e9mie Royale des Sciences, 545-576."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB34",
+        "series-title": "Modeling plant and soil systems",
+        "first-page": "5",
+        "article-title": "Temperature and crop development",
+        "author": "Ritchie",
+        "year": "1991"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB35",
+        "series-title": "Manipulation of Flowering",
+        "first-page": "17",
+        "article-title": "Measurement and prediction of flowering in annual crops",
+        "author": "Roberts",
+        "year": "1987"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB36",
+        "series-title": "Physiology and determination of crop yield",
+        "first-page": "509",
+        "article-title": "Limits to crop yield?",
+        "author": "Sinclair",
+        "year": "1994"
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB37",
+        "doi-asserted-by": "crossref",
+        "first-page": "599",
+        "DOI": "10.1093/oxfordjournals.aob.a087882",
+        "article-title": "Vernalization in chickpea (Cicer arietinum): fact or artefact",
+        "volume": "64",
+        "author": "Summerfield",
+        "year": "1989",
+        "journal-title": "Ann. Bot."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB38",
+        "doi-asserted-by": "crossref",
+        "first-page": "53",
+        "DOI": "10.2134/agronj1987.00021962007900010012x",
+        "article-title": "Estimating corn growth, yield and grain moisture from air growing degree days and residue cover",
+        "volume": "79",
+        "author": "Swan",
+        "year": "1987",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB39",
+        "doi-asserted-by": "crossref",
+        "first-page": "363",
+        "DOI": "10.2135/cropsci1979.0011183X001900030022x",
+        "article-title": "Effect of temperature on rate of leaf appearance and flowering date in maize",
+        "volume": "19",
+        "author": "Tollenaar",
+        "year": "1979",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB40",
+        "doi-asserted-by": "crossref",
+        "first-page": "137",
+        "DOI": "10.1016/0002-1571(78)90005-5",
+        "article-title": "A method of evaluating the effect of temperature on an organism when the response is non-linear",
+        "volume": "19",
+        "author": "Tyldesley",
+        "year": "1978",
+        "journal-title": "Agric. Met."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB41",
+        "unstructured": "Varlet Grancher, C., 1982. Analyse du rendement de la conversion de l\u2019\u00e9nergie solaire par un couvert v\u00e9g\u00e9tal. PhD Thesis, Orsay, France, 144 pp."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB42",
+        "doi-asserted-by": "crossref",
+        "first-page": "61",
+        "DOI": "10.1016/0168-1923(94)02185-M",
+        "article-title": "Mathematical formulae for calculating the base temperature for growing degree days",
+        "volume": "74",
+        "author": "Yang",
+        "year": "1995",
+        "journal-title": "Agric. For. Met."
+      },
+      {
+        "key": "10.1016/S1161-0301(00)00058-7_BIB43",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/0168-1923(95)02236-Q",
+        "article-title": "A nonlinear model for crop development as a function of temperature",
+        "volume": "77",
+        "author": "Yin",
+        "year": "1995",
+        "journal-title": "Agric. For. Met."
+      }
+    ],
+    "container-title": [
+      "European Journal of Agronomy"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S1161030100000587?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S1161030100000587?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2019,
+          4,
+          25
+        ]
+      ],
+      "date-time": "2019-04-25T00:22:53Z",
+      "timestamp": 1556151773000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1161030100000587"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2000,
+          7
+        ]
+      ]
+    },
+    "references-count": 43,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2000,
+            7
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S1161030100000587"
+    ],
+    "URL": "https://doi.org/10.1016/s1161-0301(00)00058-7",
+    "relation": {},
+    "ISSN": [
+      "1161-0301"
+    ],
+    "issn-type": [
+      {
+        "value": "1161-0301",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2000,
+          7
+        ]
+      ]
+    }
+  }
+}

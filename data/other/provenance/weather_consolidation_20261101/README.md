@@ -1,0 +1,1 @@
+Original annual weather, climate arrays, receipts and the superseded shared CSV are retained byte-for-byte in source.zip. index.json records every original path and SHA-256. The active daily files are data/weather/historical.h5, baseline.h5 and ssp.h5. simulation.provenance verifies historical references directly from this archive without extraction.

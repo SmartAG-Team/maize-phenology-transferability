@@ -1,0 +1,47 @@
+{
+  "audit_scope": "Current simulation, model and iowa_beta_qc Python code before parent runtime consolidation.",
+  "dependencies": [
+    {
+      "path": "simulation/runner.py",
+      "symbol": "split",
+      "historical_dependency": "data/simulation_results/iowa_beta_20261029/fits/*/memberships.csv.gz",
+      "status": "Parent owns replacement with current QC memberships."
+    },
+    {
+      "path": "code/research/iowa_beta_qc/calendar_qc.py",
+      "symbol": "prepare_release/prepare_source",
+      "historical_dependency": "old beta release and dwd_c2d2_iowa_20261029 source",
+      "status": "Used only to rebuild missing current QC inputs; retained QC manifests and inputs support ordinary reads."
+    },
+    {
+      "path": "simulation/provenance.py",
+      "symbol": "verify_frozen_release",
+      "historical_dependency": "predecessor manifests and fits",
+      "status": "Explicit historical-release tool; archived files are not extracted automatically."
+    },
+    {
+      "path": "code/research/iowa_beta_qc/calendar_report.py",
+      "symbol": "build",
+      "historical_dependency": "old beta audit/paper and old stage paper template",
+      "status": "Cache-miss regeneration branch only; current proof and previous_paper templates remain active."
+    },
+    {
+      "path": "code/research/iowa_beta_qc/content.py",
+      "symbol": "previous_paper",
+      "historical_dependency": "old stage paper",
+      "status": "Fallback after current retained provenance/previous_paper; parent owns canonical paper consolidation."
+    },
+    {
+      "path": "code/research/iowa_beta_qc/data.py",
+      "symbol": "PREVIOUS_BASE",
+      "historical_dependency": "iowa_nonlinear_20261029",
+      "status": "Unused definition in current QC code."
+    },
+    {
+      "path": "simulation/runner.py",
+      "symbol": "run_case",
+      "historical_dependency": "iowa_nonlinear_20261029",
+      "status": "Path-comparison-only compatibility branch, not a historical-file read."
+    }
+  ]
+}

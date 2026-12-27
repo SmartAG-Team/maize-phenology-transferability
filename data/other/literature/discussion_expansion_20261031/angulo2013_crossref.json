@@ -1,0 +1,1109 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ],
+      "date-time": "2026-09-30T06:30:36Z",
+      "timestamp": 1790749836633,
+      "version": "4.1.0"
+    },
+    "reference-count": 82,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2013,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2013-03-01T00:00:00Z",
+          "timestamp": 1362096000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Agricultural and Forest Meteorology"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2013,
+          3
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.agrformet.2012.11.017",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2012,
+          12,
+          27
+        ]
+      ],
+      "date-time": "2012-12-27T18:09:48Z",
+      "timestamp": 1356631788000
+    },
+    "page": "32-46",
+    "source": "Crossref",
+    "is-referenced-by-count": 164,
+    "special_numbering": "C",
+    "title": [
+      "Implication of crop model calibration strategies for assessing regional impacts of climate change in Europe"
+    ],
+    "prefix": "10.1016",
+    "volume": "170",
+    "author": [
+      {
+        "given": "Carlos",
+        "family": "Angulo",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Reimund",
+        "family": "R\u00f6tter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Reiner",
+        "family": "Lock",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andreas",
+        "family": "Enders",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefan",
+        "family": "Fronzek",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Ewert",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "0",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "43",
+        "DOI": "10.1016/j.compag.2011.09.009",
+        "article-title": "Protocol to support model selection and evaluation in a modular crop modelling framework: an application for simulating crop response to nitrogen supply",
+        "volume": "86",
+        "author": "Adam",
+        "year": "2012",
+        "journal-title": "Comput. Electron. Agr."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "351",
+        "DOI": "10.1111/j.1469-8137.2004.01224.x",
+        "article-title": "What have we learned from 15 years of free-air CO2 enrichment (FACE)? A meta-analytic review of the responses of photosynthesis, canopy properties and plant production to rising CO2",
+        "volume": "165",
+        "author": "Ainsworth",
+        "year": "2004",
+        "journal-title": "New Phytol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0015",
+        "unstructured": "Allen, R.G., Dirk, R., Smith, M., 1998. FAO Irrigation and Drainage Paper No. 56, Rome, Italy."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0020",
+        "unstructured": "Andersen, E., Elbersen, B., Hazeu, G., Van Diepen, C.A., Baruth, B., Verhoog, A.D., Terluin, I.J., Borkowski, N., Janssen, S.J.C., 2010. The environmental component, the farming systems component and the socio-economic component of the final version of the SEAMLESS database, D4.3.5-D4.4.5-D4.5.4, SEAMLESS integrated project, EU 6th Framework Programme, contract no. 010036-2, pp. 401\u2013401, www.SEAMLESS-IP.org."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "997",
+        "DOI": "10.1111/j.1365-2486.2010.02262.x",
+        "article-title": "The impact of temperature variability on wheat yields",
+        "volume": "17",
+        "author": "Asseng",
+        "year": "2011",
+        "journal-title": "Glob. Change Biol."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "679",
+        "DOI": "10.1111/j.1365-2486.2006.01305.x",
+        "article-title": "Modelling the role of agriculture for the 20th century global terrestrial carbon balance",
+        "volume": "13",
+        "author": "Bondeau",
+        "year": "2007",
+        "journal-title": "Glob. Change Biol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0035",
+        "series-title": "WOFOST 7.1; user's guide for the WOFOST 7.1 crop growth simulation model and WOFOST Control Center 1.5",
+        "author": "Boogaard",
+        "year": "1998"
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0040",
+        "unstructured": "Boons-Prins, E.R., de Koning, G.H.J., Diepen, C.A.v., de Vries, P., 1993. Crop specific simulation parameters for yield forecasting across the European Community. CABO-DLO Wageningen Agricultural University."
+      },
+      {
+        "issue": "1\u20132",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "99",
+        "DOI": "10.1016/j.agrformet.2004.01.002",
+        "article-title": "Design and optimisation of a large-area process-based model for annual crops",
+        "volume": "124",
+        "author": "Challinor",
+        "year": "2004",
+        "journal-title": "Agr. Forest. Meteorol."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0050",
+        "doi-asserted-by": "crossref",
+        "first-page": "516",
+        "DOI": "10.1175/JAM2212.1",
+        "article-title": "Simulation of crop yields using ERA-40: limits to skill and nonstationarity in weather\u2013yield relationships",
+        "volume": "44",
+        "author": "Challinor",
+        "year": "2005",
+        "journal-title": "J. Appl. Meteorol."
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "2775",
+        "DOI": "10.1093/jxb/erp062",
+        "article-title": "Crops and climate change: progress, trends, and challenges in simulating impacts and informing adaptation",
+        "volume": "60",
+        "author": "Challinor",
+        "year": "2009",
+        "journal-title": "J. Exp. Bot."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0060",
+        "doi-asserted-by": "crossref",
+        "first-page": "034012",
+        "DOI": "10.1088/1748-9326/5/3/034012",
+        "article-title": "Increased crop failure due to climate change: assessing adaptation options using models and socio-economic data for wheat in China",
+        "volume": "5",
+        "author": "Challinor",
+        "year": "2010",
+        "journal-title": "Environ. Res. Lett."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0065",
+        "doi-asserted-by": "crossref",
+        "first-page": "41",
+        "DOI": "10.3354/cr00872",
+        "article-title": "Using ERA-INTERIM for regional crop yield forecasting in Europe",
+        "volume": "44",
+        "author": "De Wit",
+        "year": "2010",
+        "journal-title": "Clim. Res."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0070",
+        "unstructured": "DESTATIS, 2010. Regionaldatenbank Statistische \u00c4mter des Bundes und der L\u00e4nder. https://www.regionalstatistik.de/genesis/online;jsessionid=2788278B394B29A1ABEB8364573E834F?operation=statistikAbruftabellen&levelindex=0&levelid=1285422105925&index=5."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0075",
+        "series-title": "Environmental and Agricultural Modeling",
+        "first-page": "63",
+        "article-title": "A component-based framework for simulating agricultural production and externalities",
+        "author": "Donatelli",
+        "year": "2010"
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0080",
+        "series-title": "European Commission Statistics",
+        "author": "EUROSTAT",
+        "year": "2010"
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "231",
+        "DOI": "10.1016/S1161-0301(99)00013-1",
+        "article-title": "Simulation of growth and development processes of spring wheat in response to CO2 and ozone for different sites and years in Europe using mechanistic crop simulation models",
+        "volume": "10",
+        "author": "Ewert",
+        "year": "1999",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "issue": "1\u20133",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "249",
+        "DOI": "10.1016/S0167-8809(01)00352-8",
+        "article-title": "Effects of elevated CO2 and drought on wheat: testing crop simulation models for different experimental and climatic conditions",
+        "volume": "93",
+        "author": "Ewert",
+        "year": "2002",
+        "journal-title": "Agr. Ecosyst. Enrivon."
+      },
+      {
+        "issue": "2\u20133",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0095",
+        "doi-asserted-by": "crossref",
+        "first-page": "101",
+        "DOI": "10.1016/j.agee.2004.12.003",
+        "article-title": "Future scenarios of European agricultural land use: I. Estimating changes in crop productivity",
+        "volume": "107",
+        "author": "Ewert",
+        "year": "2005",
+        "journal-title": "Agr. Ecosyst. Enrivon."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0100",
+        "series-title": "Dutch Research Program Climate Change and Spatial Planning",
+        "article-title": "Assessing the adaptive capacity of agriculture in The Netherlands to the impacts of climate change under different market and policy scenarios",
+        "author": "Ewert",
+        "year": "2011"
+      },
+      {
+        "issue": "1\u20132",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0105",
+        "doi-asserted-by": "crossref",
+        "first-page": "6",
+        "DOI": "10.1016/j.agee.2011.05.016",
+        "article-title": "Scale changes and model linking methods for integrated assessment of agri-environmental systems",
+        "volume": "142",
+        "author": "Ewert",
+        "year": "2011",
+        "journal-title": "Agr. Ecosyst. Enrivon."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0110",
+        "doi-asserted-by": "crossref",
+        "first-page": "205",
+        "DOI": "10.1051/agro:2004016",
+        "article-title": "Spatialising crop models",
+        "volume": "24",
+        "author": "Faivre",
+        "year": "2004",
+        "journal-title": "Agronomie"
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0115",
+        "doi-asserted-by": "crossref",
+        "first-page": "225",
+        "DOI": "10.1016/S1161-0301(00)00051-4",
+        "article-title": "Analysis of maize growth for different irrigation strategies in northeastern Spain",
+        "volume": "12",
+        "author": "Farr\u00e9",
+        "year": "2000",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "issue": "1463",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0120",
+        "doi-asserted-by": "crossref",
+        "first-page": "2067",
+        "DOI": "10.1098/rstb.2005.1744",
+        "article-title": "Socio-economic and climate change impacts on agriculture: an integrated assessment, 1990\u20132080",
+        "volume": "360",
+        "author": "Fischer",
+        "year": "2005",
+        "journal-title": "Philos. Trans. R. Soc. Lond. B"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0125",
+        "doi-asserted-by": "crossref",
+        "first-page": "175",
+        "DOI": "10.1016/0168-1923(88)90016-0",
+        "article-title": "Interception and use efficiency of light in winter wheat under different nitrogen regimes",
+        "volume": "44",
+        "author": "Garcia",
+        "year": "1988",
+        "journal-title": "Agr. Forest. Meteorol."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "1351",
+        "DOI": "10.1071/AR9931351",
+        "article-title": "Radiation interception, radiation use efficiency and growth of barley cultivars",
+        "volume": "44",
+        "author": "Goyne",
+        "year": "1993",
+        "journal-title": "Aust. J. Agr. Res."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0135",
+        "doi-asserted-by": "crossref",
+        "first-page": "43",
+        "DOI": "10.1016/S0308-521X(00)00025-1",
+        "article-title": "Scaling-up crop models for climate variability applications",
+        "volume": "65",
+        "author": "Hansen",
+        "year": "2000",
+        "journal-title": "Agr. Sys."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0140",
+        "doi-asserted-by": "crossref",
+        "first-page": "225",
+        "DOI": "10.3354/cr007225",
+        "article-title": "Effects of climate change on Europe-wide winter wheat and sunflower productivity",
+        "volume": "7",
+        "author": "Harrison",
+        "year": "1996",
+        "journal-title": "Clim. Res."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0145",
+        "series-title": "Environmental and Agricultural Modelling: Integrated Approaches for Policy Impact Assessment",
+        "article-title": "A biophysical typology for a spatially-explicit agri-environmental modeling framework",
+        "author": "Hazeu",
+        "year": "2010"
+      },
+      {
+        "issue": "18",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0150",
+        "doi-asserted-by": "crossref",
+        "first-page": "2177",
+        "DOI": "10.1016/j.ecolmodel.2010.03.021",
+        "article-title": "Exploring the future of European crop production in a liberalised market, with specific consideration of climate change and the regional competitiveness",
+        "volume": "221",
+        "author": "Hermans",
+        "year": "2010",
+        "journal-title": "Ecol. Model."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0155",
+        "doi-asserted-by": "crossref",
+        "first-page": "271",
+        "DOI": "10.1007/BF02855363",
+        "article-title": "The effect of climate change on global potato production",
+        "volume": "80",
+        "author": "Hijmans",
+        "year": "2003",
+        "journal-title": "Am. J. Pot. Res."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0160",
+        "doi-asserted-by": "crossref",
+        "first-page": "83",
+        "DOI": "10.3354/cr00921",
+        "article-title": "Climate change and agricultural adaptation: assessing management uncertainty for four crop types in Spain",
+        "volume": "44",
+        "author": "Iglesias",
+        "year": "2010",
+        "journal-title": "Clim. Res."
+      },
+      {
+        "issue": "02.",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0165",
+        "article-title": "The effect of nitrogen supply and virus yellows infection on the growth, yield and processing quality of sugarbeet (Beta vulgaris)",
+        "volume": "139",
+        "author": "Jaggard",
+        "year": "2003",
+        "journal-title": "J. Agr. Sci."
+      },
+      {
+        "issue": "1\u20133",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "73",
+        "DOI": "10.1016/S0167-8809(01)00358-9",
+        "article-title": "Adaptation and evaluation of the CROPGRO-soybean model to predict regional yield and production",
+        "volume": "93",
+        "author": "Jagtap",
+        "year": "2002",
+        "journal-title": "Agr. Ecosyst. Enrivon."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0175",
+        "doi-asserted-by": "crossref",
+        "first-page": "573",
+        "DOI": "10.1016/j.envsci.2009.01.007",
+        "article-title": "A database for integrated assessment of European agricultural systems",
+        "volume": "12",
+        "author": "Janssen",
+        "year": "2009",
+        "journal-title": "Environ. Sci. Policy"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0180",
+        "doi-asserted-by": "crossref",
+        "first-page": "93",
+        "DOI": "10.1023/A:1023420102432",
+        "article-title": "Future climate impact on the productivity of sugar beet (Beta vulgaris L.) in Europe",
+        "volume": "58",
+        "author": "Jones",
+        "year": "2003",
+        "journal-title": "Climatic Change"
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0185",
+        "article-title": "Estimation of the phenological calendar, Kc-curve and temperature sums for cereals, sugar beet, potato, sunflower and rapeseed across Pan Europe, Turkey and the Maghreb countries by means of transfer procedures",
+        "volume": "vols. 1\u20133",
+        "author": "JRC",
+        "year": "1998"
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0190",
+        "doi-asserted-by": "crossref",
+        "first-page": "257",
+        "DOI": "10.1016/j.jhydrol.2007.10.052",
+        "article-title": "Effects of rising atmospheric CO2 on evapotranspiration and soil moisture: a practical approach for The Netherlands",
+        "volume": "349",
+        "author": "Kruijt",
+        "year": "2008",
+        "journal-title": "J. Hydrol."
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0195",
+        "doi-asserted-by": "crossref",
+        "first-page": "2859",
+        "DOI": "10.1093/jxb/erp096",
+        "article-title": "Elevated CO2 effects on plant carbon, nitrogen, and water relations: six important lessons from FACE",
+        "volume": "60",
+        "author": "Leakey",
+        "year": "2009",
+        "journal-title": "J. Exp. Bot."
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0200",
+        "doi-asserted-by": "crossref",
+        "first-page": "208",
+        "DOI": "10.1016/j.agee.2009.04.022",
+        "article-title": "Bayesian calibration of the nitrous oxide emission module of an agro-ecosystem model",
+        "volume": "133",
+        "author": "Lehuger",
+        "year": "2009",
+        "journal-title": "Agr. Ecosyst. Enrivon."
+      },
+      {
+        "issue": "5863",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0205",
+        "doi-asserted-by": "crossref",
+        "first-page": "607",
+        "DOI": "10.1126/science.1152339",
+        "article-title": "Prioritizing climate change adaptation needs for food security in 2030",
+        "volume": "319",
+        "author": "Lobell",
+        "year": "2008",
+        "journal-title": "Science"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0210",
+        "doi-asserted-by": "crossref",
+        "first-page": "179",
+        "DOI": "10.1146/annurev.environ.041008.093740",
+        "article-title": "Crop yield gaps: their importance, magnitudes, and causes",
+        "volume": "34",
+        "author": "Lobell",
+        "year": "2009",
+        "journal-title": "Annu. Rev. Environ. Resour."
+      },
+      {
+        "issue": "5782",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0215",
+        "doi-asserted-by": "crossref",
+        "first-page": "1918",
+        "DOI": "10.1126/science.1114722",
+        "article-title": "Food for thought: lower-than-expected crop yield stimulation with rising CO2 concentrations",
+        "volume": "312",
+        "author": "Long",
+        "year": "2006",
+        "journal-title": "Science"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0220",
+        "doi-asserted-by": "crossref",
+        "first-page": "79",
+        "DOI": "10.1051/agro:2006035",
+        "article-title": "Drought stress effects on wheat are mitigated by atmospheric CO2 enrichment",
+        "volume": "27",
+        "author": "Manderscheid",
+        "year": "2007",
+        "journal-title": "Agron. Sustain. Dev."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0225",
+        "doi-asserted-by": "crossref",
+        "first-page": "561",
+        "DOI": "10.1093/aob/mcn115",
+        "article-title": "Simulating the influence of vernalization, photoperiod and optimum temperature on wheat developmental rates",
+        "volume": "102",
+        "author": "McMaster",
+        "year": "2008",
+        "journal-title": "Ann. Bot. Lond."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0230",
+        "doi-asserted-by": "crossref",
+        "first-page": "131",
+        "DOI": "10.1023/A:1012297314857",
+        "article-title": "Comparison of agricultural impacts of climate change calculated from high and low resolution climate change scenarios: Part I. The uncertainty due to spatial scale",
+        "volume": "51",
+        "author": "Mearns",
+        "year": "2001",
+        "journal-title": "Climatic Change"
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0235",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meehl, A., Covey, C., Delworth, T., Latif, M., McAvaney, B., Mitchell, J.F.B., Stouffer, R.J., Karl, Taylor, E., 2007. The WCRP CMIP3 multimodel dataset: a new ero in climate change research.",
+        "DOI": "10.1175/BAMS-88-9-1383"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0240",
+        "doi-asserted-by": "crossref",
+        "first-page": "549",
+        "DOI": "10.1111/j.1466-822X.2005.00190.x",
+        "article-title": "A climatic stratification of the environment of Europe",
+        "volume": "14",
+        "author": "Metzger",
+        "year": "2005",
+        "journal-title": "Global Ecol. Biogeogr."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0245",
+        "unstructured": "Nakicenovic, N., Alcamo, J., Davis, G., Vries, B.D., Fenhann, J., Gaffin, S., Gregory, K., Grubler, A., Yong Jung, T., Kram, T., Lebre La Rovere, E., Michaelis, L., Mori, S., Morita, T., Pepper, W., Pitcher, H., Price, L., Riahi, K., Roehrl, A., Rogner, H.H., Sankovski, A., Schlesinger, M., Shukla, P., Smith, S., Swart, R., Van Rooijen, S., Victor, N., Dadi, Z., 2000. Emissions scenarios. Special Report of the Intergovernmental Panel on Climate Change, Cambridge University Press."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0250",
+        "doi-asserted-by": "crossref",
+        "first-page": "239",
+        "DOI": "10.1016/S1161-0301(02)00004-7",
+        "article-title": "Consequences of climate change for European agricultural productivity, land use and policy",
+        "volume": "16",
+        "author": "Olesen",
+        "year": "2002",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0255",
+        "doi-asserted-by": "crossref",
+        "first-page": "103",
+        "DOI": "10.1016/j.eja.2011.05.001",
+        "article-title": "Simulation of winter wheat yield and its variability in different climates of Europe: a comparison of eight crop growth models",
+        "volume": "35",
+        "author": "Palosuo",
+        "year": "2011",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0260",
+        "doi-asserted-by": "crossref",
+        "first-page": "53",
+        "DOI": "10.1016/j.gloenvcha.2003.10.008",
+        "article-title": "Effects of climate change on global food production under SRES emissions and socio-economic scenarios",
+        "volume": "14",
+        "author": "Parry",
+        "year": "2004",
+        "journal-title": "Global Environ. Chang."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0265",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1016/S1161-0301(98)00047-1",
+        "article-title": "Temperatures and the growth and development of wheat: a review",
+        "volume": "10",
+        "author": "Porter",
+        "year": "1999",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "issue": "1463",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0270",
+        "doi-asserted-by": "crossref",
+        "first-page": "2021",
+        "DOI": "10.1098/rstb.2005.1752",
+        "article-title": "Crop responses to climatic variation",
+        "volume": "360",
+        "author": "Porter",
+        "year": "2005",
+        "journal-title": "Philos. Trans. R. Soc. Lond. B"
+      },
+      {
+        "issue": "1\u20133",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0275",
+        "doi-asserted-by": "crossref",
+        "first-page": "51",
+        "DOI": "10.1016/j.agsy.2008.12.009",
+        "article-title": "Regional crop modelling in Europe: the impact of climatic conditions and farm characteristics on maize yields",
+        "volume": "100",
+        "author": "Reidsma",
+        "year": "2009",
+        "journal-title": "Agr. Sys."
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0280",
+        "doi-asserted-by": "crossref",
+        "first-page": "475",
+        "DOI": "10.1016/j.geoderma.2008.06.022",
+        "article-title": "Bayesian calibration of the VSD soil acidification model using European forest monitoring data",
+        "volume": "146",
+        "author": "Reinds",
+        "year": "2008",
+        "journal-title": "Geoderma"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0285",
+        "doi-asserted-by": "crossref",
+        "first-page": "337",
+        "DOI": "10.1046/j.1469-8137.2001.00106.x",
+        "article-title": "Modelling the response of wheat canopy assimilation to atmospheric CO2 concentrations",
+        "volume": "150",
+        "author": "Rodriguez",
+        "year": "2001",
+        "journal-title": "New Phytol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0290",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1016/j.fcr.2012.03.016",
+        "article-title": "Simulation of spring barley yield in different climatic zones of Northern and Central Europe. A comparison of nine crop models",
+        "volume": "133",
+        "author": "R\u00f6tter",
+        "year": "2012",
+        "journal-title": "Field Crops Res."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0295",
+        "doi-asserted-by": "crossref",
+        "first-page": "651",
+        "DOI": "10.1023/A:1005541132734",
+        "article-title": "Climate change effects on plant growth, crop yield and livestock",
+        "volume": "43",
+        "author": "R\u00f6tter",
+        "year": "1999",
+        "journal-title": "Climatic Change"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0300",
+        "doi-asserted-by": "crossref",
+        "first-page": "175",
+        "DOI": "10.1038/nclimate1152",
+        "article-title": "Crop-climate models need an overhaul",
+        "volume": "1",
+        "author": "R\u00f6tter",
+        "year": "2011",
+        "journal-title": "Nat. Clim. Change"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0305",
+        "doi-asserted-by": "crossref",
+        "first-page": "89",
+        "DOI": "10.1146/annurev.phyto.44.070505.143342",
+        "article-title": "Quantification and modeling of crop losses: a review of purposes",
+        "volume": "44",
+        "author": "Savary",
+        "year": "2006",
+        "journal-title": "Annu. Rev. Phytopatol."
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0310",
+        "doi-asserted-by": "crossref",
+        "first-page": "2791",
+        "DOI": "10.1093/jxb/erp164",
+        "article-title": "Identifying target traits and molecular mechanisms for wheat breeding under a changing climate",
+        "volume": "60",
+        "author": "Semenov",
+        "year": "2009",
+        "journal-title": "J. Exp. Bot."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0315",
+        "doi-asserted-by": "crossref",
+        "first-page": "193",
+        "DOI": "10.1007/BF00011268",
+        "article-title": "Evaluation of breeding strategies for drought tolerance in potato by means of crop growth simulation",
+        "volume": "123",
+        "author": "Spitters",
+        "year": "1990",
+        "journal-title": "Plant Soil"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0320",
+        "doi-asserted-by": "crossref",
+        "first-page": "225",
+        "DOI": "10.1016/0308-521X(92)90067-X",
+        "article-title": "A method for estimating the direct and climatic effects of rising atmospheric carbon dioxide on growth and yield of crops: Part I\u2014modification of the EPIC model for climate change analysis",
+        "volume": "38",
+        "author": "Stockle",
+        "year": "1992",
+        "journal-title": "Agr. Sys."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0325",
+        "doi-asserted-by": "crossref",
+        "first-page": "831",
+        "DOI": "10.1016/j.agrformet.2008.11.004",
+        "article-title": "Modelling the impacts of weather and climate variability on crop productivity over a large area: a new process-based model development, optimization, and uncertainties analysis",
+        "volume": "149",
+        "author": "Tao",
+        "year": "2009",
+        "journal-title": "Agr. Forest. Meteorol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0330",
+        "unstructured": "Teixeira, E.I., Fischer, G., van Velthuizen, H., Walter, C., Ewert, F. Global hot-spots of heat stress on agricultural crops due to climate change. Agr. Forest. Meteorol., in press."
+      },
+      {
+        "issue": "1\u20132",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0335",
+        "doi-asserted-by": "crossref",
+        "first-page": "85",
+        "DOI": "10.1016/j.agee.2010.05.007",
+        "article-title": "Using a cropping system model at regional scale: low-data approaches for crop management information and model calibration",
+        "volume": "142",
+        "author": "Therond",
+        "year": "2011",
+        "journal-title": "Agr. Ecosyst. Enrivon."
+      },
+      {
+        "issue": "6\u20137",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0340",
+        "doi-asserted-by": "crossref",
+        "first-page": "351",
+        "DOI": "10.1051/agro:2004033",
+        "article-title": "Comparison of parameter estimation methods for crop models",
+        "volume": "24",
+        "author": "Tremblay",
+        "year": "2004",
+        "journal-title": "Agronomie"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0345",
+        "doi-asserted-by": "crossref",
+        "first-page": "2298",
+        "DOI": "10.1111/j.1365-2486.2011.02396.x",
+        "article-title": "Agroclimatic conditions in Europe under climate change",
+        "volume": "17",
+        "author": "Trnka",
+        "year": "2011",
+        "journal-title": "Glob. Change Biol."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0350",
+        "doi-asserted-by": "crossref",
+        "first-page": "215",
+        "DOI": "10.1016/j.eja.2006.10.002",
+        "article-title": "Crop response to elevated CO2 and world food supply: a comment on \u201cFood for Thought\u2026\u201d by Long et al., Science 312 (2006) 1918\u20131921",
+        "volume": "26",
+        "author": "Tubiello",
+        "year": "2007",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "issue": "1\u20132",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0355",
+        "doi-asserted-by": "crossref",
+        "first-page": "75",
+        "DOI": "10.1016/j.agee.2010.03.019",
+        "article-title": "Effects of data aggregation on simulations of crop phenology",
+        "volume": "142",
+        "author": "Van Bussel",
+        "year": "2011",
+        "journal-title": "Agr. Ecosyst. Enrivon."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0360",
+        "doi-asserted-by": "crossref",
+        "first-page": "607",
+        "DOI": "10.1016/j.agrformet.2011.01.007",
+        "article-title": "The effect of temporal aggregation of weather input data on crop growth models\u2019 results",
+        "volume": "151",
+        "author": "Van Bussel",
+        "year": "2011",
+        "journal-title": "Agr. Forest. Meteorol."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0365",
+        "doi-asserted-by": "crossref",
+        "first-page": "24",
+        "DOI": "10.1111/j.1365-2486.2008.01706.x",
+        "article-title": "Pan-European regional-scale modelling of water and N efficiencies of rapeseed cultivation for biodiesel production",
+        "volume": "15",
+        "author": "Van Der Velde",
+        "year": "2009",
+        "journal-title": "Glob. Change Biol."
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0370",
+        "doi-asserted-by": "crossref",
+        "first-page": "201",
+        "DOI": "10.1016/S1161-0301(02)00106-5",
+        "article-title": "On approaches and applications of the Wageningen crop models",
+        "volume": "18",
+        "author": "Van Ittersum",
+        "year": "2003",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "issue": "1\u20133",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0375",
+        "doi-asserted-by": "crossref",
+        "first-page": "150",
+        "DOI": "10.1016/j.agsy.2007.07.009",
+        "article-title": "Integrated assessment of agricultural systems \u2013 a component-based framework for the European Union (SEAMLESS)",
+        "volume": "96",
+        "author": "Van Ittersum",
+        "year": "2008",
+        "journal-title": "Agr. Sys."
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0380",
+        "doi-asserted-by": "crossref",
+        "first-page": "249",
+        "DOI": "10.1016/S1161-0301(99)00014-3",
+        "article-title": "The effects of climatic variation in Europe on the yield response of spring wheat cv. Minaret to elevated CO2 and O3: an analysis of open-top chamber experiments by means of two crop growth simulation models",
+        "volume": "10",
+        "author": "Van Oijen",
+        "year": "1999",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0385",
+        "doi-asserted-by": "crossref",
+        "first-page": "915",
+        "DOI": "10.1093/treephys/25.7.915",
+        "article-title": "Bayesian calibration of process-based forest models: bridging the gap between models and data",
+        "volume": "25",
+        "author": "Van Oijen",
+        "year": "2005",
+        "journal-title": "Tree Physiol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0390",
+        "doi-asserted-by": "crossref",
+        "first-page": "209",
+        "DOI": "10.3354/cr011209",
+        "article-title": "Modelling wheat yield responses to soil and climate variability at the regional scale",
+        "volume": "11",
+        "author": "Wassenaar",
+        "year": "1999",
+        "journal-title": "Clim. Res."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0395",
+        "doi-asserted-by": "crossref",
+        "first-page": "253",
+        "DOI": "10.3354/cr007253",
+        "article-title": "Comparison of wheat simulation models under climate change. I. Model calibration and sensitivity analyses",
+        "volume": "07",
+        "author": "Wolf",
+        "year": "1996",
+        "journal-title": "Clim. Res."
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0400",
+        "doi-asserted-by": "crossref",
+        "first-page": "217",
+        "DOI": "10.1016/S0168-1923(02)00061-8",
+        "article-title": "Modelling the dependence of European potato yields on changes in climate and CO2",
+        "volume": "112",
+        "author": "Wolf",
+        "year": "2002",
+        "journal-title": "Agr. Forest. Meteorol."
+      },
+      {
+        "key": "10.1016/j.agrformet.2012.11.017_bib0405",
+        "series-title": "Crop Systems Dynamics: An Ecophysiological Simulation Model for Genotype-by-Environment Interactions",
+        "author": "Xinyou",
+        "year": "2005"
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.agrformet.2012.11.017_bib0410",
+        "doi-asserted-by": "crossref",
+        "first-page": "365",
+        "DOI": "10.1016/j.ecolmodel.2008.01.005",
+        "article-title": "A crop model cross calibration for use in regional climate impacts studies",
+        "volume": "213",
+        "author": "Xiong",
+        "year": "2008",
+        "journal-title": "Ecol. Model."
+      }
+    ],
+    "container-title": [
+      "Agricultural and Forest Meteorology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0168192312003541?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0168192312003541?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2019,
+          7,
+          7
+        ]
+      ],
+      "date-time": "2019-07-07T13:02:15Z",
+      "timestamp": 1562504535000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0168192312003541"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          3
+        ]
+      ]
+    },
+    "references-count": 82,
+    "alternative-id": [
+      "S0168192312003541"
+    ],
+    "URL": "https://doi.org/10.1016/j.agrformet.2012.11.017",
+    "relation": {},
+    "ISSN": [
+      "0168-1923"
+    ],
+    "issn-type": [
+      {
+        "value": "0168-1923",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          3
+        ]
+      ]
+    }
+  }
+}

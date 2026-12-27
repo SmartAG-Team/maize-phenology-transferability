@@ -1,0 +1,63 @@
+{
+  "repository": "https://github.com/SmartAG-Team/maize-phenology-transferability",
+  "branch": "main",
+  "commit": "ccd1454578168584912ee282ec68e05227000fa7",
+  "tag": "v1.1.0",
+  "release_url": "https://github.com/SmartAG-Team/maize-phenology-transferability/releases/tag/v1.1.0",
+  "published_utc": "2026-10-27T08:41:19.220258+00:00",
+  "public_checkout": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/outputs/github_publish_checkout",
+  "scope": "Code, models, study data, numerical evidence and figures",
+  "current_public_version_includes_manuscript": false,
+  "public_manifest_verified_files": 3144,
+  "public_tests_passed": 98,
+  "test_joblib_backend": "sequential",
+  "saved_examples_replayed": [
+    "weather",
+    "local_history"
+  ],
+  "assets": [
+    {
+      "name": "study_model_ready_data.tar.gz",
+      "bytes": 192279817,
+      "sha256": "151943c880c9d9d7875f45cf70f1a4585450893318014f0305ad7333e121d964",
+      "version": "v1.0.0",
+      "url": "https://github.com/SmartAG-Team/maize-phenology-transferability/releases/download/v1.0.0/study_model_ready_data.tar.gz"
+    },
+    {
+      "name": "annual_temperature_transfer_results.tar.gz",
+      "bytes": 925199001,
+      "sha256": "d6040d8f6c85286e855d7ecda6605760eb99a8e28bb2e0a68814f25bc38ae749",
+      "version": "v1.0.0",
+      "url": "https://github.com/SmartAG-Team/maize-phenology-transferability/releases/download/v1.0.0/annual_temperature_transfer_results.tar.gz"
+    },
+    {
+      "name": "year_matched_exploration_results.tar.gz",
+      "bytes": 1282043169,
+      "sha256": "f730d2f81d36550dbe7fab2ee0d3ce8bddb02b1338b8a55359e61c802b274195",
+      "version": "v1.0.0",
+      "url": "https://github.com/SmartAG-Team/maize-phenology-transferability/releases/download/v1.0.0/year_matched_exploration_results.tar.gz"
+    },
+    {
+      "name": "full_source_results.tar.gz",
+      "bytes": 52969839,
+      "sha256": "bdc3f3042dcdd063a2a27a054604c87ee78ed813a5a7bdfe24d0fc4d744917d2",
+      "version": "v1.1.0",
+      "url": "https://github.com/SmartAG-Team/maize-phenology-transferability/releases/download/v1.1.0/full_source_results.tar.gz"
+    },
+    {
+      "name": "evaluation_evidence.tar.gz",
+      "bytes": 1522390410,
+      "sha256": "ddc69d7c970bfe8fef895afa9ba0be50c478315cf667be730880b09fca878f06",
+      "version": "v1.1.0",
+      "url": "https://github.com/SmartAG-Team/maize-phenology-transferability/releases/download/v1.1.0/evaluation_evidence.tar.gz"
+    }
+  ],
+  "privacy_incident": {
+    "file": "code/research/annual_temperature_transfer/discussion.py",
+    "superseded_commit": "2f58b6727d0c700c171eeb9bcc8c3519d2efc08a",
+    "removed_from_current_branches_and_tags": true,
+    "anonymous_old_commit_access_http_status": 200,
+    "server_cache_cleanup_complete": false,
+    "cleanup_request_draft": "outputs/github_cache_cleanup_request.txt"
+  }
+}

@@ -1,0 +1,874 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          30
+        ]
+      ],
+      "date-time": "2026-10-30T21:06:02Z",
+      "timestamp": 1793394362061,
+      "version": "4.5.0"
+    },
+    "reference-count": 52,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              2,
+              1
+            ]
+          ],
+          "date-time": "2018-02-01T00:00:00Z",
+          "timestamp": 1517443200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "MULCLIVAR",
+        "award": [
+          "CGL2012-38923-C02-02"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "CGL2012-38923-C02-02"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spanish National Institute for Agricultural and Food Research and Technology",
+        "award": [
+          "MACSUR01-UPM"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "MACSUR01-UPM"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACCE JPI knowledge hub"
+      },
+      {
+        "name": "SUSTAg"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Field Crops Research"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.fcr.2017.11.013",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          11,
+          23
+        ]
+      ],
+      "date-time": "2017-11-23T19:30:26Z",
+      "timestamp": 1511465426000
+    },
+    "page": "129-140",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 276,
+    "special_numbering": "C",
+    "title": [
+      "Impact of high temperatures in maize: Phenology and yield components"
+    ],
+    "prefix": "10.1016",
+    "volume": "216",
+    "author": [
+      {
+        "given": "J.I.",
+        "family": "Lizaso",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Ruiz-Ramos",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "L.",
+        "family": "Rodr\u00edguez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "C.",
+        "family": "Gabaldon-Leal",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J.A.",
+        "family": "Oliveira",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "I.J.",
+        "family": "Lorite",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "D.",
+        "family": "S\u00e1nchez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "E.",
+        "family": "Garc\u00eda",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "A.",
+        "family": "Rodr\u00edguez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "453",
+        "DOI": "10.2135/cropsci1999.0011183X0039000200026x",
+        "article-title": "Kernel number determination in maize",
+        "volume": "39",
+        "author": "Andrade",
+        "year": "1999",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "92",
+        "DOI": "10.2134/agronj2000.92192x",
+        "article-title": "Intercepted radiation at flowering and kernel number in maize",
+        "volume": "92",
+        "author": "Andrade",
+        "year": "2000",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "149",
+        "DOI": "10.1016/S0378-4290(00)00090-3",
+        "article-title": "Light signals perceived by crop and weed plants",
+        "volume": "67",
+        "author": "Ballar\u00e9",
+        "year": "2000",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "11",
+        "DOI": "10.1111/j.1365-3040.2007.01727.x",
+        "article-title": "The effect of drought and heat stress on reproductive processes in cereals",
+        "volume": "31",
+        "author": "Barnab\u00e1s",
+        "year": "2008",
+        "journal-title": "Plant Cell Environ."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "271",
+        "DOI": "10.2135/cropsci1993.0011183X003300020011x",
+        "article-title": "Emergence, elongation, and senescence of maize silks",
+        "volume": "33",
+        "author": "Bassetti",
+        "year": "1993",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "2301",
+        "DOI": "10.1111/gcb.12520",
+        "article-title": "How do various maize crop models vary in their responses to climate change factors? Glob",
+        "volume": "20",
+        "author": "Bassu",
+        "year": "2014",
+        "journal-title": "Change Biol."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.fcr.2017.11.013_bib0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "1335",
+        "DOI": "10.2135/cropsci2012.09.0545",
+        "article-title": "Identification of drought, heat, and combined drought and heat tolerant donors in maize",
+        "volume": "53",
+        "author": "Cairns",
+        "year": "2013",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "1432",
+        "DOI": "10.2135/cropsci2009.07.0400",
+        "article-title": "Heat stress during late vegetative growth of maize: Effects on phenology and assessment of optimum temperature",
+        "volume": "50",
+        "author": "Cicchino",
+        "year": "2010",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "1438",
+        "DOI": "10.2135/cropsci2009.10.0574",
+        "article-title": "Heat stress in field-grown maize: response of physiological determinants of grain yield",
+        "volume": "50",
+        "author": "Cicchino",
+        "year": "2010",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0050",
+        "doi-asserted-by": "crossref",
+        "first-page": "8",
+        "DOI": "10.1016/j.agrformet.2011.09.003",
+        "article-title": "Crop science experiments designed to inform crop modeling",
+        "volume": "170",
+        "author": "Craufurd",
+        "year": "2013",
+        "journal-title": "Agric. For. Meteorol."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "665",
+        "DOI": "10.1104/pp.94.2.665",
+        "article-title": "Influence of temperature stress on in vitro fertilization and heat shock protein synthesis in maize (Zea mays L.) reproductive tissues",
+        "volume": "94",
+        "author": "Dupuis",
+        "year": "1990",
+        "journal-title": "Plant Physiol."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0060",
+        "series-title": "The State of Food Insecurity in the World 2015. Meeting the 2015 International Hunger Targets: Taking Stock of Uneven Progress",
+        "author": "FAO",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0065",
+        "series-title": "The State of Food and Agriculture 2016 (SOFA): Climate Change, Agriculture and Food Security",
+        "author": "FAO",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0070",
+        "series-title": "The Physiology of Tropical Field Crops",
+        "first-page": "213",
+        "article-title": "Tropical maize",
+        "author": "Fischer",
+        "year": "1984"
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0075",
+        "doi-asserted-by": "crossref",
+        "first-page": "114",
+        "DOI": "10.1016/j.fcr.2004.12.001",
+        "article-title": "Relationship between desiccation and viability of maize pollen",
+        "volume": "94",
+        "author": "Fonseca",
+        "year": "2005",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0080",
+        "series-title": "Quantitative Assessment of Kernel Set and Risk of Out-crossing in Maize Based on Flowering Dynamics PhD Dissertation",
+        "author": "Fonseca",
+        "year": "2004"
+      },
+      {
+        "issue": "S1",
+        "key": "10.1016/j.fcr.2017.11.013_bib0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "940",
+        "DOI": "10.1002/joc.5048",
+        "article-title": "Impact of changes in mean and extreme temperatures caused by climate change on olive flowering in southern Spain",
+        "volume": "37",
+        "author": "Gabald\u00f3n-Leal",
+        "year": "2017",
+        "journal-title": "Int. J. Climatol."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "257",
+        "DOI": "10.1016/j.agwat.2005.05.001",
+        "article-title": "Regional calibration of Hargreaves equation for estimating reference ET in a semiarid environment",
+        "volume": "81",
+        "author": "Gavil\u00e1n",
+        "year": "2006",
+        "journal-title": "Agric. Water Manage."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0095",
+        "doi-asserted-by": "crossref",
+        "first-page": "155",
+        "DOI": "10.1111/jac.12010",
+        "article-title": "Transpiration response of maize hybrids to atmospheric vapour pressure deficit",
+        "volume": "199",
+        "author": "Gholipoor",
+        "year": "2013",
+        "journal-title": "J. Agron. Crop Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0100",
+        "doi-asserted-by": "crossref",
+        "first-page": "611",
+        "DOI": "10.2134/agronj1958.00021962005000100014x",
+        "article-title": "Heat units as a method of measuring maturity in corn",
+        "volume": "50",
+        "author": "Gilmore",
+        "year": "1958",
+        "journal-title": "Agron. J."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.fcr.2017.11.013_bib0105",
+        "doi-asserted-by": "crossref",
+        "first-page": "65",
+        "DOI": "10.1016/0304-4076(94)90038-8",
+        "article-title": "Global optimization of statistical functions with 700 simulated annealing",
+        "volume": "60",
+        "author": "Goffe",
+        "year": "1994",
+        "journal-title": "J. Econometrics"
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0110",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1088/1748-9326/8/2/024041",
+        "article-title": "Global crop exposure to critical high temperatures in the reproductive period: Historical trends and future projections",
+        "volume": "8",
+        "author": "Gourdji",
+        "year": "2013",
+        "journal-title": "Environ. Res. Lett."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0115",
+        "doi-asserted-by": "crossref",
+        "first-page": "796",
+        "DOI": "10.2135/cropsci1980.0011183X002000060030x",
+        "article-title": "High temperature stress and pollen viability of maize",
+        "volume": "20",
+        "author": "Herrero",
+        "year": "1980",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0120",
+        "series-title": "IBM SPSS Statistics for Windows, Version 20.0",
+        "author": "IBM Corp. Released",
+        "year": "2011"
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0125",
+        "series-title": "A Special Report of Working Groups I and II of the Intergovernmental Panel on Climate Change",
+        "first-page": "1",
+        "article-title": "Summary for policymakers managing the risks of extreme events and disasters to advance climate change",
+        "author": "IPCC,",
+        "year": "2012"
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0130",
+        "series-title": "Climate Change 2013: The Physical Science Basis. Contribution of Working Group I to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change",
+        "article-title": "Annex I. atlas of global and regional climate projections",
+        "author": "IPCC",
+        "year": "2013"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.fcr.2017.11.013_bib0135",
+        "doi-asserted-by": "crossref",
+        "first-page": "129",
+        "DOI": "10.2134/agronj14.0109",
+        "article-title": "Predicting canopy temperatures and infrared heater energy requirements for warming field plots",
+        "volume": "107",
+        "author": "Kimball",
+        "year": "2015",
+        "journal-title": "Agron. J."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.fcr.2017.11.013_bib0140",
+        "doi-asserted-by": "crossref",
+        "first-page": "2087",
+        "DOI": "10.2134/agronj14.0200",
+        "article-title": "Predicting maize phenology: intercomparison of functions for developmental response to temperature",
+        "volume": "106",
+        "author": "Kumudini",
+        "year": "2014",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0145",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/S0378-4290(02)00151-X",
+        "article-title": "A leaf area model to simulate cultivar-specific expansion and senescence of maize leaves",
+        "volume": "80",
+        "author": "Lizaso",
+        "year": "2003",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.fcr.2017.11.013_bib0150",
+        "doi-asserted-by": "crossref",
+        "first-page": "L09705",
+        "DOI": "10.1029/2008GL034145",
+        "article-title": "Irrigation cooling effect on temperature and heat index extremes",
+        "volume": "35",
+        "author": "Lobell",
+        "year": "2008",
+        "journal-title": "Geophys. Res. Lett."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0155",
+        "doi-asserted-by": "crossref",
+        "first-page": "255",
+        "DOI": "10.1111/jac.12150",
+        "article-title": "Effects of free-air carbon dioxide enrichment on sap flow and canopy microclimate of maize grown under different water supply",
+        "volume": "202",
+        "author": "Manderscheid",
+        "year": "2015",
+        "journal-title": "J. Agron. Crop Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0160",
+        "doi-asserted-by": "crossref",
+        "first-page": "15",
+        "DOI": "10.1016/j.tplants.2005.11.002",
+        "article-title": "Abiotic stress, the field environment and stress combination",
+        "volume": "11",
+        "author": "Mittler",
+        "year": "2006",
+        "journal-title": "Trends Plant Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0165",
+        "doi-asserted-by": "crossref",
+        "first-page": "528",
+        "DOI": "10.1016/j.agwat.2009.03.023",
+        "article-title": "Improving agricultural water productivity: Between optimism and caution",
+        "volume": "97",
+        "author": "Molden",
+        "year": "2010",
+        "journal-title": "Agric. Water Manage."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "184",
+        "DOI": "10.1016/j.fcr.2015.07.010",
+        "article-title": "Yield response to heat stress as affected by nitrogen availability in maize",
+        "volume": "183",
+        "author": "Ord\u00f3\u00f1ez",
+        "year": "2015",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0175",
+        "doi-asserted-by": "crossref",
+        "first-page": "247",
+        "DOI": "10.1016/S0378-4290(97)00093-2",
+        "article-title": "Grain yield components in maize: I. Ear growth and kernel set",
+        "volume": "56",
+        "author": "Otegui",
+        "year": "1998",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0180",
+        "doi-asserted-by": "crossref",
+        "first-page": "1719",
+        "DOI": "10.3389/fpls.2016.01719",
+        "article-title": "Acclimation of biochemical and diffusive components of photosynthesis in rice, wheat, and maize to heat and water deficit: implications for modeling photosynthesis",
+        "volume": "7",
+        "author": "Perdomo",
+        "year": "2016",
+        "journal-title": "Front. Plant Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0185",
+        "doi-asserted-by": "crossref",
+        "first-page": "87",
+        "DOI": "10.1016/j.fcr.2012.02.009",
+        "article-title": "Heat stress in temperate and tropical maize hybrids Differences in crop growth, biomass partitioning and reserves use",
+        "volume": "130",
+        "author": "Rattalino-Edreira",
+        "year": "2012",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0190",
+        "doi-asserted-by": "crossref",
+        "first-page": "62",
+        "DOI": "10.1016/j.fcr.2011.04.015",
+        "article-title": "Heat stress effects around flowering on kernel set of temperate and tropical maize hybrids",
+        "volume": "123",
+        "author": "Rattalino-Edreira",
+        "year": "2011",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0195",
+        "series-title": "How a Corn Plant Develops. CES Special Report 48",
+        "first-page": "21",
+        "author": "Ritchie",
+        "year": "1993"
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0200",
+        "doi-asserted-by": "crossref",
+        "first-page": "408",
+        "DOI": "10.1111/gcb.12389",
+        "article-title": "Temperature and the growth and development of maize and rice: a review",
+        "volume": "20",
+        "author": "S\u00e1nchez",
+        "year": "2014",
+        "journal-title": "Glob. Change Biol."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0205",
+        "doi-asserted-by": "crossref",
+        "first-page": "15594",
+        "DOI": "10.1073/pnas.0906865106",
+        "article-title": "Nonlinear temperature effects indicate severe damages to U.S. crop yields under climate change",
+        "volume": "106",
+        "author": "Schlenker",
+        "year": "2009",
+        "journal-title": "Proc. Natl. Acad. Sci. U. S. A."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0210",
+        "doi-asserted-by": "crossref",
+        "first-page": "27",
+        "DOI": "10.2135/cropsci1987.0011183X002700010007x",
+        "article-title": "Pollen viability, pollen shedding and combining ability for tassel heat tolerance in maize",
+        "volume": "27",
+        "author": "Schoper",
+        "year": "1987",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0215",
+        "doi-asserted-by": "crossref",
+        "first-page": "392",
+        "DOI": "10.2135/cropsci2015.02.0134",
+        "article-title": "Variation among maize hybrids in response to high vapor pressure deficit at high temperatures",
+        "volume": "56",
+        "author": "Shekoofa",
+        "year": "2015",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.fcr.2017.11.013_bib0220",
+        "doi-asserted-by": "crossref",
+        "first-page": "044012",
+        "DOI": "10.1088/1748-9326/9/4/044012",
+        "article-title": "Impact of heat stress on crop yield on the importance of considering canopy temperature",
+        "volume": "9",
+        "author": "Siebert",
+        "year": "2014",
+        "journal-title": "Environ. Res. Lett."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.fcr.2017.11.013_bib0225",
+        "doi-asserted-by": "crossref",
+        "first-page": "054023",
+        "DOI": "10.1088/1748-9326/aa702f",
+        "article-title": "Heat stress is overestimated in climate impact studies for irrigated agriculture",
+        "volume": "12",
+        "author": "Siebert",
+        "year": "2017",
+        "journal-title": "Environ. Res. Lett."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0230",
+        "doi-asserted-by": "crossref",
+        "first-page": "363",
+        "DOI": "10.2135/cropsci1979.0011183X001900030022x",
+        "article-title": "Effect of temperature on rate of leaf appearance and flowering date in maize",
+        "volume": "19",
+        "author": "Tollenaar",
+        "year": "1979",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0235",
+        "doi-asserted-by": "crossref",
+        "first-page": "64",
+        "DOI": "10.1016/j.fcr.2004.09.013",
+        "article-title": "Effect of nitrogen supply on leaf appearance leaf growth, leaf nitrogen economy and photosynthetic capacity in maize (Zea mays L.)",
+        "volume": "93",
+        "author": "Vos",
+        "year": "2005",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0240",
+        "doi-asserted-by": "crossref",
+        "first-page": "199",
+        "DOI": "10.1016/j.envexpbot.2007.05.011",
+        "article-title": "Heat tolerance in plants: An overview",
+        "volume": "61",
+        "author": "Wahid",
+        "year": "2007",
+        "journal-title": "Environ. Exp. Bot."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0245",
+        "doi-asserted-by": "crossref",
+        "first-page": "762",
+        "DOI": "10.2134/agronj1983.00021962007500050010x",
+        "article-title": "Corn growth response to temperature and photoperiod III. Leaf number",
+        "volume": "75",
+        "author": "Warrington",
+        "year": "1983",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0250",
+        "doi-asserted-by": "crossref",
+        "first-page": "143",
+        "DOI": "10.1016/j.envsoft.2015.12.003",
+        "article-title": "Simulating canopy temperature for modelling heat stress in cereals",
+        "volume": "77",
+        "author": "Webber",
+        "year": "2016",
+        "journal-title": "Environ. Model. Softw."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0255",
+        "doi-asserted-by": "crossref",
+        "first-page": "607",
+        "DOI": "10.1006/anbo.1999.0955",
+        "article-title": "An equation for modelling the temperature response of plants using only the cardinal temperatures",
+        "volume": "84",
+        "author": "Yan",
+        "year": "1999",
+        "journal-title": "Ann. Bot."
+      },
+      {
+        "key": "10.1016/j.fcr.2017.11.013_bib0260",
+        "doi-asserted-by": "crossref",
+        "first-page": "157",
+        "DOI": "10.1016/j.envexpbot.2011.12.034",
+        "article-title": "Temperature effect on transpiration response of maize plants to vapour pressure deficit",
+        "volume": "78",
+        "author": "Yang",
+        "year": "2012",
+        "journal-title": "Environ. Exp. Bot."
+      }
+    ],
+    "container-title": [
+      "Field Crops Research"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0378429017310183?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0378429017310183?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          29
+        ]
+      ],
+      "date-time": "2024-06-29T00:19:03Z",
+      "timestamp": 1719620343000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378429017310183"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          2
+        ]
+      ]
+    },
+    "references-count": 52,
+    "alternative-id": [
+      "S0378429017310183"
+    ],
+    "URL": "https://doi.org/10.1016/j.fcr.2017.11.013",
+    "relation": {},
+    "ISSN": [
+      "0378-4290"
+    ],
+    "issn-type": [
+      {
+        "value": "0378-4290",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          2
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Impact of high temperatures in maize: Phenology and yield components",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Field Crops Research",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.fcr.2017.11.013",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2017 Elsevier B.V. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  }
+}

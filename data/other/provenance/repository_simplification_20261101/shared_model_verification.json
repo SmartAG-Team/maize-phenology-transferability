@@ -1,0 +1,142 @@
+{
+  "complete": true,
+  "models": 5,
+  "one_weather_table_for_all_models": true,
+  "reports": [
+    {
+      "family": "T",
+      "count": 4,
+      "unavailable": 0,
+      "MAE_d": 55.49501991271973,
+      "bias_d": -55.49501991271973,
+      "complete": true,
+      "workflow": "validation",
+      "case": "spatial_f0_w0.25",
+      "test_units": 2,
+      "sampled": true,
+      "model_index": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/linear_thermal/weights/iowa_beta_qc_20261029/spatial_f0_w0.25/model.json",
+      "model_index_sha256": "1ef9ec0a6d27298d75c4930930748dadc331a5525fd4ea1d4d810d8f51fb7958",
+      "dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+      "error_definition": "simulated minus observed; zero inside a predicted stage interval",
+      "unit": "d",
+      "shared_tables_sha256": {
+        "site": "f6d9f7cdd5f8bb3661f4410eb15eedfc6a8b5d4817b2b86b13567258c802eba3",
+        "phen_ob": "d2164e7c785d2074826d869a0fc779bf286f19693950fd4a71b64f3cdbf5d6a2",
+        "weather": "45cb9dc95889da5956d55ffd6b8122c288bfc91e0292d139a262b354c4937660"
+      },
+      "site_key": "site_id",
+      "weather_key": [
+        "site_id",
+        "date"
+      ]
+    },
+    {
+      "family": "nonlinear_T",
+      "count": 4,
+      "unavailable": 0,
+      "MAE_d": 52.89693307876587,
+      "bias_d": -52.89693307876587,
+      "complete": true,
+      "workflow": "validation",
+      "case": "spatial_f0_w0.25",
+      "test_units": 2,
+      "sampled": true,
+      "model_index": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/beta_thermal/weights/iowa_beta_qc_20261029/spatial_f0_w0.25/model.json",
+      "model_index_sha256": "0d852fafdab36d46b0161fb203919f0b6f3f6a094e3e7f13f69adb32669c7ea5",
+      "dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+      "error_definition": "simulated minus observed; zero inside a predicted stage interval",
+      "unit": "d",
+      "shared_tables_sha256": {
+        "site": "f6d9f7cdd5f8bb3661f4410eb15eedfc6a8b5d4817b2b86b13567258c802eba3",
+        "phen_ob": "d2164e7c785d2074826d869a0fc779bf286f19693950fd4a71b64f3cdbf5d6a2",
+        "weather": "45cb9dc95889da5956d55ffd6b8122c288bfc91e0292d139a262b354c4937660"
+      },
+      "site_key": "site_id",
+      "weather_key": [
+        "site_id",
+        "date"
+      ]
+    },
+    {
+      "family": "residual_RF",
+      "count": 4,
+      "unavailable": 0,
+      "MAE_d": 52.683520588497,
+      "bias_d": -52.683520588497,
+      "complete": true,
+      "workflow": "validation",
+      "case": "spatial_f0_w0.25",
+      "test_units": 2,
+      "sampled": true,
+      "model_index": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/random_forest/weights/iowa_beta_qc_20261029/spatial_f0_w0.25/model.json",
+      "model_index_sha256": "12d68b1f101a9b6c5494951bdd95ecb430b06d38d8a87c464148e3bee187bcc5",
+      "dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+      "error_definition": "simulated minus observed; zero inside a predicted stage interval",
+      "unit": "d",
+      "shared_tables_sha256": {
+        "site": "f6d9f7cdd5f8bb3661f4410eb15eedfc6a8b5d4817b2b86b13567258c802eba3",
+        "phen_ob": "d2164e7c785d2074826d869a0fc779bf286f19693950fd4a71b64f3cdbf5d6a2",
+        "weather": "45cb9dc95889da5956d55ffd6b8122c288bfc91e0292d139a262b354c4937660"
+      },
+      "site_key": "site_id",
+      "weather_key": [
+        "site_id",
+        "date"
+      ]
+    },
+    {
+      "family": "residual_MLP",
+      "count": 4,
+      "unavailable": 0,
+      "MAE_d": 51.78764629364014,
+      "bias_d": -51.78764629364014,
+      "complete": true,
+      "workflow": "validation",
+      "case": "spatial_f0_w0.25",
+      "test_units": 2,
+      "sampled": true,
+      "model_index": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/mlp/weights/iowa_beta_qc_20261029/spatial_f0_w0.25/model.json",
+      "model_index_sha256": "60a25b597d696c508d0f2504fc60992780b32ed6d9ef728b0625c388f7f6d380",
+      "dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+      "error_definition": "simulated minus observed; zero inside a predicted stage interval",
+      "unit": "d",
+      "shared_tables_sha256": {
+        "site": "f6d9f7cdd5f8bb3661f4410eb15eedfc6a8b5d4817b2b86b13567258c802eba3",
+        "phen_ob": "d2164e7c785d2074826d869a0fc779bf286f19693950fd4a71b64f3cdbf5d6a2",
+        "weather": "45cb9dc95889da5956d55ffd6b8122c288bfc91e0292d139a262b354c4937660"
+      },
+      "site_key": "site_id",
+      "weather_key": [
+        "site_id",
+        "date"
+      ]
+    },
+    {
+      "family": "thermal_transformer",
+      "count": 4,
+      "unavailable": 0,
+      "MAE_d": 51.54244613647461,
+      "bias_d": -51.54244613647461,
+      "complete": true,
+      "workflow": "validation",
+      "case": "spatial_f0_w0.25",
+      "test_units": 2,
+      "sampled": true,
+      "model_index": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/model/transformer/weights/iowa_beta_qc_20261029/spatial_f0_w0.25/model.json",
+      "model_index_sha256": "142a77cfcfa40881d8b3f401d15220421baa815eeffbf5b3d7ba07886797d58f",
+      "dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+      "error_definition": "simulated minus observed; zero inside a predicted stage interval",
+      "unit": "d",
+      "shared_tables_sha256": {
+        "site": "f6d9f7cdd5f8bb3661f4410eb15eedfc6a8b5d4817b2b86b13567258c802eba3",
+        "phen_ob": "d2164e7c785d2074826d869a0fc779bf286f19693950fd4a71b64f3cdbf5d6a2",
+        "weather": "45cb9dc95889da5956d55ffd6b8122c288bfc91e0292d139a262b354c4937660"
+      },
+      "site_key": "site_id",
+      "weather_key": [
+        "site_id",
+        "date"
+      ]
+    }
+  ]
+}

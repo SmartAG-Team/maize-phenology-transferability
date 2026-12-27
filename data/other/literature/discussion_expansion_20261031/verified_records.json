@@ -1,0 +1,686 @@
+[
+  {
+    "reference": "Bonhomme, R., 2000. Bases and limits to using ‘degree.day’ units. European Journal of Agronomy 13(1), 1–10. https://doi.org/10.1016/s1161-0301(00)00058-7",
+    "citation": "Bonhomme, 2000",
+    "csl": {
+      "id": "bonhomme2000_thermal_time",
+      "type": "article-journal",
+      "title": "Bases and limits to using ‘degree.day’ units",
+      "author": [
+        {
+          "family": "Bonhomme",
+          "given": "Raymond"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2000
+          ]
+        ]
+      },
+      "volume": "13",
+      "page": "1-10",
+      "publisher": "Elsevier BV",
+      "DOI": "10.1016/s1161-0301(00)00058-7",
+      "URL": "https://www.sciencedirect.com/science/article/pii/S1161030100000587",
+      "container-title": "European Journal of Agronomy",
+      "issue": "1"
+    },
+    "claims": [
+      "The review identifies nonlinear temperature responses, threshold estimation and the choice of temperature measurements as limits to interpreting degree-day units."
+    ],
+    "verified_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S1161030100000587",
+      "https://doi.org/10.1016/s1161-0301(00)00058-7"
+    ]
+  },
+  {
+    "reference": "Wu, D., Wang, P., Jiang, C., Yang, J., Huo, Z., Shi, K., Yang, Y., Yu, Q., 2020. Use of a plastic temperature response function reduces simulation error of crop maturity date by half. Agricultural and Forest Meteorology 280, 107770. https://doi.org/10.1016/j.agrformet.2019.107770",
+    "citation": "Wu et al., 2020",
+    "csl": {
+      "id": "wu2020_plastic_temperature_response",
+      "type": "article-journal",
+      "title": "Use of a plastic temperature response function reduces simulation error of crop maturity date by half",
+      "author": [
+        {
+          "family": "Wu",
+          "given": "Dingrong"
+        },
+        {
+          "family": "Wang",
+          "given": "Peijuan"
+        },
+        {
+          "family": "Jiang",
+          "given": "Chaoyang"
+        },
+        {
+          "family": "Yang",
+          "given": "Jianying"
+        },
+        {
+          "family": "Huo",
+          "given": "Zhiguo"
+        },
+        {
+          "family": "Shi",
+          "given": "Kuiqiao"
+        },
+        {
+          "family": "Yang",
+          "given": "Yang"
+        },
+        {
+          "family": "Yu",
+          "given": "Qiang"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2020
+          ]
+        ]
+      },
+      "volume": "280",
+      "page": "107770",
+      "publisher": "Elsevier BV",
+      "DOI": "10.1016/j.agrformet.2019.107770",
+      "URL": "https://www.sciencedirect.com/science/article/pii/S0168192319303867",
+      "container-title": "Agricultural and Forest Meteorology"
+    },
+    "claims": [
+      "The model coupled day of year of flowering or heading with a linear response for the reproductive period in wheat, rice and maize.",
+      "Plastic responses reduced maturity-date error and systematic bias; this is not a validation of the fixed response curvature selected in the present study."
+    ],
+    "verified_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0168192319303867",
+      "https://doi.org/10.1016/j.agrformet.2019.107770"
+    ]
+  },
+  {
+    "reference": "Angulo, C., Rötter, R., Lock, R., Enders, A., Fronzek, S., Ewert, F., 2013. Implication of crop model calibration strategies for assessing regional impacts of climate change in Europe. Agricultural and Forest Meteorology 170, 32–46. https://doi.org/10.1016/j.agrformet.2012.11.017",
+    "citation": "Angulo et al., 2013",
+    "csl": {
+      "id": "angulo2013_regional_calibration",
+      "type": "article-journal",
+      "title": "Implication of crop model calibration strategies for assessing regional impacts of climate change in Europe",
+      "author": [
+        {
+          "family": "Angulo",
+          "given": "Carlos"
+        },
+        {
+          "family": "Rötter",
+          "given": "Reimund"
+        },
+        {
+          "family": "Lock",
+          "given": "Reiner"
+        },
+        {
+          "family": "Enders",
+          "given": "Andreas"
+        },
+        {
+          "family": "Fronzek",
+          "given": "Stefan"
+        },
+        {
+          "family": "Ewert",
+          "given": "Frank"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2013
+          ]
+        ]
+      },
+      "volume": "170",
+      "page": "32-46",
+      "publisher": "Elsevier BV",
+      "DOI": "10.1016/j.agrformet.2012.11.017",
+      "URL": "https://www.sciencedirect.com/science/article/pii/S0168192312003541",
+      "container-title": "Agricultural and Forest Meteorology"
+    },
+    "claims": [
+      "Three regional calibration strategies for five crops across EU25 changed historical yield performance and projected climate impacts.",
+      "Growth-parameter calibration was beneficial beyond phenology calibration; the present study tests neither that calibration strategy nor yield."
+    ],
+    "verified_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0168192312003541",
+      "https://doi.org/10.1016/j.agrformet.2012.11.017"
+    ]
+  },
+  {
+    "reference": "Eyshi Rezaei, E., Siebert, S., Ewert, F., 2015. Impact of data resolution on heat and drought stress simulated for winter wheat in Germany. European Journal of Agronomy 65, 69–82. https://doi.org/10.1016/j.eja.2015.02.003",
+    "citation": "Eyshi Rezaei et al., 2015",
+    "csl": {
+      "id": "eyshi_rezaei2015_weather_resolution",
+      "type": "article-journal",
+      "title": "Impact of data resolution on heat and drought stress simulated for winter wheat in Germany",
+      "author": [
+        {
+          "family": "Eyshi Rezaei",
+          "given": "Ehsan"
+        },
+        {
+          "family": "Siebert",
+          "given": "Stefan"
+        },
+        {
+          "family": "Ewert",
+          "given": "Frank"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2015
+          ]
+        ]
+      },
+      "volume": "65",
+      "page": "69-82",
+      "publisher": "Elsevier",
+      "DOI": "10.1016/j.eja.2015.02.003",
+      "URL": "https://www.sciencedirect.com/science/article/pii/S1161030115000167",
+      "container-title": "European Journal of Agronomy"
+    },
+    "claims": [
+      "Aggregation from 1 to 100 km had little effect on national means or medians in winter-wheat heat/drought simulations but reduced spatial variability and local stress severity.",
+      "Resolution effects are output- and scale-dependent; the study does not prescribe a maize weather resolution or a Transformer token interval."
+    ],
+    "verified_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S1161030115000167",
+      "https://doi.org/10.1016/j.eja.2015.02.003"
+    ]
+  },
+  {
+    "reference": "Lizaso, J.I., Ruiz-Ramos, M., Rodríguez, L., et al., 2018. Impact of high temperatures in maize: Phenology and yield components. Field Crops Research 216, 129–140. https://doi.org/10.1016/j.fcr.2017.11.013",
+    "citation": "Lizaso et al., 2018",
+    "csl": {
+      "id": "lizaso2018_maize_heat",
+      "type": "article-journal",
+      "title": "Impact of high temperatures in maize: Phenology and yield components",
+      "author": [
+        {
+          "family": "Lizaso",
+          "given": "J.I."
+        },
+        {
+          "family": "Ruiz-Ramos",
+          "given": "M."
+        },
+        {
+          "family": "Rodríguez",
+          "given": "L."
+        },
+        {
+          "family": "Gabaldon-Leal",
+          "given": "C."
+        },
+        {
+          "family": "Oliveira",
+          "given": "J.A."
+        },
+        {
+          "family": "Lorite",
+          "given": "I.J."
+        },
+        {
+          "family": "Sánchez",
+          "given": "D."
+        },
+        {
+          "family": "García",
+          "given": "E."
+        },
+        {
+          "family": "Rodríguez",
+          "given": "A."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "volume": "216",
+      "page": "129-140",
+      "publisher": "Elsevier BV",
+      "DOI": "10.1016/j.fcr.2017.11.013",
+      "URL": "https://www.sciencedirect.com/science/article/pii/S0378429017310183",
+      "container-title": "Field Crops Research"
+    },
+    "claims": [
+      "Three-year maize experiments found that a simplified beta function captured phenology; heat effects on yield involved pollen viability and female reproductive processes.",
+      "The study does not validate the present 30 °C exposure threshold as a universal injury threshold."
+    ],
+    "verified_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0378429017310183",
+      "https://doi.org/10.1016/j.fcr.2017.11.013"
+    ]
+  },
+  {
+    "reference": "Bassu, S., Brisson, N., Durand, J.L., et al., 2014. How do various maize crop models vary in their responses to climate change factors? Global Change Biology 20(7), 2301–2320. https://doi.org/10.1111/gcb.12520",
+    "citation": "Bassu et al., 2014",
+    "csl": {
+      "id": "bassu2014_maize_model_climate_responses",
+      "type": "article-journal",
+      "title": "How do various maize crop models vary in their responses to climate change factors?",
+      "author": [
+        {
+          "family": "Bassu",
+          "given": "Simona"
+        },
+        {
+          "family": "Brisson",
+          "given": "Nadine"
+        },
+        {
+          "family": "Durand",
+          "given": "Jean‐Louis"
+        },
+        {
+          "family": "Boote",
+          "given": "Kenneth"
+        },
+        {
+          "family": "Lizaso",
+          "given": "Jon"
+        },
+        {
+          "family": "Jones",
+          "given": "James W."
+        },
+        {
+          "family": "Rosenzweig",
+          "given": "Cynthia"
+        },
+        {
+          "family": "Ruane",
+          "given": "Alex C."
+        },
+        {
+          "family": "Adam",
+          "given": "Myriam"
+        },
+        {
+          "family": "Baron",
+          "given": "Christian"
+        },
+        {
+          "family": "Basso",
+          "given": "Bruno"
+        },
+        {
+          "family": "Biernath",
+          "given": "Christian"
+        },
+        {
+          "family": "Boogaard",
+          "given": "Hendrik"
+        },
+        {
+          "family": "Conijn",
+          "given": "Sjaak"
+        },
+        {
+          "family": "Corbeels",
+          "given": "Marc"
+        },
+        {
+          "family": "Deryng",
+          "given": "Delphine"
+        },
+        {
+          "family": "De Sanctis",
+          "given": "Giacomo"
+        },
+        {
+          "family": "Gayler",
+          "given": "Sebastian"
+        },
+        {
+          "family": "Grassini",
+          "given": "Patricio"
+        },
+        {
+          "family": "Hatfield",
+          "given": "Jerry"
+        },
+        {
+          "family": "Hoek",
+          "given": "Steven"
+        },
+        {
+          "family": "Izaurralde",
+          "given": "Cesar"
+        },
+        {
+          "family": "Jongschaap",
+          "given": "Raymond"
+        },
+        {
+          "family": "Kemanian",
+          "given": "Armen R."
+        },
+        {
+          "family": "Kersebaum",
+          "given": "K. Christian"
+        },
+        {
+          "family": "Kim",
+          "given": "Soo‐Hyung"
+        },
+        {
+          "family": "Kumar",
+          "given": "Naresh S."
+        },
+        {
+          "family": "Makowski",
+          "given": "David"
+        },
+        {
+          "family": "Müller",
+          "given": "Christoph"
+        },
+        {
+          "family": "Nendel",
+          "given": "Claas"
+        },
+        {
+          "family": "Priesack",
+          "given": "Eckart"
+        },
+        {
+          "family": "Pravia",
+          "given": "Maria Virginia"
+        },
+        {
+          "family": "Sau",
+          "given": "Federico"
+        },
+        {
+          "family": "Shcherbak",
+          "given": "Iurii"
+        },
+        {
+          "family": "Tao",
+          "given": "Fulu"
+        },
+        {
+          "family": "Teixeira",
+          "given": "Edmar"
+        },
+        {
+          "family": "Timlin",
+          "given": "Dennis"
+        },
+        {
+          "family": "Waha",
+          "given": "Katharina"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2014
+          ]
+        ]
+      },
+      "volume": "20",
+      "page": "2301-2320",
+      "publisher": "Wiley",
+      "DOI": "10.1111/gcb.12520",
+      "URL": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.12520",
+      "container-title": "Global Change Biology",
+      "issue": "7"
+    },
+    "claims": [
+      "Twenty-three maize models were compared at four sites; climate-factor responses remained uncertain despite increased calibration information.",
+      "This is a comparison of full crop-model yield responses, not an independent test of the present SSP stage-date projections."
+    ],
+    "verified_urls": [
+      "https://onlinelibrary.wiley.com/doi/10.1111/gcb.12520",
+      "https://doi.org/10.1111/gcb.12520"
+    ]
+  },
+  {
+    "reference": "Maiorano, A., Martre, P., Asseng, S., et al., 2017. Crop model improvement reduces the uncertainty of the response to temperature of multi-model ensembles. Field Crops Research 202, 5–20. https://doi.org/10.1016/j.fcr.2016.05.001",
+    "citation": "Maiorano et al., 2017",
+    "csl": {
+      "id": "maiorano2017_model_improvement",
+      "type": "article-journal",
+      "title": "Crop model improvement reduces the uncertainty of the response to temperature of multi-model ensembles",
+      "author": [
+        {
+          "family": "Maiorano",
+          "given": "Andrea"
+        },
+        {
+          "family": "Martre",
+          "given": "Pierre"
+        },
+        {
+          "family": "Asseng",
+          "given": "Senthold"
+        },
+        {
+          "family": "Ewert",
+          "given": "Frank"
+        },
+        {
+          "family": "Müller",
+          "given": "Christoph"
+        },
+        {
+          "family": "Rötter",
+          "given": "Reimund P."
+        },
+        {
+          "family": "Ruane",
+          "given": "Alex C."
+        },
+        {
+          "family": "Semenov",
+          "given": "Mikhail A."
+        },
+        {
+          "family": "Wallach",
+          "given": "Daniel"
+        },
+        {
+          "family": "Wang",
+          "given": "Enli"
+        },
+        {
+          "family": "Alderman",
+          "given": "Phillip D."
+        },
+        {
+          "family": "Kassie",
+          "given": "Belay T."
+        },
+        {
+          "family": "Biernath",
+          "given": "Christian"
+        },
+        {
+          "family": "Basso",
+          "given": "Bruno"
+        },
+        {
+          "family": "Cammarano",
+          "given": "Davide"
+        },
+        {
+          "family": "Challinor",
+          "given": "Andrew J."
+        },
+        {
+          "family": "Doltra",
+          "given": "Jordi"
+        },
+        {
+          "family": "Dumont",
+          "given": "Benjamin"
+        },
+        {
+          "family": "Rezaei",
+          "given": "Ehsan Eyshi"
+        },
+        {
+          "family": "Gayler",
+          "given": "Sebastian"
+        },
+        {
+          "family": "Kersebaum",
+          "given": "Kurt Christian"
+        },
+        {
+          "family": "Kimball",
+          "given": "Bruce A."
+        },
+        {
+          "family": "Koehler",
+          "given": "Ann-Kristin"
+        },
+        {
+          "family": "Liu",
+          "given": "Bing"
+        },
+        {
+          "family": "O’Leary",
+          "given": "Garry J."
+        },
+        {
+          "family": "Olesen",
+          "given": "Jørgen E."
+        },
+        {
+          "family": "Ottman",
+          "given": "Michael J."
+        },
+        {
+          "family": "Priesack",
+          "given": "Eckart"
+        },
+        {
+          "family": "Reynolds",
+          "given": "Matthew"
+        },
+        {
+          "family": "Stratonovitch",
+          "given": "Pierre"
+        },
+        {
+          "family": "Streck",
+          "given": "Thilo"
+        },
+        {
+          "family": "Thorburn",
+          "given": "Peter J."
+        },
+        {
+          "family": "Waha",
+          "given": "Katharina"
+        },
+        {
+          "family": "Wall",
+          "given": "Gerard W."
+        },
+        {
+          "family": "White",
+          "given": "Jeffrey W."
+        },
+        {
+          "family": "Zhao",
+          "given": "Zhigan"
+        },
+        {
+          "family": "Zhu",
+          "given": "Yan"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2017
+          ]
+        ]
+      },
+      "volume": "202",
+      "page": "5-20",
+      "publisher": "Elsevier BV",
+      "DOI": "10.1016/j.fcr.2016.05.001",
+      "URL": "https://www.sciencedirect.com/science/article/pii/S0378429016301368",
+      "container-title": "Field Crops Research"
+    },
+    "claims": [
+      "Improvements to heat-response processes in 15 wheat models reduced ensemble yield spread and error using independent evaluation experiments.",
+      "This provides a contrast between field-validated process improvements and narrowing a dependent phenology-model ensemble."
+    ],
+    "verified_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0378429016301368",
+      "https://doi.org/10.1016/j.fcr.2016.05.001"
+    ]
+  },
+  {
+    "reference": "Siebert, S., Webber, H., Zhao, G., Ewert, F., 2017. Heat stress is overestimated in climate impact studies for irrigated agriculture. Environmental Research Letters 12(5), 054023. https://doi.org/10.1088/1748-9326/aa702f",
+    "citation": "Siebert et al., 2017",
+    "csl": {
+      "id": "siebert2017_irrigation_heat",
+      "type": "article-journal",
+      "title": "Heat stress is overestimated in climate impact studies for irrigated agriculture",
+      "author": [
+        {
+          "family": "Siebert",
+          "given": "Stefan"
+        },
+        {
+          "family": "Webber",
+          "given": "Heidi"
+        },
+        {
+          "family": "Zhao",
+          "given": "Gang"
+        },
+        {
+          "family": "Ewert",
+          "given": "Frank"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2017
+          ]
+        ]
+      },
+      "volume": "12",
+      "page": "054023",
+      "publisher": "IOP Publishing",
+      "DOI": "10.1088/1748-9326/aa702f",
+      "URL": "https://doi.org/10.1088/1748-9326/aa702f",
+      "container-title": "Environmental Research Letters",
+      "issue": "5"
+    },
+    "claims": [
+      "Europe-wide wheat and maize simulations found irrigation reduced canopy heat stress through cooling under current and projected climates.",
+      "Air-temperature forcing could not reproduce irrigated-versus-rainfed crop heat-stress differences; the present air-Tmax exposure index is not a canopy-temperature stress estimate."
+    ],
+    "verified_urls": [
+      "https://doi.org/10.1088/1748-9326/aa702f",
+      "https://doi.org/10.1088/1748-9326/aa702f",
+      "https://www.lap.uni-bonn.de/en/publications/peer-reviewed-journal-articles",
+      "https://publications.zalf.de/publications/d0e29ed7-89ba-4733-ab13-33800c7c9779.pdf"
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "reference": "Nielsen, B., 2002. Corn Root Development. Pest & Crop Newsletter, June 7, Issue 12. Purdue University Cooperative Extension Service. https://extension.entm.purdue.edu/pestcrop/2002/issue12/#development",
+    "citation": "Nielsen, 2002",
+    "csl": {
+      "id": "nielsen2002cornroots",
+      "type": "webpage",
+      "title": "Corn Root Development",
+      "author": [
+        {
+          "family": "Nielsen",
+          "given": "Bob"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2002,
+            6,
+            7
+          ]
+        ]
+      },
+      "container-title": "Pest & Crop Newsletter",
+      "issue": "12",
+      "publisher": "Purdue University Cooperative Extension Service",
+      "URL": "https://extension.entm.purdue.edu/pestcrop/2002/issue12/#development",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            29
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "reference": "Coulter, J., Hicks, D.R., Naeve, S.L., Nicolai, D., 2021. Corn growth and development. University of Minnesota Extension. Reviewed in 2021. https://extension.umn.edu/agriculture/crop-production/corn/growth-and-development",
+    "citation": "Coulter et al., 2021",
+    "csl": {
+      "id": "coulter2021corngrowth",
+      "type": "webpage",
+      "title": "Corn growth and development",
+      "author": [
+        {
+          "family": "Coulter",
+          "given": "Jeff"
+        },
+        {
+          "family": "Hicks",
+          "given": "Dale R."
+        },
+        {
+          "family": "Naeve",
+          "given": "Seth L."
+        },
+        {
+          "family": "Nicolai",
+          "given": "David"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "publisher": "University of Minnesota Extension",
+      "URL": "https://extension.umn.edu/agriculture/crop-production/corn/growth-and-development",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            29
+          ]
+        ]
+      },
+      "note": "Page marked Reviewed in 2021; original publication date is not specified."
+    }
+  }
+]

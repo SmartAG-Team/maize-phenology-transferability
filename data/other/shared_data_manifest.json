@@ -1,0 +1,141 @@
+{
+  "schema": "maize_shared_tables_v2",
+  "source_version": "iowa_beta_qc_20261029",
+  "source_dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+  "native_input_cache_sha256": "5cd1cc5528e83f4df7d154de223fd44fc369cee857616f1b215e1e196c8b5fb5",
+  "site_rows": 4530,
+  "phenology_rows": 220281,
+  "weather_rows": 75098340,
+  "site_key": "site_id",
+  "weather_key": [
+    "site_id",
+    "date"
+  ],
+  "observation_key": "observation_id",
+  "site_definition": "Source-specific observation coordinates; distinct from the source weather grid cell",
+  "weather_units": {
+    "meanT": "degree_Celsius",
+    "date": "UTC calendar date"
+  },
+  "site_coordinate_reference": "WGS84 longitude and latitude in degrees",
+  "first_weather_date": "1981-01-01",
+  "last_weather_date": "2026-05-22",
+  "model_weather_days_verified": 19468983,
+  "provider_year_sha256": {
+    "1981": "e5b83d7038ec172eec9852a44fb2ca1e8db54647fc4f9071290dfc00509f194c",
+    "1982": "e61e1745371df3fdf4594bf7d51922e78be3eee7a241e7994f83c642392572b1",
+    "1983": "6e8e2bb38daaccea2f0549f756c48d02d99994e3982cb211c630a16140f9269b",
+    "1984": "8fdaefbcc403b29f88f7d41ad23a553f18de6f61b93bbd99a2b2ebeea0950020",
+    "1985": "e60748bd178564905a3bfe3dcbbb6c95219e097c07b560d8a4ad2e03636b4896",
+    "1986": "b9acd36d1fe39552db8c9a49d3463025c02a63666348a2cfe9a5c7fb2fc1dab0",
+    "1987": "ab0d1f6ccc696823d7762965fd3b003e872bd28904b3f837e0a4ddfa30153603",
+    "1988": "8d70d804c4dbe82f93051d1f98459b34ab1422bc929edda84810ce0ef83c8584",
+    "1989": "89835df502a778adc3943704885d44b4bbcee062c0f61b6433fc30500a8380c2",
+    "1990": "fe37b107ed74fe6c0669dab37e6af0b565a770ca0b6ab62d45bfa16ad66fd13b",
+    "1991": "ffd544ba631c3b9223b10e24fc87605c74f2f235b9c71528af59d15898cd4962",
+    "1992": "7d37be32207c06fce5ec91b00a0f39b1e45d3a6c1ee3c6e44ed54085b3e9f532",
+    "1993": "e219b7aca9d175ba1ba861a2caf5ab61f6ca019512d17cb6d7c35d2bcd997e10",
+    "1994": "83a9796a0af9760257d4aee58c217f4857e558ca6e4c16d53f754b6c62200b81",
+    "1995": "f8714b14a9fd28d0d1d3b7b4ec1919db8d23b84596dd93b5f79fbbdaffec793a",
+    "1996": "65bf926eb0962f306ed042102ad9b3c22e547f62674cf4cc576c5b1b652492d5",
+    "1997": "66b2e0d8ee399988f2582366819de1126e2ea57a4e37e41662929bc8398f03ee",
+    "1998": "ef5b55339f98f5888357e91ba9e31bd2eb8195c6fd1668efc4ae5ce884c2340a",
+    "1999": "ff5bd9a3b5a48aaace20cfa8c45199cb855e3cb7af8af69dc842c1fc07b8e557",
+    "2000": "afa7e5f4cae9c14cd548db1f6feeb79161b6e318a33ce430f3a32fcea6e81c2a",
+    "2001": "30c181dccff5364709412d6dba6ac40f1c045a3e0ba930d7dfbe53b981bb0731",
+    "2002": "724ad8655f5f68156c5dcd975619ffff798034e00722ecc5fa04b90a0ac814b3",
+    "2003": "9c1c15357d21d94e2260c4ec04feabf228bf6cbb2620f2d058bc9ca245d71c50",
+    "2004": "0557b115aa3b1490084b2e61c6446363a3d4c1738ded57ef5a3e5f67fb8d233b",
+    "2005": "8483a978ef7c52059f8d0d60a58a4d3820c8cbcdb1c0470406f0ccc890d6db56",
+    "2006": "d57258e1646e3419c2cc18348b3e86095e5ddaa56e0122feacc33baacd8c8d18",
+    "2007": "67b842dc6000e04ab799370e2e3ed8f9da3f67017cdd44bd6e4fe4030c543178",
+    "2008": "832ffb2228c730e912f96deaba18c577c5477a8c4564f191aa1d46a0d5dcc87a",
+    "2009": "2799a0c16415af466a8e9cdc62712f0ac1ef09d835aa72727d6ba5605f3c7665",
+    "2010": "f4905171af54e8bf9ac7f44902913d2381b179d8b3dce0933b13933763d6dad5",
+    "2011": "e72ca4c04bd192b521d6a4672ccf3d04b43542d766f409be0415429df06fcd78",
+    "2012": "e12bfe8b3b25dfbb13c16885d2aa1a6b73aff43fc3c654dca3cd9d396895fc2c",
+    "2013": "578bb3da2010e6f054065f11da9dfe911a76f90fc5de7c84ae7f690970e882f6",
+    "2014": "f0cca616c9afa080373f2a326d70769e395dec6af8433ae923faeac572b72d2f",
+    "2015": "7650808c821923c3b65d355745d76a1c2120002d5d48acb4f265e78c89095a4f",
+    "2016": "9431990790b70df6fe99e6af466c1830b7bc73871b9b367b88140a4082f19109",
+    "2017": "042db6d165a293e789680a91610cfada87d4dbf2eb0cf91d136535a170e18c32",
+    "2018": "0fe87cbb6a58c36062af775f4fb52a40937f5246a32d9a4efd75fd88e1677864",
+    "2019": "f771c5c11828453a5a2a48eac135d3a887de37cdc9ae13063f808a4b086bcdb5",
+    "2020": "fb194e7fa2fef0364600ace15c82517f9a9d4b0e332381307ddd0626f8229f46",
+    "2021": "9f1c6cf45245d81c0daf1d3bafb8a5664152aa741618e79a99e877ac7559b306",
+    "2022": "37cdba39c08aa3f0fa4cb5473202b113bd5c6e1cc85cd22d5c74eb0724c20bb5",
+    "2023": "270df36d3ec1c1a5a49b5d1aad7d3c6a8a574394caa65e78473104f95aafaf04",
+    "2024": "edfd7d4359db5229c1285977866af0991644699be40a763b34a4da98b29ad386",
+    "2025": "1ce24152fe8817c18093b04cf7e9ffdead0ca9170c002ea5234052eb3adfda0d",
+    "2026": "5b8e29f43dda00b7de5d8850de376c3e027a96dbf3bcf0367438dc587e92c8c6"
+  },
+  "inputs_shared_across_models": true,
+  "model_specific_weather_files": false,
+  "temperature_range": "Original minimum/maximum temperatures, daily means and the verified fitted-model cache are retained in historical.h5",
+  "files": {
+    "site": {
+      "path": "data/phen_ob/site.csv",
+      "bytes": 250559,
+      "sha256": "f6d9f7cdd5f8bb3661f4410eb15eedfc6a8b5d4817b2b86b13567258c802eba3"
+    },
+    "phen_ob": {
+      "path": "data/phen_ob/phen_ob.csv.gz",
+      "bytes": 1870883,
+      "sha256": "d2164e7c785d2074826d869a0fc779bf286f19693950fd4a71b64f3cdbf5d6a2"
+    },
+    "weather": {
+      "path": "data/weather/historical.h5",
+      "bytes": 777454741,
+      "sha256": "e6ead62b5255219d71ba92b785b2bb3d4fe4e4b3a1d71d26a4f0bafdd54cb574",
+      "first_date": "1981-01-01",
+      "last_date": "2026-05-22",
+      "days": 16578,
+      "temperature_shape": [
+        4285,
+        16578,
+        2
+      ],
+      "primary_period": "1981-01-01/2025-12-31",
+      "continuation": "2026 days required by the existing 367-day planting windows"
+    }
+  },
+  "historical_weather_cell_days": 71036730,
+  "weather_storage": "Three continuous, compressed HDF5 stores; weather_cell axes link to the common site table through sites/weather_index",
+  "weather_manifest": "data/other/weather_manifest.json",
+  "native_input_cache": "data/weather/historical.h5:frozen_inputs",
+  "climate_files": {
+    "baseline": {
+      "path": "data/weather/baseline.h5",
+      "bytes": 663416019,
+      "sha256": "8a4af9a6b9058a7e2bca9f3d74a8b85a40ecf082b4abce55b33e129d560f7375",
+      "first_date": "1995-01-01",
+      "last_date": "2015-12-31",
+      "days": 7670,
+      "temperature_shape": [
+        5,
+        1835,
+        7670,
+        2
+      ],
+      "primary_period": "1995-01-01/2014-12-31",
+      "continuation": "2015 uses SSP2-4.5; these days are not historical experiment data"
+    },
+    "ssp": {
+      "path": "data/weather/ssp.h5",
+      "bytes": 1320982746,
+      "sha256": "0d3898487f2884f877d396997ed585ed8ba583a1ead3c4745a5263322a48cedd",
+      "first_date": "2041-01-01",
+      "last_date": "2061-12-31",
+      "days": 7670,
+      "temperature_shape": [
+        5,
+        2,
+        1835,
+        7670,
+        2
+      ],
+      "primary_period": "2041-01-01/2060-12-31",
+      "continuation": "2061 continues the same SSP pathway"
+    }
+  }
+}

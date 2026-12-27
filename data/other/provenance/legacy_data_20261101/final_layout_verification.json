@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "five_requested_data_categories_preserved": true,
+  "current_observation_release_directories": 2,
+  "current_weather_release_directories": 1,
+  "current_result_release_directories": [
+    "iowa_beta_diagnostics_20261031",
+    "iowa_beta_qc_20261029",
+    "iowa_calibration_scale_qc_20261029",
+    "iowa_europe_exposure_20261031",
+    "iowa_large_area_20261030",
+    "iowa_site_accuracy_20261031",
+    "iowa_site_diagnostics_20261031",
+    "iowa_ssp_20261030",
+    "iowa_transformer_review_20261031"
+  ],
+  "outputs_contains_only_readme": true,
+  "empty_history_directories_removed": true,
+  "archive_targeted_tests_passed": 5
+}
