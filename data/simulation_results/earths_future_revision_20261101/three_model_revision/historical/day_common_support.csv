@@ -1,0 +1,5 @@
+protocol,eligible_records,common_records,weather_cells,same_original_support
+random,220281,218901,4285,True
+spatial,220281,218728,4285,True
+temporal_2011,80323,80273,3005,True
+temporal_2016,44660,44645,1970,True

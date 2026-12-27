@@ -1,0 +1,377 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 12.2,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Harmonized output labels; native definitions remain source specific",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "",
+      "ylabel": "Exposure MAE (d)",
+      "x_limits": [
+        -0.332,
+        4.332
+      ],
+      "y_limits": [
+        0.6000311819862452,
+        1.2588174677626087
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "y_ticks": [
+        0.6000000000000001,
+        0.8,
+        1.0,
+        1.2000000000000002,
+        1.4000000000000001
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "",
+      "ylabel": "Exposure bias (d)",
+      "x_limits": [
+        -0.332,
+        4.332
+      ],
+      "y_limits": [
+        -0.5170442129988633,
+        0.28405016786216875
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "y_ticks": [
+        -0.75,
+        -0.5,
+        -0.25,
+        0.0,
+        0.25,
+        0.5
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/native_exposure_scores.csv": "d406e61d7f72dc8d0e691debad8419438b69e61aee41b4bb4d331fc04aa69ca5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/native_exposure_paired.csv": "a8c4eb43db0b6cf582328b42c17bff833f7f54e3d857adf0253e47e548db9d35",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/summary.json": "958e4bdd50e9438dd4528b57fd7a2bf186353b18bb2b74821d2443b5226ce12d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/figures.py": "a64229909ccefe18fe5c9f4aae4336e905c5c4d0d5b9c6ef8dd860ab890d2ff2"
+  },
+  "caption_words": 97,
+  "revision": "earths_future_revision_20261101",
+  "stage_labels": "Harmonized output labels; native definitions remain source specific",
+  "pixels": [
+    2244,
+    1440
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1131578947368421,
+        0.8829918032786885,
+        0.03163859649122808,
+        0.03470758623633874
+      ]
+    },
+    {
+      "text": "Linear\nthermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.13011771501008093,
+        0.49263639145036425,
+        0.08784166666666668,
+        0.08330850836748632
+      ]
+    },
+    {
+      "text": "Beta\nthermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3134931776804791,
+        0.4926445241347905,
+        0.08784166666666665,
+        0.08330037568306009
+      ]
+    },
+    {
+      "text": "RF",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5265298245614035,
+        0.5412454462659381,
+        0.028519298245614055,
+        0.03469945355191251
+      ]
+    },
+    {
+      "text": "MLP",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7016614275826789,
+        0.5412454462659381,
+        0.045007017543859607,
+        0.03469945355191251
+      ]
+    },
+    {
+      "text": "Transformer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8398558047267612,
+        0.5412373135815118,
+        0.13536918859649127,
+        0.03470758623633874
+      ]
+    },
+    {
+      "text": "Exposure MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.034798871527777775,
+        0.5744341700819671,
+        0.022285923793859665,
+        0.31014805327868855
+      ]
+    },
+    {
+      "text": "0.6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06451169590643274,
+        0.5645342672369962,
+        0.03564912280701754,
+        0.03469945355191262
+      ]
+    },
+    {
+      "text": "0.8",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06451169590643274,
+        0.6516293547018338,
+        0.03564912280701754,
+        0.03469945355191251
+      ]
+    },
+    {
+      "text": "1.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06451169590643274,
+        0.7387244421666712,
+        0.03564912280701754,
+        0.03469945355191262
+      ]
+    },
+    {
+      "text": "1.2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06451169590643274,
+        0.8258195296315088,
+        0.03564912280701754,
+        0.03469945355191262
+      ]
+    },
+    {
+      "text": "1.4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06451169590643274,
+        0.9129146170963465,
+        0.03564912280701754,
+        0.03469945355191251
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1131578947368421,
+        0.4444672131147542,
+        0.0320842105263158,
+        0.034707586236338794
+      ]
+    },
+    {
+      "text": "Linear\nthermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.13011771501008093,
+        0.054111801286429874,
+        0.08784166666666668,
+        0.08330850836748635
+      ]
+    },
+    {
+      "text": "Beta\nthermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3134931776804791,
+        0.054119933970856106,
+        0.08784166666666665,
+        0.08330037568306012
+      ]
+    },
+    {
+      "text": "RF",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5265298245614035,
+        0.10272085610200365,
+        0.028519298245614055,
+        0.03469945355191256
+      ]
+    },
+    {
+      "text": "MLP",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7016614275826789,
+        0.10272085610200365,
+        0.045007017543859607,
+        0.03469945355191256
+      ]
+    },
+    {
+      "text": "Transformer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8398558047267612,
+        0.10271272341757742,
+        0.13536918859649127,
+        0.034707586236338794
+      ]
+    },
+    {
+      "text": "Exposure bias (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0018234329312865393,
+        0.13799154713114758,
+        0.02228592379385966,
+        0.3059841188524591
+      ]
+    },
+    {
+      "text": "−0.75",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.031536257309941515,
+        0.04259790714609297,
+        0.06862456140350877,
+        0.03469945355191257
+      ]
+    },
+    {
+      "text": "−0.50",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.031536257309941515,
+        0.13212707273370125,
+        0.06862456140350877,
+        0.03469945355191256
+      ]
+    },
+    {
+      "text": "−0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.031536257309941515,
+        0.2216562383213095,
+        0.06862456140350877,
+        0.03469945355191259
+      ]
+    },
+    {
+      "text": "0.00",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05025204678362573,
+        0.31118540390891775,
+        0.049908771929824555,
+        0.03469945355191256
+      ]
+    },
+    {
+      "text": "0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05025204678362573,
+        0.400714569496526,
+        0.049908771929824555,
+        0.03469945355191256
+      ]
+    },
+    {
+      "text": "0.50",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05025204678362573,
+        0.4902437350841343,
+        0.049908771929824555,
+        0.03469945355191251
+      ]
+    },
+    {
+      "text": "Spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.437371052631579,
+        0.9290629055669399,
+        0.07753684210526318,
+        0.03470758623633874
+      ]
+    },
+    {
+      "text": "Temporal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6218552631578949,
+        0.9290629055669399,
+        0.10315964912280695,
+        0.03470758623633874
+      ]
+    }
+  ],
+  "figure_sha256": "50378863804b36be76fddca96d50171e269c23052d5c1ece7e2314e6e49d7917",
+  "plot_data_sha256": "c71e2f90a13cfbf7e84f21fc3d54eebb8cf656336b697646ca7468a0d9dfcb8e"
+}

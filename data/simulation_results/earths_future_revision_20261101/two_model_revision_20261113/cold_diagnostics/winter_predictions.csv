@@ -1,0 +1,9 @@
+protocol,group,family,records,next_year_cases,next_year_percent,observed_next_year_cases
+spatial,all,T,16477,535,3.2469502943496993,0
+spatial,all,linear_MLP,16477,0,0.0,0
+spatial,cold,T,3380,399,11.804733727810651,0
+spatial,cold,linear_MLP,3380,0,0.0,0
+temporal_2011,all,T,5576,51,0.9146341463414633,0
+temporal_2011,all,linear_MLP,5576,0,0.0,0
+temporal_2011,cold,T,582,39,6.701030927835052,0
+temporal_2011,cold,linear_MLP,582,0,0.0,0

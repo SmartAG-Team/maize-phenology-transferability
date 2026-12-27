@@ -1,0 +1,376 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 13.2,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Harmonized output labels; native definitions remain source specific",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "Spatial fold",
+      "ylabel": "Selected curvature κ",
+      "x_limits": [
+        0.7505,
+        5.2495
+      ],
+      "y_limits": [
+        0.025,
+        0.28
+      ],
+      "x_ticks": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "y_ticks": [
+        0.03125,
+        0.0625,
+        0.125,
+        0.25
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "",
+      "ylabel": "Matched temporal MAE (d)",
+      "x_limits": [
+        -0.25,
+        5.25
+      ],
+      "y_limits": [
+        6.448707211527968,
+        9.842748123900012
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "y_ticks": [
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/calibration/selected_candidates.csv": "d85393344947efcbbc9632e503174f06b5d963224aba25b75628452869cc68bf",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/calibration/spatial_primary_matched_scores.csv": "5bad9036854759eb84eedef7b9379f9edf45881edd4f7a72b06799435f1227e0",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/calibration/summary.json": "63daebd0d2e760146f05f0a92106cc324a48737c284388d30ddd9b29d84bc194",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/figures.py": "a64229909ccefe18fe5c9f4aae4336e905c5c4d0d5b9c6ef8dd860ab890d2ff2"
+  },
+  "caption_words": 105,
+  "revision": "earths_future_revision_20261101",
+  "stage_labels": "Harmonized output labels; native definitions remain source specific",
+  "pixels": [
+    2244,
+    1559
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1631578947368421,
+        0.8994318181818183,
+        0.03163859649122808,
+        0.03207822364267676
+      ]
+    },
+    {
+      "text": "Spatial fold",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5009736842105263,
+        0.5314529211384681,
+        0.127,
+        0.03207822364267676
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.20053942357560942,
+        0.5742213804713805,
+        0.014259649122807,
+        0.03207070707070714
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3789416416123661,
+        0.5742213804713805,
+        0.014259649122807028,
+        0.03207070707070714
+      ]
+    },
+    {
+      "text": "3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5573438596491227,
+        0.5742213804713805,
+        0.014259649122807083,
+        0.03207070707070714
+      ]
+    },
+    {
+      "text": "4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7357460776858794,
+        0.5742213804713805,
+        0.014259649122807083,
+        0.03207070707070714
+      ]
+    },
+    {
+      "text": "5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.9141482957226362,
+        0.5742213804713805,
+        0.014259649122807083,
+        0.03207070707070714
+      ]
+    },
+    {
+      "text": "Selected curvature κ",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0277602750365497,
+        0.5898760258838384,
+        0.022285923793859658,
+        0.3353994633838384
+      ]
+    },
+    {
+      "text": "0.03125",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05747309941520468,
+        0.6296028678735186,
+        0.09268771929824562,
+        0.03207070707070703
+      ]
+    },
+    {
+      "text": "0.0625",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0717327485380117,
+        0.7056771991676251,
+        0.0784280701754386,
+        0.03207070707070703
+      ]
+    },
+    {
+      "text": "0.125",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08599239766081872,
+        0.7817515304617315,
+        0.06416842105263158,
+        0.03207070707070703
+      ]
+    },
+    {
+      "text": "0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10025204678362573,
+        0.8578258617558377,
+        0.04990877192982457,
+        0.03207070707070714
+      ]
+    },
+    {
+      "text": "320 updates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5357719298245615,
+        0.8292096551452021,
+        0.14081403508771928,
+        0.03207822364267676
+      ]
+    },
+    {
+      "text": "1,280 updates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7835333333333334,
+        0.8292096551452021,
+        0.1622035087719298,
+        0.03207822364267676
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10526315789473684,
+        0.4573106060606061,
+        0.03208421052631577,
+        0.03207822364267676
+      ]
+    },
+    {
+      "text": "Original\nlinear",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10048500797448165,
+        0.06516393755260944,
+        0.08778596491228069,
+        0.07699725773358584
+      ]
+    },
+    {
+      "text": "Calendar\n1,280",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2502601275917065,
+        0.06517145412457913,
+        0.10115438596491233,
+        0.07698974116161615
+      ]
+    },
+    {
+      "text": "Expanded\nbeta\n320",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.40114928229665076,
+        0.026672825257786196,
+        0.11229473684210528,
+        0.11548837002840909
+      ]
+    },
+    {
+      "text": "Expanded\nbeta\n1,280",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5576086124401913,
+        0.026672825257786196,
+        0.11229473684210534,
+        0.11548837002840909
+      ]
+    },
+    {
+      "text": "Original\nbeta",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7263223285486443,
+        0.06516393755260944,
+        0.08778596491228075,
+        0.07699725773358584
+      ]
+    },
+    {
+      "text": "Original\nMLP",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8827816586921852,
+        0.06517145412457913,
+        0.08778596491228075,
+        0.07698974116161615
+      ]
+    },
+    {
+      "text": "Matched temporal MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.04829360836988303,
+        0.08308585858585858,
+        0.02228592379385967,
+        0.4323131313131313
+      ]
+    },
+    {
+      "text": "6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07800643274853801,
+        0.09256715791819764,
+        0.014259649122807014,
+        0.03207070707070707
+      ]
+    },
+    {
+      "text": "7",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07800643274853801,
+        0.1796181255059916,
+        0.014259649122807014,
+        0.03207070707070708
+      ]
+    },
+    {
+      "text": "8",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07800643274853801,
+        0.26666909309378556,
+        0.014259649122807014,
+        0.03207070707070708
+      ]
+    },
+    {
+      "text": "9",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07800643274853801,
+        0.3537200606815795,
+        0.014259649122807014,
+        0.03207070707070708
+      ]
+    },
+    {
+      "text": "10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06374678362573098,
+        0.4407710282693735,
+        0.02851929824561404,
+        0.03207070707070708
+      ]
+    }
+  ],
+  "figure_sha256": "62c6cb7dcb7b3f26d01dea5c74b63b41eae1e1e468fab1ecc65fa3a19f134b0d",
+  "plot_data_sha256": "58d2276dbfe924bc5b0388d7e2f50723a0bcb64c1b80bfd64ca743aec11130ac"
+}

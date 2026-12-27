@@ -1,0 +1,447 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 17.8,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Harmonized output labels; native definitions remain source specific",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "",
+      "ylabel": "Maturity-date change (d)",
+      "x_limits": [
+        -0.21000000000000002,
+        2.21
+      ],
+      "y_limits": [
+        -12.410858293334272,
+        0.5909932520635367
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "y_ticks": [
+        -15.0,
+        -10.0,
+        -5.0,
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "",
+      "ylabel": "VT-proxy–maturity\nduration change (d)",
+      "x_limits": [
+        -0.21000000000000002,
+        2.21
+      ],
+      "y_limits": [
+        -5.693229790924153,
+        0.2711061805201997
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "y_ticks": [
+        -6.0,
+        -4.0,
+        -2.0,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "panel": "(c)",
+      "xlabel": "",
+      "ylabel": "Heat-exposure change (d)",
+      "x_limits": [
+        -0.21000000000000002,
+        2.21
+      ],
+      "y_limits": [
+        -0.2599436571442598,
+        5.458816800029456
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "y_ticks": [
+        -2.0,
+        0.0,
+        2.0,
+        4.0,
+        6.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/expanded_beta/timing_responses.csv": "87a2ff7bd85c48d08b9e8cc8a30e5a05d69a8f672458bc40ed5505c1e7838dae",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/expanded_beta/heat_responses.csv": "05f9207775a77b69b417e4cd7d84ae5a5058969958a811ed85af1b9fd80dde95",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/expanded_beta/summary.json": "294a460c64024250bc591ad2688bd11b9e4366aa7d6c9eefdab0f734fdc9d1cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/figures.py": "a64229909ccefe18fe5c9f4aae4336e905c5c4d0d5b9c6ef8dd860ab890d2ff2"
+  },
+  "caption_words": 112,
+  "revision": "earths_future_revision_20261101",
+  "stage_labels": "Harmonized output labels; native definitions remain source specific",
+  "pixels": [
+    2244,
+    2102
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.13157894736842105,
+        0.9169943820224719,
+        0.03163859649122808,
+        0.02378834562265919
+      ]
+    },
+    {
+      "text": "Original beta",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1308828621139626,
+        0.6827581587468788,
+        0.1457157894736842,
+        0.02378834562265919
+      ]
+    },
+    {
+      "text": "Expanded beta\n320 updates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.46225614035087725,
+        0.6494474143648563,
+        0.17022456140350872,
+        0.05709909000468172
+      ]
+    },
+    {
+      "text": "Expanded beta\n1,280 updates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8058838045527041,
+        0.6494474143648563,
+        0.17022456140350883,
+        0.05709909000468172
+      ]
+    },
+    {
+      "text": "Maturity-date change (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.041633959247076004,
+        0.6616987359550561,
+        0.02228592379385968,
+        0.30019803370786513
+      ]
+    },
+    {
+      "text": "−15",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07134678362573098,
+        0.6595790100402948,
+        0.047235087719298255,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "−10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07134678362573098,
+        0.7351948609045303,
+        0.047235087719298255,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "−5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.085606432748538,
+        0.8108107117687658,
+        0.03297543859649123,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1043222222222222,
+        0.8864265626330013,
+        0.014259649122807028,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1043222222222222,
+        0.9620424134972368,
+        0.014259649122807028,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.13157894736842105,
+        0.610814606741573,
+        0.0320842105263158,
+        0.02378834562265919
+      ]
+    },
+    {
+      "text": "Original beta",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1308828621139626,
+        0.37657838346598,
+        0.1457157894736842,
+        0.023788345622659135
+      ]
+    },
+    {
+      "text": "Expanded beta\n320 updates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.46225614035087725,
+        0.3432676390839575,
+        0.17022456140350872,
+        0.05709909000468161
+      ]
+    },
+    {
+      "text": "Expanded beta\n1,280 updates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8058838045527041,
+        0.3432676390839575,
+        0.17022456140350883,
+        0.05709909000468161
+      ]
+    },
+    {
+      "text": "VT-proxy–maturity\nduration change (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.024686700475146185,
+        0.38622846441947556,
+        0.05349283168859651,
+        0.23877902621722846
+      ]
+    },
+    {
+      "text": "−6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.085606432748538,
+        0.38244182020281287,
+        0.03297543859649123,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "−4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.085606432748538,
+        0.448376809252576,
+        0.03297543859649123,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "−2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.085606432748538,
+        0.5143117983023393,
+        0.03297543859649123,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1043222222222222,
+        0.5802467873521024,
+        0.014259649122807028,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1043222222222222,
+        0.6461817764018656,
+        0.014259649122807028,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "(c)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.13157894736842105,
+        0.30463483146067405,
+        0.02985614035087719,
+        0.02378834562265919
+      ]
+    },
+    {
+      "text": "Original beta",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1308828621139626,
+        0.07039860818508113,
+        0.1457157894736842,
+        0.023788345622659177
+      ]
+    },
+    {
+      "text": "Expanded beta\n320 updates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.46225614035087725,
+        0.03708786380305866,
+        0.17022456140350872,
+        0.05709909000468165
+      ]
+    },
+    {
+      "text": "Expanded beta\n1,280 updates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8058838045527041,
+        0.03708786380305866,
+        0.17022456140350883,
+        0.05709909000468165
+      ]
+    },
+    {
+      "text": "Heat-exposure change (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07460939784356722,
+        0.042702305711610454,
+        0.022285923793859685,
+        0.3134717930711611
+      ]
+    },
+    {
+      "text": "−2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.085606432748538,
+        0.026546806486299226,
+        0.03297543859649123,
+        0.023782771535580522
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1043222222222222,
+        0.09531318163197991,
+        0.014259649122807028,
+        0.02378277153558052
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1043222222222222,
+        0.1640795567776606,
+        0.014259649122807028,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1043222222222222,
+        0.23284593192334127,
+        0.014259649122807028,
+        0.023782771535580532
+      ]
+    },
+    {
+      "text": "6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1043222222222222,
+        0.3016123070690219,
+        0.014259649122807028,
+        0.02378277153558056
+      ]
+    },
+    {
+      "text": "SSP2-4.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.427901754385965,
+        0.9498071599953183,
+        0.09981754385964914,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "SSP5-8.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6346666666666667,
+        0.9498071599953183,
+        0.09981754385964914,
+        0.023782771535580505
+      ]
+    }
+  ],
+  "figure_sha256": "1119a75a419fdb7de8f1e1fe5a40d4a22e4c3065360b3484389f12237fdb08e7",
+  "plot_data_sha256": "8bdf1f6a38b479570d3dbb1bea192d778f5a13a80429090372fad587438a1c8c"
+}

@@ -1,0 +1,729 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 11.5,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Harmonized outputs; source-native definitions remain distinct",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "Contribution (d)",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        4.0
+      ],
+      "y_limits": [
+        10.6,
+        -0.6
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "Contribution (d)",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        9.0
+      ],
+      "y_limits": [
+        10.6,
+        -0.6
+      ],
+      "x_ticks": [
+        0.0,
+        3.0,
+        6.0,
+        9.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ]
+    },
+    {
+      "panel": "(c)",
+      "xlabel": "Contribution (d)",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        9.0
+      ],
+      "y_limits": [
+        10.6,
+        -0.6
+      ],
+      "x_ticks": [
+        0.0,
+        3.0,
+        6.0,
+        9.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/concise_supplement/verification.json": "329d98a1a37790713ed5544d74b2aadab49407a4f78af9a6ee8166fc2a8134a1",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/concise_supplement_figures.py": "cb5e6f74eae0ac454f00487422c0f193f47d759dd876b2cd2da2936ade443845",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_scores.csv": "e1e0db5c9a5ce8b886ebfb9c2a4d5977a33d74a6f634caee059aab2dc2c460bf",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_support.csv": "63ac788e7faaef09f4d2a99bce6b5d75159f094e4c351658c99d1490ab1c78b5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_complete.json": "ae78c70cc5dc7aa562f413f71a10aa5a11787b12994153f88ccfd15092b246c4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/contribution_summary.csv": "7b2d2e976ec94dd0913f007bf12c601cf6563cd5a29ea6ee4dd4055608efa81d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/recorded_window_eligibility.csv": "7e2984117a029e83d469b53b19fc1163f80b1d177f30fb31742b0c9903e235aa",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/verification.json": "c180410557066364271619014a9d2ca7d89eee19c8194a050ffae4a80b207435"
+  },
+  "caption_words": 236,
+  "revision": "earths_future_revision_20261101",
+  "stage_labels": "Harmonized outputs; source-native definitions remain distinct",
+  "all_text_collision_checked": true,
+  "estimates": "Selected frozen summaries; no recomputation",
+  "panels": 3,
+  "primary_threshold_c": 30,
+  "aggregation": "Comparisons within sequence; sequences within observation location; equal locations",
+  "interpretation": "Conditional accounting; absolute contributions are not variance shares",
+  "pixels": [
+    2244,
+    1358
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07126315789473683,
+        0.8961739130434782,
+        0.03163859649122808,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "Contribution (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.11306315789473684,
+        0.10131987469806762,
+        0.17913684210526318,
+        0.03682022192028987
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0691859649122807,
+        0.15041062801932367,
+        0.014259649122807014,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1323438596491228,
+        0.15041062801932367,
+        0.014259649122807028,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1955017543859649,
+        0.15041062801932367,
+        0.014259649122807028,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.25865964912280703,
+        0.15041062801932367,
+        0.014259649122807028,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3218175438596491,
+        0.15041062801932367,
+        0.014259649122807028,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "All",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.039404093567251455,
+        0.7372613515786749,
+        0.0276280701754386,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "MDS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.016232163742690053,
+        0.6852470318969979,
+        0.0508,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "MDN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.014004093567251456,
+        0.6332283983566253,
+        0.0530280701754386,
+        0.03681159420289848
+      ]
+    },
+    {
+      "text": "MDM",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.01133040935672514,
+        0.5812097648162525,
+        0.05570175438596491,
+        0.03681159420289848
+      ]
+    },
+    {
+      "text": "PAN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.023452503654970754,
+        0.5291911312758798,
+        0.043579660087719296,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "LUS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.024914674707602332,
+        0.4771724977355072,
+        0.04211748903508772,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "CON",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.01756900584795321,
+        0.42515386419513446,
+        0.04946315789473685,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "ATC",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.025499543128654965,
+        0.3731352306547618,
+        0.04153262061403509,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "ATN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.023306286549707598,
+        0.32111659711438917,
+        0.04372587719298246,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "NEM",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.017123391812865492,
+        0.2690979635740165,
+        0.04990877192982456,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "ALS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.025144444444444438,
+        0.21707933003364385,
+        0.04188771929824561,
+        0.03681159420289856
+      ]
+    },
+    {
+      "text": "Model disagreement",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08768404605263158,
+        0.8315430631038647,
+        0.22989506578947372,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.38705263157894737,
+        0.8961739130434782,
+        0.03208421052631577,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "Contribution (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.42885263157894743,
+        0.10131987469806762,
+        0.1791368421052631,
+        0.03682022192028987
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.38497543859649125,
+        0.15041062801932367,
+        0.014259649122806972,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4691859649122807,
+        0.15041062801932367,
+        0.014259649122807028,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5533964912280702,
+        0.15041062801932367,
+        0.014259649122806972,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "9",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6376070175438596,
+        0.15041062801932367,
+        0.014259649122807083,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "All",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.35519356725146195,
+        0.7372613515786749,
+        0.027628070175438613,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "MDS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.33202163742690055,
+        0.6852470318969979,
+        0.05080000000000001,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "MDN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.32979356725146197,
+        0.6332283983566253,
+        0.05302807017543859,
+        0.03681159420289848
+      ]
+    },
+    {
+      "text": "MDM",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.32711988304093564,
+        0.5812097648162525,
+        0.05570175438596492,
+        0.03681159420289848
+      ]
+    },
+    {
+      "text": "PAN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.33924197733918127,
+        0.5291911312758798,
+        0.043579660087719296,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "LUS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.34070414839181284,
+        0.4771724977355072,
+        0.04211748903508772,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "CON",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.33335847953216374,
+        0.42515386419513446,
+        0.04946315789473682,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "ATC",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3412890168128655,
+        0.3731352306547618,
+        0.041532620614035065,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "ATN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.33909576023391813,
+        0.32111659711438917,
+        0.04372587719298243,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "NEM",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.332912865497076,
+        0.2690979635740165,
+        0.04990877192982457,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "ALS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.340933918128655,
+        0.21707933003364385,
+        0.041887719298245585,
+        0.03681159420289856
+      ]
+    },
+    {
+      "text": "Spatial windows",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.42773859649122814,
+        0.8315430631038647,
+        0.18136491228070173,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "(c)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7028421052631578,
+        0.8961739130434782,
+        0.029856140350877247,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "Contribution (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7446421052631579,
+        0.10131987469806762,
+        0.17913684210526315,
+        0.03682022192028987
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7007649122807017,
+        0.15041062801932367,
+        0.014259649122806972,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7849754385964911,
+        0.15041062801932367,
+        0.014259649122807083,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8691859649122806,
+        0.15041062801932367,
+        0.014259649122807083,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "9",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.9533964912280702,
+        0.15041062801932367,
+        0.014259649122806972,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "All",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6709830409356725,
+        0.7372613515786749,
+        0.027628070175438557,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "MDS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6478111111111111,
+        0.6852470318969979,
+        0.050799999999999956,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "MDN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6455830409356724,
+        0.6332283983566253,
+        0.053028070175438646,
+        0.03681159420289848
+      ]
+    },
+    {
+      "text": "MDM",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6429093567251462,
+        0.5812097648162525,
+        0.05570175438596492,
+        0.03681159420289848
+      ]
+    },
+    {
+      "text": "PAN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6550314510233918,
+        0.5291911312758798,
+        0.043579660087719296,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "LUS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6564936220760234,
+        0.4771724977355072,
+        0.04211748903508772,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "CON",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6491479532163742,
+        0.42515386419513446,
+        0.049463157894736876,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "ATC",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.657078490497076,
+        0.3731352306547618,
+        0.041532620614035065,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "ATN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6548852339181286,
+        0.32111659711438917,
+        0.04372587719298249,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "NEM",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6487023391812865,
+        0.2690979635740165,
+        0.04990877192982457,
+        0.03681159420289859
+      ]
+    },
+    {
+      "text": "ALS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6567233918128654,
+        0.21707933003364385,
+        0.04188771929824564,
+        0.03681159420289856
+      ]
+    },
+    {
+      "text": "Later-year windows",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7248296875,
+        0.8315430631038647,
+        0.21876167763157894,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "Flowering date",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.36514912280701756,
+        0.0381304347826087,
+        0.1671052631578947,
+        0.03682022192028985
+      ]
+    },
+    {
+      "text": "Duration",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6392017543859649,
+        0.0381304347826087,
+        0.09803508771929825,
+        0.03682022192028985
+      ]
+    }
+  ],
+  "figure_sha256": "e4158f3fcf7106d0653f6684a3b8795ff8ec738267ac3386c3f7c9903929338c",
+  "plot_data_sha256": "77a756f253f2a3b812f71abc4b8cb573640a25d3641ee9988ea613593e0326a1"
+}

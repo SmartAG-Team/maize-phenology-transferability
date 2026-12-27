@@ -1,0 +1,643 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 20.5,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V3",
+    "V4",
+    "V6",
+    "V7",
+    "V8",
+    "VT",
+    "R1",
+    "R3",
+    "R4",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "Time after sowing (d)",
+      "ylabel": "Iowa stage",
+      "x_limits": [
+        0.0,
+        180.0
+      ],
+      "y_limits": [
+        -0.5,
+        6.8
+      ],
+      "x_ticks": [
+        0.0,
+        30.0,
+        60.0,
+        90.0,
+        120.0,
+        150.0,
+        180.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "Time after sowing (d)",
+      "ylabel": "Iowa stage",
+      "x_limits": [
+        0.0,
+        180.0
+      ],
+      "y_limits": [
+        -0.5,
+        8.8
+      ],
+      "x_ticks": [
+        0.0,
+        30.0,
+        60.0,
+        90.0,
+        120.0,
+        150.0,
+        180.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0
+      ]
+    },
+    {
+      "panel": null,
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        19.0
+      ],
+      "y_limits": [
+        0.0,
+        20.5
+      ],
+      "x_ticks": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0,
+        12.5,
+        15.0,
+        17.5,
+        20.0
+      ],
+      "y_ticks": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0,
+        12.5,
+        15.0,
+        17.5,
+        20.0,
+        22.5
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/derived/dwd_c2d2_iowa_qc_20261029/phenology_observations.csv": "6e08a402e4ea7392967691327aa75868e349fb5ebab668c822a3bd892f063b7a",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/derived/dwd_c2d2_iowa_qc_20261029/observation_audit.csv.gz": "741fbf837b4ae1c0bc26f48ec12fe820f60020e1296a2274adc71077635ad411",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/derived/dwd_c2d2_iowa_qc_20261029/c2d2_daily_audit.csv.gz": "3befb328557e949b0476cfa8f5ddce245ab3698e5a8160e5c4dee1152d32f80d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/derived/dwd_c2d2_iowa_qc_20261029/verification.json": "20474d0651c0305d14d06a56f4915e22a16bdd89e238be0087c5d2b89b8f0c8b",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/coverage_figures.py": "60f2299916b65d8f403fddbbe0f233b946322cb4bef0698a2def9cdc6a3d4bcd"
+  },
+  "caption_words": 66,
+  "examples_independent": true,
+  "stage_labels": [
+    "VE",
+    "V3",
+    "V4",
+    "V6",
+    "V7",
+    "V8",
+    "VT",
+    "R1",
+    "R3",
+    "R4",
+    "R6"
+  ],
+  "stage_mapping_is_approximate": true,
+  "C2D2_dates_are_observation_dates": true,
+  "first_stage_selection_applied": true,
+  "data_preprocessing_only": true,
+  "example_selection": "DWD: first sorted sequence with seven retained states within 180 d. C2D2: 5–15 records within 366 d, at least four states, a maximum-stage record, a chronology adjustment and recorded R6; rank by most reproductive stages, most total stages, fewest records, then sorted sequence key",
+  "pixels": [
+    2244,
+    2421
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.12631578947368421,
+        0.9247560975609758,
+        0.03163859649122808,
+        0.02065524644308947
+      ]
+    },
+    {
+      "text": "Time after sowing (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4166168311403508,
+        0.6373257833672087,
+        0.24045054824561402,
+        0.02065524644308947
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1191859649122807,
+        0.6648644986449865,
+        0.014259649122807028,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "30",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2488982456140351,
+        0.6648644986449865,
+        0.028519298245614028,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "60",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.38574035087719294,
+        0.6648644986449865,
+        0.028519298245614055,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "90",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5225824561403508,
+        0.6648644986449865,
+        0.028519298245614055,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "120",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6522947368421053,
+        0.6648644986449865,
+        0.04277894736842103,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "150",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.789136842105263,
+        0.6648644986449865,
+        0.04277894736842103,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "180",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.925978947368421,
+        0.6648644986449865,
+        0.04277894736842103,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "Iowa stage",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05375497076023393,
+        0.7507349593495936,
+        0.022280701754385956,
+        0.1131642276422764
+      ]
+    },
+    {
+      "text": "VE",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08390818713450293,
+        0.6997903854653915,
+        0.02941052631578947,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "V6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08390818713450293,
+        0.7298605491807273,
+        0.02941052631578947,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "VT",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08435380116959065,
+        0.7599307128960631,
+        0.02896491228070175,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "R1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08346257309941521,
+        0.790000876611399,
+        0.02985614035087719,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "R3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08346257309941521,
+        0.8200710403267346,
+        0.02985614035087719,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "R4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08346257309941521,
+        0.8501412040420704,
+        0.02985614035087719,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "R6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08346257309941521,
+        0.8802113677574062,
+        0.02985614035087719,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "DWD",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.20875438596491228,
+        0.8778325584349594,
+        0.056592982456140334,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.12631578947368421,
+        0.6174390243902439,
+        0.0320842105263158,
+        0.02065524644308947
+      ]
+    },
+    {
+      "text": "Time after sowing (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4166168311403508,
+        0.33000871019647704,
+        0.24045054824561402,
+        0.020655246443089414
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1191859649122807,
+        0.3575474254742548,
+        0.014259649122807028,
+        0.020650406504065077
+      ]
+    },
+    {
+      "text": "30",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2488982456140351,
+        0.3575474254742548,
+        0.028519298245614028,
+        0.020650406504065077
+      ]
+    },
+    {
+      "text": "60",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.38574035087719294,
+        0.3575474254742548,
+        0.028519298245614055,
+        0.020650406504065077
+      ]
+    },
+    {
+      "text": "90",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5225824561403508,
+        0.3575474254742548,
+        0.028519298245614055,
+        0.020650406504065077
+      ]
+    },
+    {
+      "text": "120",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6522947368421053,
+        0.3575474254742548,
+        0.04277894736842103,
+        0.020650406504065077
+      ]
+    },
+    {
+      "text": "150",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.789136842105263,
+        0.3575474254742548,
+        0.04277894736842103,
+        0.020650406504065077
+      ]
+    },
+    {
+      "text": "180",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.925978947368421,
+        0.3575474254742548,
+        0.04277894736842103,
+        0.020650406504065077
+      ]
+    },
+    {
+      "text": "Iowa stage",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05375497076023393,
+        0.4434178861788618,
+        0.022280701754385956,
+        0.1131642276422764
+      ]
+    },
+    {
+      "text": "V3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08390818713450293,
+        0.3892399613575269,
+        0.02941052631578947,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "V4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08390818713450293,
+        0.4128434231985969,
+        0.02941052631578947,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "V6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08390818713450293,
+        0.43644688503966694,
+        0.02941052631578947,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "V7",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08390818713450293,
+        0.4600503468807369,
+        0.02941052631578947,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "V8",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08390818713450293,
+        0.483653808721807,
+        0.02941052631578947,
+        0.020650406504065077
+      ]
+    },
+    {
+      "text": "R1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08346257309941521,
+        0.5072572705628771,
+        0.02985614035087719,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "R3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08346257309941521,
+        0.530860732403947,
+        0.02985614035087719,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "R4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08346257309941521,
+        0.554464194245017,
+        0.02985614035087719,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "R6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08346257309941521,
+        0.578067656086087,
+        0.02985614035087719,
+        0.020650406504065022
+      ]
+    },
+    {
+      "text": "Before chronology check",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.20875438596491228,
+        0.5705154852642277,
+        0.2775339912280702,
+        0.02065524644308947
+      ]
+    },
+    {
+      "text": "Nondecreasing sequence",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.20875438596491228,
+        0.5395350355691058,
+        0.28247752192982456,
+        0.02065524644308936
+      ]
+    },
+    {
+      "text": "C2D2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.20875438596491228,
+        0.5085545858739837,
+        0.06149473684210524,
+        0.020650406504065133
+      ]
+    },
+    {
+      "text": "(c)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.02631578947368421,
+        0.304889430894309,
+        0.029856140350877185,
+        0.024367479674796744
+      ]
+    },
+    {
+      "text": "DWD: BBCH stage + onset date",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0769896929824561,
+        0.253669918699187,
+        0.3565469298245614,
+        0.0243674796747968
+      ]
+    },
+    {
+      "text": "C2D2: maximum → mean / major\nAssessment date: GSDateFinal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5582473684210526,
+        0.24148617886178864,
+        0.37297894736842097,
+        0.04873495934959349
+      ]
+    },
+    {
+      "text": "Iowa point stages; conversion flags and original codes retained",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.14442088815789472,
+        0.18171869918699185,
+        0.7111582236842104,
+        0.02436747967479677
+      ]
+    },
+    {
+      "text": "Nondecreasing stages within planting sequences\nVE, V1–V9, VT, R1–R6; first source/site/year/stage date",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.19187878289473684,
+        0.0951447154471545,
+        0.6162424342105264,
+        0.04873495934959349
+      ]
+    },
+    {
+      "text": "Combined observation table with an explicit source column",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.166228125,
+        0.030499186991869928,
+        0.6675437499999999,
+        0.024367479674796754
+      ]
+    }
+  ],
+  "figure_sha256": "ddb32eba0adeca7b9004630e8e132d057f1934da1ce863354d2ce8478bd2e6ee",
+  "plot_data_sha256": "0cc9a787db1b06435447b26d9dc04055ff56a6fbc383b77df5dd252c4cfe5583"
+}

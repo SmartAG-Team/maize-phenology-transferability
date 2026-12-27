@@ -1,0 +1,5 @@
+protocol,phase,observed_sequences,two_model_sequences
+spatial,sowing_emergence,41453,41453
+spatial,milk_maturity,17289,16477
+temporal_2011,sowing_emergence,9061,9061
+temporal_2011,milk_maturity,5609,5576

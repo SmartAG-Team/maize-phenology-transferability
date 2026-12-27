@@ -1,0 +1,641 @@
+{
+  "author": "Linjia Yao, Mengshuai Wang, Bin Chen, Dingrong Wu, Liang He, Amit Kumar Srivastava, Linchao Li, Gang Zhao*",
+  "affiliation": "1 College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China\n2 State Key Laboratory of Soil and Water Conservation and Desertification Control, College of Soil and Water Conservation Science and Engineering, Northwest A&F University, Yangling, Shaanxi 712100, China.\n3 State Key Laboratory of Severe Weather Meteorological Science and Technology, Shenyang Institute of Agricultural and Ecological Meteorology, Chinese Academy of Meteorological Sciences, Beijing, 100081, China\n4 National Meteorological Centre, Beijing 100081, China\n5 Leibniz-Centre for Agricultural Landscape Research (ZALF), Eberswalder Straße 84, 15374 Müncheberg, Germany\n6 State Key Laboratory of Water Engineering Ecology and Environment in Arid Area, Inner Mongolia Agricultural University, Hohhot 010018, China",
+  "email": "*Corresponding author: Gang Zhao (gang.zhao@nwafu.edu.cn). ORCID https://orcid.org/0009-0003-0619-5849",
+  "author_details": [
+    {
+      "name": "Linjia Yao",
+      "equal_contribution": true,
+      "affiliation_ids": [
+        1
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Mengshuai Wang",
+      "equal_contribution": true,
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Bin Chen",
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Dingrong Wu",
+      "affiliation_ids": [
+        3
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Liang He",
+      "affiliation_ids": [
+        4
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Amit Kumar Srivastava",
+      "affiliation_ids": [
+        5
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Linchao Li",
+      "affiliation_ids": [
+        6
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Gang Zhao",
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": true
+    }
+  ],
+  "affiliations": [
+    {
+      "id": 1,
+      "text": "College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China",
+      "source": "grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx, author block and affiliations a"
+    },
+    {
+      "id": 2,
+      "text": "State Key Laboratory of Soil and Water Conservation and Desertification Control, College of Soil and Water Conservation Science and Engineering, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+      "source": "User-confirmed Gang Zhao full affiliation; Bin Chen shares grape manuscript affiliation b"
+    },
+    {
+      "id": 3,
+      "text": "State Key Laboratory of Severe Weather Meteorological Science and Technology, Shenyang Institute of Agricultural and Ecological Meteorology, Chinese Academy of Meteorological Sciences, Beijing, 100081, China",
+      "source": "Full English affiliation supplied by user on 2026-10-26"
+    },
+    {
+      "id": 4,
+      "text": "National Meteorological Centre, Beijing 100081, China",
+      "source": "Full English affiliation supplied by user on 2026-10-26 for Liang He"
+    },
+    {
+      "id": 5,
+      "text": "Leibniz-Centre for Agricultural Landscape Research (ZALF), Eberswalder Straße 84, 15374 Müncheberg, Germany",
+      "source": "ZALF wording follows the grape manuscript affiliation d; user confirms ZALF as Amit Kumar Srivastava’s sole affiliation"
+    },
+    {
+      "id": 6,
+      "text": "State Key Laboratory of Water Engineering Ecology and Environment in Arid Area, Inner Mongolia Agricultural University, Hohhot 010018, China",
+      "source": "grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx, author block and affiliations e"
+    }
+  ],
+  "author_contributions_status": "Draft contribution allocation; subject to confirmation by all authors.",
+  "study_version": "linear_mlp_trial_20261113",
+  "title": "Supporting Information: Residual learning reduces error in a recorded-window hot-day indicator for European maize",
+  "sections": [
+    [
+      "S1. Robustness of exposure gains",
+      [
+        "Fig. S1 reports evaluation-weight and spatial-block sensitivities for the linear versus residual ML comparison on the combined observation cohort. Primary window scores average sequences within observation location before giving locations equal weight. Equal-window and equal-region summaries assess alternative population weights. These are post-fit evaluations; no model is refitted.",
+        "Spatial ≥30 °C gains were equal-location: 0.30 d (95% interval 0.23–0.37 d); equal-window: 0.13 d (95% interval 0.11–0.15 d); equal-region: 1.01 d (95% interval 0.62–1.44 d). Later-year ≥30 °C gains were equal-location: 0.41 d (95% interval 0.32–0.51 d); equal-window: 0.21 d (95% interval 0.17–0.25 d); equal-region: 0.98 d (95% interval 0.61–1.38 d).",
+        "Shared whole-weather-cell draws preserve repeated years and linked outcomes. The 4,000 draws supply pointwise 95% intervals; Bonferroni-adjusted 97.5% individual intervals cover the two primary ≥30 °C spatial and later-year comparisons with nominal 95% family coverage. Each design has a separate ten-region family using 99.5% individual intervals. Neighboring-cell 50 and 100 km blocks at two origins assess sensitivity to spatial dependence. All intervals condition on fitted predictions and retained composition. They do not quantify ambiguity in native observation definitions.",
+        "Table S4 reports temperature-stratified exposure accuracy. Mean daily temperature is (Tmin + Tmax)/2, averaged over days 0–119 after sowing. Terciles of 50,658 distinct weather-cell/sowing-date combinations in spatial phenology validation set cutoffs of 15.54 and 16.61 °C. Full-precision cutoffs are shared across models and validation designs. Groups are independent of predicted stage dates. Scores average absolute sequence errors within each location and temperature group before giving locations equal weight; locations can occur in more than one group.",
+        "Temperature diagnostics use 4,000 paired whole-weather-cell draws shared across all groups. Pointwise 95% intervals accompany a six-comparison family per outcome (three groups × two designs; Bonferroni 99.17% individual intervals). Warmest-minus-coolest gain contrasts form a two-design family per outcome (97.5% intervals). These post-fit diagnostics do not select models. Ninety- and 150-day definitions provide sensitivity analyses in Supplementary Data 1."
+      ]
+    ],
+    [
+      "S2. Endpoint and duration error distributions",
+      [
+        "Fig. S2 retains absolute flowering-proxy, milk and flowering-to-milk duration discrepancies by held-out design for both models. The distributions include improved and worsened outcomes; a lower aggregate mean does not establish uniformly accurate endpoints. The reference uses retained native dated-event dates or stage-assessment visit dates. A visit establishes occupancy on the recorded day. Overall phenology scores use the observation-level error operators defined in Methods.",
+        "The two models use the same finite records within each comparison. Validation designs retain their own support and are not identical populations under different temperature treatments. For assessments, zero distance to a simulated occupancy interval indicates compatibility on the recorded day, not recovery of an exact unobserved boundary (Eq. S7)."
+      ]
+    ],
+    [
+      "S3. Regional error-gain attribution and support",
+      [
+        "Fig. S3 gives complete regional date and duration contributions, total gain and the paired duration-minus-date difference, together with actual and counterfactual support. Spatial attribution retained 22,887 sequences at 1,978 locations, with mean total gain 0.30 d (pointwise 95% interval 0.23–0.37 d). Later-year attribution retained 7,593 sequences at 1,193 locations, with mean total gain 0.41 d (pointwise 95% interval 0.32–0.51 d).",
+        "For each sequence, Eq. S8 evaluates the two actual windows and both swapped date–duration windows under identical daily weather. A window must have positive finite duration and both boundaries inside the same forcing horizon. A failed counterfactual removes that sequence from every attribution component; it is never clipped and missing exposure is never assigned zero. The support table records eligibility losses explicitly.",
+        "The signed date and duration components sum exactly to linear minus corrected absolute exposure error. Averaging first within observation location and then across locations preserves that identity. Total gain is recomputed on this exact cohort, so differences from primary validation gains can reflect support. A positive component reduces error; a negative component increases it. Component magnitudes are not variance shares. Relative component importance requires the paired component-difference interval, rather than separate significance tests of the two components.",
+        "Regional summaries retain sample sizes. Ten-region simultaneous gain bands are separate within spatial and later-year validation; component intervals are pointwise unless explicitly marked otherwise. Fixed-weather attribution describes the accounting consequences of changing boundaries and does not prove a physiological mechanism."
+      ]
+    ],
+    [
+      "S4. Threshold and climate-pathway sensitivity",
+      [
+        "Spatial paired mean exposure-error reductions were 0.30 d at ≥25 °C, 0.30 d at ≥30 °C, 0.07 d at ≥35 °C. Later-year paired mean exposure-error reductions were 0.27 d at ≥25 °C, 0.41 d at ≥30 °C, 0.10 d at ≥35 °C. Fig. S4 shows each model’s MAE alongside the reductions in days and percentages. In both validation designs, the 35 °C threshold yielded the largest percentage reduction and the smallest reduction in days.",
+        "Future panels retain SSP2–4.5 and SSP5–8.5, thresholds of 25, 30 and 35 °C, the 1995–2014 baseline and 2041–2060 future period. Both phenology models use the same retained ERA5-Land cells across forcing models, years, periods and thresholds. Each cell uses its rounded median recorded sowing day and the containing climate-forcing cell. Period means are averaged independently before future-minus-baseline differences are calculated within forcing model and ERA5-Land cell.",
+        "GCM-specific trajectories and ensemble ranges describe the five selected climate forcings, not confidence intervals or probabilities of total projection uncertainty. Exposure remains a window-overlap indicator rather than a validated injury or yield response. Neither the higher corrected future estimates nor their pathway differences establish future accuracy."
+      ]
+    ],
+    [
+      "S5. Essential methods and reproducibility",
+      [
+        "DWD contributes 191,941 dated events and C2D2 contributes 28,340 assessments (Deutscher Wetterdienst, n.d.; Hughes et al., 2023). Table S1 preserves native DWD event criteria; the complete 63-row BBCH dictionary and reporting-statistic flags remain in the numerical archive (ARVALIS, 2014) and (Licht, 2026). Harmonized stage labels do not establish identical biological onsets. Source-calendar exclusions and March–July sowing restrictions remain traceable to original record identities.",
+        "Historical forcing uses containing 0.1° ERA5-Land cells, daily Tmin/Tmax and daylength for 367 d after sowing, plus fixed reference climate (Muñoz-Sabater et al., 2021). EnS v8 zones define the regional groups (Metzger, 2018). See Table S2. Source-specific observation locations remain distinct even when they share a weather cell. This distinction is retained in equal-location aggregation and shared-cell resampling.",
+        "Five grouped random folds, five buffered spatial folds and one pre-2011/later-year split supply eleven matched cases. The reported linear parameters are preserved; the correction adds a new MLP without changing that base. Source-only internal selection, excluded-group linear teachers and source-only feature normalization exclude target labels throughout. Neural seeds are 17 plus outer-fold index. Table S3 lists optimizer and budget settings.",
+        "Linear fitting jointly estimates positive stage thresholds under the mixed observation objective. Residual features use current and previous teacher dates, stage identity, sowing and reference climate, weather moments through the teacher arrival, trailing 7 and 30 d moments, and cumulative linear thermal time. Residual training uses three excluded-group teachers wherever groups permit; nested teacher selection uses only the remaining source groups. Standardization is recomputed on each eligible source subset. Nondecreasing output ordering permits tied evaluation dates; unavailable linear endpoints remain unavailable.",
+        "The eight editable equations specify reference climate, linear development, residual correction, the mixed calibration loss, native assessment likelihood, calibration weights, native assessment error and exposure-error attribution. Source/output hashes bind the selected two-model evidence to saved fits and forcing. Numerical figure workbooks retain support and component identities. The publication package records its reconstruction commands; original fitted artifacts are preserved internally."
+      ]
+    ],
+    [
+      "S6. Fitted-model temperature replay",
+      [
+        "Fig. S5 shows fitted-model sensitivity in a temperature replay. The example uses eligible sequences with native dated milk and black-point maturity events and mean temperature below 15 °C in the 30 d before recorded maturity. These event dates anchor a fixed interval after the primary exposure window.",
+        "We added 2 °C to daily minimum and maximum temperatures during that interval, keeping sowing, the fitted parameters, reference climate and daylength fixed. Replay sampled up to 200 sequences per case, phase and original temperature stratum, with inverse-probability weights. The plotted intervals are pointwise 95% intervals from 4,000 paired whole-weather-cell draws conditional on the fitted models.",
+        "Spatial fits shortened predicted milk-to-maturity duration by 27.31 d with linear thermal and 1.31 d with residual ML.",
+        "Later-year fits shortened predicted milk-to-maturity duration by 16.06 d with linear thermal and 2.06 d with residual ML.",
+        "These changes express model behavior under a prescribed perturbation. The warmed sequences supply no observed accuracy benchmark. The pooled weather-associated validation results are in Table S4."
+      ]
+    ],
+    [
+      "S7. Yield sensitivity to early reproductive heat",
+      [
+        "We used the early grain-filling heat term in Butler and Huybers (2015, Eq. 4), fitted to US maize yields. The dose H is Σq wq max(Tmax,q − 29 °C, 0), in °C d, where wq is the overlap of calendar day q with the predicted stage window in Eq. (3). The transferred additional heat-associated yield loss is c × (Hfuture − Hbaseline), where c = 0.025 t ha⁻¹ per °C d is the magnitude of the published mean early grain-filling coefficient. The regression’s growing-degree-day terms, other phase effects and technology trend are outside this sensitivity.",
+        "The R1–R3 window retains all 4,030 published climate cells. The R1–R4 window approaches the source regression’s silking-to-dough phase. R1 and R4 are harmonized flowering and early-dough proxies. Both windows are also shown on the same 3,527 cells with finite positive windows for both models in every simulated year and climate model. We averaged within each period before differencing, then weighted retained weather cells and climate models equally.",
+        "The transferred penalty provides an illustrative heat-only sensitivity. The published coefficient varies across US states, and its applicability to European cultivars, irrigation and stage definitions remains untested. Ranges in Table S5 describe the five climate models and exclude coefficient and transfer uncertainty."
+      ]
+    ],
+    [
+      "Supplementary equations",
+      [
+        "Here, MAT is 1981–2010 reference mean annual temperature (°C). Index a runs over 30 years, q over the Nₐ calendar days in year a, and Tmin and Tmax are daily air temperatures (°C) at the reference weather cell. Days receive equal weight within each annual mean.",
+        "Here, T is daily mean air temperature (°C), and r(T) is the linear thermal increment (°C d). Fixed base, optimum and maximum temperatures are 8, 30 and 44 °C. The peak increment is 22 °C d. These are model constants. C(d) is cumulative thermal time through day d after sowing. For h = 1, …, 17, θₕ is the fitted ordered stage threshold, dₕ its first crossing and t̂ᵀₕ its interpolated arrival (d). H is the weather horizon; εᵣ = 0.01 °C d and εtail = 0.1 equivalent °C d per day. A missing crossing remains unavailable in evaluation. The finite tail extension is used only to evaluate calibration loss.",
+        "Here, T and M denote the frozen linear model and residual ML, respectively. The feature vector xᵢ,ₕ contains stage identity, current and preceding linear arrivals, weather summaries through the baseline arrival, sowing predictors and fixed reference climate. Source-calibration means μ and scales σₓ standardize these features. Scales are floored at 0.05. The MLP fψ has 48 and 32 hidden units with GELU activation and predicts an additive correction δ in days. The cumulative maximum enforces nondecreasing nonnegative evaluation arrivals. Unresolved baseline arrivals and dates outside the weather horizon remain unavailable. Training uses excluded-group linear teacher arrivals in place of final-base arrivals and a 0.001 d stage-index offset. Evaluation follows the formula shown. Linear-base parameters remain frozen.",
+        "Here, ℒ is the dimensionless mixed-observation loss. Dated event i has recorded day tᵢ, output hᵢ and predicted arrival t̂ᵢ,ₕᵢ. Assessment j has recorded day dⱼ and retained category bounds ℓⱼ and uⱼ. Its likelihood sums the corresponding category probabilities from Eq. S5. Exact categories have ℓⱼ = uⱼ. Weights wᵢ and vⱼ are defined in Eq. S6. Here λ = 0.25, the date divisor is 10 d and ε = 10⁻¹⁰. ℛ includes the 0.001 squared log-scale penalty around log(2) and the 0.001 adjacent-arrival reversal term. Neural optimizer weight decay is separate. Calibration-only extensions never replace missing reported arrivals.",
+        "Here, t̂ₕ is arrival at output h, τₕ its cumulative maximum across g ≤ h, and d an assessment day, all in days after sowing. The logistic function is σ(z) = 1/[1 + exp(−z)]. The fitted assessment scale sday is constrained to 0.5–15 d. Categories 0, 1–16 and 17 represent pre-VE, intermediate outputs and R6. Probabilities are floored at ε = 10⁻¹⁰ and normalized across categories. Nonfinite arrivals use day 10,000, with negative infinity mapped to zero, only inside the likelihood. Evaluation retains missingness. Reporting-statistic flags are retained for audit and do not shift physiological schedules.",
+        "Here, wᵢ and vⱼ are separately normalized dated-event (D) and assessment (V) calibration weights. K counts represented outputs, S supporting weather locations, Y represented planting years and N eligible records within output, location and year. Indices i and j identify records, hᵢ and cⱼ their categories, ℓ the location and a the planting year. Counts are recomputed within each eligible calibration subset. Reported overall scores use equal records. Window comparisons average sequences within observation location before giving locations equal weight.",
+        "Here, dᵢ is assessment day, t̂ᵢ,ₕᵢ arrival at its recorded output and Uᵢ the next arrival, all in days after sowing. R6 has Uᵢ = +∞. A missing next arrival is right-censored only for assessments inside the archived 0–366 d horizon. A missing current arrival remains unscored. The closest point ûᵢ in the closed interval gives signed error eᵢ = ûᵢ − dᵢ. Positive errors indicate later simulated development. Compatible assessments and boundary ties score zero without identifying an unobserved onset.",
+        "Here, s is the flowering-proxy date and d the flowering-to-milk duration (d). Eτ is fractional hot-day overlap from Eq. 3, and Erecorded uses both recorded boundary dates and the same daily weather. A boundary may be a native dated event or a stage-assessment visit. Subscripts 0 and 1 identify linear and corrected windows. L is absolute exposure error (d); positive Aₛ or Aᵈ indicates reduced error from date or duration correction. Their signed sum is the total paired error reduction. All four windows must be positive, finite and inside the same weather horizon. Contributions are computed per sequence, averaged within location and then across locations. They are fixed-weather accounting effects, not physiological causal effects."
+      ]
+    ]
+  ],
+  "references": [
+    "ARVALIS, 2014. Les stades du maïs: échelles ARVALIS, BBCH et Iowa. ARVALIS–Institut du végétal and AGPM-GIE. https://www.arvalis.fr/file-download/download/public/256985",
+    "Butler, E. E., & Huybers, P. (2015). Variations in the sensitivity of US maize yield to extreme temperatures by region and growth phase. Environmental Research Letters, 10(3), 034009. https://doi.org/10.1088/1748-9326/10/3/034009",
+    "Deutscher Wetterdienst, n.d. Phenological observations: annual reporters, crops. Climate Data Center. Source versions and retrieval receipts are retained in the archived data manifest. https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/",
+    "Hughes, G.O., Eatherall, A., Bird, M., Blake, J., Branford, P.R., Gebler, S., Lozano, A., Massey, P.A., Reinken, G., Terry, A.S., Whitworth, E.H., 2023. C2D2: An Open-Source, Pan-European, Harmonised Crop Development Database for Use in Regulatory Pesticide Exposure Modelling and Risk Assessment. Version 2.0.0. Zenodo. https://doi.org/10.5281/zenodo.8393135",
+    "Licht, M., 2026. Corn growth stages. Iowa State University Extension and Outreach, Integrated Crop Management. Reviewed 15 June 2026. https://crops.extension.iastate.edu/encyclopedia/corn-growth-stages",
+    "Metzger, M.J., 2018. The Environmental Stratification of Europe [dataset]. University of Edinburgh. https://doi.org/10.7488/ds/2356.",
+    "Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., et al., 2021. ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. Earth System Science Data 13, 4349-4383. https://doi.org/10.5194/essd-13-4349-2021",
+    "Thrasher, B., Wang, W., Michaelis, A., Melton, F., Lee, T., Nemani, R., 2022. NASA Global Daily Downscaled Projections, CMIP6. Scientific Data 9, 262. https://doi.org/10.1038/s41597-022-01393-4"
+  ],
+  "figure_stems": [
+    "figs1",
+    "figs2",
+    "figs3",
+    "figs4",
+    "figs5"
+  ],
+  "equation_key": "Here, MAT is 1981–2010 reference mean annual temperature (°C). Index a runs over 30 years, q over the Nₐ calendar days in year a, and Tmin and Tmax are daily air temperatures (°C) at the reference weather cell. Days receive equal weight within each annual mean. Here, T is daily mean air temperature (°C), and r(T) is the linear thermal increment (°C d). Fixed base, optimum and maximum temperatures are 8, 30 and 44 °C. The peak increment is 22 °C d. These are model constants. C(d) is cumulative thermal time through day d after sowing. For h = 1, …, 17, θₕ is the fitted ordered stage threshold, dₕ its first crossing and t̂ᵀₕ its interpolated arrival (d). H is the weather horizon; εᵣ = 0.01 °C d and εtail = 0.1 equivalent °C d per day. A missing crossing remains unavailable in evaluation. The finite tail extension is used only to evaluate calibration loss. Here, T and M denote the frozen linear model and residual ML, respectively. The feature vector xᵢ,ₕ contains stage identity, current and preceding linear arrivals, weather summaries through the baseline arrival, sowing predictors and fixed reference climate. Source-calibration means μ and scales σₓ standardize these features. Scales are floored at 0.05. The MLP fψ has 48 and 32 hidden units with GELU activation and predicts an additive correction δ in days. The cumulative maximum enforces nondecreasing nonnegative evaluation arrivals. Unresolved baseline arrivals and dates outside the weather horizon remain unavailable. Training uses excluded-group linear teacher arrivals in place of final-base arrivals and a 0.001 d stage-index offset. Evaluation follows the formula shown. Linear-base parameters remain frozen. Here, ℒ is the dimensionless mixed-observation loss. Dated event i has recorded day tᵢ, output hᵢ and predicted arrival t̂ᵢ,ₕᵢ. Assessment j has recorded day dⱼ and retained category bounds ℓⱼ and uⱼ. Its likelihood sums the corresponding category probabilities from Eq. S5. Exact categories have ℓⱼ = uⱼ. Weights wᵢ and vⱼ are defined in Eq. S6. Here λ = 0.25, the date divisor is 10 d and ε = 10⁻¹⁰. ℛ includes the 0.001 squared log-scale penalty around log(2) and the 0.001 adjacent-arrival reversal term. Neural optimizer weight decay is separate. Calibration-only extensions never replace missing reported arrivals. Here, t̂ₕ is arrival at output h, τₕ its cumulative maximum across g ≤ h, and d an assessment day, all in days after sowing. The logistic function is σ(z) = 1/[1 + exp(−z)]. The fitted assessment scale sday is constrained to 0.5–15 d. Categories 0, 1–16 and 17 represent pre-VE, intermediate outputs and R6. Probabilities are floored at ε = 10⁻¹⁰ and normalized across categories. Nonfinite arrivals use day 10,000, with negative infinity mapped to zero, only inside the likelihood. Evaluation retains missingness. Reporting-statistic flags are retained for audit and do not shift physiological schedules. Here, wᵢ and vⱼ are separately normalized dated-event (D) and assessment (V) calibration weights. K counts represented outputs, S supporting weather locations, Y represented planting years and N eligible records within output, location and year. Indices i and j identify records, hᵢ and cⱼ their categories, ℓ the location and a the planting year. Counts are recomputed within each eligible calibration subset. Reported overall scores use equal records. Window comparisons average sequences within observation location before giving locations equal weight. Here, dᵢ is assessment day, t̂ᵢ,ₕᵢ arrival at its recorded output and Uᵢ the next arrival, all in days after sowing. R6 has Uᵢ = +∞. A missing next arrival is right-censored only for assessments inside the archived 0–366 d horizon. A missing current arrival remains unscored. The closest point ûᵢ in the closed interval gives signed error eᵢ = ûᵢ − dᵢ. Positive errors indicate later simulated development. Compatible assessments and boundary ties score zero without identifying an unobserved onset. Here, s is the flowering-proxy date and d the flowering-to-milk duration (d). Eτ is fractional hot-day overlap from Eq. 3, and Erecorded uses both recorded boundary dates and the same daily weather. A boundary may be a native dated event or a stage-assessment visit. Subscripts 0 and 1 identify linear and corrected windows. L is absolute exposure error (d); positive Aₛ or Aᵈ indicates reduced error from date or duration correction. Their signed sum is the total paired error reduction. All four windows must be positive, finite and inside the same weather horizon. Contributions are computed per sequence, averaged within location and then across locations. They are fixed-weather accounting effects, not physiological causal effects.",
+  "tables": [
+    {
+      "caption": "Table S1. Native recorded event criteria and harmonized output labels. Full individual BBCH assignments are in the archived crosswalk; output labels do not establish identical biological onsets.",
+      "headers": [
+        "Harmonized output",
+        "BBCH code",
+        "Recorded event criterion"
+      ],
+      "rows": [
+        [
+          "VE",
+          "10",
+          "Emergence: emerging plants approximately 1 cm high; provider code 10 is distinct from the BBCH 09 anchor."
+        ],
+        [
+          "V6",
+          "31",
+          "First detectable aboveground stem node in approximately half of the stand; approximately the sixth leaf-bearing node, with exact collar count unconfirmed."
+        ],
+        [
+          "VT",
+          "53",
+          "Tassel tip visible in approximately half of the stand; full tassel emergence is unconfirmed."
+        ],
+        [
+          "R1",
+          "61",
+          "Male flowering starts in approximately 5% of plants; female silking is unconfirmed."
+        ],
+        [
+          "R3",
+          "75",
+          "Provider milk-stage criterion for kernels in the middle of the ear."
+        ],
+        [
+          "R4",
+          "83",
+          "Provider early-dough criterion, distinct from full dough development."
+        ],
+        [
+          "R6",
+          "87",
+          "Kernels hard externally and doughy internally, with a visible black point at the base; middle-ear kernels in approximately half of plants."
+        ]
+      ],
+      "after_section": "S5. Essential methods and reproducibility",
+      "column_widths_cm": [
+        1.8,
+        2.2,
+        12.0
+      ]
+    },
+    {
+      "caption": "Table S2. Environmental-zone codes used in the regional comparisons. Names follow the published EnS v8 classification (Metzger, 2018).",
+      "headers": [
+        "Code",
+        "Environmental zone"
+      ],
+      "rows": [
+        [
+          "ATN",
+          "Atlantic North"
+        ],
+        [
+          "NEM",
+          "Nemoral"
+        ],
+        [
+          "ALS",
+          "Alpine South"
+        ],
+        [
+          "CON",
+          "Continental"
+        ],
+        [
+          "ATC",
+          "Atlantic Central"
+        ],
+        [
+          "LUS",
+          "Lusitanian"
+        ],
+        [
+          "MDM",
+          "Mediterranean Mountains"
+        ],
+        [
+          "PAN",
+          "Pannonian"
+        ],
+        [
+          "MDN",
+          "Mediterranean North"
+        ],
+        [
+          "MDS",
+          "Mediterranean South"
+        ]
+      ],
+      "after_section": "S5. Essential methods and reproducibility"
+    },
+    {
+      "caption": "Table S3. Settings for the two reported models. Internal source groups select settings; target observations remain excluded. Both use joint assessment weight 0.25 and dated-event loss divisor 10 d. The assessment scale starts at 2 d, is constrained to 0.5–15 d and is fitted using calibration groups only.",
+      "headers": [
+        "Model",
+        "Structure and calibration settings"
+      ],
+      "rows": [
+        [
+          "Linear thermal (T)",
+          "Triangular thermal response, cardinal temperatures 8/30/44 °C; seventeen positive ordered thresholds; Adam 0.008, gradient norm cap 5; candidate budgets 80, 160 and 320 updates. Original fitted parameters remain unchanged."
+        ],
+        [
+          "Residual ML",
+          "Additive correction to the same frozen linear base; three-fold excluded-group linear teachers with source-only nested selection and feature normalization; 48/32 hidden units, GELU, AdamW 0.003, weight decay 0.001, gradient norm cap 5; candidates 0/80/160/320 updates with boundary extensions 640/1280/2560; seed 17 + outer-fold index."
+        ]
+      ],
+      "after_section": "S5. Essential methods and reproducibility",
+      "column_widths_cm": [
+        4.2,
+        11.8
+      ]
+    },
+    {
+      "caption": "Table S4. Heat-exposure accuracy under different seasonal temperatures. Exposure counts overlap with days having Tmax ≥30 °C. Temperature groups use the same fixed 120-day weather window and full-precision tercile cutoffs in both validation designs. Positive reductions favor residual ML; negative reductions indicate higher error. Intervals are pointwise 95% whole-weather-cell bootstrap intervals. All six groups meet the recorded-support criterion; simultaneous intervals and temperature-window sensitivities are provided in Supplementary Data 1.",
+      "headers": [
+        "Validation",
+        "Temperature group",
+        "Windows",
+        "Locations",
+        "Linear MAE (d)",
+        "Residual ML MAE (d)",
+        "Reduction (d; 95% interval)"
+      ],
+      "rows": [
+        [
+          "Spatial",
+          "Coolest third",
+          "6,597",
+          "1,311",
+          "0.18",
+          "0.17",
+          "0.010 (−0.002 to 0.023)"
+        ],
+        [
+          "Spatial",
+          "Middle third",
+          "8,550",
+          "1,479",
+          "0.48",
+          "0.45",
+          "0.032 (0.015 to 0.050)"
+        ],
+        [
+          "Spatial",
+          "Warmest third",
+          "7,740",
+          "1,631",
+          "2.02",
+          "1.57",
+          "0.453 (0.359 to 0.546)"
+        ],
+        [
+          "Temporal",
+          "Coolest third",
+          "1,485",
+          "504",
+          "0.43",
+          "0.49",
+          "−0.058 (−0.100 to −0.014)"
+        ],
+        [
+          "Temporal",
+          "Middle third",
+          "2,642",
+          "764",
+          "0.65",
+          "0.65",
+          "−0.003 (−0.036 to 0.029)"
+        ],
+        [
+          "Temporal",
+          "Warmest third",
+          "3,466",
+          "959",
+          "2.32",
+          "1.62",
+          "0.699 (0.566 to 0.834)"
+        ]
+      ],
+      "after_section": "S5. Essential methods and reproducibility",
+      "column_widths_cm": [
+        1.7,
+        2.5,
+        1.7,
+        1.9,
+        1.9,
+        2.2,
+        4.1
+      ]
+    },
+    {
+      "caption": "Table S5. Transferred additional heat-associated yield penalties in 2041–2060 relative to 1995–2014 (t ha⁻¹). The final column gives the paired residual-minus-linear difference and the range across the five climate models.",
+      "headers": [
+        "Pathway",
+        "Window",
+        "Cells",
+        "Linear thermal",
+        "Residual ML",
+        "Paired difference (range)"
+      ],
+      "rows": [
+        [
+          "SSP2–4.5",
+          "R1–R3",
+          "4,030",
+          "0.23",
+          "0.44",
+          "0.21 (0.10–0.33)"
+        ],
+        [
+          "SSP2–4.5",
+          "R1–R3",
+          "3,527",
+          "0.24",
+          "0.48",
+          "0.24 (0.11–0.37)"
+        ],
+        [
+          "SSP2–4.5",
+          "R1–R4",
+          "3,527",
+          "0.38",
+          "0.73",
+          "0.36 (0.14–0.53)"
+        ],
+        [
+          "SSP5–8.5",
+          "R1–R3",
+          "4,030",
+          "0.30",
+          "0.59",
+          "0.29 (0.20–0.36)"
+        ],
+        [
+          "SSP5–8.5",
+          "R1–R3",
+          "3,527",
+          "0.31",
+          "0.64",
+          "0.32 (0.22–0.40)"
+        ],
+        [
+          "SSP5–8.5",
+          "R1–R4",
+          "3,527",
+          "0.48",
+          "0.99",
+          "0.51 (0.42–0.65)"
+        ]
+      ],
+      "after_section": "S7. Yield sensitivity to early reproductive heat",
+      "column_widths_cm": [
+        2.3,
+        1.8,
+        1.7,
+        2.3,
+        2.3,
+        5.6
+      ]
+    }
+  ],
+  "thermal_response": "linear",
+  "model_family_count": 2,
+  "diagnostic_equations": {
+    "S8": {
+      "definition": "Here, s is the flowering-proxy date and d the flowering-to-milk duration (d). Eτ is fractional hot-day overlap from Eq. 3, and Erecorded uses both recorded boundary dates and the same daily weather. A boundary may be a native dated event or a stage-assessment visit. Subscripts 0 and 1 identify linear and corrected windows. L is absolute exposure error (d); positive Aₛ or Aᵈ indicates reduced error from date or duration correction. Their signed sum is the total paired error reduction. All four windows must be positive, finite and inside the same weather horizon. Contributions are computed per sequence, averaged within location and then across locations. They are fixed-weather accounting effects, not physiological causal effects.",
+      "latex": [
+        "L(s,d)=|E_\\tau(s,s+d)-E_{\\mathrm{recorded}}|",
+        "A_s=\\frac{[L(s_0,d_0)-L(s_1,d_0)]+[L(s_0,d_1)-L(s_1,d_1)]}{2}",
+        "A_d=\\frac{[L(s_0,d_0)-L(s_0,d_1)]+[L(s_1,d_0)-L(s_1,d_1)]}{2}",
+        "A_s+A_d=L(s_0,d_0)-L(s_1,d_1)"
+      ]
+    }
+  },
+  "equation_definitions": {
+    "S1": "Here, MAT is 1981–2010 reference mean annual temperature (°C). Index a runs over 30 years, q over the Nₐ calendar days in year a, and Tmin and Tmax are daily air temperatures (°C) at the reference weather cell. Days receive equal weight within each annual mean.",
+    "S2": "Here, T is daily mean air temperature (°C), and r(T) is the linear thermal increment (°C d). Fixed base, optimum and maximum temperatures are 8, 30 and 44 °C. The peak increment is 22 °C d. These are model constants. C(d) is cumulative thermal time through day d after sowing. For h = 1, …, 17, θₕ is the fitted ordered stage threshold, dₕ its first crossing and t̂ᵀₕ its interpolated arrival (d). H is the weather horizon; εᵣ = 0.01 °C d and εtail = 0.1 equivalent °C d per day. A missing crossing remains unavailable in evaluation. The finite tail extension is used only to evaluate calibration loss.",
+    "S3": "Here, T and M denote the frozen linear model and residual ML, respectively. The feature vector xᵢ,ₕ contains stage identity, current and preceding linear arrivals, weather summaries through the baseline arrival, sowing predictors and fixed reference climate. Source-calibration means μ and scales σₓ standardize these features. Scales are floored at 0.05. The MLP fψ has 48 and 32 hidden units with GELU activation and predicts an additive correction δ in days. The cumulative maximum enforces nondecreasing nonnegative evaluation arrivals. Unresolved baseline arrivals and dates outside the weather horizon remain unavailable. Training uses excluded-group linear teacher arrivals in place of final-base arrivals and a 0.001 d stage-index offset. Evaluation follows the formula shown. Linear-base parameters remain frozen.",
+    "S4": "Here, ℒ is the dimensionless mixed-observation loss. Dated event i has recorded day tᵢ, output hᵢ and predicted arrival t̂ᵢ,ₕᵢ. Assessment j has recorded day dⱼ and retained category bounds ℓⱼ and uⱼ. Its likelihood sums the corresponding category probabilities from Eq. S5. Exact categories have ℓⱼ = uⱼ. Weights wᵢ and vⱼ are defined in Eq. S6. Here λ = 0.25, the date divisor is 10 d and ε = 10⁻¹⁰. ℛ includes the 0.001 squared log-scale penalty around log(2) and the 0.001 adjacent-arrival reversal term. Neural optimizer weight decay is separate. Calibration-only extensions never replace missing reported arrivals.",
+    "S5": "Here, t̂ₕ is arrival at output h, τₕ its cumulative maximum across g ≤ h, and d an assessment day, all in days after sowing. The logistic function is σ(z) = 1/[1 + exp(−z)]. The fitted assessment scale sday is constrained to 0.5–15 d. Categories 0, 1–16 and 17 represent pre-VE, intermediate outputs and R6. Probabilities are floored at ε = 10⁻¹⁰ and normalized across categories. Nonfinite arrivals use day 10,000, with negative infinity mapped to zero, only inside the likelihood. Evaluation retains missingness. Reporting-statistic flags are retained for audit and do not shift physiological schedules.",
+    "S6": "Here, wᵢ and vⱼ are separately normalized dated-event (D) and assessment (V) calibration weights. K counts represented outputs, S supporting weather locations, Y represented planting years and N eligible records within output, location and year. Indices i and j identify records, hᵢ and cⱼ their categories, ℓ the location and a the planting year. Counts are recomputed within each eligible calibration subset. Reported overall scores use equal records. Window comparisons average sequences within observation location before giving locations equal weight.",
+    "S7": "Here, dᵢ is assessment day, t̂ᵢ,ₕᵢ arrival at its recorded output and Uᵢ the next arrival, all in days after sowing. R6 has Uᵢ = +∞. A missing next arrival is right-censored only for assessments inside the archived 0–366 d horizon. A missing current arrival remains unscored. The closest point ûᵢ in the closed interval gives signed error eᵢ = ûᵢ − dᵢ. Positive errors indicate later simulated development. Compatible assessments and boundary ties score zero without identifying an unobserved onset.",
+    "S8": "Here, s is the flowering-proxy date and d the flowering-to-milk duration (d). Eτ is fractional hot-day overlap from Eq. 3, and Erecorded uses both recorded boundary dates and the same daily weather. A boundary may be a native dated event or a stage-assessment visit. Subscripts 0 and 1 identify linear and corrected windows. L is absolute exposure error (d); positive Aₛ or Aᵈ indicates reduced error from date or duration correction. Their signed sum is the total paired error reduction. All four windows must be positive, finite and inside the same weather horizon. Contributions are computed per sequence, averaged within location and then across locations. They are fixed-weather accounting effects, not physiological causal effects."
+  },
+  "scientific_language_revision": "20261030",
+  "stage_figure_promoted": true,
+  "published_protocols": [
+    "random",
+    "spatial",
+    "temporal_2011"
+  ],
+  "pooled_calibration_only": true,
+  "published_families": [
+    "T",
+    "linear_MLP"
+  ],
+  "publication_equation_definitions": {
+    "S1": "Here, MAT is 1981–2010 reference mean annual temperature (°C). Index a runs over 30 years, q over the Nₐ calendar days in year a, and Tmin and Tmax are daily air temperatures (°C) at the reference weather cell. Days receive equal weight within each annual mean.",
+    "S2": "Here, T is daily mean air temperature (°C), and r(T) is the linear thermal increment (°C d). Fixed base, optimum and maximum temperatures are 8, 30 and 44 °C. The peak increment is 22 °C d. These are model constants. C(d) is cumulative thermal time through day d after sowing. For h = 1, …, 17, θₕ is the fitted ordered stage threshold, dₕ its first crossing and t̂ᵀₕ its interpolated arrival (d). H is the weather horizon; εᵣ = 0.01 °C d and εtail = 0.1 equivalent °C d per day. A missing crossing remains unavailable in evaluation. The finite tail extension is used only to evaluate calibration loss.",
+    "S3": "Here, T and M denote the frozen linear model and residual ML, respectively. The feature vector xᵢ,ₕ contains stage identity, current and preceding linear arrivals, weather summaries through the baseline arrival, sowing predictors and fixed reference climate. Source-calibration means μ and scales σₓ standardize these features. Scales are floored at 0.05. The MLP fψ has 48 and 32 hidden units with GELU activation and predicts an additive correction δ in days. The cumulative maximum enforces nondecreasing nonnegative evaluation arrivals. Unresolved baseline arrivals and dates outside the weather horizon remain unavailable. Training uses excluded-group linear teacher arrivals in place of final-base arrivals and a 0.001 d stage-index offset. Evaluation follows the formula shown. Linear-base parameters remain frozen.",
+    "S4": "Here, ℒ is the dimensionless mixed-observation loss. Dated event i has recorded day tᵢ, output hᵢ and predicted arrival t̂ᵢ,ₕᵢ. Assessment j has recorded day dⱼ and retained category bounds ℓⱼ and uⱼ. Its likelihood sums the corresponding category probabilities from Eq. S5. Exact categories have ℓⱼ = uⱼ. Weights wᵢ and vⱼ are defined in Eq. S6. Here λ = 0.25, the date divisor is 10 d and ε = 10⁻¹⁰. ℛ includes the 0.001 squared log-scale penalty around log(2) and the 0.001 adjacent-arrival reversal term. Neural optimizer weight decay is separate. Calibration-only extensions never replace missing reported arrivals.",
+    "S5": "Here, t̂ₕ is arrival at output h, τₕ its cumulative maximum across g ≤ h, and d an assessment day, all in days after sowing. The logistic function is σ(z) = 1/[1 + exp(−z)]. The fitted assessment scale sday is constrained to 0.5–15 d. Categories 0, 1–16 and 17 represent pre-VE, intermediate outputs and R6. Probabilities are floored at ε = 10⁻¹⁰ and normalized across categories. Nonfinite arrivals use day 10,000, with negative infinity mapped to zero, only inside the likelihood. Evaluation retains missingness. Reporting-statistic flags are retained for audit and do not shift physiological schedules.",
+    "S6": "Here, wᵢ and vⱼ are separately normalized dated-event (D) and assessment (V) calibration weights. K counts represented outputs, S supporting weather locations, Y represented planting years and N eligible records within output, location and year. Indices i and j identify records, hᵢ and cⱼ their categories, ℓ the location and a the planting year. Counts are recomputed within each eligible calibration subset. Reported overall scores use equal records. Window comparisons average sequences within observation location before giving locations equal weight.",
+    "S7": "Here, dᵢ is assessment day, t̂ᵢ,ₕᵢ arrival at its recorded output and Uᵢ the next arrival, all in days after sowing. R6 has Uᵢ = +∞. A missing next arrival is right-censored only for assessments inside the archived 0–366 d horizon. A missing current arrival remains unscored. The closest point ûᵢ in the closed interval gives signed error eᵢ = ûᵢ − dᵢ. Positive errors indicate later simulated development. Compatible assessments and boundary ties score zero without identifying an unobserved onset.",
+    "S8": "Here, s is the flowering-proxy date and d the flowering-to-milk duration (d). Eτ is fractional hot-day overlap from Eq. 3, and Erecorded uses both recorded boundary dates and the same daily weather. A boundary may be a native dated event or a stage-assessment visit. Subscripts 0 and 1 identify linear and corrected windows. L is absolute exposure error (d); positive Aₛ or Aᵈ indicates reduced error from date or duration correction. Their signed sum is the total paired error reduction. All four windows must be positive, finite and inside the same weather horizon. Contributions are computed per sequence, averaged within location and then across locations. They are fixed-weather accounting effects, not physiological causal effects."
+  },
+  "publication_equation_latex": {
+    "S1": [
+      "\\mathrm{MAT}=\\frac{1}{30}\\sum_{a=1981}^{2010}\\frac{1}{N_a}\\sum_{q=1}^{N_a}\\frac{T_{\\min,a,q}+T_{\\max,a,q}}{2}"
+    ],
+    "S2": [
+      "r(T)=T-8\\quad(8\\leq T\\leq30),\\qquad r(T)=\\frac{22(44-T)}{14}\\quad(30<T<44)",
+      "r(T)=0\\quad\\mathrm{otherwise},\\qquad C(d)=\\sum_{q=0}^{d}r(T_q),\\quad C(-1)=0",
+      "d_h=\\min\\{d\\in\\{0,\\ldots,H-1\\}:C(d)\\geq\\theta_h\\}",
+      "\\hat t_h^{T}=\\max\\left[0,d_h-1+\\frac{\\theta_h-C(d_h-1)}{\\max[C(d_h)-C(d_h-1),\\epsilon_r]}\\right]",
+      "\\hat t_h^{\\mathrm{fit}}=\\hat t_h^{T}\\quad(\\mathrm{crossing\\ found})",
+      "\\hat t_h^{\\mathrm{fit}}=H-1+\\frac{\\theta_h-C(H-1)}{\\max[C(H-1)/H,\\epsilon_{\\mathrm{tail}}]}\\quad(\\mathrm{otherwise})"
+    ],
+    "S3": [
+      "z_{i,h}=(x_{i,h}-\\mu)/\\sigma_x,\\qquad\\delta_{i,h}=f_\\psi(z_{i,h})",
+      "\\hat t^{M}_{i,h}=\\max_{1\\leq g\\leq h}\\max[0,\\hat t^{T}_{i,g}+\\delta_{i,g}]"
+    ],
+    "S4": [
+      "\\mathcal{L}=\\frac{1}{10\\ \\mathrm{days}}\\sum_iw_i|\\hat t_{i,h_i}-t_i|",
+      "\\qquad-\\lambda\\sum_jv_j\\log\\max\\left[\\sum_{k=\\ell_j}^{u_j}p_k(d_j),\\varepsilon\\right]+\\mathcal{R}"
+    ],
+    "S5": [
+      "\\tau_h=\\max_{1\\leq g\\leq h}\\hat t_g,\\quad a_h(d)=\\sigma\\left(\\frac{d-\\tau_h}{s_{\\mathrm{day}}}\\right)",
+      "\\widetilde p_0=1-a_1,\\quad\\widetilde p_k=a_k-a_{k+1}\\ (1\\leq k<17),\\quad\\widetilde p_{17}=a_{17}",
+      "p_k(d)=\\frac{\\max[\\widetilde p_k(d),\\varepsilon]}{\\sum_{b=0}^{17}\\max[\\widetilde p_b(d),\\varepsilon]}"
+    ],
+    "S6": [
+      "w_i=\\frac{1}{K_D S_{D,h_i}Y_{D,\\ell_i,h_i}N_{D,\\ell_i,a_i,h_i}},\\quad\\sum_iw_i=1",
+      "v_j=\\frac{1}{K_V S_{V,c_j}Y_{V,\\ell_j,c_j}N_{V,\\ell_j,a_j,c_j}},\\quad\\sum_jv_j=1"
+    ],
+    "S7": [
+      "\\hat u_i=\\min[\\max(d_i,\\hat t_{i,h_i}),U_i],\\quad e_i=\\hat u_i-d_i"
+    ],
+    "S8": [
+      "L(s,d)=|E_\\tau(s,s+d)-E_{\\mathrm{recorded}}|",
+      "A_s=\\frac{[L(s_0,d_0)-L(s_1,d_0)]+[L(s_0,d_1)-L(s_1,d_1)]}{2}",
+      "A_d=\\frac{[L(s_0,d_0)-L(s_0,d_1)]+[L(s_1,d_0)-L(s_1,d_1)]}{2}",
+      "A_s+A_d=L(s_0,d_0)-L(s_1,d_1)"
+    ]
+  },
+  "equation_source_numbers": {
+    "S1": "S1",
+    "S2": "S2",
+    "S3": "S3",
+    "S4": "S4",
+    "S5": "S5",
+    "S6": "S6",
+    "S7": "S7",
+    "S8": "S8"
+  },
+  "revision": "earths_future_revision_20261101",
+  "target_journal": "Earth's Future",
+  "corresponding_author_orcid": "https://orcid.org/0009-0003-0619-5849",
+  "methods_detail_location": "Supplementary Sections S1–S6",
+  "focused_results_profile": "Exposure robustness, endpoint errors, attribution support and threshold/pathway sensitivity",
+  "two_model_content": {
+    "primary_families": [
+      "T",
+      "linear_MLP"
+    ],
+    "evidence_folder": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113",
+    "tested_effect": "MLP residual correction versus the same frozen linear base",
+    "primary_exposure_family_size": 2,
+    "regional_gain_family_size_per_design": 10,
+    "validation_designs": [
+      "random",
+      "spatial",
+      "temporal_2011"
+    ],
+    "inference": "conditional on saved fitted models"
+  },
+  "publication_scope_revision": "two_model_revision_20261113",
+  "model_display_names": {
+    "T": "Linear thermal",
+    "linear_MLP": "Residual ML"
+  },
+  "publication_model_selection": {
+    "complete": true,
+    "published_families": [
+      "T",
+      "linear_MLP"
+    ],
+    "published_protocols": [
+      "random",
+      "spatial",
+      "temporal_2011"
+    ],
+    "no_new_fitting_in_publication_build": true,
+    "original_linear_fits_preserved": true,
+    "residual_fits_release": "linear_mlp_trial_20261113",
+    "completed_cases": 11,
+    "shared_date_support": [
+      {
+        "protocol": "random",
+        "eligible_records": 220281,
+        "common_two": 218901,
+        "T_available": 218901,
+        "linear_MLP_available": 218901
+      },
+      {
+        "protocol": "spatial",
+        "eligible_records": 220281,
+        "common_two": 218728,
+        "T_available": 218728,
+        "linear_MLP_available": 218728
+      },
+      {
+        "protocol": "temporal_2011",
+        "eligible_records": 80323,
+        "common_two": 80273,
+        "T_available": 80273,
+        "linear_MLP_available": 80273
+      }
+    ],
+    "selected_evidence": "two_model_revision_20261113/historical/verification.json"
+  },
+  "ssp_analysis": {
+    "complete": true,
+    "all_sites": 4285,
+    "complete_sites": 4030,
+    "phenology_families": [
+      "T",
+      "linear_MLP"
+    ],
+    "climate_models": 5,
+    "fixed_support_across_models": true,
+    "selected_evidence": "two_model_revision_20261113/climate/verification.json",
+    "future_accuracy_validated": false
+  }
+}

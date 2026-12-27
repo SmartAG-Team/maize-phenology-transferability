@@ -1,0 +1,64 @@
+Original BBCH code,Harmonized output label,Interpretation and limits
+09,VE,Coleoptile penetrates the soil surface; approximate VE point; provider timing criteria differ.
+10,VE,First leaf emerges through coleoptile; approximate VE point; provider timing criteria differ.
+11,V1,First leaf unfolded; approximate collar correspondence.
+12,V2,Two leaves unfolded; approximate collar correspondence.
+13,V3,Three leaves unfolded; approximate collar correspondence.
+14,V4,Four leaves unfolded; approximate collar correspondence.
+15,V5,Five leaves unfolded; approximate collar correspondence.
+16,V6,Six leaves unfolded; approximate collar correspondence.
+17,V7,Seven leaves unfolded; approximate collar correspondence.
+18,V8,Eight leaves unfolded; approximate collar correspondence.
+19,V9,"Nine or more unfolded leaves; right-censored leaf count; V9 study proxy, collar stage unverified."
+20,V9,Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified.
+21,V9,Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified.
+22,V9,Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified.
+23,V9,Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified.
+24,V9,Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified.
+25,V9,Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified.
+28,V9,Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified.
+29,V9,Nonstandard code; V9 imputed from BBCH 19; leaf and collar criteria unverified.
+30,V6,Beginning of stem elongation; V6 anatomical proxy; leaf-collar stage unverified.
+31,V6,"First visible node, between sixth and seventh leaves; V6 anatomical proxy, collars unverified."
+32,V7,Two nodes detectable; V7 anatomical proxy; leaf-collar stage unverified.
+33,V8,Three nodes detectable; V8 anatomical proxy; leaf-collar stage unverified.
+34,V9,Four nodes detectable; V9 anatomical proxy; leaf-collar stage unverified.
+51,VT,Tassel detectable at top of stem; VT proxy; full tassel emergence unconfirmed.
+52,VT,Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+53,VT,Tassel tip visible; VT proxy; full tassel emergence unconfirmed.
+54,VT,Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+55,VT,Middle of tassel emergence; VT proxy; full tassel emergence unconfirmed.
+56,VT,Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+57,VT,Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+58,VT,Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+59,VT,Tassel fully emerged and separated; documented VT morphology anchor; exact population threshold and onset equivalence remain unverified.
+60,VT,Nonstandard code; VT imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+61,R1,Sex-specific flowering criterion; R1 point proxy; female silking onset unconfirmed.
+62,R1,Nonstandard code; R1 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+63,R1,Sex-specific flowering criterion; R1 point proxy; female silking onset unconfirmed.
+64,R1,Nonstandard code; R1 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+65,R1,Sex-specific flowering criterion; R1 point proxy; female silking onset unconfirmed.
+66,R1,Nonstandard code; R1 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+67,R1,Sex-specific flowering criterion; R1 point proxy; female silking onset unconfirmed.
+68,R1,Nonstandard code; R1 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+69,R1,Sex-specific flowering criterion; R1 point proxy; female silking onset unconfirmed.
+70,R1,Nonstandard code; R1 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+71,R2,Grain development begins; approximate R2 point; provider timing criteria differ.
+72,R2,Nonstandard code; R2 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+73,R3,Early milk; approximate R3 point; provider timing criteria differ.
+74,R3,Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+75,R3,Milky contents in yellowish-white central kernels; approximate R3 point; provider timing criteria differ.
+76,R3,Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+77,R3,Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+78,R3,Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+79,R3,Nearly all kernels reach final size; approximate R3 point; provider timing criteria differ.
+80,R3,Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+81,R3,Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+82,R3,Nonstandard code; R3 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+83,R4,Early dough; approximate R4 point; provider timing criteria differ.
+84,R4,Nonstandard code; R4 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+85,R5,Dough-stage criterion; R5 point proxy; dent formation unconfirmed.
+86,R5,Nonstandard code; R5 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+87,R6,Physiological maturity; approximate R6 point; provider timing criteria differ.
+88,R6,Nonstandard code; R6 imputed from neighbouring documented criteria; biological equivalence unconfirmed.
+89,R6,Fully ripe kernels; R6 proxy occurs after physiological-maturity onset.

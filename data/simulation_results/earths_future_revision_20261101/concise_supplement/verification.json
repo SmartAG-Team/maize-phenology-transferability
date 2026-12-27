@@ -1,0 +1,50 @@
+{
+  "complete": true,
+  "source_estimates_selected_without_recalculation": true,
+  "new_fits": false,
+  "new_resampling": false,
+  "new_estimands": false,
+  "source_sha256": {
+    "data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_scores.csv": "e1e0db5c9a5ce8b886ebfb9c2a4d5977a33d74a6f634caee059aab2dc2c460bf",
+    "data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_support.csv": "63ac788e7faaef09f4d2a99bce6b5d75159f094e4c351658c99d1490ab1c78b5",
+    "data/simulation_results/earths_future_revision_20261101/timing_exposure/contribution_summary.csv": "7b2d2e976ec94dd0913f007bf12c601cf6563cd5a29ea6ee4dd4055608efa81d",
+    "data/simulation_results/earths_future_revision_20261101/timing_exposure/recorded_window_eligibility.csv": "7e2984117a029e83d469b53b19fc1163f80b1d177f30fb31742b0c9903e235aa",
+    "data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_complete.json": "ae78c70cc5dc7aa562f413f71a10aa5a11787b12994153f88ccfd15092b246c4",
+    "data/simulation_results/earths_future_revision_20261101/timing_exposure/verification.json": "c180410557066364271619014a9d2ca7d89eee19c8194a050ffae4a80b207435",
+    "code/research/earths_future_revision/concise_supplement_figures.py": "cb5e6f74eae0ac454f00487422c0f193f47d759dd876b2cd2da2936ade443845",
+    "code/research/earths_future_revision/source_balance_figures.py": "15fbdab4c54365f29583229b41552806a9b57afbdfe16e3ef3dbb0a6aeb166da",
+    "code/research/earths_future_revision/timing_exposure_figures.py": "40380efd369b63398b9bc658733b78f4f148efb6e1100a4af20869676207e32e"
+  },
+  "output_sha256": {
+    "composition_displayed.csv": "7a7dd7fe76c629383a576c9a21333ba636122cfac8db03cbcfdfa7e20e58a3c1",
+    "composition_same_support.csv": "ca8778a635f852a458dc04f5262fabd5bcea9acdfc47737a8bf5b18b00009e6d",
+    "accounting_displayed.csv": "20a841d4c1e7ccdd0e7778734bd3736229146e185d8ca624046dabbf95d2efc4",
+    "accounting_without_linear.csv": "4f5b9dd085d54d6bd93cea643bf58f702640c2cbe3f2704e9f9429ff1d6ac4ff"
+  },
+  "composition_rows": 28,
+  "accounting_rows": 66,
+  "accounting_without_linear_rows": 66,
+  "source_resampling": "Shared whole-weather-cell Exp(1) multipliers, renormalized within fixed target strata",
+  "accounting_resampling": "2000 whole-weather-cell resamples of location means; conditional on fixed predictions",
+  "accounting_support": [
+    {
+      "protocol": "model_spread",
+      "sequences": 52669,
+      "observation_locations": 4521,
+      "locations": 4276
+    },
+    {
+      "protocol": "spatial",
+      "sequences": 22887,
+      "observation_locations": 1978,
+      "locations": 1955
+    },
+    {
+      "protocol": "temporal_2011",
+      "sequences": 7593,
+      "observation_locations": 1193,
+      "locations": 1181
+    }
+  ],
+  "support_note": "Model disagreement, spatial recorded windows and later-year recorded windows have distinct populations; without-linear estimates retain exactly the same sequence support within each population."
+}

@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "main_figures": 7,
+  "supplementary_figures": 6,
+  "previous_supplementary_figures": 10,
+  "selection": "Regional effects \u2192 recorded windows \u2192 historical accounting \u2192 validity \u2192 future sensitivity \u2192 essential methods",
+  "retained_figures": {
+    "figs2": "figs1",
+    "figs8": "figs2",
+    "figs9": "figs3",
+    "figs10": "figs4",
+    "figs6": "figs5",
+    "focus_threshold_ensemble": "figs6"
+  },
+  "removed_reading_figures": [
+    "Native observation/count schematic",
+    "Small native-target MLP contrast plot",
+    "Routine curvature/calendar controls",
+    "Warm-domain rank plot",
+    "Source-weight refit curves"
+  ],
+  "checks_retained_in_text": [
+    "Native-target/occupancy interpretation",
+    "Warm-domain null result",
+    "Evaluation versus calibration weighting",
+    "Future calibration sensitivity"
+  ],
+  "full_crosswalk_rows": 63,
+  "all_original_equations_preserved": true,
+  "full_numerical_evidence_preserved": true
+}

@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "new_fitting": false,
+  "new_resampling": false,
+  "new_inferential_statistics": false,
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_beta_qc_20261029/analysis/day_predictions.csv.gz": "a00effb42470a621fe879332ff32428736496d3d094f9a8237cf139dffc8e175",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_beta_qc_20261029/analysis/day_overall.csv": "148003d0fe27693874190633c444e243bd6ac56f3c356d72e415568a30e8a5df",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/model_choice/regional_means.csv": "c7311b4fa91c5a65d19cbba3621d0009eac0e22abc37cbb042d20377cd0127c3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/unit_exposures.csv.gz": "e99f857ab6b42cc9860946746b373c7165dad4192a620b0a0eebc2045ad53ae8",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/example_windows.csv": "f0980ea5dd4b77b9f1c644008461f121164d7876e57ff4557fd23e01d84a3cea",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/example_weather.csv": "95c92489bef32fe79d05089bda5f839ade0c4332709b4d1b48ac7f5f73f8ba23",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/location_model_ranges.csv": "8b32b79cae1ebcc3db5ae124f3d8a616104016cd712d5ee82d7afb97a71482bb",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/zone_exposures.csv": "3eb95b3fa8edf2df2bc0a7290a17aee93fa9b1ea2186f4e6ef5a0db05328fd55",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/verification.json": "c180410557066364271619014a9d2ca7d89eee19c8194a050ffae4a80b207435",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/verification.json": "e99740c35d5fbbcff64d41aad7eee2bef8c06021751d18bda8d795b6528bc196",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/story_evidence.py": "81ffb2acd53e5508fa9eaa994f0d6b8c70c361eaa2f3ec70bdad799bdaf15681",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/story_figures.py": "a1800122f53de74b047bc8f1f525708ed381b721967eb2ab017f348afead0897"
+  },
+  "output_sha256": {
+    "error_ecdf.csv": "89629d25dea0144f98ef7cbfcae970cbeabecedede0ccca9d70d072321ab9cf1",
+    "score_replay.csv": "f6f599696a4a5a68d9bbb506d6fcc7e75886d2596eb6df0e4845d8a41a596a17",
+    "regional_mean_windows.csv": "857b4917166c8a41e6c9cb6dd7d2df42500eaf6d9325372babecb4e0cf6b0c5f",
+    "case_windows.csv": "dec8de214253547767e03bff6d02e5d007e5406958e7c11b957eace688306947",
+    "case_weather.csv": "8556cedb5f29ee4533bf4a15c25bb86e18e9cef9fa62c1222a71e5bc54612aee",
+    "case_hot_segments.csv": "93edf810a8784ab7c325a9f18df017ee6d4c73197f824d594b02f5115337b8fc",
+    "map_model_range.csv": "142d5d1161739c705f8c0138b49de3de35ddb83b68d5cf5312b6a331e422d674",
+    "zone_exposures.csv": "eb49116315189e1aefb88e9b5453117905ea7720961f5ab9815764f4b85f6b27"
+  },
+  "replayed_original_scores": 30,
+  "ecdf_knots": 1201,
+  "ecdf_max_vertical_approximation": "ceil((n-1)/1200)/n; exact at retained knots; zero mass and maxima retained",
+  "error_weights": "Original equal-record common-finite support; native stage-compatibility errors retained",
+  "window_weights": "Original equal-location means; regional mean windows are not exposure integration inputs",
+  "case_unit": 3340,
+  "case_year": 2019,
+  "case_selection": "Previously fixed median-recorded-exposure/duration MDS example; not selected on model disagreement",
+  "case_exposure_replay": true,
+  "case_scope": "One illustrative saved sequence, separate from population summaries"
+}

@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "new_fitting": false,
+  "new_statistical_estimates": false,
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/heat_partition/factorial_components.csv": "68d46fd023401aaa03e99cc86c426f0e4ecaae34b8a72fde55938ee53555e0df",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/calibration/warm_weather/direct_warm/scores.csv": "c3af0e1beb4c88dc84ba1ac2bb1469bc975f6d70296f26c2c1f41a9ac51d827a",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/supplement_focus.py": "8938123a2bbe99c2bf46853fe3686cd02947329be0aef04f692ea261945f0791",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/statistical_publication.py": "d71fd34023a8ac25cc04e0ea9829d6b7be495ee13d9cdfe7de4f5d0c92ca111e"
+  },
+  "output_sha256": {
+    "threshold_ensemble_comparison.csv": "4fc4da89e67718ef533d4ded37c39ff255d3d0930ea413d490e24f4b88bc33fd",
+    "full_bbch_crosswalk.csv": "ce3d47afd28024431a09529948417338d0370dcff0432a99f35e143c9787daea",
+    "selection.json": "82b2b52da6463b8e17e793ec90f6d1039e5a2fc64354a566c5114706a9960021"
+  }
+}

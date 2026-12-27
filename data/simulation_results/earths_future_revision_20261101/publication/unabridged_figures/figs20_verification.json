@@ -1,0 +1,439 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 17.8,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "",
+      "ylabel": "MLP − beta ΔMAE (d)",
+      "x_limits": [
+        -0.35,
+        1.35
+      ],
+      "y_limits": [
+        -0.66,
+        0.36
+      ],
+      "x_ticks": [
+        0.0,
+        1.0
+      ],
+      "y_ticks": [
+        -0.6,
+        -0.3,
+        0.0,
+        0.3
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "",
+      "ylabel": "Contribution to ΔMAE (d)",
+      "x_limits": [
+        -0.65,
+        1.65
+      ],
+      "y_limits": [
+        -0.73,
+        0.49
+      ],
+      "x_ticks": [
+        0.0,
+        1.0
+      ],
+      "y_ticks": [
+        -0.6,
+        -0.3,
+        0.0,
+        0.3
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/precision_mlp_minus_beta.csv": "1e7c26e467935923444ca0811db83a907501035fcf6325857a056969fe5795b6",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/results/iowa_beta_qc_20261029/analysis/insight_interval_scores.csv": "4e19efc4935c4fc57577746c7e6e699866ac977b8c9ae425097be5480afa188f",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/insight_figures.py": "980657b9952be1235172e7abe422e272d51c7a2d2f08721b75fcd4c9fdfbdb1d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/published_models.py": "cb636c3332ffebbe4a50f36476ebdd5a2f61cb362e734e0d948fe0bf78a2ed06",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 113,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer"
+  },
+  "plot_types": [
+    "connected_source_comparisons",
+    "diverging_contribution_bars"
+  ],
+  "displayed_uncertainty": "Source, component and paired-total pointwise 95% bootstrap intervals",
+  "pixels": [
+    2244,
+    2102
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "−0.51",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2010452012383901,
+        0.6147006856511102,
+        0.06862456140350875,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "−0.31",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7724355005159959,
+        0.6714238914000964,
+        0.06862456140350881,
+        0.023782771535580616
+      ]
+    },
+    {
+      "text": "−0.22",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2010452012383901,
+        0.6972078527843221,
+        0.06862456140350875,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "+0.21",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7724355005159959,
+        0.8228888578693042,
+        0.06862456140350881,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "Stage-arrival\ndates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.21951033281733748,
+        0.5132972895209112,
+        0.14488026315789473,
+        0.05709909000468172
+      ]
+    },
+    {
+      "text": "Growth stage\nassessments",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6746441079721363,
+        0.5133028636079899,
+        0.1510213815789474,
+        0.05709351591760303
+      ]
+    },
+    {
+      "text": "MLP − beta ΔMAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0345041346856725,
+        0.6028614232209736,
+        0.022285923793859658,
+        0.2549513108614233
+      ]
+    },
+    {
+      "text": "−0.6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06421695906432748,
+        0.5867059593763768,
+        0.054364912280701755,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "−0.3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06421695906432748,
+        0.6726279686295163,
+        0.054364912280701755,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "0.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08293274853801168,
+        0.7585499778826558,
+        0.035649122807017555,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "0.3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08293274853801168,
+        0.8444719871357952,
+        0.035649122807017555,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "−0.17",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.23950922959572846,
+        0.1822628746423458,
+        0.06862456140350881,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "−0.19",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.39529870327993905,
+        0.19352888733578177,
+        0.06862456140350875,
+        0.023782771535580532
+      ]
+    },
+    {
+      "text": "+0.32",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5781819984744471,
+        0.4157158873022424,
+        0.06862456140350881,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "−0.06",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7339714721586577,
+        0.22894051987716657,
+        0.0686245614035087,
+        0.02378277153558056
+      ]
+    },
+    {
+      "text": "Spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.31294782608695654,
+        0.04099005637484394,
+        0.07753684210526318,
+        0.023788345622659184
+      ]
+    },
+    {
+      "text": "Temporal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6388091914569032,
+        0.04099005637484394,
+        0.10315964912280706,
+        0.023788345622659184
+      ]
+    },
+    {
+      "text": "Contribution to ΔMAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0345041346856725,
+        0.1034531835205993,
+        0.022285923793859658,
+        0.2987116104868914
+      ]
+    },
+    {
+      "text": "−0.6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06421695906432748,
+        0.10101907087995794,
+        0.054364912280701755,
+        0.023782771535580532
+      ]
+    },
+    {
+      "text": "−0.3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06421695906432748,
+        0.18667020368526283,
+        0.054364912280701755,
+        0.023782771535580532
+      ]
+    },
+    {
+      "text": "0.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08293274853801168,
+        0.27232133649056767,
+        0.035649122807017555,
+        0.02378277153558056
+      ]
+    },
+    {
+      "text": "0.3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08293274853801168,
+        0.35797246929587256,
+        0.035649122807017555,
+        0.023782771535580505
+      ]
+    },
+    {
+      "text": "Interval centre",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.28411825657894746,
+        0.47275280898876415,
+        0.16528103070175437,
+        0.02378834562265919
+      ]
+    },
+    {
+      "text": "Interval width",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5273817434210527,
+        0.47275280898876415,
+        0.15551929824561406,
+        0.02378834562265919
+      ]
+    },
+    {
+      "text": "Total",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7608834978070176,
+        0.47275280898876415,
+        0.0528052631578948,
+        0.02378834562265919
+      ]
+    },
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.02368421052631579,
+        0.8865168539325843,
+        0.03163859649122806,
+        0.02378834562265919
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.02368421052631579,
+        0.4370786516853932,
+        0.032084210526315785,
+        0.02378834562265919
+      ]
+    },
+    {
+      "text": "Spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.43516929824561407,
+        0.9398071599953184,
+        0.07753684210526318,
+        0.02378834562265919
+      ]
+    },
+    {
+      "text": "Temporal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5973728070175439,
+        0.9398071599953184,
+        0.10315964912280695,
+        0.02378834562265919
+      ]
+    }
+  ],
+  "figure_sha256": "e10bd0ce391e9cb2e183695c5b1b2f73f86916d78a22a3702e01f32705776f2c",
+  "plot_data_sha256": "619db82844a871fa3191f19144796f4c81b6bee52361129650005ec2578ae7b6"
+}

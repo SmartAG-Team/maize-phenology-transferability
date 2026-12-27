@@ -1,0 +1,457 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 20.2,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Harmonized output labels; native definitions remain source specific",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": null,
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        19.0
+      ],
+      "y_limits": [
+        0.0,
+        20.2
+      ],
+      "x_ticks": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0,
+        12.5,
+        15.0,
+        17.5,
+        20.0
+      ],
+      "y_ticks": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0,
+        12.5,
+        15.0,
+        17.5,
+        20.0,
+        22.5
+      ]
+    },
+    {
+      "panel": null,
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        -12.0,
+        36.0
+      ],
+      "y_limits": [
+        35.0,
+        61.0
+      ],
+      "x_ticks": [
+        -25.0,
+        0.0,
+        25.0,
+        50.0
+      ],
+      "y_ticks": [
+        30.0,
+        40.0,
+        50.0,
+        60.0,
+        70.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/site.csv": "f6d9f7cdd5f8bb3661f4410eb15eedfc6a8b5d4817b2b86b13567258c802eba3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/iowa_beta_qc_20261029/manifest.json": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/plotting/assets/naturalearth/ne_50m_admin_0_countries.shp": "94799b91827fb9f32c0c517d60281572abcf5e4647d19b7f52217071cc4fd30d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/plotting/assets/naturalearth/ne_50m_admin_0_countries.shx": "1813a4b55c3e9db05b7f5f77adbfe7b8f8ad5bce870dab0f4e5ec937f0e5a791",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/plotting/assets/naturalearth/ne_50m_admin_0_countries.dbf": "4ec70fc63842df719ee1f9f7bb0469b528b1eab8099c44aea6c7339a10cacc4b",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/workflow_figure.py": "1318348a2e59190fa9db02c21fa09b407469272b5c06a161cdca47e97e879a5e",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/figures.py": "a64229909ccefe18fe5c9f4aae4336e905c5c4d0d5b9c6ef8dd860ab890d2ff2"
+  },
+  "caption_words": 164,
+  "revision": "earths_future_revision_20261101",
+  "stage_labels": "Harmonized output labels; native definitions remain source specific",
+  "panels": 4,
+  "observation_sources_pooled_in_display": true,
+  "all_diagram_text_collision_checked": true,
+  "schematic_elements": [
+    "plant silhouettes",
+    "model structures",
+    "split memberships",
+    "temperature trace"
+  ],
+  "geographic_points": "Actual observation locations; identical symbol for every provider",
+  "pixels": [
+    2244,
+    2385
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a) European observations and weather",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.039473684210526314,
+        0.9465462046204622,
+        0.5004245614035088,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "(b) Predict stage timing and duration",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.039473684210526314,
+        0.7163481848184818,
+        0.471459649122807,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "(c) Evaluate timing accuracy and transfer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.039473684210526314,
+        0.5282293729372939,
+        0.5244877192982457,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "(d) Stage timing and duration determine heat exposure",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.039473684210526314,
+        0.2980313531353136,
+        0.7022877192982456,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "4,530 locations",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07189122807017542,
+        0.7807046204620463,
+        0.17200701754385964,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "220,281 observations · 22 countries",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3052631578947368,
+        0.917338283828383,
+        0.45408070175438586,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Flowering",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3348859649122807,
+        0.817338283828383,
+        0.10917543859649126,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Milk",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.577719298245614,
+        0.817338283828383,
+        0.04456140350877191,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Maturity",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7635140350877192,
+        0.817338283828383,
+        0.09402456140350879,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "17 outputs · daily temperature",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4534384320175438,
+        0.7807046204620463,
+        0.34575471491228066,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Flowering date",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.12131929824561398,
+        0.6856551155115511,
+        0.18894035087719302,
+        0.024729372937293825
+      ]
+    },
+    {
+      "text": "Milk date",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7205719298245614,
+        0.6856551155115511,
+        0.11675087719298238,
+        0.024729372937293825
+      ]
+    },
+    {
+      "text": "Duration",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.44835087719298233,
+        0.5891204620462047,
+        0.0980350877192982,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "2011",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7977964912280701,
+        0.5109026402640264,
+        0.057038596491228,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Grouped random",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07289122807017541,
+        0.43813036303630365,
+        0.21211228070175436,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Buffered spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3990684210526316,
+        0.43813036303630365,
+        0.2018631578947368,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Later years",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7493087719298245,
+        0.43813036303630365,
+        0.14348771929824566,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Calibration",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.28315789473684205,
+        0.3960511551155116,
+        0.12254385964912279,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Test",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5042105263157894,
+        0.3960511551155116,
+        0.044338596491228066,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "25 km buffer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.651578947368421,
+        0.3960511551155116,
+        0.14437894736842105,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Warm-season test",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3988630208333333,
+        0.357437293729373,
+        0.20227395833333334,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "Historical exposure",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.13842807017543857,
+        0.26783333333333337,
+        0.2441964912280702,
+        0.02472937293729377
+      ]
+    },
+    {
+      "text": "Future climate",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6477851151315789,
+        0.26783333333333337,
+        0.1833771381578947,
+        0.02472937293729377
+      ]
+    },
+    {
+      "text": "25 / 30 / 35 °C",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.17897894736842104,
+        0.23862541254125413,
+        0.16309473684210526,
+        0.02472937293729377
+      ]
+    },
+    {
+      "text": "Recorded",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.19722258771929824,
+        0.13714026402640264,
+        0.10555482456140353,
+        0.024729372937293742
+      ]
+    },
+    {
+      "text": "Predicted",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.22635794956140345,
+        0.10743729372937295,
+        0.10517883771929823,
+        0.024729372937293728
+      ]
+    },
+    {
+      "text": "Flowering → milk",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1658333333333333,
+        0.07971452145214522,
+        0.18938596491228069,
+        0.024729372937293742
+      ]
+    },
+    {
+      "text": "5 GCMs",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6969175438596491,
+        0.23862541254125413,
+        0.08511228070175436,
+        0.02472937293729377
+      ]
+    },
+    {
+      "text": "SSP2-4.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5315789473684209,
+        0.2029818481848185,
+        0.09981754385964914,
+        0.024729372937293742
+      ]
+    },
+    {
+      "text": "SSP5-8.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5315789473684209,
+        0.17179372937293733,
+        0.09981754385964914,
+        0.024729372937293714
+      ]
+    },
+    {
+      "text": "1995–2014 → 2041–2060",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5977684210526315,
+        0.13565511551155116,
+        0.28341052631578945,
+        0.024729372937293742
+      ]
+    },
+    {
+      "text": "Stage dates · heat exposure",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5808281249999999,
+        0.09407095709570958,
+        0.3172911184210526,
+        0.024729372937293728
+      ]
+    },
+    {
+      "text": "Timing + duration → heat exposure",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3009219298245614,
+        0.03367491749174918,
+        0.39815614035087715,
+        0.024729372937293728
+      ]
+    }
+  ],
+  "figure_sha256": "043f2f2d21361aa590c2158479476a55cd9ca13946449d0203d21cee816293d1",
+  "plot_data_sha256": "17c32a56856cf23cff2a24b410d902a5ddb3d481cbc2def406493a314171e92f"
+}

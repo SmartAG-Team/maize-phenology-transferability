@@ -1,0 +1,357 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 12.5,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Harmonized output labels; native definitions remain source specific",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "",
+      "ylabel": "MLP − beta MAE (d)",
+      "x_limits": [
+        -0.2,
+        4.2
+      ],
+      "y_limits": [
+        -0.8895909335043528,
+        0.0423614730240168
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "y_ticks": [
+        -1.0,
+        -0.75,
+        -0.5,
+        -0.25,
+        0.0,
+        0.25
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "",
+      "ylabel": "MLP − beta MAE (d)",
+      "x_limits": [
+        -0.2,
+        4.2
+      ],
+      "y_limits": [
+        -0.45804666414984313,
+        0.343002377546115
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "y_ticks": [
+        -0.5,
+        -0.25,
+        0.0,
+        0.25,
+        0.5
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/scores.csv": "3cb665315721584e21b23965d9bf54f0116959b6b688af0f8c309e2aa88e8a8a",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/paired_contrasts.csv": "764da121bfe25f934db6cd3ec86f28f969e3d5ace16262a327f0d14758d78870",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/summary.json": "958e4bdd50e9438dd4528b57fd7a2bf186353b18bb2b74821d2443b5226ce12d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/figures.py": "a64229909ccefe18fe5c9f4aae4336e905c5c4d0d5b9c6ef8dd860ab890d2ff2"
+  },
+  "caption_words": 83,
+  "revision": "earths_future_revision_20261101",
+  "stage_labels": "Harmonized output labels; native definitions remain source specific",
+  "pixels": [
+    2244,
+    1476
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1131578947368421,
+        0.8860800000000001,
+        0.03163859649122808,
+        0.033874604166666655
+      ]
+    },
+    {
+      "text": "Native dated\nevents",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07962121212121212,
+        0.49682105555555556,
+        0.14482456140350877,
+        0.08130116666666665
+      ]
+    },
+    {
+      "text": "Stage\nassessments",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.274222009569378,
+        0.49682899305555556,
+        0.14437894736842105,
+        0.08129322916666665
+      ]
+    },
+    {
+      "text": "Morphology\nanchors",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.47461578947368427,
+        0.49681311805555556,
+        0.1323473684210526,
+        0.08130910416666665
+      ]
+    },
+    {
+      "text": "Dated kernel\nanchors",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6629014005183412,
+        0.49681311805555556,
+        0.14453212719298247,
+        0.08130910416666665
+      ]
+    },
+    {
+      "text": "Standard\ncodes only",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8693875598086125,
+        0.49681311805555556,
+        0.12031578947368415,
+        0.08130910416666665
+      ]
+    },
+    {
+      "text": "MLP − beta MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0018234329312865393,
+        0.5619893333333333,
+        0.02228592379385966,
+        0.3400213333333333
+      ]
+    },
+    {
+      "text": "−1.00",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.031536257309941515,
+        0.5328791324452957,
+        0.06862456140350877,
+        0.03386666666666671
+      ]
+    },
+    {
+      "text": "−0.75",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.031536257309941515,
+        0.6101362965404112,
+        0.06862456140350877,
+        0.0338666666666666
+      ]
+    },
+    {
+      "text": "−0.50",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.031536257309941515,
+        0.6873934606355268,
+        0.06862456140350877,
+        0.0338666666666666
+      ]
+    },
+    {
+      "text": "−0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.031536257309941515,
+        0.764650624730642,
+        0.06862456140350877,
+        0.03386666666666671
+      ]
+    },
+    {
+      "text": "0.00",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05025204678362573,
+        0.8419077888257576,
+        0.049908771929824555,
+        0.03386666666666671
+      ]
+    },
+    {
+      "text": "0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05025204678362573,
+        0.9191649529208731,
+        0.049908771929824555,
+        0.0338666666666666
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1131578947368421,
+        0.46208,
+        0.0320842105263158,
+        0.03387460416666671
+      ]
+    },
+    {
+      "text": "Native dated\nevents",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07962121212121212,
+        0.07282105555555554,
+        0.14482456140350877,
+        0.08130116666666667
+      ]
+    },
+    {
+      "text": "Stage\nassessments",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.274222009569378,
+        0.07282899305555554,
+        0.14437894736842105,
+        0.08129322916666668
+      ]
+    },
+    {
+      "text": "Morphology\nanchors",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.47461578947368427,
+        0.07281311805555554,
+        0.1323473684210526,
+        0.08130910416666667
+      ]
+    },
+    {
+      "text": "Dated kernel\nanchors",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6629014005183412,
+        0.07281311805555554,
+        0.14453212719298247,
+        0.08130910416666667
+      ]
+    },
+    {
+      "text": "Standard\ncodes only",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8693875598086125,
+        0.07281311805555554,
+        0.12031578947368415,
+        0.08130910416666667
+      ]
+    },
+    {
+      "text": "MLP − beta MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0018234329312865393,
+        0.13798933333333335,
+        0.02228592379385966,
+        0.34002133333333334
+      ]
+    },
+    {
+      "text": "−0.50",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.031536257309941515,
+        0.12791527593383237,
+        0.06862456140350877,
+        0.033866666666666656
+      ]
+    },
+    {
+      "text": "−0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.031536257309941515,
+        0.2177974132965632,
+        0.06862456140350877,
+        0.033866666666666656
+      ]
+    },
+    {
+      "text": "0.00",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05025204678362573,
+        0.30767955065929403,
+        0.049908771929824555,
+        0.033866666666666656
+      ]
+    },
+    {
+      "text": "0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05025204678362573,
+        0.3975616880220248,
+        0.049908771929824555,
+        0.03386666666666671
+      ]
+    },
+    {
+      "text": "0.50",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05025204678362573,
+        0.4874438253847557,
+        0.049908771929824555,
+        0.0338666666666666
+      ]
+    }
+  ],
+  "figure_sha256": "af0b8e445dfe3f3456880672de617ba59c21d3ee8ae82b5a8f2019abe4a074cd",
+  "plot_data_sha256": "b6f0e1497ddc5508a2780925c88abdaea7bb8768ef31d76edb904c493ce2d5cd"
+}

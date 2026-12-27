@@ -1,0 +1,153 @@
+{
+  "complete": true,
+  "config": {
+    "families": [
+      "T",
+      "nonlinear_T",
+      "residual_MLP"
+    ],
+    "comparators": [
+      "T",
+      "residual_MLP"
+    ],
+    "protocols": [
+      "random",
+      "spatial",
+      "temporal_2011"
+    ],
+    "replicates": 4000,
+    "timing_replicates": 2000,
+    "seed": 20261110,
+    "methods": [
+      [
+        "weather_cell",
+        0.0,
+        0.0
+      ],
+      [
+        "block50_origin0",
+        50.0,
+        0.0
+      ],
+      [
+        "block50_origin25",
+        50.0,
+        0.5
+      ],
+      [
+        "block100_origin0",
+        100.0,
+        0.0
+      ],
+      [
+        "block100_origin50",
+        100.0,
+        0.5
+      ]
+    ]
+  },
+  "tables": {
+    "location_means": "location_means.csv",
+    "regional_means": "regional_means.csv",
+    "regional_contrasts": "regional_contrasts.csv",
+    "regional_spread": "regional_spread.csv",
+    "location_model_ranges": "location_model_ranges.csv",
+    "unit_model_ranges": "unit_model_ranges.csv.gz",
+    "regional_effects": "regional_effects.csv",
+    "regional_interactions": "regional_interactions.csv",
+    "location_contrasts": "location_contrasts.csv",
+    "unit_exposures": "unit_exposures.csv.gz",
+    "unit_availability": "unit_availability.csv.gz",
+    "contribution_summary": "contribution_summary.csv",
+    "overall_scores": "overall_scores.csv",
+    "later_year_sensitivity": "later_year_sensitivity.csv",
+    "day_predictions": "day_predictions.csv.gz",
+    "day_common_support": "day_common_support.csv",
+    "window_prediction_scores": "window_prediction_scores.csv",
+    "joint_means": "joint_means.csv",
+    "quadrant_fractions": "quadrant_fractions.csv",
+    "location_gains": "location_gains.csv.gz",
+    "evaluation_scores": "evaluation_scores.csv",
+    "native_exposure_records": "native_exposure_records.csv.gz",
+    "location_absolute_errors": "location_absolute_errors.csv.gz",
+    "composition_same_support": "composition_same_support.csv",
+    "native_exposure_scores": "native_exposure_scores.csv",
+    "recorded_window_eligibility": "recorded_window_eligibility.csv",
+    "accuracy_common_support": "accuracy_common_support.csv",
+    "accuracy_source_support": "accuracy_source_support.csv",
+    "controlled_sensitivity": "controlled_sensitivity.csv",
+    "example_windows": "example_windows.csv",
+    "example_weather": "example_weather.csv",
+    "evaluation_support": "evaluation_support.csv"
+  },
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/unit_exposures.csv.gz": "e99f857ab6b42cc9860946746b373c7165dad4192a620b0a0eebc2045ad53ae8",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_europe_exposure_20261031/unit_availability.csv.gz": "241a5e1bc444fef8877e7f4616213b381a2861f18fd73c4e10e48a5b5d938cb9",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/model_choice/location_means.csv": "4e830cf7fa4417407b03e9b2656772c8d6dd3207a0b9f5d8f24c8435906caf79",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/model_choice/regional_means.csv": "c7311b4fa91c5a65d19cbba3621d0009eac0e22abc37cbb042d20377cd0127c3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/regional_statistics/location_contrasts.csv": "cf3a0663e0fdd818ddb14db150e8223904b4b1aa68179f218fcb0c36084f55b8",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/regional_statistics/primary_draws.npz": "bd05242310b8959e39b0f4df868c5582eb6243b7069caf94101e1223f4da0acd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/pairwise_contributions.csv.gz": "eaab9091ddd10908be5a77f7b712159614174780674b7e74d380bced182e8c4a",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/recorded_window_contributions.csv.gz": "efd4d03030a7513b110c31989e6ba1cb6dd3079a28096aa091671d2ef642ad4e",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/recorded_window_eligibility.csv": "7e2984117a029e83d469b53b19fc1163f80b1d177f30fb31742b0c9903e235aa",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/window_prediction_scores.csv": "ba4b7977a80f2d6d808c4a540b6a77819abba18edda458bf970ad627f4a1b581",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/controlled_sensitivity.csv": "bb22bb2be080de79d2ced1e6c343e33eb521ebc86bb5e6688f8642785d97a5a8",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/example_windows.csv": "f0980ea5dd4b77b9f1c644008461f121164d7876e57ff4557fd23e01d84a3cea",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/example_weather.csv": "95c92489bef32fe79d05089bda5f839ade0c4332709b4d1b48ac7f5f73f8ba23",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/native_exposure_scores.csv": "d406e61d7f72dc8d0e691debad8419438b69e61aee41b4bb4d331fc04aa69ca5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/native_exposure_records.csv.gz": "d961f9ff286640ef29a2929361fe22c69acc005c93eb9238816fe704cc1907c4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/accuracy_exposure/joint_means.csv": "ea1ed670f4dbd06325fb8189950cf5c6a0ccc57f5ae8ec49f368d4315875403d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/accuracy_exposure/quadrant_fractions.csv": "ccab5a2809b9dceea2b70f6e07be24b4d169aaa2babc64865b2cce5792434442",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/accuracy_exposure/location_gains.csv.gz": "cd60c6e38a591220a99af341771f0089a484819d63f8085834873e5cfb496c46",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/accuracy_exposure/common_support.csv": "dc3adc6118955e70f55f365d325841cc47a468768c4170e62ceaca6e1dbd90ba",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/accuracy_exposure/source_support.csv": "5d15db77a909e67d067c2b671f80af9b97bfc291609c6f747c755d68149e1576",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_scores.csv": "e1e0db5c9a5ce8b886ebfb9c2a4d5977a33d74a6f634caee059aab2dc2c460bf",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_support.csv": "63ac788e7faaef09f4d2a99bce6b5d75159f094e4c351658c99d1490ab1c78b5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/supplement_visuals/location_absolute_errors.csv.gz": "da44ee91d46ef266e10d23e0f5babbd6829474b00ae6249c7d59d0581716d96f",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/concise_supplement/composition_same_support.csv": "ca8778a635f852a458dc04f5262fabd5bcea9acdfc47737a8bf5b18b00009e6d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_beta_qc_20261029/analysis/day_overall.csv": "148003d0fe27693874190633c444e243bd6ac56f3c356d72e415568a30e8a5df",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_beta_qc_20261029/analysis/day_predictions.csv.gz": "a00effb42470a621fe879332ff32428736496d3d094f9a8237cf139dffc8e175",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/iowa_beta_qc_20261029/units.csv.gz": "4473c2320ae20b6c66288fa7ea8ae72e5ffe6999c9a937c920087865128ab100",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/regional_statistics.py": "dec1d3c91800562e6c5563b49d3eacd60933af24ef0db120245025977499a19c",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/timing_exposure.py": "b8c93a2ae9bc552a4e9df48e1ac6e2a38366cf1f4994230e0cf5cccdcb5a8c9b",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/day_metrics.py": "cb44c5e32798bddc4c8a2db84f5c5e0192bace1f4376472844ea3db18a0c89dc",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/three_model_config.py": "f522987ca3f958ac646ff8345924afb6ad1398f5145e0ead9f4347a4824ddf72",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/three_model_statistics.py": "83759c8bfcdae79f6f91c5f41407cabf124216bb389e2e8de8b04d386bf3ab88"
+  },
+  "output_sha256": {
+    "location_means.csv": "7192ec0132e3dc9a167256c783fe6eeff7eed607af6afe74f0850c076323cd1a",
+    "regional_means.csv": "4534fb6f39e41cce4a6b3ae5ebdc0e8934d4af7288bebe000cb00a6275adb74c",
+    "regional_contrasts.csv": "230afd9f70736af6774dc781ad3c23c9d800c2d543377c7fa646717b5236bc2c",
+    "regional_spread.csv": "ce76baad108d394b6b48bb90b6960ef3e1b3b5f35abb26eea70474b44ecd3917",
+    "location_model_ranges.csv": "8af138ff623a3d95b3e57d0d43d873a197c18453d305f87645d4ca1a0e32f723",
+    "unit_model_ranges.csv.gz": "10c68042528b0f81350e45e713d84cc57a4b1a3af079ab8f1b1a52b5ad1848ea",
+    "regional_effects.csv": "9c570f126d34e0b541009ae76c8428d44f9e702a9e14c39e4260517da6704573",
+    "regional_interactions.csv": "a4f9de81fd15e92f0b61c8149df5c464f27340920707a310f32e001112742ef6",
+    "location_contrasts.csv": "b0e8f3c732cc8e1c2f7c728bad09f82664b05f00698bd976b18effafe75d81e4",
+    "unit_exposures.csv.gz": "aa9ce3a50e33a8751d99fdd84eba6e11883b729efe8571451bcb96f8469b25a6",
+    "unit_availability.csv.gz": "27441429ba897364d8e2ea91403b80834f2c88134fbba948cf4c49a82db6be20",
+    "contribution_summary.csv": "02046ea094a4556b3f2758afa3c371315bd647574a1b3ee6acf2c1f0fda26ee4",
+    "overall_scores.csv": "7f839089062be07ad5c66e9f66076dec86dd8c20489e20b470ec7a1c41aa2508",
+    "later_year_sensitivity.csv": "7a9cffe5dc37c4e4080f680ecf4da907b0f1331c42f1fea72acb00db1d2a6ab5",
+    "day_predictions.csv.gz": "5d085bd0af22154fca6bdb9f82a5f7c2b2952c7178906230301050d348f8ab4e",
+    "day_common_support.csv": "5e6a9463141980c08786feb9e3295a8f23182c8929b84493dc9eca96e3586054",
+    "window_prediction_scores.csv": "02014ced3f40fce082b8f7df7fde4944817fcf6bec2c1d484f313d704c1b4ec2",
+    "joint_means.csv": "fd61b62d1164b0e48293136d35d93f7f45d003db2e80ef3a1dc4beea3165ede4",
+    "quadrant_fractions.csv": "971ec8bffef2fcaec6853b447c535baa43d0150397bf700b94dcaa299044ea5c",
+    "location_gains.csv.gz": "c5f32244b73435e8b2ac69b4203ef3ca1126d01d9e936816c03ffe57098bcaf1",
+    "evaluation_scores.csv": "ffd3cb03a373ee8b3823a577f66b69d37ee8fc7218cad06ae94041d2d598772a",
+    "native_exposure_records.csv.gz": "b9fe81108e46888f33dceb999da64f22f7ce763b51d949ee58a9baff45b1327e",
+    "location_absolute_errors.csv.gz": "aa86d21661c6f15cdb5c08c6c1e7ddd4dba98833b9c6f00f09a8ab6e2c29d708",
+    "composition_same_support.csv": "ca8778a635f852a458dc04f5262fabd5bcea9acdfc47737a8bf5b18b00009e6d",
+    "native_exposure_scores.csv": "6dafdd182bc239a1ce2a9257217ad4842976cead83e41fab4d68d3552a2a6d10",
+    "recorded_window_eligibility.csv": "7e2984117a029e83d469b53b19fc1163f80b1d177f30fb31742b0c9903e235aa",
+    "accuracy_common_support.csv": "dc3adc6118955e70f55f365d325841cc47a468768c4170e62ceaca6e1dbd90ba",
+    "accuracy_source_support.csv": "5d15db77a909e67d067c2b671f80af9b97bfc291609c6f747c755d68149e1576",
+    "controlled_sensitivity.csv": "927ffd80935d4785166b432ccc6dad02032d2a7f9237c2496d2a457afbf1e7e4",
+    "example_windows.csv": "f0980ea5dd4b77b9f1c644008461f121164d7876e57ff4557fd23e01d84a3cea",
+    "example_weather.csv": "8556cedb5f29ee4533bf4a15c25bb86e18e9cef9fa62c1222a71e5bc54612aee",
+    "evaluation_support.csv": "63ac788e7faaef09f4d2a99bce6b5d75159f094e4c351658c99d1490ab1c78b5",
+    "primary_draws.npz": "9cdc985c2830ebd885a2cc56e1434b5c14b36fc562ddcf2245f8181acd9deae4",
+    "summary.json": "055c48557724615b7856fbc6b3840d8e545589f857ca0a3a9aa68483c1127f06"
+  }
+}

@@ -1,0 +1,1452 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          20
+        ]
+      ],
+      "date-time": "2026-10-20T16:18:21Z",
+      "timestamp": 1792513101240,
+      "version": "4.5.0"
+    },
+    "reference-count": 42,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "8",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              7,
+              17
+            ]
+          ],
+          "date-time": "2017-07-17T00:00:00Z",
+          "timestamp": 1500249600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              7,
+              17
+            ]
+          ],
+          "date-time": "2017-07-17T00:00:00Z",
+          "timestamp": 1500249600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Nature Plants"
+    ],
+    "DOI": "10.1038/nplants.2017.102",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          7,
+          17
+        ]
+      ],
+      "date-time": "2017-07-17T14:57:51Z",
+      "timestamp": 1500303471000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 222,
+    "title": [
+      "The uncertainty of crop yield projections is reduced by improved temperature response functions"
+    ],
+    "prefix": "10.1038",
+    "volume": "3",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-6653-5791",
+        "authenticated-orcid": false,
+        "given": "Enli",
+        "family": "Wang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pierre",
+        "family": "Martre",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhigan",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Ewert",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrea",
+        "family": "Maiorano",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Reimund P.",
+        "family": "Rötter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bruce A.",
+        "family": "Kimball",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael J.",
+        "family": "Ottman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gerard W.",
+        "family": "Wall",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jeffrey W.",
+        "family": "White",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Matthew P.",
+        "family": "Reynolds",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Phillip D.",
+        "family": "Alderman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pramod K.",
+        "family": "Aggarwal",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jakarat",
+        "family": "Anothai",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bruno",
+        "family": "Basso",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christian",
+        "family": "Biernath",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Davide",
+        "family": "Cammarano",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8551-6617",
+        "authenticated-orcid": false,
+        "given": "Andrew J.",
+        "family": "Challinor",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giacomo",
+        "family": "De Sanctis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jordi",
+        "family": "Doltra",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Benjamin",
+        "family": "Dumont",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Elias",
+        "family": "Fereres",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5737-4669",
+        "authenticated-orcid": false,
+        "given": "Margarita",
+        "family": "Garcia-Vila",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sebastian",
+        "family": "Gayler",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1555-0537",
+        "authenticated-orcid": false,
+        "given": "Gerrit",
+        "family": "Hoogenboom",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Leslie A.",
+        "family": "Hunt",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Roberto C.",
+        "family": "Izaurralde",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mohamed",
+        "family": "Jabloun",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Curtis D.",
+        "family": "Jones",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kurt C.",
+        "family": "Kersebaum",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ann-Kristin",
+        "family": "Koehler",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Leilei",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9491-3550",
+        "authenticated-orcid": false,
+        "given": "Christoph",
+        "family": "Müller",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Soora",
+        "family": "Naresh Kumar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7608-9097",
+        "authenticated-orcid": false,
+        "given": "Claas",
+        "family": "Nendel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Garry",
+        "family": "O'Leary",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6639-1273",
+        "authenticated-orcid": false,
+        "given": "Jørgen E.",
+        "family": "Olesen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Taru",
+        "family": "Palosuo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5088-9528",
+        "authenticated-orcid": false,
+        "given": "Eckart",
+        "family": "Priesack",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2603-8034",
+        "authenticated-orcid": false,
+        "given": "Ehsan",
+        "family": "Eyshi Rezaei",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dominique",
+        "family": "Ripoche",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alex C.",
+        "family": "Ruane",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mikhail A.",
+        "family": "Semenov",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4153-3770",
+        "authenticated-orcid": false,
+        "given": "Iurii",
+        "family": "Shcherbak",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Claudio",
+        "family": "Stöckle",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pierre",
+        "family": "Stratonovitch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thilo",
+        "family": "Streck",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8031-5162",
+        "authenticated-orcid": false,
+        "given": "Iwan",
+        "family": "Supit",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fulu",
+        "family": "Tao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Peter",
+        "family": "Thorburn",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Katharina",
+        "family": "Waha",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel",
+        "family": "Wallach",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhimin",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joost",
+        "family": "Wolf",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yan",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Senthold",
+        "family": "Asseng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2017,
+          7,
+          17
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "BFnplants2017102_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "2021",
+        "DOI": "10.1098/rstb.2005.1752",
+        "volume": "360",
+        "author": "JR Porter",
+        "year": "2005",
+        "unstructured": "Porter, J. R. & Semenov, M. A. Crop responses to climatic variation. Philos. T. Roy. Soc. B: Biological Sciences 360, 2021–2035 (2005).",
+        "journal-title": "Philos. T. Roy. Soc. B: Biological Sciences"
+      },
+      {
+        "key": "BFnplants2017102_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "1130",
+        "DOI": "10.1038/nclimate3115",
+        "volume": "6",
+        "author": "B Liu",
+        "year": "2016",
+        "unstructured": "Liu, B. et al. Similar estimates of temperature impacts on global wheat yield by three independent methods. Nat. Clim. Change 6, 1130–1136 (2016).",
+        "journal-title": "Nat. Clim. Change"
+      },
+      {
+        "key": "BFnplants2017102_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "827",
+        "DOI": "10.1038/nclimate1916",
+        "volume": "3",
+        "author": "S Asseng",
+        "year": "2013",
+        "unstructured": "Asseng, S. et al. Uncertainty in simulating wheat yields under climate change. Nat. Clim. Change 3, 827–832 (2013).",
+        "journal-title": "Nat. Clim. Change"
+      },
+      {
+        "key": "BFnplants2017102_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "166",
+        "DOI": "10.1016/j.agrformet.2012.09.011",
+        "volume": "170",
+        "author": "C Rosenzweig",
+        "year": "2013",
+        "unstructured": "Rosenzweig, C. et al. The agricultural model intercomparison and improvement project (AgMIP): protocols and pilot studies. Agr. Forest Meteorol. 170, 166–182 (2013).",
+        "journal-title": "Agr. Forest Meteorol."
+      },
+      {
+        "key": "BFnplants2017102_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "175",
+        "DOI": "10.1038/nclimate1152",
+        "volume": "1",
+        "author": "RP Rotter",
+        "year": "2011",
+        "unstructured": "Rotter, R. P., Carter, T. R., Olesen, J. E. & Porter, J. R. Crop-climate models need an overhaul. Nat. Clim. Change 1, 175–177 (2011).",
+        "journal-title": "Nat. Clim. Change"
+      },
+      {
+        "key": "BFnplants2017102_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "1328",
+        "DOI": "10.1111/gcb.12758",
+        "volume": "21",
+        "author": "T Li",
+        "year": "2015",
+        "unstructured": "Li, T. et al. Uncertainties in predicting rice yield by current crop models under a wide range of climatic conditions. Glob. Change Biol. 21, 1328–1341 (2015).",
+        "journal-title": "Glob. Change Biol."
+      },
+      {
+        "key": "BFnplants2017102_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "2301",
+        "DOI": "10.1111/gcb.12520",
+        "volume": "20",
+        "author": "S Bassu",
+        "year": "2014",
+        "unstructured": "Bassu, S. et al. How do various maize crop models vary in their responses to climate change factors? Glob. Change Biol. 20, 2301–2320 (2014).",
+        "journal-title": "Glob. Change Biol."
+      },
+      {
+        "key": "BFnplants2017102_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "143",
+        "DOI": "10.1038/nclimate2470",
+        "volume": "5",
+        "author": "S Asseng",
+        "year": "2015",
+        "unstructured": "Asseng, S. et al. Rising temperatures reduce global wheat production. Nat. Clim. Change 5, 143–147 (2015).",
+        "journal-title": "Nat. Clim. Change"
+      },
+      {
+        "key": "BFnplants2017102_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "2113",
+        "DOI": "10.1111/j.1365-2486.2011.02399.x",
+        "volume": "17",
+        "author": "GW Wall",
+        "year": "2011",
+        "unstructured": "Wall, G. W., Kimball, B. A., White, J. W. & Ottman, M. J. Gas exchange and water relations of spring wheat under full-season infrared warming. Glob. Change Biol. 17, 2113–2133 (2011).",
+        "journal-title": "Glob. Change Biol."
+      },
+      {
+        "key": "BFnplants2017102_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "213",
+        "DOI": "10.1016/j.fcr.2011.06.020",
+        "volume": "124",
+        "author": "JW White",
+        "year": "2011",
+        "unstructured": "White, J. W., Kimball, B. A., Wall, G. W., Ottman, M. J. & Hunt, L. A. Responses of time of anthesis and maturity to sowing dates and infrared warming in spring wheat. Field Crop. Res. 124, 213–222 (2011).",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "key": "BFnplants2017102_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "717",
+        "DOI": "10.1071/PP9940717",
+        "volume": "21",
+        "author": "M Reynolds",
+        "year": "1994",
+        "unstructured": "Reynolds, M., Balota, M., Delgado, M., Amani, I. & Fischer, R. Physiological and morphological traits associated with spring wheat yield under hot, irrigated conditions. Funct. Plant Biol. 21, 717–730 (1994).",
+        "journal-title": "Funct. Plant Biol."
+      },
+      {
+        "key": "BFnplants2017102_CR12",
+        "volume-title": "The International Heat Stress Genotype Experiment: results from 1990-1992",
+        "author": "MP Reynolds",
+        "year": "1994",
+        "unstructured": "Reynolds, M. P. et al. The International Heat Stress Genotype Experiment: results from 1990-1992 (CIMMYT, DF, 1994)."
+      },
+      {
+        "key": "BFnplants2017102_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "760",
+        "DOI": "10.1111/j.1469-8137.2012.04086.x",
+        "volume": "194",
+        "author": "B Parent",
+        "year": "2012",
+        "unstructured": "Parent, B. & Tardieu, F. Temperature responses of developmental processes have not been affected by breeding in different ecological areas for 17 crop species. New Phytol. 194, 760–774 (2012).",
+        "journal-title": "New Phytol."
+      },
+      {
+        "key": "BFnplants2017102_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "2057",
+        "DOI": "10.1093/jxb/erq003",
+        "volume": "61",
+        "author": "B Parent",
+        "year": "2010",
+        "unstructured": "Parent, B., Turc, O., Gibon, Y., Stitt, M. & Tardieu, F. Modelling temperature-compensated physiological rates, based on the co-ordination of responses to temperature of developmental processes. J. Exp. Bot. 61, 2057–2069 (2010).",
+        "journal-title": "J. Exp. Bot."
+      },
+      {
+        "key": "BFnplants2017102_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1016/S0308-521X(98)00028-6",
+        "volume": "58",
+        "author": "E Wang",
+        "year": "1998",
+        "unstructured": "Wang, E. & Engel, T. Simulation of phenological development of wheat crops. Agric. Syst. 58, 1–24 (1998).",
+        "journal-title": "Agric. Syst."
+      },
+      {
+        "key": "BFnplants2017102_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "27",
+        "DOI": "10.1016/j.njas.2009.07.001",
+        "volume": "57",
+        "author": "X Yin",
+        "year": "2009",
+        "unstructured": "Yin, X. & Struik, P. C. C3 and C4 photosynthesis models: an overview from the perspective of crop modelling. NJAS WAGEN J LIFE SC 57, 27–38 (2009).",
+        "journal-title": "NJAS WAGEN J LIFE SC"
+      },
+      {
+        "key": "BFnplants2017102_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "343",
+        "DOI": "10.1016/S1360-1385(03)00136-5",
+        "volume": "8",
+        "author": "OK Atkin",
+        "year": "2003",
+        "unstructured": "Atkin, O. K. & Tjoelker, M. G. Thermal acclimation and the dynamic response of plant respiration to temperature. Trends Plant Sci. 8, 343–351 (2003).",
+        "journal-title": "Trends Plant Sci."
+      },
+      {
+        "key": "BFnplants2017102_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "1268",
+        "DOI": "10.1111/pce.12057",
+        "volume": "36",
+        "author": "OS O'Sullivan",
+        "year": "2013",
+        "unstructured": "O'Sullivan, O. S. et al. High-resolution temperature responses of leaf respiration in snow gum (Eucalyptus pauciflora) reveal high-temperature limits to respiratory function. Plant Cell Environ. 36, 1268–1284 (2013).",
+        "journal-title": "Plant Cell Environ."
+      },
+      {
+        "key": "BFnplants2017102_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "1959",
+        "DOI": "10.1104/pp.103.030585",
+        "volume": "133",
+        "author": "P Martre",
+        "year": "2003",
+        "unstructured": "Martre, P., Porter, J. R., Jamieson, P. D. & Triboï, E. Modeling grain nitrogen accumulation and protein composition to understand the sink/source regulations of nitrogen remobilization for wheat. Plant Physiol. 133, 1959–1967 (2003).",
+        "journal-title": "Plant Physiol."
+      },
+      {
+        "key": "BFnplants2017102_CR20",
+        "doi-asserted-by": "publisher",
+        "first-page": "609",
+        "DOI": "10.4141/cjps91-092",
+        "volume": "71",
+        "author": "LA Hunt",
+        "year": "1991",
+        "unstructured": "Hunt, L. A., van der Poorten, G. & Pararajasingham, S. Postanthesis temperature effects on duration and rate of grain filling in some winter and spring wheats. Can. J. Plant Sci. 71, 609–617 (1991).",
+        "journal-title": "Can. J. Plant Sci."
+      },
+      {
+        "key": "BFnplants2017102_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "785",
+        "DOI": "10.1071/PP9770785",
+        "volume": "4",
+        "author": "I Sofield",
+        "year": "1977",
+        "unstructured": "Sofield, I., Evans, L., Cook, M. & Wardlaw, I. Factors influencing the rate and duration of grain filling in wheat. Funct. Plant Biol. 4, 785–797 (1977).",
+        "journal-title": "Funct. Plant Biol."
+      },
+      {
+        "key": "BFnplants2017102_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "179",
+        "DOI": "10.1016/S1364-8152(99)00033-X",
+        "volume": "15",
+        "author": "E Wang",
+        "year": "2000",
+        "unstructured": "Wang, E. & Engel, T. SPASS: a generic process-oriented crop model with versatile windows interfaces. Environ. Modell. Softw. 15, 179–188 (2000).",
+        "journal-title": "Environ. Modell. Softw."
+      },
+      {
+        "key": "BFnplants2017102_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "1731",
+        "DOI": "10.1093/jxb/erg183",
+        "volume": "54",
+        "author": "E Triboï",
+        "year": "2003",
+        "unstructured": "Triboï, E., Martre, P. & Triboï-Blondel, A.-M. Environmentally-induced changes in protein composition in developing grains of wheat are related to changes in total protein content. J. Exp. Bot. 54, 1731–1742 (2003).",
+        "journal-title": "J. Exp. Bot."
+      },
+      {
+        "key": "BFnplants2017102_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "744",
+        "DOI": "10.1093/pcp/pcp029",
+        "volume": "50",
+        "author": "T Nagai",
+        "year": "2009",
+        "unstructured": "Nagai, T. & Makino, A. Differences between rice and wheat in temperature responses of photosynthesis and plant growth. Plant Cell Physiol. 50, 744–755 (2009).",
+        "journal-title": "Plant Cell Physiol."
+      },
+      {
+        "key": "BFnplants2017102_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "99",
+        "DOI": "10.1016/j.fcr.2014.03.018",
+        "volume": "165",
+        "author": "Z Zhao",
+        "year": "2014",
+        "unstructured": "Zhao, Z. et al. Accuracy of root modelling and its impact on simulated wheat yield and carbon cycling in soil. Field Crop. Res. 165, 99–110 (2014).",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "key": "BFnplants2017102_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "1258",
+        "DOI": "10.1111/gcb.13411",
+        "volume": "23",
+        "author": "DH Fleisher",
+        "year": "2017",
+        "unstructured": "Fleisher, D. H. et al. A potato model intercomparison across varying climates and productivity levels. Glob. Change Biol. 23, 1258–1281 (2017).",
+        "journal-title": "Glob. Change Biol."
+      },
+      {
+        "key": "BFnplants2017102_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "7",
+        "DOI": "10.2134/agronj2011.0212",
+        "volume": "104",
+        "author": "MJ Ottman",
+        "year": "2012",
+        "unstructured": "Ottman, M. J., Kimball, B. A., White, J. W. & Wall, G. W. Wheat growth response to increased temperature from varied planting dates and supplemental infrared heating. Agron. J. 104, 7–16 (2012).",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "BFnplants2017102_CR28",
+        "first-page": "1130",
+        "volume": "25",
+        "author": "CO Qualset",
+        "year": "1985",
+        "unstructured": "Qualset, C. O., Vogt, H. E. & Borlaug, N. E. Registration of ‘Yecora Rojo’ wheat. Crop Sci. 25, 1130 (1985).",
+        "journal-title": "Crop Sci."
+      },
+      {
+        "key": "BFnplants2017102_CR29",
+        "first-page": "184",
+        "volume-title": "Wheat in heat stressed environments: irrigated dry areas and rice-wheat farming systems",
+        "author": "MP Reynolds",
+        "year": "1993",
+        "unstructured": "Reynolds, M. P. in Wheat in heat stressed environments: irrigated dry areas and rice-wheat farming systems (eds Saunders, D.A. & Hettel, G.P. ) 184–192 (DF, 1993)."
+      },
+      {
+        "key": "BFnplants2017102_CR30",
+        "doi-asserted-by": "publisher",
+        "first-page": "387",
+        "DOI": "10.1016/S1364-8152(02)00006-3",
+        "volume": "17",
+        "author": "E Wang",
+        "year": "2002",
+        "unstructured": "Wang, E. & Engel, T. Simulation of growth, water and nitrogen uptake of a wheat crop using the SPASS model. Environ. Modell. Softw. 17, 387–402 (2002).",
+        "journal-title": "Environ. Modell. Softw."
+      },
+      {
+        "key": "BFnplants2017102_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "139",
+        "DOI": "10.1016/S0168-1923(02)00228-9",
+        "volume": "115",
+        "author": "NA Streck",
+        "year": "2003",
+        "unstructured": "Streck, N. A., Weiss, A., Xue, Q. & Stephen Baenziger, P. Improving predictions of developmental stages in winter wheat: a modified Wang and Engel model. Agr. Forest Meteorol. 115, 139–150 (2003).",
+        "journal-title": "Agr. Forest Meteorol."
+      },
+      {
+        "key": "BFnplants2017102_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "243",
+        "DOI": "10.3354/cr025243",
+        "volume": "25",
+        "author": "Q Xue",
+        "year": "2004",
+        "unstructured": "Xue, Q., Weiss, A. & Baenziger, P. S. Predicting phenological development in winter wheat. Climate Res. 25, 243–252 (2004).",
+        "journal-title": "Climate Res."
+      },
+      {
+        "key": "BFnplants2017102_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "449",
+        "DOI": "10.1590/S0100-204X2008000400002",
+        "volume": "43",
+        "author": "NA Streck",
+        "year": "2008",
+        "unstructured": "Streck, N. A., Lago, I., Gabriel, L. F. & Samboranha, F. K. Simulating maize phenology as a function of air temperature with a linear and a nonlinear model. Pesquisa Agropecuária Brasileira 43, 449–455 (2008).",
+        "journal-title": "Pesquisa Agropecuária Brasileira"
+      },
+      {
+        "key": "BFnplants2017102_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "490",
+        "DOI": "10.2134/agronj2007.0156",
+        "volume": "100",
+        "author": "NA Streck",
+        "year": "2008",
+        "unstructured": "Streck, N. A., Bosco, L. C. & Lago, I. Simulating leaf appearance in rice . Agron. J. 100, 490–501 (2008).",
+        "journal-title": ". Agron. J."
+      },
+      {
+        "key": "BFnplants2017102_CR35",
+        "doi-asserted-by": "publisher",
+        "first-page": "689",
+        "DOI": "10.1590/S0100-69162012000400008",
+        "volume": "32",
+        "author": "NA Streck",
+        "year": "2012",
+        "unstructured": "Streck, N. A., Uhlmann, L. O., Zanon, A. J. & Bisognin, D. A. Impact of elevated temperature scenarios on potato leaf development. Eng. Agríc. 32, 689–697 (2012).",
+        "journal-title": "Eng. Agríc."
+      },
+      {
+        "key": "BFnplants2017102_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "116",
+        "DOI": "10.2134/agronj1973.00021962006500010035x",
+        "volume": "65",
+        "author": "JR Haun",
+        "year": "1973",
+        "unstructured": "Haun, J. R. Visual quantification of wheat development. Agron. J. 65, 116–119 (1973).",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "BFnplants2017102_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "213",
+        "DOI": "10.1016/j.fcr.2012.08.013",
+        "volume": "137",
+        "author": "JW White",
+        "year": "2012",
+        "unstructured": "White, J. W., Kimball, B. A., Wall, G. W. & Ottman, M. J. Cardinal temperatures for wheat leaf appearance as assessed from varied sowing dates and infrared warming. Field Crop. Res. 137, 213–220 (2012).",
+        "journal-title": "Field Crop. Res."
+      },
+      {
+        "key": "BFnplants2017102_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "371",
+        "DOI": "10.1017/S0021859600042702",
+        "volume": "102",
+        "author": "AH Weir",
+        "year": "1984",
+        "unstructured": "Weir, A. H., Bragg, P. L., Porter, J. R. & Rayner, J. H. A winter wheat crop simulation model without water or nutrient limitations. J. Agr. Sci. 102, 371–382 (1984).",
+        "journal-title": "J. Agr. Sci."
+      },
+      {
+        "key": "BFnplants2017102_CR39",
+        "volume-title": "Working with Dynamic Crop Models, 2nd Edition: Methods, Tools and Examples for Agriculture and Environment",
+        "author": "D Wallach",
+        "year": "2013",
+        "unstructured": "Wallach, D., Makowski, D., Jones, J. & Brun, F. Working with Dynamic Crop Models, 2nd Edition: Methods, Tools and Examples for Agriculture and Environment (Academic Press, 2013)."
+      },
+      {
+        "key": "BFnplants2017102_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "282",
+        "DOI": "10.1016/0022-1694(70)90255-6",
+        "volume": "10",
+        "author": "JE Nash",
+        "year": "1970",
+        "unstructured": "Nash, J. E. & Sutcliffe, J. V. River flow forecasting through conceptual models part I — A discussion of principles. J. Hydrol. 10, 282–290 (1970).",
+        "journal-title": "J. Hydrol."
+      },
+      {
+        "key": "BFnplants2017102_CR41",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Martre, P. et al. The international heat stress genotype experiment for modeling wheat response to heat: field experiments and AgMIP-Wheat multi-model simulations. Harvard Dataverse http://dx.doi.org/10.7910/DVN/1WCFHK (2017).",
+        "DOI": "10.7910/DVN/1WCFHK"
+      },
+      {
+        "key": "BFnplants2017102_CR42",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Martre, P. et al. The hot serial cereal experiment for modeling wheat response to temperature: field experiments and AgMIP-Wheat multi-model simulations. Harvard Dataverse http://dx.doi.org/10.7910/DVN/ECSFZG (2017).",
+        "DOI": "10.7910/DVN/ECSFZG"
+      }
+    ],
+    "updated-by": [
+      {
+        "DOI": "10.1038/nplants.2017.125",
+        "type": "erratum",
+        "label": "Erratum",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2017,
+              8,
+              3
+            ]
+          ],
+          "date-time": "2017-08-03T00:00:00Z",
+          "timestamp": 1501718400000
+        }
+      },
+      {
+        "DOI": "10.1038/s41477-017-0032-6",
+        "type": "correction",
+        "label": "Correction",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2017,
+              9,
+              27
+            ]
+          ],
+          "date-time": "2017-09-27T00:00:00Z",
+          "timestamp": 1506470400000
+        }
+      }
+    ],
+    "container-title": [
+      "Nature Plants"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/nplants2017102.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/nplants2017102",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "http://www.nature.com/articles/nplants2017102",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      },
+      {
+        "URL": "https://www.nature.com/articles/nplants2017102.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          23
+        ]
+      ],
+      "date-time": "2022-12-23T01:31:14Z",
+      "timestamp": 1671759074000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/nplants2017102"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          7,
+          17
+        ]
+      ]
+    },
+    "references-count": 42,
+    "journal-issue": {
+      "issue": "8",
+      "published-online": {
+        "date-parts": [
+          [
+            2017,
+            8,
+            1
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "BFnplants2017102"
+    ],
+    "URL": "https://doi.org/10.1038/nplants.2017.102",
+    "relation": {
+      "erratum": [
+        {
+          "id-type": "doi",
+          "id": "10.1038/nplants.2017.125",
+          "asserted-by": "object"
+        }
+      ],
+      "correction": [
+        {
+          "id-type": "doi",
+          "id": "10.1038/s41477-017-0032-6",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "2055-0278"
+    ],
+    "issn-type": [
+      {
+        "value": "2055-0278",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          7,
+          17
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "6 November 2016",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "5 June 2017",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "17 July 2017",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "27 September 2017",
+        "order": 4,
+        "name": "change_date",
+        "label": "Change Date",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "Correction",
+        "order": 5,
+        "name": "change_type",
+        "label": "Change Type",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "In the original version of this Article, the name of one co-author was omitted. This has now been corrected by the addition of Benjamin Dumont to the author list.",
+        "order": 6,
+        "name": "change_details",
+        "label": "Change Details",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "The authors declare no competing financial interests.",
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "17102"
+  }
+}

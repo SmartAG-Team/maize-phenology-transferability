@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "published_families": [
+    "T",
+    "linear_MLP"
+  ],
+  "new_fitting": false,
+  "native_source": "Unchanged DWD dated emergence, milk and black-point maturity events",
+  "comparison": "Paired finite Linear thermal and Residual ML schedules; other models do not affect eligibility",
+  "temperatures": "Mean Tmin/Tmax; first30d after sowing and final30d before observed maturity",
+  "phases": [
+    "sowing-to-emergence",
+    "milk-to-maturity"
+  ],
+  "diagnostics": "Exploratory post-fit errors, calendar-year carryover, paired temperature replay and feature-path attribution",
+  "bootstrap": "Whole weather cells;4000 grouped draws and1000 profile draws; pointwise95% intervals conditional on fitted models",
+  "fixed_effects": "Location and year effects, sowing-day control; cluster-robust asymptotic95% intervals",
+  "exposure_scope": "Milk-to-maturity occurs after the primary flowering-to-milk exposure window; this diagnostic does not attribute exposure-error gains",
+  "biological_scope": "Saved-model behavior; physiological development rates were not measured"
+}

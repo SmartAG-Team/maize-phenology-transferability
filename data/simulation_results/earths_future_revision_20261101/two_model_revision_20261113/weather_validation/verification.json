@@ -1,0 +1,36 @@
+{
+  "complete": true,
+  "source_sha256": {
+    "code/research/earths_future_revision/two_model_config.py": "2b71f1f2d1bbbe5b7672bceefc135accdec9cc8d2afe2372ef3e84fc277de167",
+    "code/research/earths_future_revision/two_model_weather.py": "9e48be75f27f556597bd95c2f4943498df87b89a0c3008a56beea1cbda66538b",
+    "data/other/shared_data_manifest.json": "17c2cf42daecee0e76dda2ff09acab71e7fa4966723639a2a91f3ea6f81b18ec",
+    "data/phen_ob/iowa_beta_qc_20261029/manifest.json": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+    "data/phen_ob/phen_ob.csv.gz": "d2164e7c785d2074826d869a0fc779bf286f19693950fd4a71b64f3cdbf5d6a2",
+    "data/phen_ob/site.csv": "f6d9f7cdd5f8bb3661f4410eb15eedfc6a8b5d4817b2b86b13567258c802eba3",
+    "data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/day_predictions.csv.gz": "b31b14f02248c9582792c2745f4322a75d05df6ffcdab9e966c6e07bc667619f",
+    "data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/exposure_scores.csv": "ca8c159a690396800b6a70619f6a730314e5063a34885c352a5ea5c30f377f28",
+    "data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/phenology_scores.csv": "18766f0f05c333b3f9e10a8cc7f962b7678cb8110182e352b879ac5e58383fc1",
+    "data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/verification.json": "e943bbe227eddd4435ee67efffdc0ebba835f68a3319e79ade6546532a60b000",
+    "data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/window_predictions.csv.gz": "10d42866cfe698b4a1d68b93e8d420d1b2fc912ff4278ac0b126b254a3275f2e",
+    "data/weather/historical.h5": "e6ead62b5255219d71ba92b785b2bb3d4fe4e4b3a1d71d26a4f0bafdd54cb574",
+    "simulation/common/data.py": "914dedc4c246f5842c90dfa4977d83b3ec0eb85da71f60ce5146c642cdc2c8e3",
+    "simulation/common/shared_data.py": "e0c13164f53a82e02b95ed627a652c39792ccfb1fb46f363609956ebc4f080af",
+    "simulation/common/weather_store.py": "91b3a254370588e64e43eb73da3a39445094eba962094b977bc02c8ae55726ea"
+  },
+  "output_sha256": {
+    "weather_scores.csv": "e5d235689945894f5ee9538c080d35b4839f9401ddec73345d816c6b092224e0",
+    "weather_contrasts.csv": "5b23a730385ae6a23c5deaa036b7d5b110c7b98efee4aa911a1b90d615b1210d",
+    "temperature_cutoffs.csv": "3be3520b31ecd7acd595a3d095752840de65f214dbaa335f95958dfcd389888d",
+    "weather_features.csv.gz": "4cd705e750db1d21f28ca27e12e17b7d5847b22b4605ec47ba23989339afe0a9",
+    "summary.json": "e54235c88b2cf303cfb68c3d7c478adca7b3b37cf8bdfd9cb4e112b75f307b29"
+  },
+  "tables": {
+    "weather_scores": "weather_scores.csv",
+    "weather_contrasts": "weather_contrasts.csv",
+    "temperature_cutoffs": "temperature_cutoffs.csv",
+    "weather_features": "weather_features.csv.gz"
+  },
+  "bootstrap_draws": 4000,
+  "seed": 20261115,
+  "original_point_estimates_reconciled": true
+}

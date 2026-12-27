@@ -1,0 +1,21 @@
+{
+  "stat_source_composition": {
+    "plotted_rows": 28,
+    "maximum_workbook_roundtrip_difference": 4.440892098500626e-16,
+    "width_cm": 19,
+    "dpi": 300,
+    "all_visible_text_pt": 12,
+    "collision_check_passed": true,
+    "visual_inspection": "Pass: legible panels, no overlaps or clipped labels"
+  },
+  "stat_accounting": {
+    "plotted_rows": 66,
+    "maximum_workbook_roundtrip_difference": 4.440892098500626e-16,
+    "width_cm": 19,
+    "dpi": 300,
+    "all_visible_text_pt": 12,
+    "collision_check_passed": true,
+    "visual_inspection": "Pass: legible panels, no overlaps or clipped labels"
+  },
+  "without_linear_same_support_checked": true
+}

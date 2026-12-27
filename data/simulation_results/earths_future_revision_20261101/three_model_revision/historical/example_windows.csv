@@ -1,0 +1,5 @@
+case,u,start_d,duration_d,end_d,exposure_d
+Recorded,3340,86.0,26.0,112.0,22.0
+Timing +5 d,3340,91.0,26.0,117.0,23.0
+Duration +5 d,3340,86.0,31.0,117.0,26.0
+Both +5 d,3340,91.0,31.0,122.0,27.0

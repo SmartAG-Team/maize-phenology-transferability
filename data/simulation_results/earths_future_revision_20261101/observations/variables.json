@@ -1,0 +1,8 @@
+{
+  "target_definitions": "One row per retained original label. native_code is archived BBCH; native_target is source criterion; morphology_anchor identifies a conservative documented correspondence, not exact timing equivalence.",
+  "scores": "Equal-record MAE and signed bias in days; rows in a cohort use identical finite errors under all five models; rank1 is smallest MAE.",
+  "paired_contrasts": "Model-minus-beta differences in per-record absolute error or signed error; negative MAE difference is improvement.",
+  "intervals": "Nonterminal assessments with finite lower/upper boundaries under every model; centre+width equals total MLP-minus-beta MAE change.",
+  "native_exposure": "Pooled DWD and C2D2 recorded R1-to-R3 dates; no distinction between stage-onset and visit dates; thresholds25/30/35 C; count and errors in fractionally weighted days. All models use identical weather and paired recorded dates. Legacy native_exposure filenames are retained for compatibility.",
+  "uncertainty": "2000 whole-weather-cell paired bootstrap draws; all years, sources and models within a selected cell remain together; fixed models, folds and source processing."
+}

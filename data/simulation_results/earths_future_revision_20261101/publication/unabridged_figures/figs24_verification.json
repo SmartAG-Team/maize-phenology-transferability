@@ -1,0 +1,413 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 11.5,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Harmonized output labels; native definitions remain source specific",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "Discrepancy (d)",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        15.0
+      ],
+      "y_limits": [
+        4.6,
+        -0.6
+      ],
+      "x_ticks": [
+        0.0,
+        5.0,
+        10.0,
+        15.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "Discrepancy (d)",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        15.0
+      ],
+      "y_limits": [
+        4.6,
+        -0.6
+      ],
+      "x_ticks": [
+        0.0,
+        5.0,
+        10.0,
+        15.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    },
+    {
+      "panel": "(c)",
+      "xlabel": "Discrepancy (d)",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        15.0
+      ],
+      "y_limits": [
+        4.6,
+        -0.6
+      ],
+      "x_ticks": [
+        0.0,
+        5.0,
+        10.0,
+        15.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/window_prediction_verification.json": "4cd073448e30acf85c7bca37fc3a68fa76df5ae74f2439f9db41c06f0a74a062",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/window_prediction_scores.csv": "ba4b7977a80f2d6d808c4a540b6a77819abba18edda458bf970ad627f4a1b581",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/window_prediction_figure.py": "87bb71ebd08b57f19f1210e9b2e9078191ad9dc5cac49fc8df8790b7d9f79206",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/figures.py": "a64229909ccefe18fe5c9f4aae4336e905c5c4d0d5b9c6ef8dd860ab890d2ff2"
+  },
+  "caption_words": 132,
+  "revision": "earths_future_revision_20261101",
+  "stage_labels": "Harmonized output labels; native definitions remain source specific",
+  "panels": 3,
+  "all_text_collision_checked": true,
+  "recorded_date_comparison": true,
+  "pixels": [
+    2244,
+    1358
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.19473684210526318,
+        0.8172608695652174,
+        0.03163859649122808,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "Discrepancy (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.22472439692982457,
+        0.070885092089372,
+        0.1768669956140351,
+        0.03682022192028986
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.18760701754385967,
+        0.11997584541062804,
+        0.014259649122807028,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.26655438596491227,
+        0.11997584541062804,
+        0.014259649122807028,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3383719298245614,
+        0.11997584541062804,
+        0.028519298245614,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "15",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.417319298245614,
+        0.11997584541062804,
+        0.028519298245614055,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "Linear thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.016806871345029256,
+        0.7015828995958752,
+        0.1649328947368421,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "Beta thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.03507704678362575,
+        0.5828538026059087,
+        0.14666271929824562,
+        0.036820221920289775
+      ]
+    },
+    {
+      "text": "RF",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1532204678362573,
+        0.46412901947463764,
+        0.028519298245614055,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "MLP",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1367327485380117,
+        0.3453999224846711,
+        0.04500701754385966,
+        0.036811594202898534
+      ]
+    },
+    {
+      "text": "Transformer",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.046370577485380135,
+        0.2266665116360089,
+        0.13536918859649122,
+        0.03682022192028986
+      ]
+    },
+    {
+      "text": "Flowering date",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.22960526315789476,
+        0.8236203577898551,
+        0.16710526315789476,
+        0.036820221920289775
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.46315789473684216,
+        0.8172608695652174,
+        0.03208421052631577,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "Discrepancy (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4931454495614036,
+        0.070885092089372,
+        0.17686699561403507,
+        0.03682022192028986
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.45602807017543867,
+        0.11997584541062804,
+        0.014259649122806972,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5349754385964912,
+        0.11997584541062804,
+        0.014259649122807083,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6067929824561403,
+        0.11997584541062804,
+        0.028519298245614055,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "15",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.685740350877193,
+        0.11997584541062804,
+        0.028519298245614055,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "Milk date",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5303333333333334,
+        0.8236203577898551,
+        0.10249122807017541,
+        0.036820221920289775
+      ]
+    },
+    {
+      "text": "(c)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.731578947368421,
+        0.8172608695652174,
+        0.029856140350877136,
+        0.036820221920289886
+      ]
+    },
+    {
+      "text": "Discrepancy (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7615665021929823,
+        0.070885092089372,
+        0.17686699561403507,
+        0.03682022192028986
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7244491228070175,
+        0.11997584541062804,
+        0.014259649122806972,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8033964912280701,
+        0.11997584541062804,
+        0.014259649122806972,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8752140350877192,
+        0.11997584541062804,
+        0.028519298245613944,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "15",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.9541614035087718,
+        0.11997584541062804,
+        0.028519298245614055,
+        0.03681159420289855
+      ]
+    },
+    {
+      "text": "Duration",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8009824561403507,
+        0.8236203577898551,
+        0.09803508771929825,
+        0.036820221920289775
+      ]
+    },
+    {
+      "text": "Spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4452280701754386,
+        0.9300493432971015,
+        0.07753684210526318,
+        0.036820221920289775
+      ]
+    },
+    {
+      "text": "Later years",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6297122807017543,
+        0.9300493432971015,
+        0.1274456140350877,
+        0.03681159420289848
+      ]
+    }
+  ],
+  "figure_sha256": "8eabe15b1a0263c9a59d8c24231fc9f7ea8d80511fb919a8bfc5d60e13956f89",
+  "plot_data_sha256": "517789421d700e353012e0e6b3854acf9f9d27641376f1d691dfeb38705061d4"
+}

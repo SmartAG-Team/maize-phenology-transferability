@@ -1,0 +1,13 @@
+case,phase,sampled,eligible,maximum_schedule_replay_error_d
+spatial_f0_w0.25,milk_maturity,400,2698,7.62939455967171e-06
+spatial_f0_w0.25,sowing_emergence,600,6960,7.105427357601002e-15
+spatial_f1_w0.25,milk_maturity,405,3892,7.62939455967171e-06
+spatial_f1_w0.25,sowing_emergence,600,9910,3.552713678800501e-15
+spatial_f2_w0.25,milk_maturity,400,3605,7.62939455967171e-06
+spatial_f2_w0.25,sowing_emergence,600,8769,7.105427357601002e-15
+spatial_f3_w0.25,milk_maturity,404,3483,7.62939453125e-06
+spatial_f3_w0.25,sowing_emergence,600,8467,3.552713678800501e-15
+spatial_f4_w0.25,milk_maturity,402,2799,7.62939453125e-06
+spatial_f4_w0.25,sowing_emergence,600,7347,7.105427357601002e-15
+temporal_f0_w0.25_before2011,milk_maturity,402,5576,7.62939455967171e-06
+temporal_f0_w0.25_before2011,sowing_emergence,600,9061,3.552713678800501e-15

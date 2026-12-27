@@ -1,0 +1,576 @@
+{
+  "author": "Linjia Yao, Mengshuai Wang, Bin Chen, Dingrong Wu, Liang He, Amit Kumar Srivastava, Linchao Li, Gang Zhao*",
+  "affiliation": "1 College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China\n2 State Key Laboratory of Soil and Water Conservation and Desertification Control, College of Soil and Water Conservation Science and Engineering, Northwest A&F University, Yangling, Shaanxi 712100, China.\n3 State Key Laboratory of Severe Weather Meteorological Science and Technology, Shenyang Institute of Agricultural and Ecological Meteorology, Chinese Academy of Meteorological Sciences, Beijing, 100081, China\n4 National Meteorological Centre, Beijing 100081, China\n5 Leibniz-Centre for Agricultural Landscape Research (ZALF), Eberswalder Straße 84, 15374 Müncheberg, Germany\n6 State Key Laboratory of Water Engineering Ecology and Environment in Arid Area, Inner Mongolia Agricultural University, Hohhot 010018, China",
+  "email": "*Corresponding author: Gang Zhao (gang.zhao@nwafu.edu.cn). ORCID https://orcid.org/0009-0003-0619-5849",
+  "author_details": [
+    {
+      "name": "Linjia Yao",
+      "equal_contribution": true,
+      "affiliation_ids": [
+        1
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Mengshuai Wang",
+      "equal_contribution": true,
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Bin Chen",
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Dingrong Wu",
+      "affiliation_ids": [
+        3
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Liang He",
+      "affiliation_ids": [
+        4
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Amit Kumar Srivastava",
+      "affiliation_ids": [
+        5
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Linchao Li",
+      "affiliation_ids": [
+        6
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Gang Zhao",
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": true
+    }
+  ],
+  "affiliations": [
+    {
+      "id": 1,
+      "text": "College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China",
+      "source": "grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx, author block and affiliations a"
+    },
+    {
+      "id": 2,
+      "text": "State Key Laboratory of Soil and Water Conservation and Desertification Control, College of Soil and Water Conservation Science and Engineering, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+      "source": "User-confirmed Gang Zhao full affiliation; Bin Chen shares grape manuscript affiliation b"
+    },
+    {
+      "id": 3,
+      "text": "State Key Laboratory of Severe Weather Meteorological Science and Technology, Shenyang Institute of Agricultural and Ecological Meteorology, Chinese Academy of Meteorological Sciences, Beijing, 100081, China",
+      "source": "Full English affiliation supplied by user on 2026-10-26"
+    },
+    {
+      "id": 4,
+      "text": "National Meteorological Centre, Beijing 100081, China",
+      "source": "Full English affiliation supplied by user on 2026-10-26 for Liang He"
+    },
+    {
+      "id": 5,
+      "text": "Leibniz-Centre for Agricultural Landscape Research (ZALF), Eberswalder Straße 84, 15374 Müncheberg, Germany",
+      "source": "ZALF wording follows the grape manuscript affiliation d; user confirms ZALF as Amit Kumar Srivastava’s sole affiliation"
+    },
+    {
+      "id": 6,
+      "text": "State Key Laboratory of Water Engineering Ecology and Environment in Arid Area, Inner Mongolia Agricultural University, Hohhot 010018, China",
+      "source": "grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx, author block and affiliations e"
+    }
+  ],
+  "author_contributions_status": "Draft contribution allocation; subject to confirmation by all authors.",
+  "study_version": "linear_mlp_trial_20261113",
+  "title": "Residual learning reduces error in a recorded-window hot-day indicator for European maize",
+  "abstract": "Climate-impact assessments count hot days during sensitive crop stages, making the indicator dependent on simulated crop calendars. We used 220,281 maize phenology observations from 22 European countries to evaluate a multilayer perceptron correction of a frozen linear thermal-time model. We quantified a recorded-window hot-day indicator as the cumulative overlap, in days, between the flowering-proxy-to-milk window and calendar days with maximum air temperature ≥30 °C. The reference used native event dates or stage-assessment visit dates. In buffered spatial validation, mean absolute error declined from 1.19 to 0.89 days. In later-year validation it declined from 1.62 to 1.21 days. The largest absolute gains occurred in warmer seasons, with substantial regional variation. Shifts in the start date contributed more to the pooled improvement than changes in duration. In a fixed-sowing experiment with five climate models, the projected 2041–2060 increase from 1995–2014 under the high-emissions Shared Socioeconomic Pathway (SSP5–8.5) rose from 2.25 to 3.74 days with the correction. The paired increase attributable to the correction averaged 1.50 days (0.64–2.05 days across the five climate models). Phenology model choice changes projected hot-day overlap during early reproductive development even under identical climate forcing and sowing dates.",
+  "keywords": "maize phenology, residual learning, heat exposure, spatial validation, climate projections",
+  "sections": [
+    [
+      "Key Points",
+      [
+        "Residual correction reduced held-out error in the recorded-window hot-day indicator by about one quarter.",
+        "The reduction in recorded-window indicator error was largest in warmer seasons and varied across regions.",
+        "Phenology correction increased projected mid-century hot-day overlap under both climate pathways."
+      ]
+    ],
+    [
+      "Plain Language Summary",
+      [
+        "The timing of maize flowering and the milk stage affect how many hot days overlap early grain development. We tested a machine-learning correction to a temperature-based model using European crop records. The correction reduced the average error in estimated hot-day overlap by about one quarter in tests at held-out locations and in later years. With the same sowing dates in past and future climate simulations, the correction increased the projected rise in hot days under both climate pathways. The experiments show how crop calendars affect the estimated exposure. Future predictive accuracy and the effects on crop damage and yield remain open questions."
+      ]
+    ],
+    [
+      "1. Introduction",
+      [
+        "Heat exposure during maize development depends on both the weather and the dates over which exposure is counted. Flowering and early grain development are relevant to heat sensitivity, but a hot day can influence a window-based exposure indicator only when it overlaps that window (Lizaso et al., 2018). Crop-calendar shifts can therefore change projected exposure even under identical weather (Minoli et al., 2022). Reliable applications require attention to predicted developmental boundaries as well as to temperature forcing.",
+        "Linear thermal models translate daily temperature into accumulated development and successive stage arrivals (Jones et al., 2017) and (Kumudini et al., 2014). Their transparent structure supports regional applications, yet shared parameters can leave systematic errors across environments and observation sources. A learned residual correction can represent patterns remaining in process-model predictions while retaining their calibrated foundation (Reichstein et al., 2019) and (Ou et al., 2025). Independent evaluation is needed to establish whether that extra flexibility transfers to locations and years excluded from fitting (Wallach et al., 2021).",
+        "The specific unresolved question is whether correcting the same linear model improves the recorded-window indicator subsequently calculated from its stage dates. A lower pooled phenology error cannot establish this by itself. Moving flowering changes the position of the exposure window, while moving milk relative to flowering changes its duration. Those corrections can reinforce or cancel under the same daily weather, and their exposure effect depends on the placement of individual hot spells. Exposure assessment therefore requires validating the predicted window against recorded endpoints.",
+        "Historical validation and future application answer separate questions. Recorded endpoints permit direct comparison of model-derived and recorded-window hot-day overlap. Climate simulations instead reveal the consequences of applying the correction under changed forcing. More frequent supra-optimal temperatures can challenge empirical transfer (Wang et al., 2015), and historical skill does not establish the correctness of unobserved future responses. Neither form of hot-day overlap directly measures crop injury or yield.",
+        "We therefore compared a calibrated linear thermal-time model with a multilayer perceptron (MLP) correction of its predicted stage dates. We asked whether the correction improves held-out phenology, reduces recorded flowering-proxy-to-milk exposure error, and produces regional gains through date or duration changes. We then quantified its consequences for historical exposure and mid-century projections under two climate pathways. All comparisons use pair-specific common support, retain native endpoint definitions and distinguish equal-record prediction scores from equal-location exposure summaries (Fig. 1)."
+      ]
+    ],
+    [
+      "2. Materials and methods",
+      []
+    ],
+    [
+      "2.1. Overall workflow",
+      [
+        "We compared a linear thermal-time model with a model that adds multilayer perceptron (MLP) residual corrections to its predicted stage dates. The corrected model is hereafter termed residual ML. We evaluated phenology predictions using grouped random, buffered spatial and later-year validation. The spatial and later-year tests also assessed heat-exposure accuracy. We then estimated historical and future exposure with both models (Fig. 1)."
+      ]
+    ],
+    [
+      "2.2. Phenological observations and stage conversion",
+      [
+        "The combined modelling cohort contains 220,281 observations from 22 European countries. It includes 191,941 dated events from Deutscher Wetterdienst (DWD), 1981–2025, and 28,340 Crop Development Database (C2D2) assessments, 2002–2021 (Deutscher Wetterdienst, n.d.) and (Hughes et al., 2023, Fig. 2). A dated event constrains its recorded criterion, and an assessment constrains occupancy on its recorded date.",
+        "Figure 2 describes the 231,954-record quality-controlled source inventory before model qualification. Of these, 10,387 lacked coordinates, 545 lacked sowing dates, 447 exceeded 366 d after sowing, 115 preceded sowing and 179 lacked required weather, leaving 220,281 records for modelling.",
+        "Seventeen ordered outputs carry the harmonized labels VE, V1–V9, VT and R1–R6 (ARVALIS, 2014) and (Licht, 2026). These labels index outputs rather than establish identical biological events. BBCH 61 records male-flowering onset, not female silking. BBCH 53 records tassel-tip visibility. Leaf and stem-node criteria do not establish exact leaf-collar counts. Native definitions govern interpretation (Table S1).",
+        "Assessment records retain the reported maximum stage when available and documented mean or major-stage fallbacks otherwise. Chronological cumulative maxima and earliest-record retention preserve original identities. No retained record was promoted above its original harmonized category. Reporting-statistic flags and 58 provider-nonstandard codes remain traceable. Coordinates, sowing dates and complete weather are required, with sowing restricted to March–July. A source-calendar audit excluded nine contradictory R5 assessments and five linked vegetative assessments before scoring. Retained sequences keep their original split memberships."
+      ]
+    ],
+    [
+      "2.3. Weather and environmental zones",
+      [
+        "Historical hindcasts use daily minimum and maximum temperatures from the containing 0.1° ERA5-Land grid cell (Muñoz-Sabater et al., 2021). Each sequence supplies 367 d from sowing, astronomical daylength, sowing predictors and fixed 1981–2010 reference climate (Eq. S1). Published EnS v8 Environmental Zones define regional groups. Grid-cell centres outside polygons use the nearest zone (Metzger, 2018). See Table S2."
+      ]
+    ],
+    [
+      "2.4. Linear thermal model and residual ML",
+      [
+        "The linear thermal model uses a triangular daily-mean-temperature response with fixed base, optimum and maximum temperatures of 8, 30 and 44 °C. Seventeen positive ordered thermal thresholds are initialized from DWD thermal-time medians and jointly calibrated. Interpolation at the first threshold crossing supplies stage arrivals; unresolved endpoints remain unavailable in evaluation (Eq. S2).",
+        "The residual ML model uses an MLP to predict additive corrections to linear arrivals using stage identity, current and preceding baseline dates, sowing and reference-climate predictors, cumulative thermal time, and means and standard deviations of temperature and daylength through the baseline arrival, including trailing 7 and 30 d summaries. Two hidden layers contain 48 and 32 GELU units. Nonnegative cumulative maxima enforce nondecreasing evaluation arrivals, permitting ties (Eq. S3). No observed target stage is a predictor; no weather after the baseline feature endpoint enters these summaries. The calibrated linear-model parameters are held fixed during residual training."
+      ]
+    ],
+    [
+      "2.5. Joint calibration and model selection",
+      [
+        "Both models use a mixed objective: hierarchically weighted dated-event mean absolute error (MAE) divided by 10 d plus assessment negative log likelihood weighted by 0.25 (Eqs. S4–S6). An independent 20% of eligible calibration groups selects settings and optimization duration before final source-data fitting. Test observations are excluded from fitting, feature normalization, teacher generation and selection.",
+        "Three-fold excluded-group linear teachers provide residual-training features and baseline dates. Every held teacher group is excluded from that teacher’s calibration and nested selection. Inner teachers use fitting groups alone, while final teachers use the eligible source groups after selection. Standardization uses only the corresponding source-calibration features. The correction uses AdamW with learning rate 0.003, weight decay 0.001 and gradient norm cap 5. Candidate updates begin at 0, 80, 160 and 320. A boundary-selected run can extend to 640, 1,280 and 2,560. Seeds are 17 plus outer-fold index. Selection first minimizes unavailable tuning predictions, then mixed loss (Table S3)."
+      ]
+    ],
+    [
+      "2.6. Validation designs",
+      [
+        "Grouped random validation holds complete weather-cell planting years and connected trial groups together in five folds. Spatial validation withholds 50-km blocks in five folds and excludes calibration cells within 25 km of targets. Later-year validation uses planting years before 2011 for calibration and from 2011 onward for testing. Calibration labels and forcing also end before 1 January 2011 (Table 1).",
+        "Post-fit temperature diagnostics group seasons by mean daily temperature over the first 120 d after sowing. Terciles of distinct weather-cell/sowing-date combinations in spatial validation define common cutoffs for both models and validation designs. Ninety- and 150-day windows assess sensitivity. Weather-group exposure errors average sequences within location and group before equal-location aggregation. Shared weather-cell draws provide subgroup and warmest-minus-coolest contrasts (Table S4). These comparisons describe weather-associated variation rather than a controlled temperature response.",
+        "All stages and linked sequences remain within their assigned sampling group. Calibration sizes, periods and environmental support differ among designs, so between-design differences do not isolate warming (Roberts et al., 2017) and (Ploton et al., 2020). Each comparison independently selects records with finite predictions from the two reported models. No other model defines eligibility."
+      ]
+    ],
+    [
+      "2.7. Performance indicators and inference",
+      [
+        "MAE is the primary performance indicator. Signed bias describes error direction in days (Eqs. 1–2, Willmott et al., 1985, Fox, 1981). Dated-event error is predicted arrival minus recorded day. Assessment error is signed distance from the visit day to its simulated occupancy interval, with compatible visits scoring zero (Eq. S7). This native score does not identify an unobserved onset.",
+        "Overall phenology scores weight records equally. Window errors first average sequences within observation location and then give locations equal weight. Neither estimand is weighted by European crop area. Paired whole-weather-cell resampling retains repeated years and stages and uses 4,000 shared draws for model differences. Primary ≥30 °C exposure-error gains form a defined family of two comparisons, spatial and later-year. Bonferroni-adjusted 97.5% individual intervals provide nominal 95% family coverage. Regional gain inference uses ten-region families separately within each design, with 99.5% individual intervals. Pointwise 95% intervals are reported separately. Evaluation-weight and neighboring-cell block sensitivities accompany the primary estimates (Fig. S1). Intervals condition on saved fits and observed composition. They exclude refitting and training-seed variability."
+      ]
+    ],
+    [
+      "2.8. Recorded-window validation and historical exposure",
+      [
+        "Exposure integrates fractional days with daily Tmax ≥30 °C between flowering-proxy (R1-labelled) and milk (R3-labelled) endpoints (Eq. 3). Thresholds of 25 and 35 °C assess sensitivity. This is a daily hot-day exposure indicator. Fractional weights describe overlap between the developmental window and calendar days; they do not measure hours above the temperature threshold. The same operator and weather give exposure for the recorded-window reference.",
+        "The reference uses the retained R1- and R3-labelled dates within each planting sequence. For dated events, these are the recorded dates of the native criteria. For assessments, these are visit dates that establish stage occupancy. The paired samples include 494 visit-bounded windows in spatial validation and 454 in later-year validation. We interpret the pooled score as agreement with this combined reference indicator. For visit-bounded windows, transition timing remains uncertain.",
+        "Positive gain is linear absolute exposure error minus corrected absolute error. Symmetric fixed-weather accounting partitions that gain into date and duration contributions by averaging the two orders of changing window position and length (Eq. S8). Every actual and swapped window must be positive, finite and within the weather horizon; boundaries are never clipped and missing exposure is never imputed. The attribution uses the same recorded-window reference, including visit dates where applicable, and reports its own support and paired component difference. Historical applications use the broader common-prediction cohort, averaging sequences within location before regional summaries."
+      ]
+    ],
+    [
+      "2.9. Future exposure application",
+      [
+        "Five global climate models (GCMs) from NASA NEX-GDDP-CMIP6 drive the 1995–2014 baseline and 2041–2060 future simulations under Shared Socioeconomic Pathways (SSPs) SSP2–4.5 and SSP5–8.5 (Thrasher et al., 2022): ACCESS-CM2, CNRM-CM6-1, IPSL-CM6A-LR, MIROC6 and MPI-ESM1-2-HR. Each 0.1° ERA5-Land cell uses its rounded median observed sowing day and daily temperatures from the containing 0.25° climate-forcing cell. Sowing, fitted phenology parameters and reference-climate predictors remain fixed. We average years within each period and calculate future-minus-baseline changes within climate model, ERA5-Land cell and phenology model.",
+        "The two models share 4,030 of 4,285 ERA5-Land cells with valid exposure across all climate models, years, periods, pathways and thresholds. They occupy 1,714 distinct climate-forcing cells. Valid exposure requires resolved flowering and milk endpoints and a positive window. For each retained cell, future schedules used the saved spatial-fold fit assigned to that cell, with the linear base frozen and the residual correction applied without climate-period refitting. We weight ERA5-Land cells equally and describe the spread across the five climate models.",
+        "A supplementary yield sensitivity applies the published early grain-filling heat coefficient from Butler and Huybers (2015) to changes in accumulated daily maximum-temperature excess above 29 °C. We recomputed the heat dose using fractional daily overlap within the saved stage windows. The calculation estimates the heat component of yield change under a transferred coefficient (Section S7)."
+      ]
+    ],
+    [
+      "3. Results",
+      []
+    ],
+    [
+      "3.1. Residual learning improves held-out phenology predictions",
+      [
+        "Residual correction reduced pooled native day-scale MAE in every validation design (Fig. 3). Spatial MAE declined from 9.52 to 6.72 d, a 29.5% reduction; later-year MAE declined from 9.59 to 6.98 d (27.2%). Grouped random validation gave 9.48 and 6.71 d (29.2%). These paired estimates use the same finite scored records for both models within each design: 218,901 random, 218,728 spatial and 80,273 later-year records. Repeated stages and years remain linked in resampling.",
+        "The overall score aggregates the observation-level errors defined in Methods. Phenology MAE decreased in every temperature group in both spatial and later-year validation, by 16–40%, without a consistent temperature gradient between designs. Output-specific endpoint and duration distributions retain both favorable and unfavorable outcomes (Fig. S2). Shared weather-cell intervals condition on the fitted models. Differences among validation designs also reflect their calibration and test populations.",
+        "The temperature replay tests how the saved fits respond to prescribed warming near maturity (Fig. S5). The diagnostic phase begins at milk stage, where the primary exposure window ends."
+      ]
+    ],
+    [
+      "3.2. Residual correction reduces error in a recorded-window heat-exposure indicator",
+      [
+        "At daily Tmax ≥30 °C, spatial MAE against the recorded-window hot-day indicator decreased from 1.19 to 0.89 d, a 25.2% reduction (Fig. 4). The paired absolute error reduction was 0.30 d, with a pointwise 95% interval of 0.23–0.37 d. Later-year MAE decreased from 1.62 to 1.21 d (25.5%). The error reduction was 0.41 d (0.32–0.51 d). The corresponding simultaneous intervals for the declared two-comparison family were 0.22–0.38 and 0.30–0.53 d. Both remained positive after accounting for the comparison family, supporting an average exposure benefit across these two held-out prediction settings.",
+        "The spatial comparison retained 22,887 recorded windows at 1,978 observation locations. The later-year comparison retained 7,593 windows at 1,193 locations. Sequence errors were averaged within location before equal-location aggregation. Spatial MAE improved at 52.7% of locations, worsened at 29.1% and tied at 18.2. Later-year proportions were 50.5%, 29.3% and 20.2%. Thus a lower population mean did not imply universal local improvement.",
+        "The warmest third of seasons had the largest baseline errors and absolute gains (Table S4). MAE declined from 2.02 to 1.57 d in spatial validation (gain 0.45 d) and from 2.32 to 1.62 d in later-year validation (gain 0.70 d). Warmest-minus-coolest differences in absolute gain were 0.44 d (95% interval 0.35–0.54 d) and 0.76 d (0.62–0.90 d). Both remained positive after adjustment for the two-design family. In the coolest third, spatial gain was 0.01 d and later-year error increased by 0.06 d. Ninety- and 150-day groupings retained the warmer-season gain pattern.",
+        "Positive overall gains also occurred at 25 and 35 °C (Fig. S4)."
+      ]
+    ],
+    [
+      "3.3. Regional exposure gains reflect corrections to timing and duration",
+      [
+        "The correction changed regional window position and length differently. Regional means are provided in the Fig. 5 workbook. In the historical application cohort, Mediterranean South mean flowering shifted from 52.25 to 73.89 d after sowing and duration from 14.36 to 22.87 d. Alpine South duration instead changed from 40.85 to 23.58 d. Atlantic Central changes were smaller: flowering 83.81 to 85.40 d and duration 24.41 to 24.73 d. These contrasts describe simulated windows, while regional accuracy gains use agreement with the pooled recorded-window reference.",
+        "Spatial mean date and duration contributions were +0.23 and +0.07 d, summing to 0.30 d. date correction contributed more (duration-minus-date difference −0.15 d, 95% interval −0.21 to −0.09 d). Later-year mean date and duration contributions were +0.30 and +0.11 d, summing to 0.41 d. date correction contributed more (duration-minus-date difference −0.20 d, 95% interval −0.28 to −0.11 d).",
+        "Attribution used identical weather for all four actual and swapped windows, with signed contributions summing to total error reduction sequence by sequence. Contributions can reinforce or oppose because changing one boundary may add hot days while changing the other removes them.",
+        "Regional accuracy gains also differed: spatial reductions were 0.05 d in Atlantic North and 1.62 d in Pannonian environments, with ten-region simultaneous intervals of 0.02–0.09 and 0.68–2.67 d. Regional panels retain recorded-window support (Fig. S3). All scored reference windows met the counterfactual eligibility rules, so attribution retained the primary validation cohorts without exclusions. Mediterranean South retained 42 spatial and 41 later-year recorded windows. Its component-difference intervals included zero, so pooled date dominance did not establish regional dominance."
+      ]
+    ],
+    [
+      "3.4. Corrected phenology changes historical exposure patterns",
+      [
+        "Application to the larger historical common-prediction population retained 52,671 sequences at 4,521 observation locations. Mean ≥30 °C exposure across these locations changed from 2.22 d with linear phenology to 3.31 d after correction (Fig. 6). Mediterranean South changed from 9.54 to 17.94 d. The regional contrasts reflect both corrected window boundaries and the local timing of hot days, rather than a uniform offset applied across Europe.",
+        "These historical exposure levels are application outputs. Their increase is distinct from the reduction in error established on the recorded-window validation cohorts. Higher simulated exposure alone does not establish that every location is more accurate, and the broader application population should not be interpreted as additional independent validation."
+      ]
+    ],
+    [
+      "3.5. Phenology correction changes future exposure projections under fixed sowing",
+      [
+        "Under SSP5–8.5, the five-climate-model mean increase in ≥30 °C exposure rose from 2.25 to 3.74 d after phenology correction (Fig. 7). The paired difference averaged 1.50 d, with a positive effect in all five climate models (0.64–2.05 d). Ensemble mean absolute exposure increased from 3.18 to 4.42 d in the 1995–2014 baseline and from 5.43 to 8.16 d in 2041–2060.",
+        "Under SSP2–4.5, future exposure changed from 4.97 to 7.37 d and the projected increase from 1.79 to 2.95 d. Each change uses the corresponding phenology model’s own baseline. For both models under both pathways, the ensemble mean increase in exposure was smallest at the 35 °C threshold (Fig. S4c–d).",
+        "The paired results represent 4,030 common ERA5-Land cells. Retention varied by zone (Fig. 7c), with 22 of 52 Alpine South cells and 5 of 16 Nemoral cells retained. The complete-case rule therefore changes the representation of some zones more than others. The ensemble ranges describe differences among the selected climate forcings. The experiment quantifies projection sensitivity with fixed sowing and reference climate.",
+        "As an illustrative external translation rather than a European yield prediction, the transferred regression implied a mean additional mid-century heat-associated penalty under SSP5–8.5 of 0.30 t ha⁻¹ with linear phenology and 0.59 t ha⁻¹ with residual ML, relative to 1995–2014. The direction of the difference persisted when the window extended to the early-dough proxy (Table S5)."
+      ]
+    ],
+    [
+      "4. Discussion",
+      []
+    ],
+    [
+      "4.1. Residual learning adds value for a defined exposure task",
+      [
+        "The tested correction reduced held-out error against the recorded-window hot-day reference by approximately one quarter in both spatial and later-year validation. This provides direct evidence of added value for an exposure application of the same frozen linear base. Pooled stage accuracy alone would not have supported that conclusion: native phenology scores combine distinct observational operators, while exposure depends jointly on flowering and milk boundaries. Evaluating the downstream quantity therefore strengthens the interpretation of improved phenology predictions.",
+        "The pooled weather analysis shows where the correction improved agreement with the recorded-window indicator under historical weather. Warmer-season baseline errors were larger, leaving more scope for absolute reductions. Temperature replay addresses a different question by comparing how the saved fits respond to a prescribed perturbation. Its late-phase example concerns development after the primary exposure window.",
+        "The result is consistent with using learned residuals to complement a process-based predictor (Reichstein et al., 2019) and (Ou et al., 2025), but it does not establish a general hierarchy among phenology architectures. The intervention tested here is specifically the fitted MLP correction with its documented predictors, loss, calibration groups and linear foundation. Local deterioration remains material even when the population mean improves. Applications requiring reliability at individual sites should retain that spatial heterogeneity rather than interpret the mean gain as a guarantee."
+      ]
+    ],
+    [
+      "4.2. Boundary corrections connect timing skill to exposure consequences",
+      [
+        "Under identical weather, correcting flowering changes window placement and correcting flowering-to-milk duration changes the period over which hot days accumulate. The symmetric attribution quantifies their signed contributions to exposure-error reduction without choosing one order of correction. Its paired component difference supports only the degree of contrast present in the attribution cohort. A negative contribution indicates that one correction counteracts the overall improvement; it is not a failed accounting identity or a variance share.",
+        "For regional heat-exposure screening, the paired projections show how much the choice of phenology model can move the expected increase in the hot-day indicator under the same climate forcing. Impact assessments can propagate this crop-calendar sensitivity when deciding which regions merit closer evaluation. Our fixed-sowing setup isolates the model-choice effect under a common management assumption. It complements studies of European maize that let sowing dates or cultivar development times adapt to climate (Busschaert et al., 2026) and (Parent et al., 2018). The yield sensitivity transfers a predominantly rainfed US regression to European weather and uses a flowering proxy. It quantifies the heat term alone. Yield responses to water availability, cultivar and management remain outside this analysis."
+      ]
+    ],
+    [
+      "4.3. Observation, sampling and transfer limits",
+      [
+        "The pooled phenology score gives records equal weight. Historical exposure summaries weight observation locations equally after averaging their sequences, and climate exposure summaries weight retained ERA5-Land cells equally. These estimands describe the sampled populations. Stage-assessment visits constrain occupancy, leaving uncertainty in the timing of transitions and the hot days at the window boundaries. Neighboring-cell block sensitivity assesses dependence on the resampling unit but cannot eliminate uneven coverage. Bootstrap intervals condition on the selected fitted models, fixed tuning outcomes and observed sample composition; training-seed and model-refitting uncertainty remain unquantified.",
+        "Finally, historical transfer does not validate development under future counterfactual climates. Temperature responses can become less certain with frequent supra-optimal conditions (Wang et al., 2015), and correction features themselves change with the simulated baseline arrival. The projected differences consequently identify an application sensitivity requiring future and geographically broader observations. They do not identify which future exposure trajectory is correct."
+      ]
+    ],
+    [
+      "5. Conclusions",
+      [
+        "An MLP correction of a frozen linear maize phenology model reduced held-out error against the pooled flowering-proxy-to-milk hot-day indicator by approximately 25% on average, with local deterioration and regional variation. Explicit exposure validation and signed date–duration error-gain attribution connect improved phenology to the application quantity being estimated.",
+        "The correction also changed historical indicator values and mid-century projections under both climate pathways. The paired climate simulations demonstrate sensitivity to phenology choice under fixed sowing. Future accuracy remains untested. Native endpoint definitions, uneven regional support and uncertainty conditional on fitted models delimit the reported gains."
+      ]
+    ],
+    [
+      "CRediT authorship contribution statement",
+      [
+        "Linjia Yao: Data curation, Formal analysis, Investigation, Visualization, Writing – original draft. Bin Chen: Methodology, Validation, Writing – review & editing. Dingrong Wu: Data curation, Methodology, Writing – review & editing. Liang He: Validation, Writing – review & editing. Amit Kumar Srivastava: Conceptualization, Methodology, Writing – review & editing. Linchao Li: Validation, Writing – review & editing. Gang Zhao: Conceptualization, Methodology, Supervision, Project administration, Writing – review & editing."
+      ]
+    ],
+    [
+      "Conflict of Interest",
+      [
+        "The authors declare there are no conflicts of interest for this manuscript."
+      ]
+    ],
+    [
+      "Open Research",
+      [
+        "The versioned dataset and software (Yao et al., 2026, maize_phenology_earths_future_review_20261120.zip) are packaged for confidential peer review. The archive contains the compiled phenology observations and source lineage, daily weather stores, saved fits and split memberships, numerical evidence, figure workbooks, and the code and environment specification for offline verification and numerical replay.",
+        "The source phenology records come from DWD CDC (Deutscher Wetterdienst, n.d.) and C2D2 v2.0.0 (Hughes et al., 2023). The weather sources are Copernicus ERA5-Land (Muñoz-Sabater et al., 2021) and NASA NEX-GDDP-CMIP6 (Thrasher et al., 2022). The archive documents access, attribution and reuse terms for each source. The current archive is prepared for confidential peer review. A public repository DOI and final public archive are not yet assigned."
+      ]
+    ]
+  ],
+  "references": [
+    "ARVALIS, 2014. Les stades du maïs: échelles ARVALIS, BBCH et Iowa. ARVALIS–Institut du végétal and AGPM-GIE. https://www.arvalis.fr/file-download/download/public/256985",
+    "Busschaert, L., Deketelaere, V., Thiery, W., Raes, D., & De Lannoy, G. J. M. (2026). Future projections of European maize yields using AquaCrop with an adaptive growing season. European Journal of Agronomy, 173, 127920. https://doi.org/10.1016/j.eja.2025.127920",
+    "Butler, E. E., & Huybers, P. (2015). Variations in the sensitivity of US maize yield to extreme temperatures by region and growth phase. Environmental Research Letters, 10(3), 034009. https://doi.org/10.1088/1748-9326/10/3/034009",
+    "Deutscher Wetterdienst, n.d. Phenological observations: annual reporters, crops. Climate Data Center. Source versions and retrieval receipts are retained in the archived data manifest. https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/",
+    "Fox, D.G., 1981. Judging air quality model performance: A summary of the AMS workshop on dispersion model performance, Woods Hole, Mass., 8–11 September 1980. Bulletin of the American Meteorological Society 62(5), 599–609. https://doi.org/10.1175/1520-0477(1981)062<0599:JAQMP>2.0.CO;2",
+    "Hughes, G.O., Eatherall, A., Bird, M., Blake, J., Branford, P.R., Gebler, S., Lozano, A., Massey, P.A., Reinken, G., Terry, A.S., Whitworth, E.H., 2023. C2D2: An Open-Source, Pan-European, Harmonised Crop Development Database for Use in Regulatory Pesticide Exposure Modelling and Risk Assessment. Version 2.0.0. Zenodo. https://doi.org/10.5281/zenodo.8393135",
+    "Jones, J.W., Antle, J.M., Basso, B., et al., 2017. Toward a new generation of agricultural system data, models, and knowledge products: State of agricultural systems science. Agricultural Systems 155, 269-288. https://doi.org/10.1016/j.agsy.2016.09.021",
+    "Kumudini, S., Andrade, F.H., Boote, K.J., et al., 2014. Predicting Maize Phenology: Intercomparison of Functions for Developmental Response to Temperature. Agronomy Journal 106, 2087-2097. https://doi.org/10.2134/agronj14.0200",
+    "Licht, M., 2026. Corn growth stages. Iowa State University Extension and Outreach, Integrated Crop Management. Reviewed 15 June 2026. https://crops.extension.iastate.edu/encyclopedia/corn-growth-stages",
+    "Lizaso, J.I., Ruiz-Ramos, M., Rodríguez, L., et al., 2018. Impact of high temperatures in maize: Phenology and yield components. Field Crops Research 216, 129–140. https://doi.org/10.1016/j.fcr.2017.11.013",
+    "Metzger, M.J., 2018. The Environmental Stratification of Europe [dataset]. University of Edinburgh. https://doi.org/10.7488/ds/2356.",
+    "Minoli, S., Jägermeyr, J., Asseng, S., Urfels, A., Müller, C., 2022. Global crop yields can be lifted by timely adaptation of growing periods to climate change. Nature Communications 13, 7079. https://doi.org/10.1038/s41467-022-34411-5",
+    "Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., et al., 2021. ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. Earth System Science Data 13, 4349-4383. https://doi.org/10.5194/essd-13-4349-2021",
+    "Ou, J., Chen, F., Zhang, M., et al., 2025. A continuous learning framework based on physics-guided deep learning for crop phenology simulation. Agricultural and Forest Meteorology 368, 110562. https://doi.org/10.1016/j.agrformet.2025.110562",
+    "Parent, B., Leclere, M., Lacube, S., Semenov, M. A., Welcker, C., Martre, P., & Tardieu, F. (2018). Maize yields over Europe may increase in spite of climate change, with an appropriate use of the genetic variability of flowering time. Proceedings of the National Academy of Sciences, 115(42), 10642–10647. https://doi.org/10.1073/pnas.1720716115",
+    "Ploton, P., Mortier, F., Réjou-Méchain, M., et al., 2020. Spatial validation reveals poor predictive performance of large-scale ecological mapping models. Nature Communications 11, 4540. https://doi.org/10.1038/s41467-020-18321-y",
+    "Reichstein, M., Camps-Valls, G., Stevens, B., et al., 2019. Deep learning and process understanding for data-driven Earth system science. Nature 566, 195-204. https://doi.org/10.1038/s41586-019-0912-1",
+    "Roberts, D.R., Bahn, V., Ciuti, S., et al., 2017. Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography 40, 913-929. https://doi.org/10.1111/ecog.02881",
+    "Thrasher, B., Wang, W., Michaelis, A., Melton, F., Lee, T., Nemani, R., 2022. NASA Global Daily Downscaled Projections, CMIP6. Scientific Data 9, 262. https://doi.org/10.1038/s41597-022-01393-4",
+    "Wallach, D., Palosuo, T., Thorburn, P., et al., 2021. How well do crop modeling groups predict wheat phenology, given calibration data from the target population?. European Journal of Agronomy 124, 126195. https://doi.org/10.1016/j.eja.2020.126195",
+    "Wang, N., Wang, J., Wang, E., Yu, Q., Shi, Y., He, D., 2015. Increased uncertainty in simulated maize phenology with more frequent supra-optimal temperature under climate warming. European Journal of Agronomy 71, 19-33. https://doi.org/10.1016/j.eja.2015.08.005",
+    "Willmott, C.J., Ackleson, S.G., Davis, R.E., Feddema, J.J., Klink, K.M., Legates, D.R., O'Donnell, J., Rowe, C.M., 1985. Statistics for the evaluation and comparison of models. Journal of Geophysical Research 90(C5), 8995–9005. https://doi.org/10.1029/JC090iC05p08995",
+    "Yao, L., Chen, B., Wu, D., He, L., Srivastava, A. K., Li, L., & Zhao, G. (2026). European maize phenology and hot-day exposure reproducibility package (Version 2026-11-20) [Data set and software]. Confidential review archive. maize_phenology_earths_future_review_20261120.zip"
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Calibration and test separation. Each outer split retains a fitted linear model and learns its residual correction using calibration groups only. Independent internal groups select optimization duration before final source-data fitting; all test observations remain excluded.",
+      "headers": [
+        "Design",
+        "Folds / cutoff",
+        "Calibration restriction",
+        "Test interpretation"
+      ],
+      "rows": [
+        [
+          "Random",
+          "five folds",
+          "Whole location–years and connected trial groups kept together",
+          "New sequences within the sampled network"
+        ],
+        [
+          "Spatial",
+          "five folds",
+          "50-km target blocks; all target years and a 25-km calibration exclusion buffer withheld",
+          "New locations beyond nearby calibration cells"
+        ],
+        [
+          "Temporal",
+          "2011 cutoff",
+          "Planting years, observation dates and fitting weather before 1 January 2011",
+          "Planting years from 2011 onward; historical local records allowed"
+        ]
+      ],
+      "after_section": "2.6. Validation designs",
+      "column_widths_cm": [
+        2.0,
+        2.5,
+        6.5,
+        5.0
+      ]
+    }
+  ],
+  "include_metric_equations": true,
+  "figure_stems": [
+    "fig1",
+    "fig2",
+    "fig3",
+    "fig4",
+    "fig5",
+    "fig6",
+    "fig7"
+  ],
+  "equation_key": "Here, N is the number of scored records and eᵢ is signed temporal error (d). For a dated occurrence, eᵢ is simulated arrival minus the observed day after sowing. For a growth stage assessment, eᵢ is the nearest day in its simulated stage interval minus the assessment day (Eq. S7); compatible assessments have eᵢ = 0. Here, N and eᵢ are defined in Eq. (1). Bias is in days; positive values indicate later and negative values earlier simulated development. Both metrics use identical records with finite predictions from both models. Here, a < b are interval boundaries in days after sowing; q indexes daily weather intervals [q, q + 1), and H = 367 is the weather horizon. The overlap ωq and exposure count Eτ are in days. Tmax,q is daily maximum temperature (°C), τ = 30 °C is the primary threshold, and 1 is the indicator of threshold exceedance.",
+  "running_title": "Residual correction of a maize hot-day indicator",
+  "thermal_response": "linear",
+  "model_family_count": 2,
+  "metric_equation_section": "2.7.",
+  "main_protocols": [
+    "random",
+    "spatial",
+    "temporal_2011"
+  ],
+  "reference_protocol": "random",
+  "random_validation_role": "Primary validation alongside spatial and temporal validation",
+  "study_extension_release": "iowa_calibration_scale_qc_20261029",
+  "additional_equations": {
+    "3": {
+      "section": "2.8.",
+      "kind": "weather_exposure",
+      "definition": "Here, a < b are interval boundaries in days after sowing; q indexes daily weather intervals [q, q + 1), and H = 367 is the weather horizon. The overlap ωq and exposure count Eτ are in days. Tmax,q is daily maximum temperature (°C), τ = 30 °C is the primary threshold, and 1 is the indicator of threshold exceedance.",
+      "latex": [
+        "\\omega_q(a,b)=\\max[0,\\min(q+1,b)-\\max(q,a)]",
+        "E_{\\tau}(a,b)=\\sum_{q=0}^{H-1}\\omega_q(a,b)\\,\\mathbf{1}(T_{\\max,q}\\geq\\tau)"
+      ]
+    }
+  },
+  "calendar_qc": {
+    "excluded_records": 14,
+    "excluded_R5": 9,
+    "excluded_linked_vegetative": 5,
+    "source_table": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/derived/dwd_c2d2_iowa_qc_20261029/phenology_observations.csv",
+    "all_models_refitted": true,
+    "inherited_parent_memberships": 12
+  },
+  "metric_definition_overrides": {
+    "1": "Here, N is the number of scored records and eᵢ is signed temporal error (d). For a dated occurrence, eᵢ is simulated arrival minus the observed day after sowing. For a growth stage assessment, eᵢ is the nearest day in its simulated stage interval minus the assessment day (Eq. S7); compatible assessments have eᵢ = 0.",
+    "2": "Here, N and eᵢ are defined in Eq. (1). Bias is in days; positive values indicate later and negative values earlier simulated development. Both metrics use identical records with finite predictions from both models."
+  },
+  "methods_detail_location": "Supplementary Sections S1–S6",
+  "focused_results_profile": "Residual correction, held-out exposure gains and historical/future consequences",
+  "equation_definitions": {
+    "1": "Here, N is the number of scored records and eᵢ is signed temporal error (d). For a dated occurrence, eᵢ is simulated arrival minus the observed day after sowing. For a growth stage assessment, eᵢ is the nearest day in its simulated stage interval minus the assessment day (Eq. S7); compatible assessments have eᵢ = 0.",
+    "2": "Here, N and eᵢ are defined in Eq. (1). Bias is in days; positive values indicate later and negative values earlier simulated development. Both metrics use identical records with finite predictions from both models.",
+    "3": "Here, a < b are interval boundaries in days after sowing; q indexes daily weather intervals [q, q + 1), and H = 367 is the weather horizon. The overlap ωq and exposure count Eτ are in days. Tmax,q is daily maximum temperature (°C), τ = 30 °C is the primary threshold, and 1 is the indicator of threshold exceedance."
+  },
+  "scientific_language_revision": "20261030",
+  "stage_figure_promoted": true,
+  "pooled_calibration_only": true,
+  "calibration_design": "Separate overall calibration on the calibration samples of each split",
+  "published_protocols": [
+    "random",
+    "spatial",
+    "temporal_2011"
+  ],
+  "published_families": [
+    "T",
+    "linear_MLP"
+  ],
+  "revision": "earths_future_revision_20261101",
+  "target_journal": "Earth's Future",
+  "key_points": [
+    "Residual correction reduced held-out error in the recorded-window hot-day indicator by about one quarter.",
+    "The reduction in recorded-window indicator error was largest in warmer seasons and varied across regions.",
+    "Phenology correction increased projected mid-century hot-day overlap under both climate pathways."
+  ],
+  "plain_language_summary": "The timing of maize flowering and the milk stage affect how many hot days overlap early grain development. We tested a machine-learning correction to a temperature-based model using European crop records. The correction reduced the average error in estimated hot-day overlap by about one quarter in tests at held-out locations and in later years. With the same sowing dates in past and future climate simulations, the correction increased the projected rise in hot days under both climate pathways. The experiments show how crop calendars affect the estimated exposure. Future predictive accuracy and the effects on crop damage and yield remain open questions.",
+  "corresponding_author_orcid": "https://orcid.org/0009-0003-0619-5849",
+  "two_model_content": {
+    "primary_families": [
+      "T",
+      "linear_MLP"
+    ],
+    "evidence_folder": "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113",
+    "tested_effect": "MLP residual correction versus the same frozen linear base",
+    "primary_exposure_family_size": 2,
+    "regional_gain_family_size_per_design": 10,
+    "validation_designs": [
+      "random",
+      "spatial",
+      "temporal_2011"
+    ],
+    "inference": "conditional on saved fitted models",
+    "results_words": 1021,
+    "abstract_words": 190,
+    "plain_language_words": 102,
+    "ssp585_change": {
+      "linear": 2.246320063394589,
+      "residual": 3.7427044017592968,
+      "correction": 1.4963843383647073,
+      "paired_min": 0.6367376062236998,
+      "paired_max": 2.0532265371838503
+    }
+  },
+  "publication_scope_revision": "two_model_revision_20261113",
+  "model_display_names": {
+    "T": "Linear thermal",
+    "linear_MLP": "Residual ML"
+  },
+  "publication_model_selection": {
+    "complete": true,
+    "published_families": [
+      "T",
+      "linear_MLP"
+    ],
+    "published_protocols": [
+      "random",
+      "spatial",
+      "temporal_2011"
+    ],
+    "no_new_fitting_in_publication_build": true,
+    "original_linear_fits_preserved": true,
+    "residual_fits_release": "linear_mlp_trial_20261113",
+    "completed_cases": 11,
+    "shared_date_support": [
+      {
+        "protocol": "random",
+        "eligible_records": 220281,
+        "common_two": 218901,
+        "T_available": 218901,
+        "linear_MLP_available": 218901
+      },
+      {
+        "protocol": "spatial",
+        "eligible_records": 220281,
+        "common_two": 218728,
+        "T_available": 218728,
+        "linear_MLP_available": 218728
+      },
+      {
+        "protocol": "temporal_2011",
+        "eligible_records": 80323,
+        "common_two": 80273,
+        "T_available": 80273,
+        "linear_MLP_available": 80273
+      }
+    ],
+    "selected_evidence": "two_model_revision_20261113/historical/verification.json"
+  },
+  "ssp_analysis": {
+    "complete": true,
+    "all_sites": 4285,
+    "complete_sites": 4030,
+    "phenology_families": [
+      "T",
+      "linear_MLP"
+    ],
+    "climate_models": 5,
+    "fixed_support_across_models": true,
+    "selected_evidence": "two_model_revision_20261113/climate/verification.json",
+    "future_accuracy_validated": false
+  },
+  "figure_organization": {
+    "main_story": "Residual correction and heat-exposure estimation",
+    "workflow": "fig1",
+    "observations": "fig2",
+    "overall_accuracy": "fig3",
+    "historical_exposure_validation": "fig4",
+    "regional_windows_and_error_gain_attribution": "fig5",
+    "historical_heat_exposure": "fig6",
+    "future_heat_exposure": "fig7",
+    "robustness": "figs1",
+    "endpoint_errors": "figs2",
+    "regional_attribution_support": "figs3",
+    "threshold_scenario_sensitivity": "figs4",
+    "cold_response_diagnostics": "figs5",
+    "primary_exposure_family_size": 2,
+    "regional_gain_family_size_per_design": 10
+  },
+  "revision_evidence": {
+    "1": [
+      "observations/native_criteria_counts.csv",
+      "two_model_revision_20261113/historical/phenology_scores.csv"
+    ],
+    "2": [
+      "two_model_revision_20261113/historical/window_support.csv",
+      "two_model_revision_20261113/historical/phenology_support.csv"
+    ],
+    "3": [
+      "two_model_revision_20261113/historical/exposure_gains.csv",
+      "two_model_revision_20261113/historical/regional_gains.csv",
+      "two_model_revision_20261113/weather_validation/weather_scores.csv",
+      "two_model_revision_20261113/weather_validation/weather_contrasts.csv",
+      "two_model_revision_20261113/weather_validation/temperature_cutoffs.csv",
+      "two_model_revision_20261113/cold_diagnostics/temperature_pulse_summary.csv",
+      "two_model_revision_20261113/cold_diagnostics/temperature_pulse_replay_checks.csv"
+    ],
+    "4": [
+      "two_model_revision_20261113/historical/evaluation_weight_gains.csv",
+      "two_model_revision_20261113/historical/block_gains.csv"
+    ],
+    "5": [
+      "two_model_revision_20261113/historical/attribution_summary.csv",
+      "two_model_revision_20261113/historical/attribution_support.csv"
+    ],
+    "6": [
+      "two_model_revision_20261113/historical/historical_regional_means.csv"
+    ],
+    "7": [
+      "two_model_revision_20261113/climate/site_support.csv",
+      "two_model_revision_20261113/climate/regional_ensemble_responses.csv",
+      "two_model_revision_20261113/yield_sensitivity_20261121/gcm_results.csv",
+      "two_model_revision_20261113/yield_sensitivity_20261121/ensemble_results.csv",
+      "two_model_revision_20261113/yield_sensitivity_20261121/paired_effects.csv",
+      "two_model_revision_20261113/yield_sensitivity_20261121/cell_support.csv",
+      "two_model_revision_20261113/yield_sensitivity_20261121/heat_dose_arrays.npz",
+      "two_model_revision_20261113/yield_sensitivity_20261121/stage_dates.npz",
+      "two_model_revision_20261113/yield_sensitivity_20261121/verification.json"
+    ]
+  }
+}

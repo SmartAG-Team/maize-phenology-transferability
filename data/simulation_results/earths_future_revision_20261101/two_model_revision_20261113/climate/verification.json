@@ -1,0 +1,26 @@
+{
+  "complete": true,
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/linear_mlp_trial_20261113/climate/heat_exposure_arrays.npz": "461116cd026960cdaff58f9439758121d17066f36e6d3dbfe5bc6dfbb8f3ce3d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_ssp_20261030/sites.csv": "06b1b1e4de7857148722206dec3d0211906d012bd4d6cb5e1ffac3db6806bb45",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/linear_mlp_trial_20261113/climate/verification.json": "329bdc55b6e4e7ce0837707cdccc78a64a840bbb05012bfe6daf48d5b622f08e",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_climate.py": "3ee33189710b4c1fb4eb6503e89882c84c8cab866ca0c7076886b045b5f6b7ec",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_config.py": "2b71f1f2d1bbbe5b7672bceefc135accdec9cc8d2afe2372ef3e84fc277de167"
+  },
+  "output_sha256": {
+    "site_support.csv": "58a16bce70e4184015109ca67025583816f23343a649727f88991d69be1508c9",
+    "regional_support.csv": "721087afd3ed5f700140784b5abbd347dae5578a90a16b61fa871378bb189872",
+    "regional_gcm_responses.csv": "9b36baafc593edd563bdc9f8d30651ea453506768d185efd679432228bf1f9e0",
+    "regional_ensemble_responses.csv": "5a556b7a6ef434b20ed5f2bd0ecf2ae5552002012f71edf8fa2f108ab985e39f",
+    "correction_effects.csv": "07911d53170adef148b6f06ffad29c842e2d81e15c3ab1a9d99c477c501d995e",
+    "heat_exposure_arrays.npz": "18b3d2fb54740bf7d62e2c182e99d9ebd84c474366107e0ed3ab08ac82449472",
+    "summary.json": "ca34a6335430628eb91af469e9290ca83adee69cce31f2802baef7aef222da8e"
+  },
+  "tables": {
+    "site_support": "site_support.csv",
+    "regional_support": "regional_support.csv",
+    "regional_gcm_responses": "regional_gcm_responses.csv",
+    "regional_ensemble_responses": "regional_ensemble_responses.csv",
+    "correction_effects": "correction_effects.csv"
+  }
+}

@@ -1,0 +1,9 @@
+outcome,error_policy,method,family,metric,value,low,high,records,weather_cells,protocol,threshold_c
+phenology,common_date,shared_record,residual_MLP,mae_minus_beta_days,-0.5653219729849539,-0.6157490636143866,-0.5121139181551635,92935,2469,spatial,
+phenology,common_date,shared_source,residual_MLP,mae_minus_beta_days,-0.6491826575294888,-0.7432280080827913,-0.5614571020789005,92935,2469,spatial,
+phenology,common_date,shared_record,residual_MLP,mae_minus_beta_days,-0.2230858848162213,-0.2817770246232804,-0.1631649142750201,49085,2117,temporal_2011,
+phenology,common_date,shared_source,residual_MLP,mae_minus_beta_days,0.023192635173243,-0.0735436730868291,0.1304983901962371,49085,2117,temporal_2011,
+exposure,common_recorded_window,shared_record,residual_MLP,mae_minus_beta_days,-0.029246393058853,-0.0490783106077113,-0.0105688264864893,8307,1145,spatial,30.0
+exposure,common_recorded_window,shared_source,residual_MLP,mae_minus_beta_days,-0.142099822620999,-0.2716489103757925,-0.0475821118888065,8307,1145,spatial,30.0
+exposure,common_recorded_window,shared_record,residual_MLP,mae_minus_beta_days,-0.016220953545736,-0.0429418999545406,0.0038668348291035,5841,1017,temporal_2011,30.0
+exposure,common_recorded_window,shared_source,residual_MLP,mae_minus_beta_days,-0.1011132788617481,-0.3204634230901143,0.0480416359156481,5841,1017,temporal_2011,30.0

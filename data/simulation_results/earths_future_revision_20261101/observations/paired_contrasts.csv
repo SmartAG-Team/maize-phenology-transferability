@@ -1,0 +1,1169 @@
+family,baseline,metric,value,low,high,observations,locations,protocol,cohort,native_code,source,native_target
+T,nonlinear_T,mae_days,2.334416656045749,2.2179171049849846,2.4506284961053235,218728,4285,spatial,pooled,,,
+residual_RF,nonlinear_T,mae_days,-0.11324756784839339,-0.11923506915066845,-0.10698289093517466,218728,4285,spatial,pooled,,,
+residual_MLP,nonlinear_T,mae_days,-0.48658410632934274,-0.5222898057603561,-0.4499377808982943,218728,4285,spatial,pooled,,,
+thermal_transformer,nonlinear_T,mae_days,-0.08599508590558894,-0.12447256346893745,-0.04346663567452326,218728,4285,spatial,pooled,,,
+T,nonlinear_T,bias_days,-0.5384447524038405,-0.7625665384239798,-0.3357423564967103,218728,4285,spatial,pooled,,,
+residual_RF,nonlinear_T,bias_days,-0.013190900364214369,-0.027425413985763356,0.0010750019853058058,218728,4285,spatial,pooled,,,
+residual_MLP,nonlinear_T,bias_days,0.12831039456898935,0.045327776179615496,0.21367188358648526,218728,4285,spatial,pooled,,,
+thermal_transformer,nonlinear_T,bias_days,1.1249923743605985,1.0454309070253718,1.207530189948507,218728,4285,spatial,pooled,,,
+T,nonlinear_T,mae_days,2.331119020497147,2.2070393658784835,2.4653797817904715,190405,2232,spatial,native_dated_events,,,
+residual_RF,nonlinear_T,mae_days,-0.09443955165166916,-0.10019190739133382,-0.08841574363585587,190405,2232,spatial,native_dated_events,,,
+residual_MLP,nonlinear_T,mae_days,-0.5122296829458539,-0.5525815733508052,-0.4725366536610021,190405,2232,spatial,native_dated_events,,,
+thermal_transformer,nonlinear_T,mae_days,-0.0615041957363975,-0.1105815579134342,-0.012125274084261695,190405,2232,spatial,native_dated_events,,,
+T,nonlinear_T,bias_days,-0.055050192920823755,-0.28552940539780874,0.19081387860677557,190405,2232,spatial,native_dated_events,,,
+residual_RF,nonlinear_T,bias_days,-0.024885700654474412,-0.03985476202938261,-0.009561140839819947,190405,2232,spatial,native_dated_events,,,
+residual_MLP,nonlinear_T,bias_days,0.03607561460629077,-0.05705339112709337,0.12833250986059452,190405,2232,spatial,native_dated_events,,,
+thermal_transformer,nonlinear_T,bias_days,1.192060263942437,1.101140516620475,1.2835068749684044,190405,2232,spatial,native_dated_events,,,
+T,nonlinear_T,mae_days,2.356585433951745,2.1600966708026585,2.5524968249760738,28323,2225,spatial,assessment_compatibility,,,
+residual_RF,nonlinear_T,mae_days,-0.2396868689089198,-0.2662680827599633,-0.21331270153271892,28323,2225,spatial,assessment_compatibility,,,
+residual_MLP,nonlinear_T,mae_days,-0.314178428411509,-0.3942264814756731,-0.23099266223268927,28323,2225,spatial,assessment_compatibility,,,
+thermal_transformer,nonlinear_T,mae_days,-0.2506382360897112,-0.3200525149692916,-0.18041633496019693,28323,2225,spatial,assessment_compatibility,,,
+T,nonlinear_T,bias_days,-3.788126675164982,-4.051954654846706,-3.527775129899467,28323,2225,spatial,assessment_compatibility,,,
+residual_RF,nonlinear_T,bias_days,0.06542889447626728,0.02140759448769823,0.11035531909396748,28323,2225,spatial,assessment_compatibility,,,
+residual_MLP,nonlinear_T,bias_days,0.7483705322238149,0.621467612360575,0.8735066162840692,28323,2225,spatial,assessment_compatibility,,,
+thermal_transformer,nonlinear_T,bias_days,0.6741198850116609,0.5676419334065758,0.7812393135926888,28323,2225,spatial,assessment_compatibility,,,
+T,nonlinear_T,mae_days,2.3335279575104892,2.2171600900819186,2.449779483271756,218670,4285,spatial,standard_codes_no_promotion,,,
+residual_RF,nonlinear_T,mae_days,-0.1132313906604789,-0.11927644745912587,-0.10696621483255217,218670,4285,spatial,standard_codes_no_promotion,,,
+residual_MLP,nonlinear_T,mae_days,-0.4869206659205194,-0.5227808809214837,-0.45002057508423204,218670,4285,spatial,standard_codes_no_promotion,,,
+thermal_transformer,nonlinear_T,mae_days,-0.08596722412846426,-0.12441007235532905,-0.043385315970044636,218670,4285,spatial,standard_codes_no_promotion,,,
+T,nonlinear_T,bias_days,-0.5363856563375348,-0.760928354386458,-0.333908071327119,218670,4285,spatial,standard_codes_no_promotion,,,
+residual_RF,nonlinear_T,bias_days,-0.013311912592243598,-0.027527970378086363,0.0009767480710479654,218670,4285,spatial,standard_codes_no_promotion,,,
+residual_MLP,nonlinear_T,bias_days,0.12792996598428324,0.04503585647933291,0.21338613683312457,218670,4285,spatial,standard_codes_no_promotion,,,
+thermal_transformer,nonlinear_T,bias_days,1.1250557696339023,1.0456047102654475,1.2078095371024586,218670,4285,spatial,standard_codes_no_promotion,,,
+T,nonlinear_T,mae_days,5.694512634946589,5.347108271553109,6.056176206429753,45087,2718,spatial,morphology_anchors,,,
+residual_RF,nonlinear_T,mae_days,-0.18380308502591605,-0.19748385722965342,-0.1698014459911532,45087,2718,spatial,morphology_anchors,,,
+residual_MLP,nonlinear_T,mae_days,-0.7568161735849408,-0.8416038720629975,-0.6687653423189831,45087,2718,spatial,morphology_anchors,,,
+thermal_transformer,nonlinear_T,mae_days,-0.013980975954727273,-0.1281133408238256,0.0935026374172619,45087,2718,spatial,morphology_anchors,,,
+T,nonlinear_T,bias_days,-1.2617066666352672,-1.7765747870846673,-0.7306167555934798,45087,2718,spatial,morphology_anchors,,,
+residual_RF,nonlinear_T,bias_days,0.049672732090378105,0.023919446304720107,0.0760763840128197,45087,2718,spatial,morphology_anchors,,,
+residual_MLP,nonlinear_T,bias_days,0.19039214567173915,0.010789934578272074,0.3668405782154613,45087,2718,spatial,morphology_anchors,,,
+thermal_transformer,nonlinear_T,bias_days,2.49334528147586,2.319562260010147,2.6706781558508186,45087,2718,spatial,morphology_anchors,,,
+T,nonlinear_T,mae_days,5.7108073076898025,5.340590716143832,6.108708785037136,42282,1719,spatial,dated_kernel_anchors,,,
+residual_RF,nonlinear_T,mae_days,-0.16883045025055227,-0.18269997169337143,-0.15525125303740636,42282,1719,spatial,dated_kernel_anchors,,,
+residual_MLP,nonlinear_T,mae_days,-0.7498536712370771,-0.847229460480336,-0.6561688757837509,42282,1719,spatial,dated_kernel_anchors,,,
+thermal_transformer,nonlinear_T,mae_days,0.025077484204479188,-0.09459373534264955,0.1447178120873951,42282,1719,spatial,dated_kernel_anchors,,,
+T,nonlinear_T,bias_days,-0.8079604312208708,-1.3630137229713097,-0.24545360204760858,42282,1719,spatial,dated_kernel_anchors,,,
+residual_RF,nonlinear_T,bias_days,0.03327450350483791,0.007817647042377805,0.05790734398353047,42282,1719,spatial,dated_kernel_anchors,,,
+residual_MLP,nonlinear_T,bias_days,0.15685544537931792,-0.027150557041581466,0.33376248012831555,42282,1719,spatial,dated_kernel_anchors,,,
+thermal_transformer,nonlinear_T,bias_days,2.569879094020944,2.380877066421371,2.755253137548927,42282,1719,spatial,dated_kernel_anchors,,,
+T,nonlinear_T,mae_days,5.448890049232306,4.872697743038383,6.068576085807462,2805,1071,spatial,assessed_morphology_anchors,,,
+residual_RF,nonlinear_T,mae_days,-0.40949753906225483,-0.4909488073041564,-0.3283209189881685,2805,1071,spatial,assessed_morphology_anchors,,,
+residual_MLP,nonlinear_T,mae_days,-0.8617675191365887,-1.1210948842264046,-0.6294123470483836,2805,1071,spatial,assessed_morphology_anchors,,,
+thermal_transformer,nonlinear_T,mae_days,-0.6027402673813111,-0.8082364634772156,-0.4019910057020352,2805,1071,spatial,assessed_morphology_anchors,,,
+T,nonlinear_T,bias_days,-8.10138521415452,-8.743036747727466,-7.402857165681008,2805,1071,spatial,assessed_morphology_anchors,,,
+residual_RF,nonlinear_T,bias_days,0.29685629752845727,0.20925051603962316,0.3875502576752632,2805,1071,spatial,assessed_morphology_anchors,,,
+residual_MLP,nonlinear_T,bias_days,0.6959175509352522,0.4008552275750548,0.9714209786311113,2805,1071,spatial,assessed_morphology_anchors,,,
+thermal_transformer,nonlinear_T,bias_days,1.3396901434968074,1.1112620172620633,1.575766029967383,2805,1071,spatial,assessed_morphology_anchors,,,
+T,nonlinear_T,mae_days,6.428978775759212,5.755833566811445,7.077812600298665,2440,1019,spatial,assessed_nonterminal_morphology_anchors,,,
+residual_RF,nonlinear_T,mae_days,-0.4749812552094442,-0.5685609732413853,-0.3879794553103706,2440,1019,spatial,assessed_nonterminal_morphology_anchors,,,
+residual_MLP,nonlinear_T,mae_days,-1.2016976600787679,-1.4267523372222939,-0.9935712390496573,2440,1019,spatial,assessed_nonterminal_morphology_anchors,,,
+thermal_transformer,nonlinear_T,mae_days,-0.8605647427136781,-1.085056138690351,-0.6586272076095485,2440,1019,spatial,assessed_nonterminal_morphology_anchors,,,
+T,nonlinear_T,bias_days,-9.14828438563425,-9.813282646002218,-8.515987555431476,2440,1019,spatial,assessed_nonterminal_morphology_anchors,,,
+residual_RF,nonlinear_T,bias_days,0.3370361675925836,0.2326516418362375,0.4391960603579014,2440,1019,spatial,assessed_nonterminal_morphology_anchors,,,
+residual_MLP,nonlinear_T,bias_days,0.5890017749833278,0.3129364545158924,0.850115566001732,2440,1019,spatial,assessed_nonterminal_morphology_anchors,,,
+thermal_transformer,nonlinear_T,bias_days,1.3724341517589131,1.1211235876070125,1.624578124405038,2440,1019,spatial,assessed_nonterminal_morphology_anchors,,,
+T,nonlinear_T,mae_days,2.3497555765455305,2.1495990315677385,2.543885386729042,28265,2225,spatial,assessed_standard_codes_no_promotion,,,
+residual_RF,nonlinear_T,mae_days,-0.23982116976794068,-0.2665411721525083,-0.21344407464346488,28265,2225,spatial,assessed_standard_codes_no_promotion,,,
+residual_MLP,nonlinear_T,mae_days,-0.3164284180270535,-0.39663263953886807,-0.23377337602814843,28265,2225,spatial,assessed_standard_codes_no_promotion,,,
+thermal_transformer,nonlinear_T,mae_days,-0.25076053461816783,-0.3200031306311133,-0.18049881459016978,28265,2225,spatial,assessed_standard_codes_no_promotion,,,
+T,nonlinear_T,bias_days,-3.7788650093132596,-4.041869311474961,-3.518338475087075,28265,2225,spatial,assessed_standard_codes_no_promotion,,,
+residual_RF,nonlinear_T,bias_days,0.06465402110629014,0.02050777948446583,0.10998836040434269,28265,2225,spatial,assessed_standard_codes_no_promotion,,,
+residual_MLP,nonlinear_T,bias_days,0.7466997439473704,0.6199697368191117,0.8721254989089203,28265,2225,spatial,assessed_standard_codes_no_promotion,,,
+thermal_transformer,nonlinear_T,bias_days,0.6736851438133986,0.5676556459498787,0.781545943427244,28265,2225,spatial,assessed_standard_codes_no_promotion,,,
+T,nonlinear_T,mae_days,5.684963357859645,2.892204333168845,8.603319530827655,58,48,spatial,assessed_nonstandard_codes,,,
+residual_RF,nonlinear_T,mae_days,-0.1742383554568057,-0.6665871895394695,0.19498456305346606,58,48,spatial,assessed_nonstandard_codes,,,
+residual_MLP,nonlinear_T,mae_days,0.7823035799223801,-0.5661614481973466,2.005472233972613,58,48,spatial,assessed_nonstandard_codes,,,
+thermal_transformer,nonlinear_T,mae_days,-0.1910387894202923,-1.5309930071804694,0.9671774598987185,58,48,spatial,assessed_nonstandard_codes,,,
+T,nonlinear_T,bias_days,-8.301591938939588,-10.793038245105238,-5.979659708764486,58,48,spatial,assessed_nonstandard_codes,,,
+residual_RF,nonlinear_T,bias_days,0.44304606348325654,0.03840725128541575,0.939976577099242,58,48,spatial,assessed_nonstandard_codes,,,
+residual_MLP,nonlinear_T,bias_days,1.5625917500463025,0.24405572241002862,2.9857851527587704,58,48,spatial,assessed_nonstandard_codes,,,
+thermal_transformer,nonlinear_T,bias_days,0.8859812637855267,-0.47554500283778084,2.2744899770570166,58,48,spatial,assessed_nonstandard_codes,,,
+T,nonlinear_T,mae_days,0.9408393931645219,0.5672607048386865,1.3302539462698644,186,136,spatial,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+residual_RF,nonlinear_T,mae_days,0.040583834828336406,-0.16372154599015562,0.2478448624833472,186,136,spatial,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+residual_MLP,nonlinear_T,mae_days,0.2639436080891599,-0.22218854662348006,0.7204414056803271,186,136,spatial,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+thermal_transformer,nonlinear_T,mae_days,0.05102553931615686,-0.20036835512587595,0.3288267500597731,186,136,spatial,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+T,nonlinear_T,bias_days,-1.3250248867978331,-1.6795260789719761,-0.9968854057297264,186,136,spatial,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+residual_RF,nonlinear_T,bias_days,-0.5501543058420068,-0.7185000349406959,-0.3953021085229365,186,136,spatial,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+residual_MLP,nonlinear_T,bias_days,-1.3299824217314362,-1.6768216029533107,-0.983101820853041,186,136,spatial,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.1799931885093771,-0.44774401152263515,0.06819547697128414,186,136,spatial,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+T,nonlinear_T,mae_days,1.143608586034309,0.8920322082500759,1.4095486864358924,389,252,spatial,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+residual_RF,nonlinear_T,mae_days,0.16553631638699232,0.04434946576121457,0.28458410211032037,389,252,spatial,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+residual_MLP,nonlinear_T,mae_days,0.8173110295077523,0.5661837493884584,1.0867032980321303,389,252,spatial,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+thermal_transformer,nonlinear_T,mae_days,0.02771563517710237,-0.1591518019108728,0.19962855192938214,389,252,spatial,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+T,nonlinear_T,bias_days,-1.1750857517467979,-1.432157614476251,-0.8961459208046869,389,252,spatial,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+residual_RF,nonlinear_T,bias_days,-0.5345113511567169,-0.6357398842379771,-0.4226336942978491,389,252,spatial,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+residual_MLP,nonlinear_T,bias_days,-1.3451408616681333,-1.5810388900866152,-1.0987495545801902,389,252,spatial,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+thermal_transformer,nonlinear_T,bias_days,0.1422349407617721,-0.02960637985149477,0.3175494416529838,389,252,spatial,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+T,nonlinear_T,mae_days,0.6956496959931183,0.5268321754844575,0.8664241453012966,919,546,spatial,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+residual_RF,nonlinear_T,mae_days,-0.12536524642662672,-0.20200820309039122,-0.051553329776146996,919,546,spatial,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+residual_MLP,nonlinear_T,mae_days,-0.201084562951255,-0.3104490756168707,-0.08965412516903329,919,546,spatial,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+thermal_transformer,nonlinear_T,mae_days,0.3056617597760521,0.19559713406706744,0.4197573246782299,919,546,spatial,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+T,nonlinear_T,bias_days,-1.0584046080530143,-1.2306014558441276,-0.8815064739411638,919,546,spatial,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+residual_RF,nonlinear_T,bias_days,-0.31416042635206387,-0.39354157109062277,-0.23601352125830397,919,546,spatial,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+residual_MLP,nonlinear_T,bias_days,-0.6650492597586183,-0.7795660245510363,-0.5539387670201407,919,546,spatial,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+thermal_transformer,nonlinear_T,bias_days,0.14981225110241844,0.028587251594168327,0.26412744343323863,919,546,spatial,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+T,nonlinear_T,mae_days,0.8949173496285242,0.7252781824541799,1.0821136697111138,1863,917,spatial,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+residual_RF,nonlinear_T,mae_days,-0.21570741020913803,-0.27210574465428106,-0.16821003264707612,1863,917,spatial,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+residual_MLP,nonlinear_T,mae_days,-0.2897675161520384,-0.400803952971003,-0.17431343399915272,1863,917,spatial,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+thermal_transformer,nonlinear_T,mae_days,0.14583553041876865,0.04093932629306655,0.2517369595910436,1863,917,spatial,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+T,nonlinear_T,bias_days,-0.8712852017827016,-1.0854287989873603,-0.6686621276087904,1863,917,spatial,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+residual_RF,nonlinear_T,bias_days,-0.27354808000675207,-0.3399579209547268,-0.20755497655372246,1863,917,spatial,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+residual_MLP,nonlinear_T,bias_days,-0.499003166673776,-0.6380391120817734,-0.3706434711727554,1863,917,spatial,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+thermal_transformer,nonlinear_T,bias_days,0.16588402511097064,0.06078937462527643,0.27418873196268834,1863,917,spatial,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+T,nonlinear_T,mae_days,0.8678583570681493,0.6717722413604056,1.0677406291991007,1887,915,spatial,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+residual_RF,nonlinear_T,mae_days,-0.1931671230321728,-0.24232745290068183,-0.1491543451441275,1887,915,spatial,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+residual_MLP,nonlinear_T,mae_days,-0.2701202760503352,-0.37099671920022553,-0.17326762508338317,1887,915,spatial,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+thermal_transformer,nonlinear_T,mae_days,0.05127829625989371,-0.05465067747419987,0.15943431438084682,1887,915,spatial,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+T,nonlinear_T,bias_days,-0.7952028950750354,-1.0104949033856208,-0.592726743368832,1887,915,spatial,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+residual_RF,nonlinear_T,bias_days,-0.12151849323542002,-0.17820555546488506,-0.06346690468792725,1887,915,spatial,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+residual_MLP,nonlinear_T,bias_days,-0.24710359254967426,-0.36257253867170663,-0.12202085383657627,1887,915,spatial,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+thermal_transformer,nonlinear_T,bias_days,0.2490686523769037,0.12956285581170568,0.37615712440814314,1887,915,spatial,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+T,nonlinear_T,mae_days,1.202602048087181,1.011306159184456,1.4041745850948546,2342,1091,spatial,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+residual_RF,nonlinear_T,mae_days,-0.15069322595886347,-0.19218955310235875,-0.10744351970689708,2342,1091,spatial,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+residual_MLP,nonlinear_T,mae_days,-0.33438226405012617,-0.43594179978755,-0.23597541187460727,2342,1091,spatial,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+thermal_transformer,nonlinear_T,mae_days,0.03930081229857356,-0.058518563216065494,0.13845822359648763,2342,1091,spatial,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+T,nonlinear_T,bias_days,-1.1669805972215765,-1.4151564180185001,-0.924629121579383,2342,1091,spatial,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+residual_RF,nonlinear_T,bias_days,-0.00929454608046819,-0.06499196942524556,0.0473001956397133,2342,1091,spatial,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+residual_MLP,nonlinear_T,bias_days,0.13317585480101185,0.006052001026784412,0.270774128344603,2342,1091,spatial,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+thermal_transformer,nonlinear_T,bias_days,0.05995833456363564,-0.0649829929696031,0.18278349411944247,2342,1091,spatial,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+T,nonlinear_T,mae_days,1.0974815245278047,0.8842593829490609,1.3181447019454153,2118,1025,spatial,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+residual_RF,nonlinear_T,mae_days,-0.20373922439321848,-0.25414553974974813,-0.16094247683329718,2118,1025,spatial,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+residual_MLP,nonlinear_T,mae_days,-0.2391528948170605,-0.36817558988330856,-0.11388469018605628,2118,1025,spatial,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.15987876499453393,-0.27738796241429264,-0.05246383307115035,2118,1025,spatial,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+T,nonlinear_T,bias_days,-1.7929950471865443,-2.048110291771412,-1.5623838182086194,2118,1025,spatial,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+residual_RF,nonlinear_T,bias_days,-0.010971138977970803,-0.06759035529806083,0.04161846692906413,2118,1025,spatial,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+residual_MLP,nonlinear_T,bias_days,0.30090344728896706,0.130410143300744,0.4474808075838914,2118,1025,spatial,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.07426048923596895,-0.20988047193686957,0.05562163974969091,2118,1025,spatial,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+T,nonlinear_T,mae_days,0.7763552786114221,0.5509334278758786,1.0116404621166286,2495,1144,spatial,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+residual_RF,nonlinear_T,mae_days,-0.16325452769098245,-0.20510420625254164,-0.12307178068940945,2495,1144,spatial,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+residual_MLP,nonlinear_T,mae_days,-0.23073119964293823,-0.3506343223412543,-0.11360875720669018,2495,1144,spatial,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.3252152513645455,-0.43432349726686753,-0.19903932917218287,2495,1144,spatial,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+T,nonlinear_T,bias_days,-2.2948529352405984,-2.531013733184412,-2.034627440659385,2495,1144,spatial,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+residual_RF,nonlinear_T,bias_days,0.02161233696159916,-0.02926618050212721,0.07062478253179018,2495,1144,spatial,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+residual_MLP,nonlinear_T,bias_days,0.6360722100328586,0.49301786182081325,0.7769971386144098,2495,1144,spatial,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+thermal_transformer,nonlinear_T,bias_days,0.06895920289064457,-0.06540141771139582,0.2123055761458505,2495,1144,spatial,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+T,nonlinear_T,mae_days,0.6243871342624375,0.2929044938136198,0.9697369212548093,1515,791,spatial,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+residual_RF,nonlinear_T,mae_days,-0.17255871205537548,-0.2246009650617982,-0.11613373183856945,1515,791,spatial,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+residual_MLP,nonlinear_T,mae_days,-0.12640416362498066,-0.2916801961878124,0.051762798553193705,1515,791,spatial,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.32777366008695596,-0.4971519532771905,-0.13863878412466174,1515,791,spatial,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+T,nonlinear_T,bias_days,-2.701086366609378,-3.049415477619746,-2.328378439839356,1515,791,spatial,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+residual_RF,nonlinear_T,bias_days,0.026737960951384553,-0.03579776471908486,0.09091203397816505,1515,791,spatial,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+residual_MLP,nonlinear_T,bias_days,1.2172168366586416,1.0239628242017602,1.4039794829176633,1515,791,spatial,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+thermal_transformer,nonlinear_T,bias_days,0.5059079840631768,0.31810365807518026,0.7163602538936946,1515,791,spatial,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+T,nonlinear_T,mae_days,0.7831971977696274,0.4348306681190193,1.151050207385037,1980,954,spatial,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+residual_RF,nonlinear_T,mae_days,-0.23808697592333253,-0.29955590907864116,-0.18150979168777828,1980,954,spatial,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+residual_MLP,nonlinear_T,mae_days,0.37574701116542625,0.11956801472634641,0.6266272964577261,1980,954,spatial,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.11749155545475506,-0.3425800899782765,0.10510330585592727,1980,954,spatial,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+T,nonlinear_T,bias_days,-3.731537948955189,-4.10297932960645,-3.3273783318504586,1980,954,spatial,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+residual_RF,nonlinear_T,bias_days,0.07957319334074958,0.005508200942434967,0.1502562064643534,1980,954,spatial,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+residual_MLP,nonlinear_T,bias_days,2.3512898502927837,2.1179942069068076,2.582236013984278,1980,954,spatial,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+thermal_transformer,nonlinear_T,bias_days,1.1046287854512533,0.8761517681862394,1.327991416979283,1980,954,spatial,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+T,nonlinear_T,mae_days,-1.1030506134033202,-1.4880161854415188,-0.707337706079567,1320,728,spatial,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+residual_RF,nonlinear_T,mae_days,0.0024539559663094,-0.06268343393243776,0.06926084017407502,1320,728,spatial,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+residual_MLP,nonlinear_T,mae_days,3.1963337580362956,2.940920450325013,3.446656642460083,1320,728,spatial,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+thermal_transformer,nonlinear_T,mae_days,1.4514141978639545,1.1340585027012655,1.7750000916601896,1320,728,spatial,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+T,nonlinear_T,bias_days,-2.5792272134260696,-2.9971579747995167,-2.1550988510622937,1320,728,spatial,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+residual_RF,nonlinear_T,bias_days,0.09979795126637696,0.03198615074234062,0.16501872038087553,1320,728,spatial,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+residual_MLP,nonlinear_T,bias_days,3.2026569482051963,2.93998862147183,3.4650714588929636,1320,728,spatial,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+thermal_transformer,nonlinear_T,bias_days,1.6650080507451839,1.36932497081357,1.9826987200264512,1320,728,spatial,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+T,nonlinear_T,mae_days,-0.43708038330078125,-1.4485549926757812,1.5858688354492188,3,2,spatial,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+residual_RF,nonlinear_T,mae_days,0.03313389928311494,0.0,0.049700848924672414,3,2,spatial,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+residual_MLP,nonlinear_T,mae_days,4.37356694539388,0.93402099609375,6.093339920043945,3,2,spatial,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+thermal_transformer,nonlinear_T,mae_days,5.012467702229817,0.0,7.518701553344727,3,2,spatial,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+T,nonlinear_T,bias_days,-1.4943262736002605,-1.5858688354492188,-1.4485549926757812,3,2,spatial,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+residual_RF,nonlinear_T,bias_days,0.03313389928311494,0.0,0.049700848924672414,3,2,spatial,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+residual_MLP,nonlinear_T,bias_days,3.7508862813313804,-0.93402099609375,6.093339920043945,3,2,spatial,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+thermal_transformer,nonlinear_T,bias_days,5.012467702229817,0.0,7.518701553344727,3,2,spatial,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+T,nonlinear_T,mae_days,-6.324333190917969,-8.64072036743164,-3.8007774353027344,4,3,spatial,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+residual_RF,nonlinear_T,mae_days,0.47955125338873117,-0.6486412190979536,1.472242148203172,4,3,spatial,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+residual_MLP,nonlinear_T,mae_days,4.61785888671875,0.4410209655761719,7.6988983154296875,4,3,spatial,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.054711341857910156,-1.49200439453125,1.2131614685058594,4,3,spatial,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+T,nonlinear_T,bias_days,-6.324333190917969,-8.64072036743164,-3.8007774353027344,4,3,spatial,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+residual_RF,nonlinear_T,bias_days,0.47955125338873117,-0.6486412190979536,1.472242148203172,4,3,spatial,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+residual_MLP,nonlinear_T,bias_days,4.61785888671875,0.4410209655761719,7.6988983154296875,4,3,spatial,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.054711341857910156,-1.49200439453125,1.2131614685058594,4,3,spatial,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+T,nonlinear_T,mae_days,0.3890666961669922,-0.08478546142578125,1.277008056640625,4,3,spatial,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+residual_RF,nonlinear_T,mae_days,0.7005155116579598,-0.029880307712808474,1.4159711771723238,4,3,spatial,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+residual_MLP,nonlinear_T,mae_days,2.7096242904663086,0.12123870849609375,5.125385284423828,4,3,spatial,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+thermal_transformer,nonlinear_T,mae_days,1.0484428405761719,-0.08478546142578125,2.1392784118652344,4,3,spatial,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+T,nonlinear_T,bias_days,-0.2494373321533203,-1.277008056640625,0.1820220947265625,4,3,spatial,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+residual_RF,nonlinear_T,bias_days,0.7005155116579598,-0.029880307712808474,1.4159711771723238,4,3,spatial,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+residual_MLP,nonlinear_T,bias_days,2.7096242904663086,0.12123870849609375,5.125385284423828,4,3,spatial,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+thermal_transformer,nonlinear_T,bias_days,1.0484428405761719,-0.08478546142578125,2.1392784118652344,4,3,spatial,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+T,nonlinear_T,mae_days,-6.9083251953125,-6.9083251953125,-6.9083251953125,1,1,spatial,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+residual_RF,nonlinear_T,mae_days,0.5630962128117432,0.5630962128117432,0.5630962128117432,1,1,spatial,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+residual_MLP,nonlinear_T,mae_days,4.1670074462890625,4.1670074462890625,4.1670074462890625,1,1,spatial,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+thermal_transformer,nonlinear_T,mae_days,0.9189491271972656,0.9189491271972656,0.9189491271972656,1,1,spatial,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+T,nonlinear_T,bias_days,-6.9083251953125,-6.9083251953125,-6.9083251953125,1,1,spatial,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+residual_RF,nonlinear_T,bias_days,0.5630962128117432,0.5630962128117432,0.5630962128117432,1,1,spatial,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+residual_MLP,nonlinear_T,bias_days,4.1670074462890625,4.1670074462890625,4.1670074462890625,1,1,spatial,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+thermal_transformer,nonlinear_T,bias_days,0.9189491271972656,0.9189491271972656,0.9189491271972656,1,1,spatial,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+T,nonlinear_T,mae_days,5.9336395263671875,5.9336395263671875,5.9336395263671875,1,1,spatial,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+residual_RF,nonlinear_T,mae_days,0.05258209096908928,0.05258209096908928,0.05258209096908928,1,1,spatial,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+residual_MLP,nonlinear_T,mae_days,5.780540466308594,5.780540466308594,5.780540466308594,1,1,spatial,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+thermal_transformer,nonlinear_T,mae_days,3.5010452270507812,3.5010452270507812,3.5010452270507812,1,1,spatial,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+T,nonlinear_T,bias_days,5.9336395263671875,5.9336395263671875,5.9336395263671875,1,1,spatial,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+residual_RF,nonlinear_T,bias_days,0.05258209096908928,0.05258209096908928,0.05258209096908928,1,1,spatial,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+residual_MLP,nonlinear_T,bias_days,5.780540466308594,5.780540466308594,5.780540466308594,1,1,spatial,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+thermal_transformer,nonlinear_T,bias_days,3.5010452270507812,3.5010452270507812,3.5010452270507812,1,1,spatial,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+T,nonlinear_T,mae_days,2.8549880981445312,-2.2319183349609375,7.71917724609375,3,3,spatial,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+residual_RF,nonlinear_T,mae_days,0.07208494977292901,-0.05045135902804532,0.26670620834683234,3,3,spatial,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+residual_MLP,nonlinear_T,mae_days,0.8543039957682291,-1.1022109985351562,3.6651229858398438,3,3,spatial,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+thermal_transformer,nonlinear_T,mae_days,0.813568115234375,0.25951385498046875,1.0968399047851562,3,3,spatial,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+T,nonlinear_T,bias_days,-4.342933654785156,-7.71917724609375,-2.2319183349609375,3,3,spatial,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+residual_RF,nonlinear_T,bias_days,0.10571918912495921,0.0,0.26670620834683234,3,3,spatial,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+residual_MLP,nonlinear_T,bias_days,1.589111328125,0.0,3.6651229858398438,3,3,spatial,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.090667724609375,-1.0968399047851562,1.0843505859375,3,3,spatial,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+T,nonlinear_T,mae_days,-7.3144989013671875,-7.3144989013671875,-7.3144989013671875,1,1,spatial,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+residual_RF,nonlinear_T,mae_days,-0.8244163496710541,-0.8244163496710541,-0.8244163496710541,1,1,spatial,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+residual_MLP,nonlinear_T,mae_days,0.10795974731445312,0.10795974731445312,0.10795974731445312,1,1,spatial,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+thermal_transformer,nonlinear_T,mae_days,-4.9387054443359375,-4.9387054443359375,-4.9387054443359375,1,1,spatial,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+T,nonlinear_T,bias_days,-7.3144989013671875,-7.3144989013671875,-7.3144989013671875,1,1,spatial,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+residual_RF,nonlinear_T,bias_days,-0.8244163496710541,-0.8244163496710541,-0.8244163496710541,1,1,spatial,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+residual_MLP,nonlinear_T,bias_days,0.10795974731445312,0.10795974731445312,0.10795974731445312,1,1,spatial,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+thermal_transformer,nonlinear_T,bias_days,-4.9387054443359375,-4.9387054443359375,-4.9387054443359375,1,1,spatial,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+T,nonlinear_T,mae_days,12.754051208496094,12.754051208496094,12.754051208496094,2,1,spatial,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+residual_RF,nonlinear_T,mae_days,0.6743934457669809,0.6743934457669809,0.6743934457669809,2,1,spatial,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+residual_MLP,nonlinear_T,mae_days,4.462467193603516,4.462467193603516,4.462467193603516,2,1,spatial,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+thermal_transformer,nonlinear_T,mae_days,6.653327941894531,6.653327941894531,6.653327941894531,2,1,spatial,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+T,nonlinear_T,bias_days,-12.754051208496094,-12.754051208496094,-12.754051208496094,2,1,spatial,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+residual_RF,nonlinear_T,bias_days,-0.6743934457669809,-0.6743934457669809,-0.6743934457669809,2,1,spatial,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+residual_MLP,nonlinear_T,bias_days,-4.462467193603516,-4.462467193603516,-4.462467193603516,2,1,spatial,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+thermal_transformer,nonlinear_T,bias_days,-6.653327941894531,-6.653327941894531,-6.653327941894531,2,1,spatial,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+T,nonlinear_T,mae_days,2.368345472547743,1.5631658695945658,3.194449398463423,171,133,spatial,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+residual_RF,nonlinear_T,mae_days,-0.00595828777634649,-0.14807300839262072,0.13290883388698357,171,133,spatial,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+residual_MLP,nonlinear_T,mae_days,-0.7450296725446021,-1.0911191815453272,-0.3981665193866658,171,133,spatial,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.1917139354505037,-0.6303963492171466,0.23856022889076056,171,133,spatial,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+T,nonlinear_T,bias_days,-2.683742478577017,-3.445659543918225,-1.8801130143961158,171,133,spatial,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+residual_RF,nonlinear_T,bias_days,-0.030176477865621044,-0.18777881025783386,0.12796952360407404,171,133,spatial,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+residual_MLP,nonlinear_T,bias_days,0.826019287109375,0.44353774554118874,1.1790802752680893,171,133,spatial,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+thermal_transformer,nonlinear_T,bias_days,0.21175015321251942,-0.2219035529701931,0.6566641337459208,171,133,spatial,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+T,nonlinear_T,mae_days,2.9746251534559054,2.3562291826764823,3.5838831760953194,334,234,spatial,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+residual_RF,nonlinear_T,mae_days,-0.1006176885339938,-0.25559243052474345,0.05412424832854433,334,234,spatial,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+residual_MLP,nonlinear_T,mae_days,-0.9713824837507602,-1.3659755580524708,-0.5800629467838208,334,234,spatial,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.34011829399063204,-0.7148239316855411,-0.002141551695008288,334,234,spatial,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+T,nonlinear_T,bias_days,-3.212801128090499,-3.7936916330772656,-2.614237766697227,334,234,spatial,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+residual_RF,nonlinear_T,bias_days,-0.04640936269940804,-0.20432147232043366,0.1258195965492758,334,234,spatial,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+residual_MLP,nonlinear_T,bias_days,0.8126996777014818,0.40232669202901006,1.2175252375594519,334,234,spatial,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+thermal_transformer,nonlinear_T,bias_days,0.1167290167894192,-0.23346577951177888,0.5008196892633706,334,234,spatial,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+T,nonlinear_T,mae_days,3.1284972090062086,2.550572895015413,3.682590238303697,492,318,spatial,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+residual_RF,nonlinear_T,mae_days,-0.05750492487343819,-0.1831032000318347,0.06393753347902338,492,318,spatial,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+residual_MLP,nonlinear_T,mae_days,-1.6544203176731016,-2.0558910765369136,-1.2752617505053192,492,318,spatial,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.6664949006181422,-1.0541380214062679,-0.33381426257013713,492,318,spatial,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+T,nonlinear_T,bias_days,-3.758463619201164,-4.29947273660377,-3.2146000896036937,492,318,spatial,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+residual_RF,nonlinear_T,bias_days,-0.050846702930050246,-0.17586959184940867,0.08201370060696517,492,318,spatial,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+residual_MLP,nonlinear_T,bias_days,1.8038017148894023,1.4539342625273841,2.1725861711442027,492,318,spatial,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+thermal_transformer,nonlinear_T,bias_days,0.5755115718376346,0.23647767912035209,0.9362662562010011,492,318,spatial,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+T,nonlinear_T,mae_days,4.123871429716351,3.320491203696714,4.855287468068398,531,337,spatial,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+residual_RF,nonlinear_T,mae_days,-0.21965374638176563,-0.33928377688387124,-0.10014433557845932,531,337,spatial,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+residual_MLP,nonlinear_T,mae_days,-2.5324068482537276,-2.9887992028336225,-2.03485662713226,531,337,spatial,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.169596224854895,-1.5657834274363969,-0.7449470631982572,531,337,spatial,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+T,nonlinear_T,bias_days,-5.372156346136118,-5.934366583986716,-4.806530614280124,531,337,spatial,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+residual_RF,nonlinear_T,bias_days,0.09442227918486897,-0.02413307364784468,0.21615140623585646,531,337,spatial,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+residual_MLP,nonlinear_T,bias_days,3.2276122278188355,2.8681076780907193,3.6083144428137297,531,337,spatial,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+thermal_transformer,nonlinear_T,bias_days,1.3279555441071533,0.9196165723442605,1.7319341414579945,531,337,spatial,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+T,nonlinear_T,mae_days,1.8889136852457367,1.3650484707859856,2.4490639850541616,514,326,spatial,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+residual_RF,nonlinear_T,mae_days,-0.21231939630963334,-0.29763241368795956,-0.13649410677532503,514,326,spatial,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+residual_MLP,nonlinear_T,mae_days,0.9424614294029859,0.6953994924189145,1.1893621885633257,514,326,spatial,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.006734120706639865,-0.25007169946896957,0.23843753098320433,514,326,spatial,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+T,nonlinear_T,bias_days,-3.068445584189567,-3.5867326031303386,-2.571152811539651,514,326,spatial,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+residual_RF,nonlinear_T,bias_days,0.025521333813573945,-0.05884325339846105,0.10517137084322321,514,326,spatial,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+residual_MLP,nonlinear_T,bias_days,0.8623102908004583,0.614473016209673,1.1257833121049927,514,326,spatial,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+thermal_transformer,nonlinear_T,bias_days,0.5968693610759097,0.3747358965830299,0.823267715103678,514,326,spatial,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+T,nonlinear_T,mae_days,3.0118435328040034,2.3019493916356124,3.732171803521387,931,534,spatial,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+residual_RF,nonlinear_T,mae_days,-0.35267055909365486,-0.44686118245795975,-0.2624288986982756,931,534,spatial,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+residual_MLP,nonlinear_T,mae_days,-1.3096664707335441,-1.6647790880247404,-0.9661153842460702,931,534,spatial,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.732399564552512,-0.992403260234137,-0.47063373346016735,931,534,spatial,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+T,nonlinear_T,bias_days,-5.8260921638070835,-6.421924784952947,-5.257255430434892,931,534,spatial,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+residual_RF,nonlinear_T,bias_days,0.09284956835670792,-0.0029908351370697855,0.18283920771536744,931,534,spatial,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+residual_MLP,nonlinear_T,bias_days,-0.09403528690850312,-0.462957437739158,0.24983438949213607,931,534,spatial,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+thermal_transformer,nonlinear_T,bias_days,0.5060447627312387,0.23578883265613335,0.7547859502032445,931,534,spatial,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+T,nonlinear_T,mae_days,0.0,0.0,0.0,2,2,spatial,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+residual_RF,nonlinear_T,mae_days,0.0,0.0,0.0,2,2,spatial,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+residual_MLP,nonlinear_T,mae_days,0.0,0.0,0.0,2,2,spatial,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+thermal_transformer,nonlinear_T,mae_days,0.0,0.0,0.0,2,2,spatial,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+T,nonlinear_T,bias_days,0.0,0.0,0.0,2,2,spatial,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+residual_RF,nonlinear_T,bias_days,0.0,0.0,0.0,2,2,spatial,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+residual_MLP,nonlinear_T,bias_days,0.0,0.0,0.0,2,2,spatial,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+thermal_transformer,nonlinear_T,bias_days,0.0,0.0,0.0,2,2,spatial,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+T,nonlinear_T,mae_days,4.285702589845755,3.429351045466791,5.128036334914764,487,343,spatial,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+residual_RF,nonlinear_T,mae_days,-0.39839770247555495,-0.5404525484300294,-0.26137639463870693,487,343,spatial,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+residual_MLP,nonlinear_T,mae_days,-1.35349348095653,-1.8321284167779552,-0.8836886011604758,487,343,spatial,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.8121803565681348,-1.1686011111682608,-0.47902508983056913,487,343,spatial,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+T,nonlinear_T,bias_days,-6.913742801736757,-7.6618236007149765,-6.228923573559513,487,343,spatial,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+residual_RF,nonlinear_T,bias_days,0.22418913401773208,0.08229452597493764,0.36438243034639606,487,343,spatial,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+residual_MLP,nonlinear_T,bias_days,0.44639282696545735,-0.024488294241822913,0.9362508769714197,487,343,spatial,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+thermal_transformer,nonlinear_T,bias_days,0.8520345589953037,0.5255052492373596,1.2003375584121136,487,343,spatial,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+T,nonlinear_T,mae_days,4.754672995002435,4.169520616657279,5.411967339592148,834,485,spatial,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+residual_RF,nonlinear_T,mae_days,-0.32364647011952385,-0.4053835431290124,-0.24553263801621997,834,485,spatial,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+residual_MLP,nonlinear_T,mae_days,-1.0895916735239737,-1.347162659545818,-0.8355357275315739,834,485,spatial,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.8597901342012327,-1.1147615560357742,-0.6084497723167154,834,485,spatial,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+T,nonlinear_T,bias_days,-6.164608486550604,-6.777193930992621,-5.592294505737329,834,485,spatial,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+residual_RF,nonlinear_T,bias_days,0.18554315002529442,0.10256428266541229,0.2702358797311023,834,485,spatial,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+residual_MLP,nonlinear_T,bias_days,0.37286641786424374,0.08051010371750779,0.6500408184096369,834,485,spatial,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+thermal_transformer,nonlinear_T,bias_days,0.7825520010017377,0.5125312147516701,1.0357969974068049,834,485,spatial,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+T,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+residual_RF,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+residual_MLP,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+thermal_transformer,nonlinear_T,mae_days,1.3646316528320312,1.3646316528320312,1.3646316528320312,1,1,spatial,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+T,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+residual_RF,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+residual_MLP,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+thermal_transformer,nonlinear_T,bias_days,1.3646316528320312,1.3646316528320312,1.3646316528320312,1,1,spatial,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+T,nonlinear_T,mae_days,3.6229432423909507,0.9697599411010742,8.299665069580078,6,5,spatial,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+residual_RF,nonlinear_T,mae_days,0.27696098279145787,0.09781141811881966,0.5076211261015032,6,5,spatial,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+residual_MLP,nonlinear_T,mae_days,1.1466763814290364,0.38289546966552734,2.199296569824219,6,5,spatial,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+thermal_transformer,nonlinear_T,mae_days,0.8414802551269531,0.002756690979004012,2.0130905151367187,6,5,spatial,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+T,nonlinear_T,bias_days,-3.6229432423909507,-8.299665069580078,-0.9697599411010742,6,5,spatial,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+residual_RF,nonlinear_T,bias_days,-0.27696098279145787,-0.5076211261015032,-0.09781141811881966,6,5,spatial,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+residual_MLP,nonlinear_T,bias_days,-1.1466763814290364,-2.199296569824219,-0.38289546966552734,6,5,spatial,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.8414802551269531,-2.0130905151367187,-0.002756690979005597,6,5,spatial,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+T,nonlinear_T,mae_days,4.8489125569661455,1.8391799926757812,6.4307708740234375,3,3,spatial,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+residual_RF,nonlinear_T,mae_days,-0.4996477799292857,-1.4208632277657216,0.27808315414468154,3,3,spatial,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+residual_MLP,nonlinear_T,mae_days,-1.903594970703125,-7.180534362792969,1.3997879028320312,3,3,spatial,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.6565958658854167,-6.6427001953125,2.3540420532226562,3,3,spatial,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+T,nonlinear_T,bias_days,-3.6227925618489585,-6.4307708740234375,1.8391799926757812,3,3,spatial,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+residual_RF,nonlinear_T,bias_days,0.6850365493590734,0.27808315414468154,1.4208632277657216,3,3,spatial,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+residual_MLP,nonlinear_T,bias_days,2.836786905924479,-0.0699615478515625,7.180534362792969,3,3,spatial,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+thermal_transformer,nonlinear_T,bias_days,3.225957234700521,0.6811294555664062,6.6427001953125,3,3,spatial,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+T,nonlinear_T,mae_days,6.458227565211635,5.850144736634056,7.0786392310798645,992,553,spatial,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+residual_RF,nonlinear_T,mae_days,-0.5116214485368673,-0.6117807941710879,-0.4161975713352521,992,553,spatial,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+residual_MLP,nonlinear_T,mae_days,-1.779086286021817,-2.10138394558662,-1.4862108484720096,992,553,spatial,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.4481256777240383,-1.7243567756559717,-1.2099529592326648,992,553,spatial,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+T,nonlinear_T,bias_days,-7.565791922230875,-8.157854761397862,-6.9296721948959865,992,553,spatial,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+residual_RF,nonlinear_T,bias_days,0.3472355398814767,0.2458807501256314,0.4512804288944234,992,553,spatial,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+residual_MLP,nonlinear_T,bias_days,1.1495896270198207,0.8374187388453277,1.4938045941339135,992,553,spatial,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+thermal_transformer,nonlinear_T,bias_days,1.109038391420918,0.7904658804350855,1.4462861413226926,992,553,spatial,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+T,nonlinear_T,mae_days,3.3999481201171875,3.3999481201171875,3.3999481201171875,2,1,spatial,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+residual_RF,nonlinear_T,mae_days,-0.08483695344426678,-0.08483695344426678,-0.08483695344426678,2,1,spatial,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+residual_MLP,nonlinear_T,mae_days,-0.48937225341796875,-0.48937225341796875,-0.48937225341796875,2,1,spatial,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.5362319946289062,-1.5362319946289062,-1.5362319946289062,2,1,spatial,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+T,nonlinear_T,bias_days,-3.3999481201171875,-3.3999481201171875,-3.3999481201171875,2,1,spatial,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+residual_RF,nonlinear_T,bias_days,0.08483695344426678,0.08483695344426678,0.08483695344426678,2,1,spatial,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+residual_MLP,nonlinear_T,bias_days,0.48937225341796875,0.48937225341796875,0.48937225341796875,2,1,spatial,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+thermal_transformer,nonlinear_T,bias_days,1.5362319946289062,1.5362319946289062,1.5362319946289062,2,1,spatial,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+T,nonlinear_T,mae_days,3.2891113967226264,2.465511274648616,4.131779151508086,456,324,spatial,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+residual_RF,nonlinear_T,mae_days,-0.28463874874151374,-0.4507522170387099,-0.07643592374893374,456,324,spatial,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+residual_MLP,nonlinear_T,mae_days,-0.22948841463055528,-0.6542794825691912,0.2555081734114274,456,324,spatial,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.23288185554638244,-0.5996044230410068,0.14013924763664903,456,324,spatial,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+T,nonlinear_T,bias_days,-6.050945407465885,-6.766221681760401,-5.2967702428000045,456,324,spatial,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+residual_RF,nonlinear_T,bias_days,0.2227054100759021,0.05868781569528408,0.42317048605082935,456,324,spatial,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+residual_MLP,nonlinear_T,bias_days,0.47179584335862546,0.012658081533542826,0.9837598866624794,456,324,spatial,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+thermal_transformer,nonlinear_T,bias_days,0.9483214846828527,0.5589725730771442,1.3183705559592571,456,324,spatial,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+T,nonlinear_T,mae_days,11.845815022786459,7.332786560058594,17.496734619140625,3,3,spatial,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+residual_RF,nonlinear_T,mae_days,-0.5720992947336233,-1.5336442477415204,0.3013990007649454,3,3,spatial,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+residual_MLP,nonlinear_T,mae_days,-2.0937601725260415,-5.2386932373046875,-0.2704620361328125,3,3,spatial,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.9656575520833334,-3.4217529296875,2.5169448852539062,3,3,spatial,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+T,nonlinear_T,bias_days,-11.845815022786459,-17.496734619140625,-7.332786560058594,3,3,spatial,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+residual_RF,nonlinear_T,bias_days,0.5720992947336233,-0.3013990007649454,1.5336442477415204,3,3,spatial,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+residual_MLP,nonlinear_T,bias_days,2.0937601725260415,0.2704620361328125,5.2386932373046875,3,3,spatial,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+thermal_transformer,nonlinear_T,bias_days,0.9656575520833334,-2.5169448852539062,3.4217529296875,3,3,spatial,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+T,nonlinear_T,mae_days,3.773149124299637,2.8664619313919877,4.856432875193811,396,293,spatial,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+residual_RF,nonlinear_T,mae_days,-0.3490871114859751,-0.5009045272175062,-0.21171888199415562,396,293,spatial,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+residual_MLP,nonlinear_T,mae_days,-0.30168611353093927,-0.6769422691950249,0.07303430291942643,396,293,spatial,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.19173005614617858,-0.5138857157836493,0.1441215163031938,396,293,spatial,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+T,nonlinear_T,bias_days,-6.087704841536705,-7.010023447212475,-5.193715329356007,396,293,spatial,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+residual_RF,nonlinear_T,bias_days,0.060813404298358055,-0.08847521263706801,0.20665182369507568,396,293,spatial,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+residual_MLP,nonlinear_T,bias_days,0.5486917110404583,0.17578883335104153,0.9407089137160985,396,293,spatial,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+thermal_transformer,nonlinear_T,bias_days,0.6095516898415305,0.21355092405369835,0.9998620216549822,396,293,spatial,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+T,nonlinear_T,mae_days,4.241899764106599,3.576275570913012,4.868386855934099,857,530,spatial,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+residual_RF,nonlinear_T,mae_days,-0.41639031603667787,-0.5196757118757006,-0.313900924589879,857,530,spatial,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+residual_MLP,nonlinear_T,mae_days,-0.645880264050763,-0.9432728013684895,-0.37330196030266016,857,530,spatial,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.6674806022866604,-0.9779014781326261,-0.373088858878697,857,530,spatial,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+T,nonlinear_T,bias_days,-6.035827387450317,-6.648731161386133,-5.431280683110193,857,530,spatial,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+residual_RF,nonlinear_T,bias_days,0.18183522227831767,0.07380965990878621,0.2952259575345514,857,530,spatial,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+residual_MLP,nonlinear_T,bias_days,0.6673592975843468,0.3832480844946617,0.9514645198865888,857,530,spatial,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+thermal_transformer,nonlinear_T,bias_days,0.9359219616741951,0.6504505386406821,1.2311805843487365,857,530,spatial,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+T,nonlinear_T,mae_days,1.2379264831542969,1.2379264831542969,1.2379264831542969,2,1,spatial,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+residual_RF,nonlinear_T,mae_days,-0.08505178326439022,-0.08505178326439022,-0.08505178326439022,2,1,spatial,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+residual_MLP,nonlinear_T,mae_days,2.0101776123046875,2.0101776123046875,2.0101776123046875,2,1,spatial,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.825775146484375,-1.825775146484375,-1.825775146484375,2,1,spatial,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+T,nonlinear_T,bias_days,-7.332881927490234,-7.332881927490234,-7.332881927490234,2,1,spatial,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+residual_RF,nonlinear_T,bias_days,1.967152417491377,1.967152417491377,1.967152417491377,2,1,spatial,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+residual_MLP,nonlinear_T,bias_days,8.310165405273438,8.310165405273438,8.310165405273438,2,1,spatial,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+thermal_transformer,nonlinear_T,bias_days,8.040206909179688,8.040206909179688,8.040206909179688,2,1,spatial,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+T,nonlinear_T,mae_days,7.240087931669211,5.885012451531939,8.630481529700438,316,196,spatial,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+residual_RF,nonlinear_T,mae_days,-0.7632225972742738,-1.0168341749384302,-0.5211043473436597,316,196,spatial,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+residual_MLP,nonlinear_T,mae_days,-1.119893677626984,-1.6990156740862195,-0.49991734586830866,316,196,spatial,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.6909473636482335,-2.1747487447336757,-1.2148472322953416,316,196,spatial,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+T,nonlinear_T,bias_days,-8.442337820801553,-9.587191438946626,-7.246947396346409,316,196,spatial,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+residual_RF,nonlinear_T,bias_days,0.5130530005774727,0.2676967840531448,0.7691701882441665,316,196,spatial,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+residual_MLP,nonlinear_T,bias_days,0.9900312182269518,0.364317025452473,1.6069034723908595,316,196,spatial,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+thermal_transformer,nonlinear_T,bias_days,1.634054171888134,1.1314551075122445,2.149874884654314,316,196,spatial,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+T,nonlinear_T,mae_days,-11.8040771484375,-11.8040771484375,-11.8040771484375,1,1,spatial,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+residual_RF,nonlinear_T,mae_days,-0.8130151659325549,-0.8130151659325549,-0.8130151659325549,1,1,spatial,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+residual_MLP,nonlinear_T,mae_days,-1.7869720458984375,-1.7869720458984375,-1.7869720458984375,1,1,spatial,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+thermal_transformer,nonlinear_T,mae_days,-4.400520324707031,-4.400520324707031,-4.400520324707031,1,1,spatial,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+T,nonlinear_T,bias_days,-11.8040771484375,-11.8040771484375,-11.8040771484375,1,1,spatial,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+residual_RF,nonlinear_T,bias_days,-0.8130151659325549,-0.8130151659325549,-0.8130151659325549,1,1,spatial,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+residual_MLP,nonlinear_T,bias_days,-1.7869720458984375,-1.7869720458984375,-1.7869720458984375,1,1,spatial,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+thermal_transformer,nonlinear_T,bias_days,-4.400520324707031,-4.400520324707031,-4.400520324707031,1,1,spatial,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+T,nonlinear_T,mae_days,7.1742130530334265,6.2547016524119305,8.161785450488154,289,213,spatial,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+residual_RF,nonlinear_T,mae_days,-0.8208587731412215,-1.0354061840321025,-0.6230369756492824,289,213,spatial,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+residual_MLP,nonlinear_T,mae_days,-1.4823130175316623,-1.9535402258838384,-1.0020613691246942,289,213,spatial,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.620702987723697,-2.1740392504354458,-1.065448527985422,289,213,spatial,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+T,nonlinear_T,bias_days,-8.045421983131488,-8.976911431579476,-7.182210837153002,289,213,spatial,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+residual_RF,nonlinear_T,bias_days,0.5917018465038387,0.34843340941938417,0.8342483214825005,289,213,spatial,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+residual_MLP,nonlinear_T,bias_days,1.2637058640846333,0.7194215797012791,1.77869073317762,289,213,spatial,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+thermal_transformer,nonlinear_T,bias_days,1.551687801585478,0.9796697487707795,2.123319945106433,289,213,spatial,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+T,nonlinear_T,mae_days,13.158306121826172,8.604654312133789,17.297548294067383,4,4,spatial,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+residual_RF,nonlinear_T,mae_days,0.4101564192243181,0.24360476991456181,0.555826890928266,4,4,spatial,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+residual_MLP,nonlinear_T,mae_days,0.4215373992919922,-0.220001220703125,1.0736675262451172,4,4,spatial,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+thermal_transformer,nonlinear_T,mae_days,1.2507877349853516,-2.952463150024414,4.672210693359375,4,4,spatial,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+T,nonlinear_T,bias_days,-13.158306121826172,-17.297548294067383,-8.604654312133789,4,4,spatial,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+residual_RF,nonlinear_T,bias_days,-0.4101564192243181,-0.555826890928266,-0.24360476991456181,4,4,spatial,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+residual_MLP,nonlinear_T,bias_days,-0.4215373992919922,-1.0736675262451172,0.220001220703125,4,4,spatial,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+thermal_transformer,nonlinear_T,bias_days,-1.2507877349853516,-4.672210693359375,2.952463150024414,4,4,spatial,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+T,nonlinear_T,mae_days,7.90617155028758,6.553126862175565,9.195948100230831,453,308,spatial,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+residual_RF,nonlinear_T,mae_days,-0.6224367916789251,-0.8252393140204507,-0.41808763973966884,453,308,spatial,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+residual_MLP,nonlinear_T,mae_days,-1.3248581538926687,-1.7488015538511015,-0.8703390638033549,453,308,spatial,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.6918922912732391,-1.1288295896175495,-0.27388895317133516,453,308,spatial,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+T,nonlinear_T,bias_days,-10.382604569525645,-11.43678739665573,-9.307930126337444,453,308,spatial,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+residual_RF,nonlinear_T,bias_days,0.4703691688301137,0.2611890600343746,0.6789189679761072,453,308,spatial,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+residual_MLP,nonlinear_T,bias_days,0.6521752801688828,0.21338048975821886,1.1344272384297551,453,308,spatial,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+thermal_transformer,nonlinear_T,bias_days,1.6102971799063104,1.1796182129126247,2.0174264061516096,453,308,spatial,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+T,nonlinear_T,mae_days,6.11746088663737,-18.992877960205078,18.909500122070312,3,3,spatial,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+residual_RF,nonlinear_T,mae_days,-1.0375944599236295,-1.3301001424357963,-0.6456036112751491,3,3,spatial,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+residual_MLP,nonlinear_T,mae_days,-3.670262654622396,-6.2398529052734375,-2.059478759765625,3,3,spatial,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+thermal_transformer,nonlinear_T,mae_days,-5.3041534423828125,-9.426239013671875,-3.1266632080078125,3,3,spatial,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+T,nonlinear_T,bias_days,-18.77937952677409,-18.992877960205078,-18.435760498046875,3,3,spatial,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+residual_RF,nonlinear_T,bias_days,0.27954137588366734,-1.1370796260599434,1.3301001424357963,3,3,spatial,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+residual_MLP,nonlinear_T,bias_days,-0.4896392822265625,-6.2398529052734375,2.711456298828125,3,3,spatial,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.9800059000651041,-9.426239013671875,3.35955810546875,3,3,spatial,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+T,nonlinear_T,mae_days,5.036497632086565,3.2356701622789874,6.6379312541600894,414,283,spatial,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+residual_RF,nonlinear_T,mae_days,-0.4962796433684262,-0.7165021722172342,-0.26551642496300804,414,283,spatial,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+residual_MLP,nonlinear_T,mae_days,-0.9737604113592617,-1.4410210378506787,-0.4917862753635559,414,283,spatial,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+thermal_transformer,nonlinear_T,mae_days,0.10938742080172478,-0.40879458948225306,0.6657186863684116,414,283,spatial,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+T,nonlinear_T,bias_days,-12.216818666688486,-13.371916801229782,-11.11264595107583,414,283,spatial,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+residual_RF,nonlinear_T,bias_days,0.5081467855760088,0.2810357632674624,0.730270826233942,414,283,spatial,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+residual_MLP,nonlinear_T,bias_days,0.45205725333540914,-0.10862776926682888,1.0012312132125962,414,283,spatial,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+thermal_transformer,nonlinear_T,bias_days,1.9646105927545667,1.4434628368838578,2.459771053726558,414,283,spatial,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+T,nonlinear_T,mae_days,11.086997985839844,11.086997985839844,11.086997985839844,1,1,spatial,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+residual_RF,nonlinear_T,mae_days,0.9291127873417935,0.9291127873417935,0.9291127873417935,1,1,spatial,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+residual_MLP,nonlinear_T,mae_days,4.362770080566406,4.362770080566406,4.362770080566406,1,1,spatial,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+thermal_transformer,nonlinear_T,mae_days,1.818267822265625,1.818267822265625,1.818267822265625,1,1,spatial,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+T,nonlinear_T,bias_days,-11.086997985839844,-11.086997985839844,-11.086997985839844,1,1,spatial,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+residual_RF,nonlinear_T,bias_days,0.9291127873417935,0.9291127873417935,0.9291127873417935,1,1,spatial,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+residual_MLP,nonlinear_T,bias_days,4.362770080566406,4.362770080566406,4.362770080566406,1,1,spatial,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+thermal_transformer,nonlinear_T,bias_days,1.818267822265625,1.818267822265625,1.818267822265625,1,1,spatial,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+T,nonlinear_T,mae_days,8.705176225493226,7.116839214633037,10.360856853800616,395,278,spatial,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+residual_RF,nonlinear_T,mae_days,-0.4343056710264812,-0.6284685332190099,-0.2400801626437452,395,278,spatial,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+residual_MLP,nonlinear_T,mae_days,-0.5394548150557505,-1.1017533641837305,0.02470940084470516,395,278,spatial,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.0242714797394186,-1.59391772399363,-0.46990496967169393,395,278,spatial,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+T,nonlinear_T,bias_days,-12.174711106698725,-13.504818253914758,-10.806874048745781,395,278,spatial,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+residual_RF,nonlinear_T,bias_days,0.3969349152951486,0.2066926224085561,0.6097352594812862,395,278,spatial,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+residual_MLP,nonlinear_T,bias_days,0.15585075088694125,-0.47453446551368633,0.8038682321548734,395,278,spatial,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+thermal_transformer,nonlinear_T,bias_days,1.871490053587322,1.3392037219556108,2.428987283043915,395,278,spatial,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+T,nonlinear_T,mae_days,13.158050537109375,7.572944641113281,18.74315643310547,2,2,spatial,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+residual_RF,nonlinear_T,mae_days,-1.2306500014156256,-5.046817566783517,2.5855175639522656,2,2,spatial,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+residual_MLP,nonlinear_T,mae_days,-1.065643310546875,-9.253143310546875,7.121856689453125,2,2,spatial,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+thermal_transformer,nonlinear_T,mae_days,-3.7847900390625,-9.787574768066406,2.2179946899414062,2,2,spatial,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+T,nonlinear_T,bias_days,-13.158050537109375,-18.74315643310547,-7.572944641113281,2,2,spatial,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+residual_RF,nonlinear_T,bias_days,3.8161675653678913,2.5855175639522656,5.046817566783517,2,2,spatial,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+residual_MLP,nonlinear_T,bias_days,8.1875,7.121856689453125,9.253143310546875,2,2,spatial,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+thermal_transformer,nonlinear_T,bias_days,6.002784729003906,2.2179946899414062,9.787574768066406,2,2,spatial,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+T,nonlinear_T,mae_days,12.263882095163519,9.653838069536672,14.574487205862166,176,141,spatial,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+residual_RF,nonlinear_T,mae_days,-0.8197788671834779,-1.1887475874367732,-0.49816436284825927,176,141,spatial,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+residual_MLP,nonlinear_T,mae_days,-0.9305371371182528,-2.1888660866688876,0.33550204648977733,176,141,spatial,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.929769212549383,-3.064259488333584,-0.7490351266286844,176,141,spatial,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+T,nonlinear_T,bias_days,-14.546613931655884,-16.28710393885952,-12.55639043634588,176,141,spatial,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+residual_RF,nonlinear_T,bias_days,0.739614291899952,0.3973448332449337,1.1202821848161726,176,141,spatial,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+residual_MLP,nonlinear_T,bias_days,1.2135154550725764,-0.0886165645690318,2.5430879051787225,176,141,spatial,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+thermal_transformer,nonlinear_T,bias_days,2.8324935652992944,1.7607141151774528,3.8243405851983807,176,141,spatial,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+T,nonlinear_T,mae_days,17.8370361328125,7.780693517412458,26.75490289415632,7,7,spatial,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+residual_RF,nonlinear_T,mae_days,-0.10034512081717091,-0.7989006974476589,0.7208478310853594,7,7,spatial,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+residual_MLP,nonlinear_T,mae_days,1.8950282505580358,-0.9221386228288923,4.949328994750976,7,7,spatial,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+thermal_transformer,nonlinear_T,mae_days,0.6903185163225446,-2.0794962746756416,4.337734767368862,7,7,spatial,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+T,nonlinear_T,bias_days,-18.52081080845424,-27.02620669773647,-8.598767880031046,7,7,spatial,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+residual_RF,nonlinear_T,bias_days,-0.1302070892967931,-0.9178076178498098,0.6770785964407909,7,7,spatial,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+residual_MLP,nonlinear_T,bias_days,-2.578802926199777,-5.442579759870257,0.02613781520298507,7,7,spatial,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.5666743687220982,-4.173706081935338,2.1438007354736324,7,7,spatial,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+T,nonlinear_T,mae_days,13.1321398281882,11.149819101227939,15.187842977019336,282,218,spatial,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+residual_RF,nonlinear_T,mae_days,-1.23571511595365,-1.6291364623346463,-0.8059480575256901,282,218,spatial,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+residual_MLP,nonlinear_T,mae_days,-3.2179908617168453,-4.9524784667276895,-1.9189900398954434,282,218,spatial,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+thermal_transformer,nonlinear_T,mae_days,-2.4596770807360926,-4.23608873931455,-1.1328311663099104,282,218,spatial,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+T,nonlinear_T,bias_days,-16.713744968387253,-18.526902801414835,-14.910979941152755,282,218,spatial,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+residual_RF,nonlinear_T,bias_days,0.9996343543700571,0.6297225923804352,1.363891940065588,282,218,spatial,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+residual_MLP,nonlinear_T,bias_days,1.2074806943852852,-0.6038375274168788,2.664794762253345,282,218,spatial,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+thermal_transformer,nonlinear_T,bias_days,2.445308117156333,0.672151768026505,3.871404064969009,282,218,spatial,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+T,nonlinear_T,mae_days,18.10366184894855,15.972925917677536,20.32101671909361,416,284,spatial,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+residual_RF,nonlinear_T,mae_days,-0.5886016408111882,-1.0067190183265193,-0.1432499144592335,416,284,spatial,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+residual_MLP,nonlinear_T,mae_days,-2.992155515230619,-3.9888068312344958,-1.8622490038190573,416,284,spatial,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.8379220412327693,-2.923331363362444,-0.6461152060511242,416,284,spatial,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+T,nonlinear_T,bias_days,-17.604758464373074,-20.13431963882757,-14.767107148948377,416,284,spatial,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+residual_RF,nonlinear_T,bias_days,1.1213930528777427,0.726388865037068,1.5013239516400756,416,284,spatial,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+residual_MLP,nonlinear_T,bias_days,4.839402748988225,3.8634409264981366,5.856965031723573,416,284,spatial,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+thermal_transformer,nonlinear_T,bias_days,5.301183755581196,4.376152849067913,6.283631529473468,416,284,spatial,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+T,nonlinear_T,mae_days,26.45482635498047,26.45482635498047,26.45482635498047,1,1,spatial,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+residual_RF,nonlinear_T,mae_days,-9.868768338820246,-9.868768338820246,-9.868768338820246,1,1,spatial,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+residual_MLP,nonlinear_T,mae_days,-20.915054321289062,-20.915054321289062,-20.915054321289062,1,1,spatial,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+thermal_transformer,nonlinear_T,mae_days,-20.915054321289062,-20.915054321289062,-20.915054321289062,1,1,spatial,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+T,nonlinear_T,bias_days,-26.45482635498047,-26.45482635498047,-26.45482635498047,1,1,spatial,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+residual_RF,nonlinear_T,bias_days,9.868768338820246,9.868768338820246,9.868768338820246,1,1,spatial,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+residual_MLP,nonlinear_T,bias_days,20.915054321289062,20.915054321289062,20.915054321289062,1,1,spatial,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+thermal_transformer,nonlinear_T,bias_days,20.915054321289062,20.915054321289062,20.915054321289062,1,1,spatial,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+T,nonlinear_T,mae_days,-1.1029359582352312,-3.0487810633339922,1.6528250970053908,365,248,spatial,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+residual_RF,nonlinear_T,mae_days,0.028256618195667188,-0.1250756644670275,0.18615381083500074,365,248,spatial,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+residual_MLP,nonlinear_T,mae_days,1.4106421901755137,0.0745726073628061,2.485965508648563,365,248,spatial,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+thermal_transformer,nonlinear_T,mae_days,1.120798691004923,0.5455905484443869,1.640713362370448,365,248,spatial,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+T,nonlinear_T,bias_days,-1.1029359582352312,-3.0487810633339922,1.6528250970053908,365,248,spatial,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+residual_RF,nonlinear_T,bias_days,0.028256618195667188,-0.1250756644670275,0.18615381083500074,365,248,spatial,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+residual_MLP,nonlinear_T,bias_days,1.4106421901755137,0.0745726073628061,2.485965508648563,365,248,spatial,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+thermal_transformer,nonlinear_T,bias_days,1.120798691004923,0.5455905484443869,1.640713362370448,365,248,spatial,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+T,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+residual_RF,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+residual_MLP,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+thermal_transformer,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+T,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+residual_RF,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+residual_MLP,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+thermal_transformer,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,spatial,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+T,nonlinear_T,mae_days,-0.6211157889988111,-1.2286537462988847,0.04641189945836322,1150,604,spatial,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+residual_RF,nonlinear_T,mae_days,0.026526161794813166,-0.018820379431999948,0.0720443740447191,1150,604,spatial,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+residual_MLP,nonlinear_T,mae_days,0.23710816756538722,-0.30251875532741856,0.7191897407166353,1150,604,spatial,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+thermal_transformer,nonlinear_T,mae_days,0.22793948629628058,-0.1758726200412476,0.5493609487548354,1150,604,spatial,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+T,nonlinear_T,bias_days,-0.6211157889988111,-1.2286537462988847,0.04641189945836322,1150,604,spatial,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+residual_RF,nonlinear_T,bias_days,0.026526161794813166,-0.018820379431999948,0.0720443740447191,1150,604,spatial,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+residual_MLP,nonlinear_T,bias_days,0.23710816756538722,-0.30251875532741856,0.7191897407166353,1150,604,spatial,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+thermal_transformer,nonlinear_T,bias_days,0.22793948629628058,-0.1758726200412476,0.5493609487548354,1150,604,spatial,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+T,nonlinear_T,mae_days,0.8145396142972985,0.7922980720794814,0.8351283336116329,41453,2228,spatial,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+residual_RF,nonlinear_T,mae_days,-0.01624638337336076,-0.020722928727313968,-0.011540383509383743,41453,2228,spatial,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+residual_MLP,nonlinear_T,mae_days,-0.43345177862936546,-0.4641481376259981,-0.39979030121462145,41453,2228,spatial,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+thermal_transformer,nonlinear_T,mae_days,0.18118886909326581,0.15892018019699558,0.20438457983741945,41453,2228,spatial,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+T,nonlinear_T,bias_days,-0.09360078019957559,-0.1250567222742303,-0.05694745965241161,41453,2228,spatial,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+residual_RF,nonlinear_T,bias_days,-0.07609492746111911,-0.0843299036705454,-0.06869455998491297,41453,2228,spatial,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+residual_MLP,nonlinear_T,bias_days,0.43087707462406954,0.38353529130865166,0.47653688644716097,41453,2228,spatial,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+thermal_transformer,nonlinear_T,bias_days,-0.01698137611093945,-0.045832727868737794,0.009880663847546454,41453,2228,spatial,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+T,nonlinear_T,mae_days,0.29500672813586826,0.22969250503509192,0.35730210429110787,25521,1769,spatial,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+residual_RF,nonlinear_T,mae_days,-0.052789436820269486,-0.06232568623650198,-0.043782578768676673,25521,1769,spatial,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+residual_MLP,nonlinear_T,mae_days,-0.20293194128191727,-0.25718141292624785,-0.14971725467208502,25521,1769,spatial,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+thermal_transformer,nonlinear_T,mae_days,-0.03238066470033066,-0.07155230609379995,0.005921336404340516,25521,1769,spatial,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+T,nonlinear_T,bias_days,1.0039574064191459,0.9198044421138459,1.0932034672630067,25521,1769,spatial,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+residual_RF,nonlinear_T,bias_days,-0.11899489426351674,-0.13255481022102786,-0.10427848065855232,25521,1769,spatial,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+residual_MLP,nonlinear_T,bias_days,-0.8785152162514736,-0.954108946253605,-0.797884873590465,25521,1769,spatial,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+thermal_transformer,nonlinear_T,bias_days,-0.23133341501248741,-0.28840393747163795,-0.17140295232124578,25521,1769,spatial,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+T,nonlinear_T,mae_days,0.6666736951146561,0.5930131427764426,0.7389873256534835,32194,1985,spatial,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+residual_RF,nonlinear_T,mae_days,-0.09749914862976077,-0.10474827524333698,-0.0900087100240609,32194,1985,spatial,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+residual_MLP,nonlinear_T,mae_days,-0.48489166990143767,-0.5364624417427412,-0.4371369322835117,32194,1985,spatial,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+thermal_transformer,nonlinear_T,mae_days,-0.3515501514668716,-0.4032892849893717,-0.3091755385399191,32194,1985,spatial,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+T,nonlinear_T,bias_days,0.5567373620683957,0.4238343175215163,0.6948387271727533,32194,1985,spatial,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+residual_RF,nonlinear_T,bias_days,-0.04088211880824935,-0.054480733935635836,-0.026657910216423514,32194,1985,spatial,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+residual_MLP,nonlinear_T,bias_days,-0.012011876556231545,-0.1091204114821898,0.08367628636047522,32194,1985,spatial,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+thermal_transformer,nonlinear_T,bias_days,0.5935817498586679,0.5180444455631137,0.6705951215821657,32194,1985,spatial,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+T,nonlinear_T,mae_days,0.7414470111703336,0.6534327769753813,0.8265591876646965,26381,1760,spatial,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+residual_RF,nonlinear_T,mae_days,-0.10721891707703554,-0.1156044132062386,-0.0989654328383607,26381,1760,spatial,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+residual_MLP,nonlinear_T,mae_days,-0.4548149130576745,-0.5116704127875419,-0.39836627684172315,26381,1760,spatial,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+thermal_transformer,nonlinear_T,mae_days,-0.20460332251088542,-0.2686402877388313,-0.1379270861782891,26381,1760,spatial,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+T,nonlinear_T,bias_days,0.24144536706632275,0.0905697550230616,0.3924472720085847,26381,1760,spatial,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+residual_RF,nonlinear_T,bias_days,-0.01627137847077123,-0.03174626491519508,-0.0012845688700815995,26381,1760,spatial,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+residual_MLP,nonlinear_T,bias_days,-0.4078364290735068,-0.5085032114494853,-0.31353902424993213,26381,1760,spatial,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+thermal_transformer,nonlinear_T,bias_days,1.5001269219376339,1.4113332104603502,1.588604990466091,26381,1760,spatial,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+T,nonlinear_T,mae_days,2.2809606255117307,2.0581645671049578,2.5214172174399745,24217,1676,spatial,native_event_DWD_75,75.0,DWD,DWD milk stage
+residual_RF,nonlinear_T,mae_days,-0.10207355061489044,-0.11259250427866065,-0.09162079424734552,24217,1676,spatial,native_event_DWD_75,75.0,DWD,DWD milk stage
+residual_MLP,nonlinear_T,mae_days,-0.48886199571860195,-0.5660272868702826,-0.4159653382078411,24217,1676,spatial,native_event_DWD_75,75.0,DWD,DWD milk stage
+thermal_transformer,nonlinear_T,mae_days,-0.09807975936960849,-0.19536090316055993,0.004144309973664858,24217,1676,spatial,native_event_DWD_75,75.0,DWD,DWD milk stage
+T,nonlinear_T,bias_days,-0.6568310538305833,-0.980606855012143,-0.30120313071700433,24217,1676,spatial,native_event_DWD_75,75.0,DWD,DWD milk stage
+residual_RF,nonlinear_T,bias_days,0.03435855429541316,0.016675317495568085,0.05298912834203912,24217,1676,spatial,native_event_DWD_75,75.0,DWD,DWD milk stage
+residual_MLP,nonlinear_T,bias_days,0.0861175854672644,-0.055165903424469434,0.23189558806702892,24217,1676,spatial,native_event_DWD_75,75.0,DWD,DWD milk stage
+thermal_transformer,nonlinear_T,bias_days,1.9612952063537212,1.8043414281501229,2.12058891857891,24217,1676,spatial,native_event_DWD_75,75.0,DWD,DWD milk stage
+T,nonlinear_T,mae_days,5.319189272242039,4.873565130157584,5.773022987481012,22574,1647,spatial,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+residual_RF,nonlinear_T,mae_days,-0.1264792834801272,-0.13943542011056387,-0.1136563653950218,22574,1647,spatial,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+residual_MLP,nonlinear_T,mae_days,-0.6675734277885588,-0.7620501519351603,-0.5692557487964809,22574,1647,spatial,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+thermal_transformer,nonlinear_T,mae_days,-0.12137955149926613,-0.2567119754238527,0.02026194304442543,22574,1647,spatial,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+T,nonlinear_T,bias_days,-0.990289081280464,-1.6099672018861686,-0.3935615366058852,22574,1647,spatial,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+residual_RF,nonlinear_T,bias_days,0.07935551973901069,0.05834075656202518,0.10116280253362701,22574,1647,spatial,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+residual_MLP,nonlinear_T,bias_days,0.7062150308489535,0.5394637942231432,0.8693963078985295,22574,1647,spatial,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+thermal_transformer,nonlinear_T,bias_days,2.934250756996542,2.7515336737209353,3.131143527746497,22574,1647,spatial,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+T,nonlinear_T,mae_days,10.308681489937594,9.619860906522414,11.05249460587743,18065,1567,spatial,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+residual_RF,nonlinear_T,mae_days,-0.25832127994758103,-0.2805051322348845,-0.23327876105992829,18065,1567,spatial,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+residual_MLP,nonlinear_T,mae_days,-1.0997255453600172,-1.2642513810803657,-0.9387784189590578,18065,1567,spatial,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+thermal_transformer,nonlinear_T,mae_days,0.19017568335386648,-0.009079118466962376,0.3903177277335336,18065,1567,spatial,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+T,nonlinear_T,bias_days,-1.0105566190016952,-1.84792094482174,-0.04975543750446699,18065,1567,spatial,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+residual_RF,nonlinear_T,bias_days,0.03182128136283069,-0.012203601732490278,0.06910028244449463,18065,1567,spatial,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+residual_MLP,nonlinear_T,bias_days,0.25168294349668296,-0.046088887482874145,0.522024757421971,18065,1567,spatial,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+thermal_transformer,nonlinear_T,bias_days,3.385715020267118,3.1078910708321708,3.6549142384097286,18065,1567,spatial,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+T,nonlinear_T,mae_days,2.2799877734814697,2.1567199553254897,2.404421035513932,80273,3005,temporal_2011,pooled,,,
+residual_RF,nonlinear_T,mae_days,-0.01404858273042581,-0.03313798979997636,0.005952170586212588,80273,3005,temporal_2011,pooled,,,
+residual_MLP,nonlinear_T,mae_days,-0.0817424423627219,-0.1321510781593853,-0.033223260353407516,80273,3005,temporal_2011,pooled,,,
+thermal_transformer,nonlinear_T,mae_days,-0.16501595576777464,-0.21517427918119864,-0.11435574839988154,80273,3005,temporal_2011,pooled,,,
+T,nonlinear_T,bias_days,-3.505354870876432,-3.6918986728164827,-3.328759216562075,80273,3005,temporal_2011,pooled,,,
+residual_RF,nonlinear_T,bias_days,-0.1803602138593055,-0.21252649394476306,-0.14945044931635154,80273,3005,temporal_2011,pooled,,,
+residual_MLP,nonlinear_T,bias_days,-0.6521846342524584,-0.7430205094997974,-0.5615625161707067,80273,3005,temporal_2011,pooled,,,
+thermal_transformer,nonlinear_T,bias_days,0.4542470775476795,0.36848875621829,0.550493344699807,80273,3005,temporal_2011,pooled,,,
+T,nonlinear_T,mae_days,2.057315244361083,1.9076773894363102,2.209199839578282,54222,1029,temporal_2011,native_dated_events,,,
+residual_RF,nonlinear_T,mae_days,-0.0471274154705268,-0.05418467274750064,-0.040347033381061645,54222,1029,temporal_2011,native_dated_events,,,
+residual_MLP,nonlinear_T,mae_days,-0.22415273554766307,-0.28271032510721184,-0.16973021740372493,54222,1029,temporal_2011,native_dated_events,,,
+thermal_transformer,nonlinear_T,mae_days,-0.20392311424459958,-0.26448122189173956,-0.14865709128397575,54222,1029,temporal_2011,native_dated_events,,,
+T,nonlinear_T,bias_days,-3.161847143983864,-3.394462103384841,-2.9192168718301397,54222,1029,temporal_2011,native_dated_events,,,
+residual_RF,nonlinear_T,bias_days,-0.0730221713092226,-0.087170813479009,-0.05943831830807463,54222,1029,temporal_2011,native_dated_events,,,
+residual_MLP,nonlinear_T,bias_days,-0.4901577261662009,-0.6086275893144605,-0.3671799686356554,54222,1029,temporal_2011,native_dated_events,,,
+thermal_transformer,nonlinear_T,bias_days,0.43549901431042415,0.31325966924517706,0.5598980768558619,54222,1029,temporal_2011,native_dated_events,,,
+T,nonlinear_T,mae_days,2.7434536624671373,2.541483326441064,2.943342429735875,26051,2051,temporal_2011,assessment_compatibility,,,
+residual_RF,nonlinear_T,mae_days,0.05480099958248943,0.0027995602017096485,0.10859909305620742,26051,2051,temporal_2011,assessment_compatibility,,,
+residual_MLP,nonlinear_T,mae_days,0.21466732759136353,0.12379802346843795,0.30659105746902604,26051,2051,temporal_2011,assessment_compatibility,,,
+thermal_transformer,nonlinear_T,mae_days,-0.08403541962979902,-0.18100519835629877,0.010735035925034664,26051,2051,temporal_2011,assessment_compatibility,,,
+T,nonlinear_T,bias_days,-4.22032458288629,-4.475948828458168,-3.959957687141255,26051,2051,temporal_2011,assessment_compatibility,,,
+residual_RF,nonlinear_T,bias_days,-0.40377134368735657,-0.4851946239798098,-0.32004432893355383,26051,2051,temporal_2011,assessment_compatibility,,,
+residual_MLP,nonlinear_T,bias_days,-0.9894240112534586,-1.1116820401173073,-0.8665742321218608,26051,2051,temporal_2011,assessment_compatibility,,,
+thermal_transformer,nonlinear_T,bias_days,0.49326889954493336,0.3476912707418961,0.6374168114577017,26051,2051,temporal_2011,assessment_compatibility,,,
+T,nonlinear_T,mae_days,2.2775595625738947,2.1543827632385146,2.402233088425995,80216,3005,temporal_2011,standard_codes_no_promotion,,,
+residual_RF,nonlinear_T,mae_days,-0.013939190795974766,-0.03292675604757226,0.006042587239696259,80216,3005,temporal_2011,standard_codes_no_promotion,,,
+residual_MLP,nonlinear_T,mae_days,-0.08261935177336331,-0.13308898325279414,-0.034023336439813506,80216,3005,temporal_2011,standard_codes_no_promotion,,,
+thermal_transformer,nonlinear_T,mae_days,-0.1653331565639368,-0.2155020934094202,-0.11443503993266955,80216,3005,temporal_2011,standard_codes_no_promotion,,,
+T,nonlinear_T,bias_days,-3.5018664450062658,-3.6889484328305078,-3.3258155792649364,80216,3005,temporal_2011,standard_codes_no_promotion,,,
+residual_RF,nonlinear_T,bias_days,-0.18080080320690198,-0.21286530429416897,-0.14991488097395564,80216,3005,temporal_2011,standard_codes_no_promotion,,,
+residual_MLP,nonlinear_T,bias_days,-0.6522122162627451,-0.7435157397793235,-0.5617248427509353,80216,3005,temporal_2011,standard_codes_no_promotion,,,
+thermal_transformer,nonlinear_T,bias_days,0.4530632552500676,0.3668033945427042,0.5500892195382286,80216,3005,temporal_2011,standard_codes_no_promotion,,,
+T,nonlinear_T,mae_days,4.579144843031576,4.240582560078376,4.910994109148457,16148,1883,temporal_2011,morphology_anchors,,,
+residual_RF,nonlinear_T,mae_days,-0.13402948672535758,-0.15933762210512345,-0.11100517097430956,16148,1883,temporal_2011,morphology_anchors,,,
+residual_MLP,nonlinear_T,mae_days,-0.23210109254644742,-0.3586110367942478,-0.11233171171678613,16148,1883,temporal_2011,morphology_anchors,,,
+thermal_transformer,nonlinear_T,mae_days,-0.149633558575458,-0.28623132703654297,-0.020655360798908798,16148,1883,temporal_2011,morphology_anchors,,,
+T,nonlinear_T,bias_days,-7.183374825491302,-7.614668913879594,-6.745505966733171,16148,1883,temporal_2011,morphology_anchors,,,
+residual_RF,nonlinear_T,bias_days,-0.10484111722561101,-0.1334250324615026,-0.0762912007067456,16148,1883,temporal_2011,morphology_anchors,,,
+residual_MLP,nonlinear_T,bias_days,-1.4496997257019584,-1.664633010918396,-1.2452062342064123,16148,1883,temporal_2011,morphology_anchors,,,
+thermal_transformer,nonlinear_T,bias_days,1.1192036356877537,0.8979902894836461,1.3355129528338316,16148,1883,temporal_2011,morphology_anchors,,,
+T,nonlinear_T,mae_days,4.361871660778604,3.9861343957520683,4.735202879280607,13577,932,temporal_2011,dated_kernel_anchors,,,
+residual_RF,nonlinear_T,mae_days,-0.088684582561078,-0.10393426800036237,-0.07493511681926783,13577,932,temporal_2011,dated_kernel_anchors,,,
+residual_MLP,nonlinear_T,mae_days,-0.2912740078732429,-0.4216353440727541,-0.1698445676781473,13577,932,temporal_2011,dated_kernel_anchors,,,
+thermal_transformer,nonlinear_T,mae_days,-0.15336658730373087,-0.3068543430176548,-0.00523829089938428,13577,932,temporal_2011,dated_kernel_anchors,,,
+T,nonlinear_T,bias_days,-6.897901546975303,-7.376941803868375,-6.431246452203083,13577,932,temporal_2011,dated_kernel_anchors,,,
+residual_RF,nonlinear_T,bias_days,-0.15400488807008872,-0.17412506125927282,-0.1346588021440082,13577,932,temporal_2011,dated_kernel_anchors,,,
+residual_MLP,nonlinear_T,bias_days,-1.4132973931627175,-1.6641490877185636,-1.1762827252531365,13577,932,temporal_2011,dated_kernel_anchors,,,
+thermal_transformer,nonlinear_T,bias_days,1.1479059918829222,0.8980861734868666,1.394440360556821,13577,932,temporal_2011,dated_kernel_anchors,,,
+T,nonlinear_T,mae_days,5.726526404855225,5.174574164798217,6.295259689650275,2571,993,temporal_2011,assessed_morphology_anchors,,,
+residual_RF,nonlinear_T,mae_days,-0.373487971298841,-0.4996847403870812,-0.248942557879148,2571,993,temporal_2011,assessed_morphology_anchors,,,
+residual_MLP,nonlinear_T,mae_days,0.08038069329248797,-0.2714828437099945,0.4499699219575156,2571,993,temporal_2011,assessed_morphology_anchors,,,
+thermal_transformer,nonlinear_T,mae_days,-0.12992008870234983,-0.4652308679707125,0.20061280007576515,2571,993,temporal_2011,assessed_morphology_anchors,,,
+T,nonlinear_T,bias_days,-8.690909132146965,-9.301503876843013,-8.090717264633442,2571,993,temporal_2011,assessed_morphology_anchors,,,
+residual_RF,nonlinear_T,bias_days,0.1547841323875655,0.02402146140658794,0.2929662032723992,2571,993,temporal_2011,assessed_morphology_anchors,,,
+residual_MLP,nonlinear_T,bias_days,-1.641934058212761,-2.063692683461935,-1.2560621799971854,2571,993,temporal_2011,assessed_morphology_anchors,,,
+thermal_transformer,nonlinear_T,bias_days,0.9676315275345828,0.5536669181956302,1.3803840827573548,2571,993,temporal_2011,assessed_morphology_anchors,,,
+T,nonlinear_T,mae_days,6.932041826590294,6.236413619125275,7.60163811675507,2230,942,temporal_2011,assessed_nonterminal_morphology_anchors,,,
+residual_RF,nonlinear_T,mae_days,-0.4043174536529512,-0.5572830567647632,-0.26101012684849845,2230,942,temporal_2011,assessed_nonterminal_morphology_anchors,,,
+residual_MLP,nonlinear_T,mae_days,0.3058379008631001,-0.06626781866247307,0.6639870444399938,2230,942,temporal_2011,assessed_nonterminal_morphology_anchors,,,
+thermal_transformer,nonlinear_T,mae_days,-0.3588434144520439,-0.6973651924312672,-0.025579463210740772,2230,942,temporal_2011,assessed_nonterminal_morphology_anchors,,,
+T,nonlinear_T,bias_days,-9.690032956204607,-10.28988714544033,-9.072581573093823,2230,942,temporal_2011,assessed_nonterminal_morphology_anchors,,,
+residual_RF,nonlinear_T,bias_days,0.20473527216666793,0.044864528189145575,0.3670504156030992,2230,942,temporal_2011,assessed_nonterminal_morphology_anchors,,,
+residual_MLP,nonlinear_T,bias_days,-1.67984426331627,-2.094596786555117,-1.2798292332298187,2230,942,temporal_2011,assessed_nonterminal_morphology_anchors,,,
+thermal_transformer,nonlinear_T,bias_days,0.9065400857027336,0.4617348817516896,1.3528917092605361,2230,942,temporal_2011,assessed_nonterminal_morphology_anchors,,,
+T,nonlinear_T,mae_days,2.7369766365961725,2.5357615741331183,2.9361864219706786,25994,2051,temporal_2011,assessed_standard_codes_no_promotion,,,
+residual_RF,nonlinear_T,mae_days,0.05528955115615112,0.002727050601903094,0.10896302699646687,25994,2051,temporal_2011,assessed_standard_codes_no_promotion,,,
+residual_MLP,nonlinear_T,mae_days,0.21261120662511637,0.12178052804560452,0.30473449263517915,25994,2051,temporal_2011,assessed_standard_codes_no_promotion,,,
+thermal_transformer,nonlinear_T,mae_days,-0.08483670794652903,-0.18216791499417115,0.009680673857862837,25994,2051,temporal_2011,assessed_standard_codes_no_promotion,,,
+T,nonlinear_T,bias_days,-4.211127295203876,-4.466909293992623,-3.951185147659022,25994,2051,temporal_2011,assessed_standard_codes_no_promotion,,,
+residual_RF,nonlinear_T,bias_days,-0.4056208762528333,-0.48748634486061965,-0.3222675975630079,25994,2051,temporal_2011,assessed_standard_codes_no_promotion,,,
+residual_MLP,nonlinear_T,bias_days,-0.9902486308974615,-1.1118250024325418,-0.867814085505922,25994,2051,temporal_2011,assessed_standard_codes_no_promotion,,,
+thermal_transformer,nonlinear_T,bias_days,0.48970125910593215,0.3450683841697583,0.6341368070016214,25994,2051,temporal_2011,assessed_standard_codes_no_promotion,,,
+T,nonlinear_T,mae_days,5.697204723692777,2.8446789351351285,8.48189012211159,57,47,temporal_2011,assessed_nonstandard_codes,,,
+residual_RF,nonlinear_T,mae_days,-0.1679956601677264,-0.672717697514331,0.3652772247460675,57,47,temporal_2011,assessed_nonstandard_codes,,,
+residual_MLP,nonlinear_T,mae_days,1.1523306327953673,-0.36373160713048786,2.728760752104228,57,47,temporal_2011,assessed_nonstandard_codes,,,
+thermal_transformer,nonlinear_T,mae_days,0.28138016817862527,-1.5471736555499631,2.037806676289681,57,47,temporal_2011,assessed_nonstandard_codes,,,
+T,nonlinear_T,bias_days,-8.414610477915982,-10.787098256457936,-6.123442376509482,57,47,temporal_2011,assessed_nonstandard_codes,,,
+residual_RF,nonlinear_T,bias_days,0.4396804020495086,-0.1571449125378168,1.0709503958234918,57,47,temporal_2011,assessed_nonstandard_codes,,,
+residual_MLP,nonlinear_T,bias_days,-0.6133685195655153,-2.277144822721128,0.8992819106668456,57,47,temporal_2011,assessed_nonstandard_codes,,,
+thermal_transformer,nonlinear_T,bias_days,2.1202381200957716,0.3517235316260386,3.959840148756289,57,47,temporal_2011,assessed_nonstandard_codes,,,
+T,nonlinear_T,mae_days,1.2111682053768273,0.8295891740220037,1.5697388003422663,165,122,temporal_2011,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+residual_RF,nonlinear_T,mae_days,1.8983145204474279,1.3127548804472542,2.4333684242014493,165,122,temporal_2011,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+residual_MLP,nonlinear_T,mae_days,1.9325692292415735,1.2309616552769613,2.534776929021757,165,122,temporal_2011,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+thermal_transformer,nonlinear_T,mae_days,0.07877793456568863,-0.20488748093578574,0.34779728098045953,165,122,temporal_2011,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+T,nonlinear_T,bias_days,-1.5953757170474892,-1.9174607837587838,-1.2630659246589773,165,122,temporal_2011,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+residual_RF,nonlinear_T,bias_days,-2.3008172334691395,-2.793905043333263,-1.819222839828084,165,122,temporal_2011,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+residual_MLP,nonlinear_T,bias_days,-2.6875780018893156,-3.216333583720865,-2.165760023141209,165,122,temporal_2011,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.03241027774232807,-0.3311727303071486,0.2563071155698467,165,122,temporal_2011,native_event_C2D2_9,9.0,C2D2,BBCH 9 assessment
+T,nonlinear_T,mae_days,1.4156171203999037,1.1562114151210208,1.6788672111409493,356,232,temporal_2011,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+residual_RF,nonlinear_T,mae_days,2.1022974460140853,1.812343523206946,2.4104084027786343,356,232,temporal_2011,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+residual_MLP,nonlinear_T,mae_days,2.221780459532577,1.8274005842116219,2.581438542781754,356,232,temporal_2011,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+thermal_transformer,nonlinear_T,mae_days,0.061569466349783906,-0.09077445360917712,0.23885463514465904,356,232,temporal_2011,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+T,nonlinear_T,bias_days,-1.4396697349762648,-1.7150796454002435,-1.125794351394106,356,232,temporal_2011,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+residual_RF,nonlinear_T,bias_days,-2.3808528330519523,-2.658033277505326,-2.0983023775606147,356,232,temporal_2011,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+residual_MLP,nonlinear_T,bias_days,-2.682819922318619,-3.019141101980032,-2.3639021667845515,356,232,temporal_2011,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+thermal_transformer,nonlinear_T,bias_days,0.2828448133522205,0.1374111981754195,0.4582410382716597,356,232,temporal_2011,native_event_C2D2_10,10.0,C2D2,BBCH 10 assessment
+T,nonlinear_T,mae_days,1.1632881389784924,0.9628286862398141,1.345457674401505,868,515,temporal_2011,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+residual_RF,nonlinear_T,mae_days,1.4878162681756635,1.2476315436524152,1.7165859934936167,868,515,temporal_2011,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+residual_MLP,nonlinear_T,mae_days,1.2838328911961499,1.001802407968138,1.5504634553789636,868,515,temporal_2011,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+thermal_transformer,nonlinear_T,mae_days,0.2185282685240293,0.08814809249784943,0.35290767489787417,868,515,temporal_2011,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+T,nonlinear_T,bias_days,-1.46859108742481,-1.647984693537934,-1.2815770071661718,868,515,temporal_2011,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+residual_RF,nonlinear_T,bias_days,-2.3508401390723814,-2.5478981489017296,-2.1508523791053937,868,515,temporal_2011,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+residual_MLP,nonlinear_T,bias_days,-2.209654781126207,-2.4475698916233526,-1.9761519893775301,868,515,temporal_2011,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+thermal_transformer,nonlinear_T,bias_days,0.1956823047954366,0.06647188890686621,0.3281284285487933,868,515,temporal_2011,native_event_C2D2_11,11.0,C2D2,BBCH 11 assessment
+T,nonlinear_T,mae_days,1.2870468095481702,1.1150051433002215,1.4572536892100973,1749,871,temporal_2011,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+residual_RF,nonlinear_T,mae_days,0.9145968050398273,0.7428570581960876,1.0909078672380437,1749,871,temporal_2011,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+residual_MLP,nonlinear_T,mae_days,0.4826116311066215,0.33358864553229894,0.63474342851913,1749,871,temporal_2011,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+thermal_transformer,nonlinear_T,mae_days,0.22813824369540686,0.11589961901067272,0.33751444618955156,1749,871,temporal_2011,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+T,nonlinear_T,bias_days,-1.4639408006335477,-1.6545826929153737,-1.2677288135874367,1749,871,temporal_2011,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+residual_RF,nonlinear_T,bias_days,-1.9462037182333318,-2.104695824025409,-1.779041392411493,1749,871,temporal_2011,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+residual_MLP,nonlinear_T,bias_days,-1.4590073198915006,-1.60425392044069,-1.3277937527567272,1749,871,temporal_2011,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+thermal_transformer,nonlinear_T,bias_days,0.10499843534160982,-0.010494136085302856,0.22038926280013488,1749,871,temporal_2011,native_event_C2D2_12,12.0,C2D2,BBCH 12 assessment
+T,nonlinear_T,mae_days,1.1455652351637873,0.931051038919848,1.348663808452086,1771,866,temporal_2011,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+residual_RF,nonlinear_T,mae_days,0.7539550151990424,0.6018922588526412,0.908927221920179,1771,866,temporal_2011,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+residual_MLP,nonlinear_T,mae_days,1.1866778438876133,1.0156109321946003,1.3632002576082654,1771,866,temporal_2011,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+thermal_transformer,nonlinear_T,mae_days,0.05667409729917194,-0.05100721400098066,0.16029112034128812,1771,866,temporal_2011,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+T,nonlinear_T,bias_days,-1.445093276876302,-1.6397161148144401,-1.2394918677491071,1771,866,temporal_2011,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+residual_RF,nonlinear_T,bias_days,-1.5773785961914382,-1.7119208890399913,-1.4361447526464486,1771,866,temporal_2011,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+residual_MLP,nonlinear_T,bias_days,-1.9077596998295496,-2.059630169638747,-1.7518275381284145,1771,866,temporal_2011,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+thermal_transformer,nonlinear_T,bias_days,0.10347998795167394,-0.008215897289597887,0.2215883364009004,1771,866,temporal_2011,native_event_C2D2_13,13.0,C2D2,BBCH 13 assessment
+T,nonlinear_T,mae_days,1.5923976862921079,1.3792658042447308,1.812963930716009,2163,1017,temporal_2011,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+residual_RF,nonlinear_T,mae_days,0.6955453656727966,0.5597591064853505,0.8417371807054927,2163,1017,temporal_2011,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+residual_MLP,nonlinear_T,mae_days,0.3901788730947606,0.24159245462771156,0.553385293547836,2163,1017,temporal_2011,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.07378143587434287,-0.1910614374017014,0.03704940364417714,2163,1017,temporal_2011,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+T,nonlinear_T,bias_days,-1.886214702921888,-2.119082221276717,-1.6665119605419036,2163,1017,temporal_2011,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+residual_RF,nonlinear_T,bias_days,-1.5092368994930012,-1.6464676391311832,-1.3729988257872991,2163,1017,temporal_2011,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+residual_MLP,nonlinear_T,bias_days,-1.4929579740533991,-1.633181112374511,-1.3699041314039722,2163,1017,temporal_2011,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.04436569504863511,-0.1728124365957272,0.08048664458012388,2163,1017,temporal_2011,native_event_C2D2_14,14.0,C2D2,BBCH 14 assessment
+T,nonlinear_T,mae_days,1.5772683079378593,1.3359628366264835,1.8213951632763135,1930,948,temporal_2011,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+residual_RF,nonlinear_T,mae_days,-0.044834555886883495,-0.1529498669491954,0.059793272788029365,1930,948,temporal_2011,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+residual_MLP,nonlinear_T,mae_days,0.09046393132580377,-0.030849511232453598,0.22315540383832327,1930,948,temporal_2011,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.1385936583879698,-0.2579824288333322,-0.025089407826150174,1930,948,temporal_2011,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+T,nonlinear_T,bias_days,-2.402704270516035,-2.6447084124650257,-2.1518565086762416,1930,948,temporal_2011,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+residual_RF,nonlinear_T,bias_days,-0.781911030051354,-0.898416126339124,-0.6694397688084807,1930,948,temporal_2011,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+residual_MLP,nonlinear_T,bias_days,-0.7848013136670997,-0.9075953070592271,-0.6700044630460007,1930,948,temporal_2011,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+thermal_transformer,nonlinear_T,bias_days,0.049045837975536605,-0.08538567897898332,0.18051824909219139,1930,948,temporal_2011,native_event_C2D2_15,15.0,C2D2,BBCH 15 assessment
+T,nonlinear_T,mae_days,1.2762307604999408,1.0247531143519835,1.528176568046759,2256,1047,temporal_2011,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+residual_RF,nonlinear_T,mae_days,-0.11635909108626134,-0.1996720294327282,-0.03441599334162936,2256,1047,temporal_2011,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+residual_MLP,nonlinear_T,mae_days,0.05787191534718723,-0.06545218271285469,0.18650181353617115,2256,1047,temporal_2011,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.1479756751804487,-0.27503677173755264,-0.022568010426289458,2256,1047,temporal_2011,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+T,nonlinear_T,bias_days,-2.747906617239012,-3.004534778387897,-2.491633839174035,2256,1047,temporal_2011,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+residual_RF,nonlinear_T,bias_days,-0.3042528491571221,-0.41664580087405206,-0.1841628058763997,2256,1047,temporal_2011,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+residual_MLP,nonlinear_T,bias_days,-0.7295884794377266,-0.8624829596219636,-0.5969088703651253,2256,1047,temporal_2011,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.003868232804832729,-0.152421649566528,0.13270088234086974,2256,1047,temporal_2011,native_event_C2D2_16,16.0,C2D2,BBCH 16 assessment
+T,nonlinear_T,mae_days,1.102467184991464,0.7534136794451824,1.4354886463553533,1382,725,temporal_2011,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+residual_RF,nonlinear_T,mae_days,-0.2120396285292792,-0.3189242876916257,-0.10349264927759717,1382,725,temporal_2011,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+residual_MLP,nonlinear_T,mae_days,0.00014252945586672394,-0.14574397481413426,0.16091882348112818,1382,725,temporal_2011,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.43427540562432343,-0.6058799646705197,-0.2671150575235876,1382,725,temporal_2011,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+T,nonlinear_T,bias_days,-3.0365417828263146,-3.3810270083579836,-2.697846159051239,1382,725,temporal_2011,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+residual_RF,nonlinear_T,bias_days,0.1227462830605869,-0.021140864799945962,0.27096279102007864,1382,725,temporal_2011,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+residual_MLP,nonlinear_T,bias_days,-0.5657568516158505,-0.7200900224914655,-0.41832342982652626,1382,725,temporal_2011,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+thermal_transformer,nonlinear_T,bias_days,0.2265023212184437,0.02419812412366847,0.426563397455946,1382,725,temporal_2011,native_event_C2D2_17,17.0,C2D2,BBCH 17 assessment
+T,nonlinear_T,mae_days,1.1308313356059352,0.7630813093698577,1.4922509310224528,1811,883,temporal_2011,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+residual_RF,nonlinear_T,mae_days,-0.05298135266598788,-0.17636599975898504,0.05913404253545816,1811,883,temporal_2011,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+residual_MLP,nonlinear_T,mae_days,-0.6731645161772485,-0.8327846628697891,-0.515766061976974,1811,883,temporal_2011,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.5827139976075971,-0.8310689589450337,-0.30038195505685983,1811,883,temporal_2011,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+T,nonlinear_T,bias_days,-4.003992211285512,-4.349949189775549,-3.632121105011916,1811,883,temporal_2011,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+residual_RF,nonlinear_T,bias_days,0.3328451138468129,0.19779510571337347,0.47502132684676424,1811,883,temporal_2011,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+residual_MLP,nonlinear_T,bias_days,-0.15828443323953714,-0.3297810372728921,0.003845215749275711,1811,883,temporal_2011,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+thermal_transformer,nonlinear_T,bias_days,0.8962973295029588,0.6505751805754296,1.1732170213249966,1811,883,temporal_2011,native_event_C2D2_18,18.0,C2D2,BBCH 18 assessment
+T,nonlinear_T,mae_days,-1.024969988015482,-1.3793477149014635,-0.6486941039727223,1174,662,temporal_2011,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+residual_RF,nonlinear_T,mae_days,0.1416936939868732,-0.027053964225684464,0.29288823208967457,1174,662,temporal_2011,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+residual_MLP,nonlinear_T,mae_days,0.9665364536759801,0.6965824675648435,1.243328469748478,1174,662,temporal_2011,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+thermal_transformer,nonlinear_T,mae_days,1.9590920638388223,1.565796088019152,2.447881870074422,1174,662,temporal_2011,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+T,nonlinear_T,bias_days,-2.6649391330283585,-3.0359232661769617,-2.2925435815933692,1174,662,temporal_2011,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+residual_RF,nonlinear_T,bias_days,0.3448462029343214,0.17607620732066606,0.5054080404928504,1174,662,temporal_2011,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+residual_MLP,nonlinear_T,bias_days,0.5301404413616434,0.23928189702877528,0.8078786888726891,1174,662,temporal_2011,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+thermal_transformer,nonlinear_T,bias_days,2.0974360373397904,1.700826344211432,2.585012872343218,1174,662,temporal_2011,native_event_C2D2_19,19.0,C2D2,BBCH 19 assessment
+T,nonlinear_T,mae_days,0.28385035196940106,-1.144552230834961,3.140655517578125,3,2,temporal_2011,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+residual_RF,nonlinear_T,mae_days,0.20360437036906376,0.0,0.30540655555359564,3,2,temporal_2011,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+residual_MLP,nonlinear_T,mae_days,1.8135019938151042,0.0,2.7202529907226562,3,2,temporal_2011,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+thermal_transformer,nonlinear_T,mae_days,3.0632756551106772,0.0,4.594913482666016,3,2,temporal_2011,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+T,nonlinear_T,bias_days,-1.8099199930826824,-3.140655517578125,-1.144552230834961,3,2,temporal_2011,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+residual_RF,nonlinear_T,bias_days,0.20360437036906376,0.0,0.30540655555359564,3,2,temporal_2011,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+residual_MLP,nonlinear_T,bias_days,1.8135019938151042,0.0,2.7202529907226562,3,2,temporal_2011,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+thermal_transformer,nonlinear_T,bias_days,3.0632756551106772,0.0,4.594913482666016,3,2,temporal_2011,native_event_C2D2_20,20.0,C2D2,BBCH 20 assessment
+T,nonlinear_T,mae_days,-5.010012626647949,-7.27197265625,-2.5160675048828125,4,3,temporal_2011,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+residual_RF,nonlinear_T,mae_days,1.2388128583246587,-0.19593542125010543,1.8367849712693314,4,3,temporal_2011,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+residual_MLP,nonlinear_T,mae_days,0.696812629699707,-1.8388214111328125,2.5080490112304688,4,3,temporal_2011,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+thermal_transformer,nonlinear_T,mae_days,6.09361457824707,0.6269378662109375,11.275375366210938,4,3,temporal_2011,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+T,nonlinear_T,bias_days,-5.010012626647949,-7.27197265625,-2.5160675048828125,4,3,temporal_2011,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+residual_RF,nonlinear_T,bias_days,1.2388128583246587,-0.19593542125010543,1.8367849712693314,4,3,temporal_2011,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+residual_MLP,nonlinear_T,bias_days,0.696812629699707,-1.8388214111328125,2.5080490112304688,4,3,temporal_2011,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+thermal_transformer,nonlinear_T,bias_days,6.09361457824707,0.6269378662109375,11.275375366210938,4,3,temporal_2011,native_event_C2D2_21,21.0,C2D2,BBCH 21 assessment
+T,nonlinear_T,mae_days,-0.4925556182861328,-2.1730308532714844,2.3758392333984375,4,3,temporal_2011,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+residual_RF,nonlinear_T,mae_days,0.30819713937908944,0.0,0.6163942787581789,4,3,temporal_2011,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+residual_MLP,nonlinear_T,mae_days,0.7026691436767578,0.0,1.4053382873535156,4,3,temporal_2011,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+thermal_transformer,nonlinear_T,mae_days,1.0521745681762695,0.0,1.8704032897949219,4,3,temporal_2011,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+T,nonlinear_T,bias_days,-1.6804752349853516,-2.3758392333984375,0.0,4,3,temporal_2011,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+residual_RF,nonlinear_T,bias_days,0.30819713937908944,0.0,0.6163942787581789,4,3,temporal_2011,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+residual_MLP,nonlinear_T,bias_days,0.7026691436767578,0.0,1.4053382873535156,4,3,temporal_2011,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+thermal_transformer,nonlinear_T,bias_days,1.0521745681762695,0.0,1.8704032897949219,4,3,temporal_2011,native_event_C2D2_22,22.0,C2D2,BBCH 22 assessment
+T,nonlinear_T,mae_days,-8.020328521728516,-8.020328521728516,-8.020328521728516,1,1,temporal_2011,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+residual_RF,nonlinear_T,mae_days,0.7135886627423673,0.7135886627423673,0.7135886627423673,1,1,temporal_2011,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+residual_MLP,nonlinear_T,mae_days,1.8509178161621094,1.8509178161621094,1.8509178161621094,1,1,temporal_2011,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+thermal_transformer,nonlinear_T,mae_days,1.6543731689453125,1.6543731689453125,1.6543731689453125,1,1,temporal_2011,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+T,nonlinear_T,bias_days,-8.020328521728516,-8.020328521728516,-8.020328521728516,1,1,temporal_2011,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+residual_RF,nonlinear_T,bias_days,0.7135886627423673,0.7135886627423673,0.7135886627423673,1,1,temporal_2011,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+residual_MLP,nonlinear_T,bias_days,1.8509178161621094,1.8509178161621094,1.8509178161621094,1,1,temporal_2011,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+thermal_transformer,nonlinear_T,bias_days,1.6543731689453125,1.6543731689453125,1.6543731689453125,1,1,temporal_2011,native_event_C2D2_23,23.0,C2D2,BBCH 23 assessment
+T,nonlinear_T,mae_days,3.1474037170410156,3.1474037170410156,3.1474037170410156,1,1,temporal_2011,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+residual_RF,nonlinear_T,mae_days,0.4005394113251626,0.4005394113251626,0.4005394113251626,1,1,temporal_2011,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+residual_MLP,nonlinear_T,mae_days,0.9256629943847656,0.9256629943847656,0.9256629943847656,1,1,temporal_2011,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+thermal_transformer,nonlinear_T,mae_days,4.5228118896484375,4.5228118896484375,4.5228118896484375,1,1,temporal_2011,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+T,nonlinear_T,bias_days,3.1474037170410156,3.1474037170410156,3.1474037170410156,1,1,temporal_2011,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+residual_RF,nonlinear_T,bias_days,0.4005394113251626,0.4005394113251626,0.4005394113251626,1,1,temporal_2011,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+residual_MLP,nonlinear_T,bias_days,0.9256629943847656,0.9256629943847656,0.9256629943847656,1,1,temporal_2011,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+thermal_transformer,nonlinear_T,bias_days,4.5228118896484375,4.5228118896484375,4.5228118896484375,1,1,temporal_2011,native_event_C2D2_24,24.0,C2D2,BBCH 24 assessment
+T,nonlinear_T,mae_days,2.712188720703125,-2.937175750732422,8.469303131103516,3,3,temporal_2011,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+residual_RF,nonlinear_T,mae_days,0.16417103497938967,-0.05949768628579477,0.5520107912239638,3,3,temporal_2011,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+residual_MLP,nonlinear_T,mae_days,-0.18873723347981772,-0.2999725341796875,0.0,3,3,temporal_2011,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+thermal_transformer,nonlinear_T,mae_days,2.700214385986328,1.0392608642578125,4.066368103027344,3,3,temporal_2011,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+T,nonlinear_T,bias_days,-4.670305887858073,-8.469303131103516,-2.6044387817382812,3,3,temporal_2011,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+residual_RF,nonlinear_T,bias_days,0.2038361591699195,0.0,0.5520107912239638,3,3,temporal_2011,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+residual_MLP,nonlinear_T,bias_days,0.011244455973307291,-0.2662391662597656,0.2999725341796875,3,3,temporal_2011,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+thermal_transformer,nonlinear_T,bias_days,0.010697682698567709,-2.995014190673828,4.066368103027344,3,3,temporal_2011,native_event_C2D2_25,25.0,C2D2,BBCH 25 assessment
+T,nonlinear_T,mae_days,-5.924343109130859,-5.924343109130859,-5.924343109130859,1,1,temporal_2011,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+residual_RF,nonlinear_T,mae_days,-0.007192092983295595,-0.007192092983295595,-0.007192092983295595,1,1,temporal_2011,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+residual_MLP,nonlinear_T,mae_days,-0.8310089111328125,-0.8310089111328125,-0.8310089111328125,1,1,temporal_2011,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.3359413146972656,-0.3359413146972656,-0.3359413146972656,1,1,temporal_2011,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+T,nonlinear_T,bias_days,-5.924343109130859,-5.924343109130859,-5.924343109130859,1,1,temporal_2011,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+residual_RF,nonlinear_T,bias_days,-0.007192092983295595,-0.007192092983295595,-0.007192092983295595,1,1,temporal_2011,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+residual_MLP,nonlinear_T,bias_days,-0.8310089111328125,-0.8310089111328125,-0.8310089111328125,1,1,temporal_2011,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.3359413146972656,-0.3359413146972656,-0.3359413146972656,1,1,temporal_2011,native_event_C2D2_28,28.0,C2D2,BBCH 28 assessment
+T,nonlinear_T,mae_days,11.635948181152344,11.635948181152344,11.635948181152344,2,1,temporal_2011,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+residual_RF,nonlinear_T,mae_days,2.175351657276792,2.175351657276792,2.175351657276792,2,1,temporal_2011,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+residual_MLP,nonlinear_T,mae_days,9.313819885253906,9.313819885253906,9.313819885253906,2,1,temporal_2011,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+thermal_transformer,nonlinear_T,mae_days,8.056488037109375,8.056488037109375,8.056488037109375,2,1,temporal_2011,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+T,nonlinear_T,bias_days,-11.635948181152344,-11.635948181152344,-11.635948181152344,2,1,temporal_2011,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+residual_RF,nonlinear_T,bias_days,-2.175351657276792,-2.175351657276792,-2.175351657276792,2,1,temporal_2011,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+residual_MLP,nonlinear_T,bias_days,-9.313819885253906,-9.313819885253906,-9.313819885253906,2,1,temporal_2011,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+thermal_transformer,nonlinear_T,bias_days,-8.056488037109375,-8.056488037109375,-8.056488037109375,2,1,temporal_2011,native_event_C2D2_29,29.0,C2D2,BBCH 29 assessment
+T,nonlinear_T,mae_days,2.812016599666998,1.9974981467055857,3.664675114139334,161,124,temporal_2011,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+residual_RF,nonlinear_T,mae_days,0.24340546341000457,-0.0677382313874694,0.5849490417714902,161,124,temporal_2011,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+residual_MLP,nonlinear_T,mae_days,0.3149144782783082,-0.0617660078866749,0.6923982637776515,161,124,temporal_2011,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+thermal_transformer,nonlinear_T,mae_days,0.051359306951487285,-0.43768949046615485,0.5463792718226471,161,124,temporal_2011,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+T,nonlinear_T,bias_days,-3.1729292543778507,-4.013226625133801,-2.3416122849098437,161,124,temporal_2011,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+residual_RF,nonlinear_T,bias_days,-0.4702744901887556,-0.8069691147267144,-0.13471471513440494,161,124,temporal_2011,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+residual_MLP,nonlinear_T,bias_days,-0.45175044136758175,-0.7809550827658689,-0.11837311926423577,161,124,temporal_2011,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+thermal_transformer,nonlinear_T,bias_days,0.03416077987007473,-0.5042170058668048,0.5622621908731527,161,124,temporal_2011,native_event_C2D2_30,30.0,C2D2,BBCH 30 assessment
+T,nonlinear_T,mae_days,3.537229785671482,2.9845737247244584,4.135381441644042,308,216,temporal_2011,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+residual_RF,nonlinear_T,mae_days,-0.026501011386095945,-0.34255533433414953,0.29156932320550316,308,216,temporal_2011,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+residual_MLP,nonlinear_T,mae_days,0.3148000890558416,-0.01738816134538058,0.6718328891345983,308,216,temporal_2011,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+thermal_transformer,nonlinear_T,mae_days,0.2269728369527049,-0.1727858191010953,0.6479372688134064,308,216,temporal_2011,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+T,nonlinear_T,bias_days,-3.7428292732734185,-4.305078886145013,-3.1897598022233145,308,216,temporal_2011,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+residual_RF,nonlinear_T,bias_days,-0.10255348239357236,-0.4293729992832547,0.21765435225531923,308,216,temporal_2011,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+residual_MLP,nonlinear_T,bias_days,-0.5235398775571353,-0.9081028926873087,-0.16234493561960994,308,216,temporal_2011,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.2957929852720979,-0.6967923104736348,0.1296994067464629,308,216,temporal_2011,native_event_C2D2_31,31.0,C2D2,BBCH 31 assessment
+T,nonlinear_T,mae_days,3.572787286919782,3.0106529291089967,4.166260579979222,461,298,temporal_2011,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+residual_RF,nonlinear_T,mae_days,-0.2882751949174548,-0.502388400083444,-0.07656495763539235,461,298,temporal_2011,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+residual_MLP,nonlinear_T,mae_days,0.8532219512343665,0.5047775048618275,1.2253136306084622,461,298,temporal_2011,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.10157724574951701,-0.468919131533046,0.23978540026753892,461,298,temporal_2011,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+T,nonlinear_T,bias_days,-4.099635614490302,-4.625981916605992,-3.6011245020954163,461,298,temporal_2011,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+residual_RF,nonlinear_T,bias_days,0.21343045231766553,-0.03048188506847905,0.45141507573316303,461,298,temporal_2011,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+residual_MLP,nonlinear_T,bias_days,-1.0324366604687076,-1.425143598830615,-0.6594085459228394,461,298,temporal_2011,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.08121058532317652,-0.4351589963542965,0.2843677631183762,461,298,temporal_2011,native_event_C2D2_32,32.0,C2D2,BBCH 32 assessment
+T,nonlinear_T,mae_days,4.140138082770237,3.4709871586752112,4.877287488083648,502,325,temporal_2011,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+residual_RF,nonlinear_T,mae_days,-0.2658917477973655,-0.6049742826900579,0.028502664714424062,502,325,temporal_2011,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+residual_MLP,nonlinear_T,mae_days,-0.7505886108276854,-1.2507250841198072,-0.30158318083323493,502,325,temporal_2011,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+thermal_transformer,nonlinear_T,mae_days,-2.1232062297988223,-2.5648894370598816,-1.6602333492876054,502,325,temporal_2011,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+T,nonlinear_T,bias_days,-5.28513895087983,-5.872495113853862,-4.694043562646193,502,325,temporal_2011,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+residual_RF,nonlinear_T,bias_days,0.36303940785275307,0.06350052397315288,0.6736432662557831,502,325,temporal_2011,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+residual_MLP,nonlinear_T,bias_days,0.5119900342477746,0.05317956725499581,0.9952025001009901,502,325,temporal_2011,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+thermal_transformer,nonlinear_T,bias_days,2.0456620288560114,1.6121960675461011,2.4851023636890996,502,325,temporal_2011,native_event_C2D2_33,33.0,C2D2,BBCH 33 assessment
+T,nonlinear_T,mae_days,2.214373219914797,1.63078349863133,2.826277288556569,476,301,temporal_2011,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+residual_RF,nonlinear_T,mae_days,-0.21653445189545897,-0.39742610406565404,-0.04718967213812416,476,301,temporal_2011,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+residual_MLP,nonlinear_T,mae_days,0.9325855559661609,0.4879641718762724,1.4975221196764839,476,301,temporal_2011,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+thermal_transformer,nonlinear_T,mae_days,0.3654004064928584,0.044643845768109425,0.7124240692895394,476,301,temporal_2011,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+T,nonlinear_T,bias_days,-3.2430140230835987,-3.8013086725962153,-2.694022788870053,476,301,temporal_2011,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+residual_RF,nonlinear_T,bias_days,0.14730962079384544,-0.01852346877752449,0.3257018386224688,476,301,temporal_2011,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+residual_MLP,nonlinear_T,bias_days,-1.1469801974897624,-1.6888615065200796,-0.6622746986672019,476,301,temporal_2011,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+thermal_transformer,nonlinear_T,bias_days,0.5389526150807613,0.20427651440162,0.8765722347926547,476,301,temporal_2011,native_event_C2D2_34,34.0,C2D2,BBCH 34 assessment
+T,nonlinear_T,mae_days,3.649826783570326,2.890282866559602,4.366548885259435,863,493,temporal_2011,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+residual_RF,nonlinear_T,mae_days,-0.5252483685635003,-0.7133153949285305,-0.3534706570883183,863,493,temporal_2011,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+residual_MLP,nonlinear_T,mae_days,-0.26937486951348405,-0.8126433799302862,0.22233794100584406,863,493,temporal_2011,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.18520612705624118,-0.6184459592994856,0.23794728364378084,863,493,temporal_2011,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+T,nonlinear_T,bias_days,-6.150026526953917,-6.717880608997639,-5.5536115832049475,863,493,temporal_2011,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+residual_RF,nonlinear_T,bias_days,0.28630020013077245,0.07947138956024495,0.5045014478301253,863,493,temporal_2011,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+residual_MLP,nonlinear_T,bias_days,-1.3244268300221114,-1.8940431139400702,-0.7375530970235921,863,493,temporal_2011,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.3704653526650934,-0.8394186118170105,0.06110982223527065,863,493,temporal_2011,native_event_C2D2_51,51.0,C2D2,BBCH 51 assessment
+T,nonlinear_T,mae_days,-0.150787353515625,-0.30157470703125,0.0,2,2,temporal_2011,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+residual_RF,nonlinear_T,mae_days,-0.021175546749475416,-0.04235109349895083,0.0,2,2,temporal_2011,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+residual_MLP,nonlinear_T,mae_days,-0.011871337890625,-0.02374267578125,0.0,2,2,temporal_2011,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.150787353515625,-0.30157470703125,0.0,2,2,temporal_2011,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+T,nonlinear_T,bias_days,0.150787353515625,0.0,0.30157470703125,2,2,temporal_2011,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+residual_RF,nonlinear_T,bias_days,0.021175546749475416,0.0,0.04235109349895083,2,2,temporal_2011,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+residual_MLP,nonlinear_T,bias_days,0.011871337890625,0.0,0.02374267578125,2,2,temporal_2011,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+thermal_transformer,nonlinear_T,bias_days,0.150787353515625,0.0,0.30157470703125,2,2,temporal_2011,native_event_C2D2_52,52.0,C2D2,BBCH 52 assessment
+T,nonlinear_T,mae_days,4.880352898054226,3.9489720729018782,5.78015713028726,465,326,temporal_2011,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+residual_RF,nonlinear_T,mae_days,-0.5940377105049331,-0.8579676760508788,-0.32971656810546407,465,326,temporal_2011,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+residual_MLP,nonlinear_T,mae_days,-0.00020529634209089383,-0.6383309327268798,0.6684286048495576,465,326,temporal_2011,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.24257567210863995,-0.7979335383884019,0.3472545968678257,465,326,temporal_2011,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+T,nonlinear_T,bias_days,-7.101839209115633,-7.892791250774502,-6.331558640663608,465,326,temporal_2011,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+residual_RF,nonlinear_T,bias_days,0.33513267184071394,0.06614117968369773,0.6012899096089712,465,326,temporal_2011,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+residual_MLP,nonlinear_T,bias_days,-1.1061436560846145,-1.7772688767934455,-0.46964214023617595,465,326,temporal_2011,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+thermal_transformer,nonlinear_T,bias_days,0.2734791991531208,-0.30998486347963317,0.8393868838956421,465,326,temporal_2011,native_event_C2D2_53,53.0,C2D2,BBCH 53 assessment
+T,nonlinear_T,mae_days,5.291075894817617,4.6663233105536,5.879474692566023,795,465,temporal_2011,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+residual_RF,nonlinear_T,mae_days,-0.5139031566163825,-0.7101087446398407,-0.33202220875961613,795,465,temporal_2011,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+residual_MLP,nonlinear_T,mae_days,0.26842311643204597,-0.19300958030392784,0.7357489740386007,795,465,temporal_2011,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.36937752009937597,-0.7366665813131628,-0.024908186133703995,795,465,temporal_2011,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+T,nonlinear_T,bias_days,-6.3848347621893735,-6.995104330214574,-5.7888238492387805,795,465,temporal_2011,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+residual_RF,nonlinear_T,bias_days,0.3638090339891672,0.17751969384774222,0.5705546546907644,795,465,temporal_2011,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+residual_MLP,nonlinear_T,bias_days,-1.0213433991438188,-1.5128329654671342,-0.5503466590775898,795,465,temporal_2011,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+thermal_transformer,nonlinear_T,bias_days,0.19817038482090213,-0.20226484194954,0.5895749372361471,795,465,temporal_2011,native_event_C2D2_55,55.0,C2D2,BBCH 55 assessment
+T,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+residual_RF,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+residual_MLP,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+thermal_transformer,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+T,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+residual_RF,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+residual_MLP,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+thermal_transformer,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_56,56.0,C2D2,BBCH 56 assessment
+T,nonlinear_T,mae_days,3.8020540873209634,1.224642072405134,8.296211242675781,6,5,temporal_2011,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+residual_RF,nonlinear_T,mae_days,0.18534476667846414,0.02215264681699531,0.4138137344845205,6,5,temporal_2011,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+residual_MLP,nonlinear_T,mae_days,1.7402051289876301,0.6087799072265625,3.309739685058594,6,5,temporal_2011,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+thermal_transformer,nonlinear_T,mae_days,1.2064208984375,0.4517374038696289,2.0826171875,6,5,temporal_2011,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+T,nonlinear_T,bias_days,-3.8020540873209634,-8.296211242675781,-1.224642072405134,6,5,temporal_2011,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+residual_RF,nonlinear_T,bias_days,-0.18534476667846414,-0.4138137344845205,-0.02215264681699531,6,5,temporal_2011,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+residual_MLP,nonlinear_T,bias_days,-1.7402051289876301,-3.309739685058594,-0.6087799072265625,6,5,temporal_2011,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+thermal_transformer,nonlinear_T,bias_days,-1.2064208984375,-2.0826171875,-0.4517374038696289,6,5,temporal_2011,native_event_C2D2_57,57.0,C2D2,BBCH 57 assessment
+T,nonlinear_T,mae_days,4.2364756266276045,0.6920547485351562,6.244590759277344,3,3,temporal_2011,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+residual_RF,nonlinear_T,mae_days,-1.4283106066413798,-4.268944092486137,0.0,3,3,temporal_2011,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+residual_MLP,nonlinear_T,mae_days,-1.7851943969726562,-8.142524719238281,2.7869415283203125,3,3,temporal_2011,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.320691426595052,-7.782310485839844,3.3496551513671875,3,3,temporal_2011,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+T,nonlinear_T,bias_days,-3.7751057942708335,-6.244590759277344,0.6920547485351562,3,3,temporal_2011,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+residual_RF,nonlinear_T,bias_days,1.4283106066413798,0.0,4.268944092486137,3,3,temporal_2011,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+residual_MLP,nonlinear_T,bias_days,1.7851943969726562,-2.7869415283203125,8.142524719238281,3,3,temporal_2011,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+thermal_transformer,nonlinear_T,bias_days,1.634412129720052,-3.3496551513671875,7.782310485839844,3,3,temporal_2011,native_event_C2D2_58,58.0,C2D2,BBCH 58 assessment
+T,nonlinear_T,mae_days,6.831524929343827,6.227407404895082,7.484817624904421,937,528,temporal_2011,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+residual_RF,nonlinear_T,mae_days,-0.8876486588636414,-1.0857062124834127,-0.7049466919360801,937,528,temporal_2011,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+residual_MLP,nonlinear_T,mae_days,-0.10064019413869689,-0.5826330623064452,0.407688664893531,937,528,temporal_2011,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.7811956334393968,-1.1854517540254792,-0.36062190786338677,937,528,temporal_2011,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+T,nonlinear_T,bias_days,-7.810270901805182,-8.497005345530921,-7.201331898192719,937,528,temporal_2011,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+residual_RF,nonlinear_T,bias_days,0.6605931755524843,0.46558766310111865,0.8693581952609111,937,528,temporal_2011,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+residual_MLP,nonlinear_T,bias_days,-0.7234971403693949,-1.2831541924930359,-0.24108532577434552,937,528,temporal_2011,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+thermal_transformer,nonlinear_T,bias_days,0.3817060668033368,-0.12157975779126126,0.839476582399687,937,528,temporal_2011,native_event_C2D2_59,59.0,C2D2,BBCH 59 assessment
+T,nonlinear_T,mae_days,3.16595458984375,3.16595458984375,3.16595458984375,2,1,temporal_2011,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+residual_RF,nonlinear_T,mae_days,0.04403755682267274,0.04403755682267274,0.04403755682267274,2,1,temporal_2011,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+residual_MLP,nonlinear_T,mae_days,0.6815032958984375,0.6815032958984375,0.6815032958984375,2,1,temporal_2011,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+thermal_transformer,nonlinear_T,mae_days,0.3000335693359375,0.3000335693359375,0.3000335693359375,2,1,temporal_2011,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+T,nonlinear_T,bias_days,-3.16595458984375,-3.16595458984375,-3.16595458984375,2,1,temporal_2011,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+residual_RF,nonlinear_T,bias_days,-0.04403755682267274,-0.04403755682267274,-0.04403755682267274,2,1,temporal_2011,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+residual_MLP,nonlinear_T,bias_days,-0.6815032958984375,-0.6815032958984375,-0.6815032958984375,2,1,temporal_2011,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.3000335693359375,-0.3000335693359375,-0.3000335693359375,2,1,temporal_2011,native_event_C2D2_60,60.0,C2D2,BBCH 60 assessment
+T,nonlinear_T,mae_days,4.013274546630259,3.0809015528594745,4.936611600079352,407,293,temporal_2011,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+residual_RF,nonlinear_T,mae_days,-0.465710100983638,-0.7457617493503057,-0.12338505004629026,407,293,temporal_2011,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+residual_MLP,nonlinear_T,mae_days,-0.03351371821373042,-0.604567765945046,0.5832137019022527,407,293,temporal_2011,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.13641382728220497,-0.6322118777658622,0.4086587337313628,407,293,temporal_2011,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+T,nonlinear_T,bias_days,-6.296998888620288,-7.009039470747406,-5.4607185350383896,407,293,temporal_2011,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+residual_RF,nonlinear_T,bias_days,0.450510158429673,0.15267979952620883,0.7657617130129623,407,293,temporal_2011,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+residual_MLP,nonlinear_T,bias_days,-1.0641293162502878,-1.8357559651517714,-0.34439161381604405,407,293,temporal_2011,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.2567908828322952,-0.8714365372582087,0.2885526662559169,407,293,temporal_2011,native_event_C2D2_61,61.0,C2D2,BBCH 61 assessment
+T,nonlinear_T,mae_days,11.547864278157553,6.9378814697265625,17.02831268310547,3,3,temporal_2011,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+residual_RF,nonlinear_T,mae_days,-4.051325504995584,-5.996746622304983,-2.074348763087997,3,3,temporal_2011,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+residual_MLP,nonlinear_T,mae_days,0.8817291259765625,-3.5921173095703125,3.8733139038085938,3,3,temporal_2011,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+thermal_transformer,nonlinear_T,mae_days,-2.2536137898763022,-12.842880249023438,3.9729080200195312,3,3,temporal_2011,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+T,nonlinear_T,bias_days,-11.547864278157553,-17.02831268310547,-6.9378814697265625,3,3,temporal_2011,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+residual_RF,nonlinear_T,bias_days,4.051325504995584,2.074348763087997,5.996746622304983,3,3,temporal_2011,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+residual_MLP,nonlinear_T,bias_days,-0.8817291259765625,-3.8733139038085938,3.5921173095703125,3,3,temporal_2011,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+thermal_transformer,nonlinear_T,bias_days,2.2536137898763022,-3.9729080200195312,12.842880249023438,3,3,temporal_2011,native_event_C2D2_62,62.0,C2D2,BBCH 62 assessment
+T,nonlinear_T,mae_days,4.358775449602791,3.2965055157952667,5.430905759758685,356,258,temporal_2011,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+residual_RF,nonlinear_T,mae_days,-0.70025764337434,-0.961713410047933,-0.4791581652419761,356,258,temporal_2011,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+residual_MLP,nonlinear_T,mae_days,0.17077079515778618,-0.4740257539170221,0.755407447434367,356,258,temporal_2011,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.06470862399326281,-0.5712520757076012,0.4502937696990814,356,258,temporal_2011,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+T,nonlinear_T,bias_days,-6.490832339511829,-7.531016047906455,-5.4480588230190765,356,258,temporal_2011,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+residual_RF,nonlinear_T,bias_days,0.3548217750502483,0.1097421645730267,0.5973984884752457,356,258,temporal_2011,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+residual_MLP,nonlinear_T,bias_days,-0.9054304830143961,-1.6938031019233184,-0.20122755311174753,356,258,temporal_2011,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+thermal_transformer,nonlinear_T,bias_days,0.0004916887604788448,-0.6724466435234083,0.621157523541045,356,258,temporal_2011,native_event_C2D2_63,63.0,C2D2,BBCH 63 assessment
+T,nonlinear_T,mae_days,4.823442047717524,4.1323342443645075,5.473189958221255,765,476,temporal_2011,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+residual_RF,nonlinear_T,mae_days,-0.7781320225300806,-0.9826276592668804,-0.5673872726101389,765,476,temporal_2011,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+residual_MLP,nonlinear_T,mae_days,-0.11720709208569495,-0.5025062707904064,0.24072842565162153,765,476,temporal_2011,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.05715869080786611,-0.4723064958124384,0.3832845127089724,765,476,temporal_2011,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+T,nonlinear_T,bias_days,-6.326858261208129,-6.984988156396059,-5.653352767955523,765,476,temporal_2011,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+residual_RF,nonlinear_T,bias_days,0.6600390688115646,0.4564115175619414,0.8574273945121635,765,476,temporal_2011,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+residual_MLP,nonlinear_T,bias_days,-0.5598859749588312,-0.9784004628887837,-0.15770447435369242,765,476,temporal_2011,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+thermal_transformer,nonlinear_T,bias_days,0.06726918438680811,-0.39325401176900954,0.47547668613460853,765,476,temporal_2011,native_event_C2D2_65,65.0,C2D2,BBCH 65 assessment
+T,nonlinear_T,mae_days,1.5539054870605469,1.5539054870605469,1.5539054870605469,2,1,temporal_2011,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+residual_RF,nonlinear_T,mae_days,-0.9889725622100087,-0.9889725622100087,-0.9889725622100087,2,1,temporal_2011,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+residual_MLP,nonlinear_T,mae_days,2.8700218200683594,2.8700218200683594,2.8700218200683594,2,1,temporal_2011,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.634124755859375,-1.634124755859375,-1.634124755859375,2,1,temporal_2011,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+T,nonlinear_T,bias_days,-6.632335662841797,-6.632335662841797,-6.632335662841797,2,1,temporal_2011,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+residual_RF,nonlinear_T,bias_days,5.06243226670658,5.06243226670658,5.06243226670658,2,1,temporal_2011,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+residual_MLP,nonlinear_T,bias_days,5.020610809326172,5.020610809326172,5.020610809326172,2,1,temporal_2011,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+thermal_transformer,nonlinear_T,bias_days,8.98760986328125,8.98760986328125,8.98760986328125,2,1,temporal_2011,native_event_C2D2_66,66.0,C2D2,BBCH 66 assessment
+T,nonlinear_T,mae_days,7.936365382772096,6.505433026189389,9.357629028889885,284,172,temporal_2011,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+residual_RF,nonlinear_T,mae_days,-1.3627666711744928,-1.7454902522776188,-1.006117430643594,284,172,temporal_2011,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+residual_MLP,nonlinear_T,mae_days,-0.45473656184236766,-1.3928478327834217,0.5184747741806366,284,172,temporal_2011,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.0336911107452822,-1.9058565784095371,-0.18665192463838293,284,172,temporal_2011,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+T,nonlinear_T,bias_days,-8.904727385077678,-10.17655548299937,-7.672110056194012,284,172,temporal_2011,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+residual_RF,nonlinear_T,bias_days,1.15517835391143,0.7803262682501512,1.5431164015938468,284,172,temporal_2011,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+residual_MLP,nonlinear_T,bias_days,-0.058899879455566406,-0.9917245987516784,0.9148229678535044,284,172,temporal_2011,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+thermal_transformer,nonlinear_T,bias_days,0.9173619982222436,0.006715122321296139,1.8364869081953945,284,172,temporal_2011,native_event_C2D2_67,67.0,C2D2,BBCH 67 assessment
+T,nonlinear_T,mae_days,-11.776496887207031,-11.776496887207031,-11.776496887207031,1,1,temporal_2011,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+residual_RF,nonlinear_T,mae_days,-3.9640260857595564,-3.9640260857595564,-3.9640260857595564,1,1,temporal_2011,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+residual_MLP,nonlinear_T,mae_days,-6.5712127685546875,-6.5712127685546875,-6.5712127685546875,1,1,temporal_2011,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+thermal_transformer,nonlinear_T,mae_days,-2.9978713989257812,-2.9978713989257812,-2.9978713989257812,1,1,temporal_2011,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+T,nonlinear_T,bias_days,-11.776496887207031,-11.776496887207031,-11.776496887207031,1,1,temporal_2011,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+residual_RF,nonlinear_T,bias_days,-3.9640260857595564,-3.9640260857595564,-3.9640260857595564,1,1,temporal_2011,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+residual_MLP,nonlinear_T,bias_days,-6.5712127685546875,-6.5712127685546875,-6.5712127685546875,1,1,temporal_2011,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+thermal_transformer,nonlinear_T,bias_days,-2.9978713989257812,-2.9978713989257812,-2.9978713989257812,1,1,temporal_2011,native_event_C2D2_68,68.0,C2D2,BBCH 68 assessment
+T,nonlinear_T,mae_days,7.890322905320388,7.015311398415669,8.835122491477001,260,195,temporal_2011,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+residual_RF,nonlinear_T,mae_days,-1.5364432342990728,-1.8557781653102645,-1.2473327479759404,260,195,temporal_2011,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+residual_MLP,nonlinear_T,mae_days,-0.5904245670025166,-1.2943969820156238,0.08677588975902727,260,195,temporal_2011,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.4925584352933443,-2.3275761593928954,-0.7190836167082931,260,195,temporal_2011,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+T,nonlinear_T,bias_days,-8.46121435899001,-9.338392357098995,-7.611708513218094,260,195,temporal_2011,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+residual_RF,nonlinear_T,bias_days,1.3574211802643408,1.0577542032614167,1.709820448908471,260,195,temporal_2011,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+residual_MLP,nonlinear_T,bias_days,0.12011541219858023,-0.7719702329384772,0.9746791345455267,260,195,temporal_2011,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+thermal_transformer,nonlinear_T,bias_days,1.423049838726337,0.6030788718731798,2.2801739268792027,260,195,temporal_2011,native_event_C2D2_69,69.0,C2D2,BBCH 69 assessment
+T,nonlinear_T,mae_days,15.20800526936849,12.787391662597656,18.881149291992188,3,3,temporal_2011,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+residual_RF,nonlinear_T,mae_days,-0.5251858175808479,-2.9983325655746853,1.0822925614874919,3,3,temporal_2011,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+residual_MLP,nonlinear_T,mae_days,0.463897705078125,-1.8749008178710938,1.9926528930664062,3,3,temporal_2011,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.325225830078125,-6.0734100341796875,2.5788116455078125,3,3,temporal_2011,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+T,nonlinear_T,bias_days,-15.20800526936849,-18.881149291992188,-12.787391662597656,3,3,temporal_2011,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+residual_RF,nonlinear_T,bias_days,0.5251858175808479,-1.0822925614874919,2.9983325655746853,3,3,temporal_2011,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+residual_MLP,nonlinear_T,bias_days,-0.463897705078125,-1.9926528930664062,1.8749008178710938,3,3,temporal_2011,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+thermal_transformer,nonlinear_T,bias_days,1.325225830078125,-2.5788116455078125,6.0734100341796875,3,3,temporal_2011,native_event_C2D2_70,70.0,C2D2,BBCH 70 assessment
+T,nonlinear_T,mae_days,8.828172707498222,7.5001927642400625,10.138965520508583,401,274,temporal_2011,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+residual_RF,nonlinear_T,mae_days,-0.23886374975052097,-0.533778414273732,0.05020161847544955,401,274,temporal_2011,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+residual_MLP,nonlinear_T,mae_days,0.3417154535688367,-0.5171558012550773,1.1784609565253732,401,274,temporal_2011,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.1144577083444952,-0.8985105301302776,0.6986674910234518,401,274,temporal_2011,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+T,nonlinear_T,bias_days,-11.298128494300746,-12.490402613459347,-10.12367585460653,401,274,temporal_2011,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+residual_RF,nonlinear_T,bias_days,0.6544927933765085,0.3473836137917261,0.968319859816842,401,274,temporal_2011,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+residual_MLP,nonlinear_T,bias_days,-1.7487416731151857,-2.6075639933839785,-0.938202279208397,401,274,temporal_2011,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+thermal_transformer,nonlinear_T,bias_days,0.6556710887728189,-0.2048053603012185,1.5449861652709664,401,274,temporal_2011,native_event_C2D2_71,71.0,C2D2,BBCH 71 assessment
+T,nonlinear_T,mae_days,6.253238677978516,-18.82248306274414,19.485511779785156,3,3,temporal_2011,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+residual_RF,nonlinear_T,mae_days,-1.5590728940710221,-1.8322092560840275,-1.0501492629024938,3,3,temporal_2011,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+residual_MLP,nonlinear_T,mae_days,-6.2247365315755205,-10.596923828125,-2.8033447265625,3,3,temporal_2011,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+thermal_transformer,nonlinear_T,mae_days,-4.7957204182942705,-7.541511535644531,-2.8033447265625,3,3,temporal_2011,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+T,nonlinear_T,bias_days,-18.80156071980794,-19.485511779785156,-18.09668731689453,3,3,temporal_2011,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+residual_RF,nonlinear_T,bias_days,0.3376000566816704,-1.8322092560840275,1.794860163226545,3,3,temporal_2011,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+residual_MLP,nonlinear_T,bias_days,-0.8398793538411459,-10.596923828125,5.2739410400390625,3,3,temporal_2011,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+thermal_transformer,nonlinear_T,bias_days,2.1008504231770835,-4.042304992675781,7.541511535644531,3,3,temporal_2011,native_event_C2D2_72,72.0,C2D2,BBCH 72 assessment
+T,nonlinear_T,mae_days,5.466022166799991,3.6320079436250774,7.361786409937456,376,257,temporal_2011,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+residual_RF,nonlinear_T,mae_days,-0.6441783197116641,-0.900238005642664,-0.3940935930143572,376,257,temporal_2011,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+residual_MLP,nonlinear_T,mae_days,-0.5584776959520705,-1.2836074760177687,0.22276772465670566,376,257,temporal_2011,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+thermal_transformer,nonlinear_T,mae_days,0.7094631702341931,-0.36753587578641084,1.6769643608761984,376,257,temporal_2011,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+T,nonlinear_T,bias_days,-12.859602725252191,-14.049266461535446,-11.695811249326919,376,257,temporal_2011,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+residual_RF,nonlinear_T,bias_days,0.0273073494830381,-0.22621040207745016,0.2899377141145427,376,257,temporal_2011,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+residual_MLP,nonlinear_T,bias_days,-1.8723628977511793,-2.7647255984568933,-1.0276905860907242,376,257,temporal_2011,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+thermal_transformer,nonlinear_T,bias_days,2.4136283448401916,1.3561921032746906,3.5316986992609904,376,257,temporal_2011,native_event_C2D2_73,73.0,C2D2,BBCH 73 assessment
+T,nonlinear_T,mae_days,11.718490600585938,11.718490600585938,11.718490600585938,1,1,temporal_2011,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+residual_RF,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+residual_MLP,nonlinear_T,mae_days,8.490653991699219,8.490653991699219,8.490653991699219,1,1,temporal_2011,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+thermal_transformer,nonlinear_T,mae_days,9.26123046875,9.26123046875,9.26123046875,1,1,temporal_2011,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+T,nonlinear_T,bias_days,-11.718490600585938,-11.718490600585938,-11.718490600585938,1,1,temporal_2011,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+residual_RF,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+residual_MLP,nonlinear_T,bias_days,8.490653991699219,8.490653991699219,8.490653991699219,1,1,temporal_2011,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+thermal_transformer,nonlinear_T,bias_days,9.26123046875,9.26123046875,9.26123046875,1,1,temporal_2011,native_event_C2D2_74,74.0,C2D2,BBCH 74 assessment
+T,nonlinear_T,mae_days,9.293874843847378,7.557239119349664,11.069307288723085,351,251,temporal_2011,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+residual_RF,nonlinear_T,mae_days,-0.12856869602031423,-0.3579850600886574,0.08709233731153611,351,251,temporal_2011,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+residual_MLP,nonlinear_T,mae_days,1.5111230051415598,0.5415620672052035,2.554548608918515,351,251,temporal_2011,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.8606822674091046,-1.6487251028789336,-0.1338740215940732,351,251,temporal_2011,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+T,nonlinear_T,bias_days,-13.28077639066256,-14.600381352682161,-11.943689402786267,351,251,temporal_2011,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+residual_RF,nonlinear_T,bias_days,-0.15812102161881061,-0.391719186385775,0.07267194590604852,351,251,temporal_2011,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+residual_MLP,nonlinear_T,bias_days,-3.474164261777177,-4.498293600599341,-2.5380548443529873,351,251,temporal_2011,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+thermal_transformer,nonlinear_T,bias_days,1.4211542395784644,0.6080631413625095,2.213944166739683,351,251,temporal_2011,native_event_C2D2_75,75.0,C2D2,BBCH 75 assessment
+T,nonlinear_T,mae_days,13.676898956298828,7.886039733886719,19.467758178710938,2,2,temporal_2011,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+residual_RF,nonlinear_T,mae_days,-1.514680079422753,-6.088399344401523,3.059039185556017,2,2,temporal_2011,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+residual_MLP,nonlinear_T,mae_days,-2.0925827026367188,-9.665718078613281,5.480552673339844,2,2,temporal_2011,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+thermal_transformer,nonlinear_T,mae_days,-6.876857757568359,-23.613250732421875,9.859535217285156,2,2,temporal_2011,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+T,nonlinear_T,bias_days,-13.676898956298828,-19.467758178710938,-7.886039733886719,2,2,temporal_2011,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+residual_RF,nonlinear_T,bias_days,4.57371926497877,3.059039185556017,6.088399344401523,2,2,temporal_2011,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+residual_MLP,nonlinear_T,bias_days,7.5731353759765625,5.480552673339844,9.665718078613281,2,2,temporal_2011,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+thermal_transformer,nonlinear_T,bias_days,16.736392974853516,9.859535217285156,23.613250732421875,2,2,temporal_2011,native_event_C2D2_77,77.0,C2D2,BBCH 77 assessment
+T,nonlinear_T,mae_days,13.282836693983812,11.332935533308357,15.342145371028934,156,127,temporal_2011,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+residual_RF,nonlinear_T,mae_days,-0.4294580229379181,-0.8291656530320801,-0.08125219935621887,156,127,temporal_2011,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+residual_MLP,nonlinear_T,mae_days,2.2016904782026243,0.7475054907767172,3.650939704984616,156,127,temporal_2011,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.5574527398133888,-3.177355906788975,0.130752223582682,156,127,temporal_2011,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+T,nonlinear_T,bias_days,-14.856793305812738,-16.81555466023146,-13.035833802192835,156,127,temporal_2011,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+residual_RF,nonlinear_T,bias_days,0.1832301154954741,-0.1893328720250551,0.567464557871848,156,127,temporal_2011,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+residual_MLP,nonlinear_T,bias_days,-3.053017053848658,-4.657293270396537,-1.4073326371593393,156,127,temporal_2011,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+thermal_transformer,nonlinear_T,bias_days,1.989641507466634,0.15356509267887364,3.6313616873291372,156,127,temporal_2011,native_event_C2D2_79,79.0,C2D2,BBCH 79 assessment
+T,nonlinear_T,mae_days,18.18257032121931,8.047375079563686,26.91082273210798,7,7,temporal_2011,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+residual_RF,nonlinear_T,mae_days,1.2783151015312038,-0.18277154216163385,2.862926113054415,7,7,temporal_2011,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+residual_MLP,nonlinear_T,mae_days,7.847023010253906,1.8527352469308036,15.041859218052455,7,7,temporal_2011,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+thermal_transformer,nonlinear_T,mae_days,-0.2538245064871652,-4.594934899466378,3.718243190220423,7,7,temporal_2011,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+T,nonlinear_T,bias_days,-18.76858411516462,-27.285677746364048,-8.858046994890492,7,7,temporal_2011,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+residual_RF,nonlinear_T,bias_days,-1.8643288954765163,-3.175981273530617,-0.8440956640632302,7,7,temporal_2011,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+residual_MLP,nonlinear_T,bias_days,-8.433036804199219,-15.101031412397113,-3.0247628348214284,7,7,temporal_2011,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+thermal_transformer,nonlinear_T,bias_days,-0.09071895054408483,-3.9111596516200473,4.2471498761858255,7,7,temporal_2011,native_event_C2D2_81,81.0,C2D2,BBCH 81 assessment
+T,nonlinear_T,mae_days,14.144045975629021,12.222765987563886,16.11567161949482,255,202,temporal_2011,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+residual_RF,nonlinear_T,mae_days,-0.495516806806283,-0.7872733571018217,-0.22525194009342675,255,202,temporal_2011,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+residual_MLP,nonlinear_T,mae_days,-2.0503506230373008,-3.885369585007251,-0.7187762779207483,255,202,temporal_2011,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.117448963838465,-3.148685297789113,0.6139895705849235,255,202,temporal_2011,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+T,nonlinear_T,bias_days,-17.45257432227041,-19.09737972967886,-15.535212128895788,255,202,temporal_2011,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+residual_RF,nonlinear_T,bias_days,-0.098886079491593,-0.40040202217143234,0.18269148174525884,255,202,temporal_2011,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+residual_MLP,nonlinear_T,bias_days,-2.2187779744466147,-4.036362087588582,-0.7030670818597645,255,202,temporal_2011,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+thermal_transformer,nonlinear_T,bias_days,2.0740860583735445,0.011048215978285876,3.9409886002285432,255,202,temporal_2011,native_event_C2D2_83,83.0,C2D2,BBCH 83 assessment
+T,nonlinear_T,mae_days,18.356858442173923,16.393488407021767,20.485620268640297,374,257,temporal_2011,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+residual_RF,nonlinear_T,mae_days,-0.04711765174657657,-0.39293287489392015,0.3100421884643588,374,257,temporal_2011,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+residual_MLP,nonlinear_T,mae_days,-1.0067720872195647,-2.2408851950928343,0.14766687434301293,374,257,temporal_2011,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+thermal_transformer,nonlinear_T,mae_days,-1.3471964259836124,-2.8983751494536527,0.4758542602432239,374,257,temporal_2011,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+T,nonlinear_T,bias_days,-19.502447322090678,-21.769259608488927,-16.861096113508797,374,257,temporal_2011,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+residual_RF,nonlinear_T,bias_days,-0.015940716222473193,-0.3833701917556682,0.3445463583978951,374,257,temporal_2011,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+residual_MLP,nonlinear_T,bias_days,0.2774453800629805,-1.0074109858279081,1.361434319846484,374,257,temporal_2011,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+thermal_transformer,nonlinear_T,bias_days,5.017144249084799,3.3221364356201963,6.613424210218989,374,257,temporal_2011,native_event_C2D2_85,85.0,C2D2,BBCH 85 assessment
+T,nonlinear_T,mae_days,27.027191162109375,27.027191162109375,27.027191162109375,1,1,temporal_2011,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+residual_RF,nonlinear_T,mae_days,-0.7677406241026006,-0.7677406241026006,-0.7677406241026006,1,1,temporal_2011,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+residual_MLP,nonlinear_T,mae_days,-15.55364990234375,-15.55364990234375,-15.55364990234375,1,1,temporal_2011,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+thermal_transformer,nonlinear_T,mae_days,-17.705062866210938,-17.705062866210938,-17.705062866210938,1,1,temporal_2011,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+T,nonlinear_T,bias_days,-27.027191162109375,-27.027191162109375,-27.027191162109375,1,1,temporal_2011,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+residual_RF,nonlinear_T,bias_days,0.7677406241026006,0.7677406241026006,0.7677406241026006,1,1,temporal_2011,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+residual_MLP,nonlinear_T,bias_days,15.55364990234375,15.55364990234375,15.55364990234375,1,1,temporal_2011,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+thermal_transformer,nonlinear_T,bias_days,21.838607788085938,21.838607788085938,21.838607788085938,1,1,temporal_2011,native_event_C2D2_86,86.0,C2D2,BBCH 86 assessment
+T,nonlinear_T,mae_days,-2.1570495202744113,-3.522687785869842,-1.0696869403543379,341,230,temporal_2011,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+residual_RF,nonlinear_T,mae_days,-0.17187581396844193,-0.29688789336691446,-0.04983085054749186,341,230,temporal_2011,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+residual_MLP,nonlinear_T,mae_days,-1.3940168811428932,-2.761304938535048,-0.30418143222135513,341,230,temporal_2011,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+thermal_transformer,nonlinear_T,mae_days,1.3671444755845057,0.21131840756978718,2.3650290879672977,341,230,temporal_2011,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+T,nonlinear_T,bias_days,-2.1570495202744113,-3.522687785869842,-1.0696869403543379,341,230,temporal_2011,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+residual_RF,nonlinear_T,bias_days,-0.17187581396844193,-0.29688789336691446,-0.04983085054749186,341,230,temporal_2011,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+residual_MLP,nonlinear_T,bias_days,-1.3940168811428932,-2.761304938535048,-0.30418143222135513,341,230,temporal_2011,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+thermal_transformer,nonlinear_T,bias_days,1.3671444755845057,0.21131840756978718,2.3650290879672977,341,230,temporal_2011,native_event_C2D2_87,87.0,C2D2,BBCH 87 assessment
+T,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+residual_RF,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+residual_MLP,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+thermal_transformer,nonlinear_T,mae_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+T,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+residual_RF,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+residual_MLP,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+thermal_transformer,nonlinear_T,bias_days,0.0,0.0,0.0,1,1,temporal_2011,native_event_C2D2_88,88.0,C2D2,BBCH 88 assessment
+T,nonlinear_T,mae_days,-0.7249886091365371,-1.2882675173432163,-0.13500876711876308,1075,566,temporal_2011,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+residual_RF,nonlinear_T,mae_days,-0.0018714682495566766,-0.03182452061440395,0.029971119713080495,1075,566,temporal_2011,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+residual_MLP,nonlinear_T,mae_days,-0.28264810251635175,-0.7625481185748705,0.056364228856013,1075,566,temporal_2011,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+thermal_transformer,nonlinear_T,mae_days,0.7411417619572129,0.27988648771568814,1.1542630142083659,1075,566,temporal_2011,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+T,nonlinear_T,bias_days,-0.7249886091365371,-1.2882675173432163,-0.13500876711876308,1075,566,temporal_2011,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+residual_RF,nonlinear_T,bias_days,-0.0018714682495566766,-0.03182452061440395,0.029971119713080495,1075,566,temporal_2011,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+residual_MLP,nonlinear_T,bias_days,-0.28264810251635175,-0.7625481185748705,0.056364228856013,1075,566,temporal_2011,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+thermal_transformer,nonlinear_T,bias_days,0.7411417619572129,0.27988648771568814,1.1542630142083659,1075,566,temporal_2011,native_event_C2D2_89,89.0,C2D2,BBCH 89 assessment
+T,nonlinear_T,mae_days,0.711568394424031,0.6703269359683398,0.7505214056964367,9061,1021,temporal_2011,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+residual_RF,nonlinear_T,mae_days,-0.07303330167743623,-0.08039257256350801,-0.0653040429021229,9061,1021,temporal_2011,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+residual_MLP,nonlinear_T,mae_days,-0.4184819470308643,-0.4644138752923594,-0.37004678668302693,9061,1021,temporal_2011,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+thermal_transformer,nonlinear_T,mae_days,-0.068592419070185,-0.10882441192339476,-0.028487319629945388,9061,1021,temporal_2011,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+T,nonlinear_T,bias_days,-0.34848534575414875,-0.4096296091835757,-0.2897515014914734,9061,1021,temporal_2011,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+residual_RF,nonlinear_T,bias_days,0.12987913120420194,0.12179401982046331,0.13808487751231824,9061,1021,temporal_2011,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+residual_MLP,nonlinear_T,bias_days,1.0052033695292097,0.9462130892171219,1.0538311988393212,9061,1021,temporal_2011,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+thermal_transformer,nonlinear_T,bias_days,0.4191564825799157,0.376704818794359,0.46134173441264964,9061,1021,temporal_2011,native_event_DWD_10,10.0,DWD,DWD emergence at approximately 1 cm plant height
+T,nonlinear_T,mae_days,-0.023105684765725346,-0.09951204923327188,0.05693909670051918,8029,952,temporal_2011,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+residual_RF,nonlinear_T,mae_days,0.031772511506255034,0.0168416337401699,0.04619715873321025,8029,952,temporal_2011,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+residual_MLP,nonlinear_T,mae_days,-0.008891285601611273,-0.06769428183355947,0.048008514985606605,8029,952,temporal_2011,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+thermal_transformer,nonlinear_T,mae_days,0.06993772084099194,0.007804553979122889,0.1325257320540459,8029,952,temporal_2011,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+T,nonlinear_T,bias_days,-0.022951566530114348,-0.11416380469927102,0.07037613561394372,8029,952,temporal_2011,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+residual_RF,nonlinear_T,bias_days,-0.17122816607843225,-0.1870700928305583,-0.1558578710777697,8029,952,temporal_2011,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+residual_MLP,nonlinear_T,bias_days,-0.17766451957380508,-0.24661220534496123,-0.11129052739605,8029,952,temporal_2011,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+thermal_transformer,nonlinear_T,bias_days,-0.5298280424934527,-0.5932510385740211,-0.4699022820821915,8029,952,temporal_2011,native_event_DWD_31,31.0,DWD,DWD first detectable aboveground node
+T,nonlinear_T,mae_days,1.0877527481893785,0.957344449755683,1.219984949441529,8316,966,temporal_2011,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+residual_RF,nonlinear_T,mae_days,-0.026252861942669858,-0.03655875117248777,-0.01672364819187082,8316,966,temporal_2011,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+residual_MLP,nonlinear_T,mae_days,-0.2986794343758455,-0.3655553519293618,-0.23425587988408886,8316,966,temporal_2011,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+thermal_transformer,nonlinear_T,mae_days,-0.3664960686893289,-0.4508499006378205,-0.28302316649372544,8316,966,temporal_2011,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+T,nonlinear_T,bias_days,-1.4539489645175834,-1.621464887115174,-1.2916290364448582,8316,966,temporal_2011,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+residual_RF,nonlinear_T,bias_days,-0.047055696340902224,-0.06022147171431333,-0.03418801006113099,8316,966,temporal_2011,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+residual_MLP,nonlinear_T,bias_days,0.12428219470913562,0.027952066959152266,0.2182131057969354,8316,966,temporal_2011,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+thermal_transformer,nonlinear_T,bias_days,0.23430565241840723,0.13149633476400918,0.33867603911770133,8316,966,temporal_2011,native_event_DWD_53,53.0,DWD,DWD tassel-tip visibility
+T,nonlinear_T,mae_days,0.9442109495769491,0.7976641975416625,1.0925279675301554,8258,962,temporal_2011,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+residual_RF,nonlinear_T,mae_days,-0.035304091377476025,-0.04641200508688713,-0.025237602093935847,8258,962,temporal_2011,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+residual_MLP,nonlinear_T,mae_days,-0.17866728097366402,-0.26150850588232977,-0.0884643526703113,8258,962,temporal_2011,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+thermal_transformer,nonlinear_T,mae_days,-0.3459493970143417,-0.42532134061693605,-0.26111389890505327,8258,962,temporal_2011,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+T,nonlinear_T,bias_days,-1.6212021182599095,-1.801014281971212,-1.445143624250909,8258,962,temporal_2011,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+residual_RF,nonlinear_T,bias_days,-0.07398419125108888,-0.08894159409537958,-0.05910913643017142,8258,962,temporal_2011,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+residual_MLP,nonlinear_T,bias_days,-0.3384598810293392,-0.4596467527664906,-0.21646152295411755,8258,962,temporal_2011,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+thermal_transformer,nonlinear_T,bias_days,0.07607816870318224,-0.03881876545542836,0.18368332301723145,8258,962,temporal_2011,native_event_DWD_61,61.0,DWD,DWD male-flowering onset
+T,nonlinear_T,mae_days,2.084168982191262,1.8548639108284986,2.3087421886273036,7580,909,temporal_2011,native_event_DWD_75,75.0,DWD,DWD milk stage
+residual_RF,nonlinear_T,mae_days,-0.057899904428440736,-0.06919605490730728,-0.047288168605443374,7580,909,temporal_2011,native_event_DWD_75,75.0,DWD,DWD milk stage
+residual_MLP,nonlinear_T,mae_days,-0.13969336235428864,-0.23962709728907428,-0.037761763847034925,7580,909,temporal_2011,native_event_DWD_75,75.0,DWD,DWD milk stage
+thermal_transformer,nonlinear_T,mae_days,-0.28712099623868836,-0.3909487287004398,-0.18895816650638267,7580,909,temporal_2011,native_event_DWD_75,75.0,DWD,DWD milk stage
+T,nonlinear_T,bias_days,-4.616891888137857,-4.897808153187405,-4.3215099996948885,7580,909,temporal_2011,native_event_DWD_75,75.0,DWD,DWD milk stage
+residual_RF,nonlinear_T,bias_days,-0.08973341369814343,-0.1051087734465726,-0.07543203678796917,7580,909,temporal_2011,native_event_DWD_75,75.0,DWD,DWD milk stage
+residual_MLP,nonlinear_T,bias_days,-1.025799715550405,-1.1941128129959775,-0.8560901272188391,7580,909,temporal_2011,native_event_DWD_75,75.0,DWD,DWD milk stage
+thermal_transformer,nonlinear_T,bias_days,0.045169800126772755,-0.11383905237361532,0.2015180837177888,7580,909,temporal_2011,native_event_DWD_75,75.0,DWD,DWD milk stage
+T,nonlinear_T,mae_days,4.186443788413417,3.807165123266301,4.554723125051333,6981,876,temporal_2011,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+residual_RF,nonlinear_T,mae_days,-0.06227745395862796,-0.07486204938648422,-0.050295420916631146,6981,876,temporal_2011,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+residual_MLP,nonlinear_T,mae_days,-0.053986074384518024,-0.19038208542564625,0.095679644585489,6981,876,temporal_2011,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+thermal_transformer,nonlinear_T,mae_days,-0.43120520962905173,-0.583801553785587,-0.29057860032173194,6981,876,temporal_2011,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+T,nonlinear_T,bias_days,-7.014472999676578,-7.464371514348153,-6.541346394701925,6981,876,temporal_2011,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+residual_RF,nonlinear_T,bias_days,-0.0957242583693141,-0.11295034515846593,-0.07865898568561139,6981,876,temporal_2011,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+residual_MLP,nonlinear_T,bias_days,-1.9064893079101142,-2.12447602869774,-1.7021270854915898,6981,876,temporal_2011,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+thermal_transformer,nonlinear_T,bias_days,0.846265727547106,0.6521706380961161,1.0411291210833435,6981,876,temporal_2011,native_event_DWD_83,83.0,DWD,DWD early-dough stage
+T,nonlinear_T,mae_days,7.240808846653551,6.570808516385469,7.907507695005422,5997,837,temporal_2011,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+residual_RF,nonlinear_T,mae_days,-0.12759534798468816,-0.15375817898673005,-0.10543883151256758,5997,837,temporal_2011,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+residual_MLP,nonlinear_T,mae_days,-0.4828666863847777,-0.7336326773476304,-0.25578627122451847,5997,837,temporal_2011,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+thermal_transformer,nonlinear_T,mae_days,0.01569434645097614,-0.2734141084744348,0.30387472622039285,5997,837,temporal_2011,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+T,nonlinear_T,bias_days,-9.781018641187048,-10.59240798125133,-8.927684842545498,5997,837,temporal_2011,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+residual_RF,nonlinear_T,bias_days,-0.23524180248385337,-0.266466870711897,-0.20383913894636987,5997,837,temporal_2011,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+residual_MLP,nonlinear_T,bias_days,-1.90308101769187,-2.2823310530528613,-1.5534954185041798,5997,837,temporal_2011,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point
+thermal_transformer,nonlinear_T,bias_days,2.541726290951058,2.1032090316689622,2.960499005595739,5997,837,temporal_2011,native_event_DWD_87,87.0,DWD,DWD maturity with basal kernel black point

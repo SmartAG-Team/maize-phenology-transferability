@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "new_fitting": false,
+  "new_resampling": false,
+  "new_statistical_estimates": false,
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/iowa_beta_qc_20261029/analysis/day_overall.csv": "148003d0fe27693874190633c444e243bd6ac56f3c356d72e415568a30e8a5df",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/regional_statistics/regional_effects.csv": "751d6912334aa7e4e5daa57171fe6b94f8561e9be0cc944e02f4d5577e5173a6",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/regional_statistics/regional_interactions.csv": "a2920d43f56332be3109956215922af75a11ed826019b1be9fe131507e3ac051",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/regional_statistics/verification.json": "f914a193f9117f589897f927c2551f27f7bbb2f828bf5626488015267e184b4b",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/main_result_visuals.py": "002d2c7a110baac8ec99909a09bbdd3343ac29e7afedff510f7c9979c557d896"
+  },
+  "output_sha256": {
+    "displayed_scores.csv": "362b62a083be61b7b51cc1e408d08df4b2f8900d48eff360c545e25d5d788a73",
+    "displayed_regional_effects.csv": "e5840cbb68f409cc95dcb5ed91e5a786e7df5ad26978bd46d82906f6f471eee3",
+    "displayed_interactions.csv": "931f7176f31cf708691dc987f81ca310fb585cd8b238483c3f6b7e70f26c870b"
+  },
+  "selected_rows": {
+    "displayed_scores": 30,
+    "displayed_regional_effects": 80,
+    "displayed_interactions": 8
+  },
+  "regional_band_family": 120,
+  "interaction_band_family": 108,
+  "matrix_outline": "Original simultaneous lower bound >0 or upper bound <0, before rounding",
+  "interpretation": "Frozen post-fit scores and paired regional contrasts; no new inferential analysis"
+}

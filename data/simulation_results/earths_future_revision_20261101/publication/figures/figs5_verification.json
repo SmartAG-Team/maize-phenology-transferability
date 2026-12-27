@@ -1,0 +1,264 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 10.5,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Native dated milk and black-point maturity events",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#3B7D9D",
+    "linear_MLP": "#E88C46"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": null,
+      "xlabel": "Milk to maturity under +2 °C warming",
+      "ylabel": "Predicted duration change (d)",
+      "x_limits": [
+        -0.5,
+        1.5
+      ],
+      "y_limits": [
+        -45.0,
+        2.0
+      ],
+      "x_ticks": [
+        0.0,
+        1.0
+      ],
+      "y_ticks": [
+        -50.0,
+        -40.0,
+        -30.0,
+        -20.0,
+        -10.0,
+        0.0,
+        10.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_cold_figures.py": "fc8d433f2fc0806276b5c31f21294e80cfa86096f48964a7380820eb9045ffa1",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/cold_diagnostics/verification.json": "28eab4946d71a66f52484a1a089c8ed0a3cfaef43c04feada89b6bb767bbe4a0",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/cold_diagnostics/temperature_pulse_summary.csv": "8c768e6d4ec4c441b79e232148fc52dafa8e4d0389b0d4aa9dbd490698ababaa",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_export.py": "5160d334c029cce86300e85e3f19667384ef67374e238473120089cffa173f01",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_config.py": "2b71f1f2d1bbbe5b7672bceefc135accdec9cc8d2afe2372ef3e84fc277de167",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/nature_reference_style.py": "45fc51cb5bc646fd6360e5479fc304e1470e60d9b972f77c7bd5cee79fa9c7e5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_maps.py": "17d9da13d44e3c745534077a0ba0bf130cf06646b3ed428fb4a428feaa068695"
+  },
+  "caption_words": 124,
+  "publication_model_scope": [
+    "T",
+    "linear_MLP"
+  ],
+  "all_text_collision_checked": true,
+  "visual_reference": "https://www.nature.com/articles/s41467-026-74564-1",
+  "visual_profile": "Black axes, bold panel letters, cool/warm palette and combined maps/distributions",
+  "panels": 1,
+  "figure_title_in_image": false,
+  "panel_titles": false,
+  "families": [
+    "T",
+    "linear_MLP"
+  ],
+  "new_fits": false,
+  "new_resampling": false,
+  "stage_labels": "Native dated milk and black-point maturity events",
+  "all_text_nonoverlapping": true,
+  "pixels": [
+    2244,
+    1240
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "−27.31\n[−30.99, −23.71]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.12678421052631578,
+        0.2725587552189591,
+        0.1978526315789474,
+        0.10079365079365077
+      ]
+    },
+    {
+      "text": "−16.06\n[−22.02, −10.58]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5596789473684209,
+        0.39249486086267277,
+        0.1978526315789474,
+        0.10079365079365082
+      ]
+    },
+    {
+      "text": "−1.31\n[−1.49, −1.13]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3488333333333333,
+        0.6670537949788659,
+        0.1693333333333334,
+        0.10079365079365077
+      ]
+    },
+    {
+      "text": "−2.06\n[−2.44, −1.69]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7817280701754385,
+        0.6543467602630815,
+        0.16933333333333334,
+        0.10079365079365077
+      ]
+    },
+    {
+      "text": "Milk to maturity under +2 °C warming",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.33101600877192977,
+        0.0919123181216931,
+        0.4300732456140351,
+        0.040326909722222234
+      ]
+    },
+    {
+      "text": "Spatial validation",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.23179298245614033,
+        0.1523979580026455,
+        0.19562456140350876,
+        0.04032690972222222
+      ]
+    },
+    {
+      "text": "Later-year validation",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6459893366228069,
+        0.1523979580026455,
+        0.23302132675438603,
+        0.04032690972222222
+      ]
+    },
+    {
+      "text": "Predicted duration change (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.013929280884502912,
+        0.21980327380952372,
+        0.02228592379385967,
+        0.6080125000000001
+      ]
+    },
+    {
+      "text": "−50",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05292573099415204,
+        0.11765295851274907,
+        0.04723508771929824,
+        0.04031746031746031
+      ]
+    },
+    {
+      "text": "−40",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05292573099415204,
+        0.2513915603364572,
+        0.04723508771929824,
+        0.04031746031746031
+      ]
+    },
+    {
+      "text": "−30",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05292573099415204,
+        0.38513016216016543,
+        0.04723508771929824,
+        0.04031746031746031
+      ]
+    },
+    {
+      "text": "−20",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05292573099415204,
+        0.5188687639838736,
+        0.04723508771929824,
+        0.04031746031746031
+      ]
+    },
+    {
+      "text": "−10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05292573099415204,
+        0.6526073658075818,
+        0.04723508771929824,
+        0.04031746031746031
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08590116959064327,
+        0.78634596763129,
+        0.014259649122807014,
+        0.04031746031746031
+      ]
+    },
+    {
+      "text": "10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07164152046783626,
+        0.9200845694549982,
+        0.028519298245614028,
+        0.04031746031746031
+      ]
+    },
+    {
+      "text": "Linear thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.36846644736842105,
+        0.9033873759920635,
+        0.16493289473684214,
+        0.04032690972222219
+      ]
+    },
+    {
+      "text": "Residual ML",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6403467105263158,
+        0.9033873759920635,
+        0.13357280701754393,
+        0.04032690972222219
+      ]
+    }
+  ],
+  "figure_sha256": "117ceff15948abc3cb22d69e0666657205af3779bc6edd2e9dc2e862fecff4f0",
+  "plot_data_sha256": "d6198deaa20994a11d4ce061e6b6bd1fb00af35e4c0d02bc961a5b417a8d051d"
+}

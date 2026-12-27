@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "date_treatment": "Identical recorded-date treatment for DWD and C2D2",
+  "method": "Independent direct daily-overlap summation; source pipeline uses a prefix integral",
+  "checked_exposure_rows": 91440,
+  "checked_windows": 548640,
+  "maximum_absolute_difference_days": 3.019806626980426e-14,
+  "spatial_eligible_by_source": {
+    "DWD": 22512,
+    "C2D2": 494
+  },
+  "checks": [
+    "All spatial paired dates included without a country or observation-role filter",
+    "Recorded endpoints match source labels",
+    "Common model support independently recomputed",
+    "Observed and simulated exposures independently integrated at every threshold",
+    "Exposure MAE, bias and paired MLP contrast independently recomputed"
+  ],
+  "input_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/iowa_beta_qc_20261029/labels.csv.gz": "f767b20c14acc5895e5522c8e717e91f535db3105ec8b584240c3ecd73c8c1fd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/weather/iowa_beta_qc_20261029/native_inputs.npz": "5cd1cc5528e83f4df7d154de223fd44fc369cee857616f1b215e1e196c8b5fb5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/native_exposure_eligibility.csv.gz": "3b3b2b5ed30a20ab71f870bad904c774dfebbf7b1402397a4994f50d003639da",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/native_exposure_records.csv.gz": "d961f9ff286640ef29a2929361fe22c69acc005c93eb9238816fe704cc1907c4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/native_exposure_scores.csv": "d406e61d7f72dc8d0e691debad8419438b69e61aee41b4bb4d331fc04aa69ca5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/observations/native_exposure_paired.csv": "a8c4eb43db0b6cf582328b42c17bff833f7f54e3d857adf0253e47e548db9d35"
+  },
+  "code_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/verify_pooled_exposure.py": "8fa27dffe66cbcc33ab0ee3750b80a6d94e6487a6171f5ae4621078df1e00395"
+  }
+}

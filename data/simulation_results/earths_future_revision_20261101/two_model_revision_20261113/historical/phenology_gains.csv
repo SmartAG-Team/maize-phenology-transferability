@@ -1,0 +1,7 @@
+metric,family,baseline,value,low,high,simultaneous_low,simultaneous_high,family_size,sequences,observations,locations,weather_cells,resampling_clusters,bootstrap_draws,inference,protocol,estimand
+gain_days,linear_MLP,T,2.7647326641735486,2.650254201464393,2.8828734345167346,,,,53045,218901,4530,4285,4285,4000,conditional on fitted models,random,equal_record
+gain_percent,linear_MLP,T,29.176597605334837,28.255623823572144,30.064877311102485,,,,53045,218901,4530,4285,4285,4000,conditional on fitted models,random,equal_record
+gain_days,linear_MLP,T,2.8071242545185227,2.681834942129974,2.934267497198946,,,,53044,218728,4530,4285,4285,4000,conditional on fitted models,spatial,equal_record
+gain_percent,linear_MLP,T,29.474072311684246,28.456201046726388,30.44830192337962,,,,53044,218728,4530,4285,4285,4000,conditional on fitted models,spatial,equal_record
+gain_days,linear_MLP,T,2.6102586365265275,2.4832972735866083,2.7410534171124366,,,,17054,80273,3150,3005,3005,4000,conditional on fitted models,temporal_2011,equal_record
+gain_percent,linear_MLP,T,27.22579752114453,26.101483860347816,28.387213917754835,,,,17054,80273,3150,3005,3005,4000,conditional on fitted models,temporal_2011,equal_record

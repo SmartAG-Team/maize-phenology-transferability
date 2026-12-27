@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "families": [
+    "T",
+    "linear_MLP"
+  ],
+  "all_sites": 4285,
+  "complete_sites": 4030,
+  "gcms": [
+    "ACCESS-CM2",
+    "CNRM-CM6-1",
+    "IPSL-CM6A-LR",
+    "MIROC6",
+    "MPI-ESM1-2-HR"
+  ],
+  "periods": [
+    "historical",
+    "ssp245",
+    "ssp585"
+  ],
+  "thresholds_c": [
+    25.0,
+    30.0,
+    35.0
+  ],
+  "source_replay_max_abs_d": 3.552713678800501e-15,
+  "conditions": "Original fixed sowing, fitted parameters and historical reference-climate predictors",
+  "inference": "Consequences of phenology correction; future accuracy not established",
+  "weighting": "Equal evaluated locations within region and equal GCMs; no crop-area weighting"
+}

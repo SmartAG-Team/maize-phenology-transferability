@@ -1,0 +1,593 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 15.0,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Harmonized outputs; source-native definitions remain distinct",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "MLP − beta\nRecorded-date MAE (d)",
+      "ylabel": "",
+      "x_limits": [
+        -2.027370079396721,
+        1.0784113954452046
+      ],
+      "y_limits": [
+        -0.6,
+        6.6
+      ],
+      "x_ticks": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "y_ticks": [
+        6.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "(c)",
+      "xlabel": "MLP − beta\nRecorded-date MAE (d)",
+      "ylabel": "",
+      "x_limits": [
+        -2.027370079396721,
+        1.0784113954452046
+      ],
+      "y_limits": [
+        -0.6,
+        6.6
+      ],
+      "x_ticks": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "y_ticks": [
+        6.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "MLP − beta\nExposure MAE (d)",
+      "ylabel": "",
+      "x_limits": [
+        -0.5774557981493468,
+        1.1608563973310606
+      ],
+      "y_limits": [
+        -0.6,
+        6.6
+      ],
+      "x_ticks": [
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "y_ticks": [
+        6.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "(d)",
+      "xlabel": "MLP − beta\nExposure MAE (d)",
+      "ylabel": "",
+      "x_limits": [
+        -0.5774557981493468,
+        1.1608563973310606
+      ],
+      "y_limits": [
+        -0.6,
+        6.6
+      ],
+      "x_ticks": [
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "y_ticks": [
+        6.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/concise_supplement/verification.json": "329d98a1a37790713ed5544d74b2aadab49407a4f78af9a6ee8166fc2a8134a1",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/concise_supplement_figures.py": "cb5e6f74eae0ac454f00487422c0f193f47d759dd876b2cd2da2936ade443845",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_scores.csv": "e1e0db5c9a5ce8b886ebfb9c2a4d5977a33d74a6f634caee059aab2dc2c460bf",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_support.csv": "63ac788e7faaef09f4d2a99bce6b5d75159f094e4c351658c99d1490ab1c78b5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/source_balance/evaluation_complete.json": "ae78c70cc5dc7aa562f413f71a10aa5a11787b12994153f88ccfd15092b246c4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/contribution_summary.csv": "7b2d2e976ec94dd0913f007bf12c601cf6563cd5a29ea6ee4dd4055608efa81d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/recorded_window_eligibility.csv": "7e2984117a029e83d469b53b19fc1163f80b1d177f30fb31742b0c9903e235aa",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/verification.json": "c180410557066364271619014a9d2ca7d89eee19c8194a050ffae4a80b207435"
+  },
+  "caption_words": 216,
+  "revision": "earths_future_revision_20261101",
+  "stage_labels": "Harmonized outputs; source-native definitions remain distinct",
+  "all_text_collision_checked": true,
+  "estimates": "Selected frozen summaries; no recomputation",
+  "panels": 4,
+  "primary_threshold_c": 30,
+  "comparison": "MLP-minus-beta; seven original weighting/source policies",
+  "pixels": [
+    2244,
+    1771
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.18526315789473685,
+        0.9676,
+        0.03163859649122805,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "MLP − beta\nRecorded-date MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.23351206140350877,
+        0.5114831539351851,
+        0.25929166666666664,
+        0.06775758680555555
+      ]
+    },
+    {
+      "text": "−2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.17863238836513518,
+        0.5886481481481481,
+        0.03297543859649124,
+        0.02822222222222215
+      ]
+    },
+    {
+      "text": "−1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2887834939496988,
+        0.5886481481481481,
+        0.03297543859649121,
+        0.02822222222222215
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4082924942711046,
+        0.5886481481481481,
+        0.014259649122807028,
+        0.02822222222222215
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5184435998556682,
+        0.5886481481481481,
+        0.014259649122806972,
+        0.02822222222222215
+      ]
+    },
+    {
+      "text": "Record",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1016270467836257,
+        0.8969400520833334,
+        0.0774811403508772,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "Equal source",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.034771016081871324,
+        0.8543474594907406,
+        0.14433717105263158,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "Equal cell",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07082397660818711,
+        0.8117548668981481,
+        0.1082842105263158,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "Equal zone",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05567309941520466,
+        0.7691622743055555,
+        0.12343508771929826,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "Common strata",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.00442748538011694,
+        0.7265729890046296,
+        0.17468070175438596,
+        0.02822222222222215
+      ]
+    },
+    {
+      "text": "DWD",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.12251520467836255,
+        0.6839803964120369,
+        0.05659298245614036,
+        0.02822222222222226
+      ]
+    },
+    {
+      "text": "C2D2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.11761345029239764,
+        0.6413878038194444,
+        0.06149473684210527,
+        0.02822222222222226
+      ]
+    },
+    {
+      "text": "Spatial validation",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2653456140350877,
+        0.9614422743055555,
+        0.19562456140350876,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "(c)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.18526315789473685,
+        0.46759999999999996,
+        0.02985614035087719,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "MLP − beta\nRecorded-date MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.23351206140350877,
+        0.0114831539351852,
+        0.25929166666666664,
+        0.06775758680555555
+      ]
+    },
+    {
+      "text": "−2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.17863238836513518,
+        0.08864814814814816,
+        0.03297543859649124,
+        0.028222222222222232
+      ]
+    },
+    {
+      "text": "−1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2887834939496988,
+        0.08864814814814816,
+        0.03297543859649121,
+        0.028222222222222232
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4082924942711046,
+        0.08864814814814816,
+        0.014259649122807028,
+        0.028222222222222232
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5184435998556682,
+        0.08864814814814816,
+        0.014259649122806972,
+        0.028222222222222232
+      ]
+    },
+    {
+      "text": "Record",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1016270467836257,
+        0.39694005208333333,
+        0.0774811403508772,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "Equal source",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.034771016081871324,
+        0.35434745949074076,
+        0.14433717105263158,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "Equal cell",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07082397660818711,
+        0.31175486689814813,
+        0.1082842105263158,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "Equal zone",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05567309941520466,
+        0.26916227430555556,
+        0.12343508771929826,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "Common strata",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.00442748538011694,
+        0.22657298900462963,
+        0.17468070175438596,
+        0.02822222222222226
+      ]
+    },
+    {
+      "text": "DWD",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.12251520467836255,
+        0.18398039641203703,
+        0.05659298245614036,
+        0.028222222222222232
+      ]
+    },
+    {
+      "text": "C2D2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.11761345029239764,
+        0.14138780381944444,
+        0.06149473684210527,
+        0.028222222222222232
+      ]
+    },
+    {
+      "text": "Later-year validation",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2466472313596491,
+        0.4614422743055555,
+        0.23302132675438597,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6008947368421053,
+        0.9676,
+        0.032084210526315715,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "MLP − beta\nExposure MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6833208881578947,
+        0.5114831539351851,
+        0.19914769736842108,
+        0.06775758680555555
+      ]
+    },
+    {
+      "text": "−0.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5963075974824545,
+        0.5886481481481481,
+        0.05436491228070173,
+        0.02822222222222215
+      ]
+    },
+    {
+      "text": "0.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7063378573186143,
+        0.5886481481481481,
+        0.0356491228070176,
+        0.02822222222222215
+      ]
+    },
+    {
+      "text": "0.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.807010222417932,
+        0.5886481481481481,
+        0.0356491228070176,
+        0.02822222222222215
+      ]
+    },
+    {
+      "text": "1.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.9076825875172496,
+        0.5886481481481481,
+        0.0356491228070176,
+        0.02822222222222215
+      ]
+    },
+    {
+      "text": "Spatial validation",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6850824561403509,
+        0.9614422743055555,
+        0.1956245614035087,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "(d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6008947368421053,
+        0.46759999999999996,
+        0.032084210526315715,
+        0.028228836805555546
+      ]
+    },
+    {
+      "text": "MLP − beta\nExposure MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6833208881578947,
+        0.0114831539351852,
+        0.19914769736842108,
+        0.06775758680555555
+      ]
+    },
+    {
+      "text": "−0.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5963075974824545,
+        0.08864814814814816,
+        0.05436491228070173,
+        0.028222222222222232
+      ]
+    },
+    {
+      "text": "0.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7063378573186143,
+        0.08864814814814816,
+        0.0356491228070176,
+        0.028222222222222232
+      ]
+    },
+    {
+      "text": "0.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.807010222417932,
+        0.08864814814814816,
+        0.0356491228070176,
+        0.028222222222222232
+      ]
+    },
+    {
+      "text": "1.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.9076825875172496,
+        0.08864814814814816,
+        0.0356491228070176,
+        0.028222222222222232
+      ]
+    },
+    {
+      "text": "Later-year validation",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6663840734649122,
+        0.4614422743055555,
+        0.23302132675438603,
+        0.028228836805555546
+      ]
+    }
+  ],
+  "figure_sha256": "1494bb2c055cb7231e47b5893c4a6f8ee0cc03d4aabc2aa05c6c91c4754ddf84",
+  "plot_data_sha256": "d810df43aca028ff6894a4da2751909fdba392a81e28e23be0686ddb15ca9f78"
+}

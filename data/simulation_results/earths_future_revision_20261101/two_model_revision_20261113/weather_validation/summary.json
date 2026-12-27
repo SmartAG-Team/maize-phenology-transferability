@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "published_families": [
+    "T",
+    "linear_MLP"
+  ],
+  "definition": "Mean daily (Tmin+Tmax)/2 over first 120 d after sowing; 90/150 d sensitivities",
+  "grouping": "Spatial-validation distinct weather-cell/sowing-date terciles; fixed across designs and models",
+  "temperature_cutoffs": [
+    {
+      "window_days": 120,
+      "lower_c": 15.54397693210178,
+      "upper_c": 16.607195875379773,
+      "reference_weather_seasons": 50658
+    },
+    {
+      "window_days": 90,
+      "lower_c": 14.793116647225839,
+      "upper_c": 15.94456058078342,
+      "reference_weather_seasons": 50658
+    },
+    {
+      "window_days": 150,
+      "lower_c": 15.367398240831163,
+      "upper_c": 16.391295945909288,
+      "reference_weather_seasons": 50658
+    }
+  ],
+  "reference_model_independent": true,
+  "post_fit_diagnostic": true,
+  "phenology_weighting": "Equal retained native observation records",
+  "exposure_weighting": "Mean absolute sequence error within location and temperature group; equal locations",
+  "bootstrap_draws": 4000,
+  "bootstrap_unit": "Whole weather cell, shared across all temperature groups",
+  "subgroup_family_size_per_outcome": 6,
+  "warm_cool_contrast_family_size_per_outcome": 2,
+  "evaluation_scope": "Combined observation cohort",
+  "original_point_estimates_reconciled": true,
+  "interpretation": "Weather-associated validation differences; neither causal temperature effects nor future accuracy"
+}

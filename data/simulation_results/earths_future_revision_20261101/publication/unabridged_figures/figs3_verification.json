@@ -1,0 +1,316 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 9.3,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9",
+    "support_blend": "#D55E00"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": null,
+      "xlabel": "Daily mean temperature (°C)",
+      "ylabel": "Thermal time (°C d)",
+      "x_limits": [
+        0.0,
+        46.0
+      ],
+      "y_limits": [
+        0.0,
+        24.0
+      ],
+      "x_ticks": [
+        0.0,
+        8.0,
+        20.0,
+        30.0,
+        44.0
+      ],
+      "y_ticks": [
+        0.0,
+        6.0,
+        12.0,
+        18.0,
+        24.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/thermal_time_figure.py": "10613c3aae61577f073ecbbff854ac810a7125ac6773042d1e73fdb0538fd942",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/ocm.py": "729ede58fd3314459c5b84dc06d0f3fa0856d23092677e75ac4ae1af43fcb678",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/published_models.py": "cb636c3332ffebbe4a50f36476ebdd5a2f61cb362e734e0d948fe0bf78a2ed06",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/figures.py": "50437737ea63c452151f995b087efccba737b31240da692cf2aa16ceccb471f3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/terminology.py": "f2c2bb3df06996ef1b2f49fc36ddd0d12a70a975060012e54c5ba964b2a408c3"
+  },
+  "caption_words": 100,
+  "study_version": "iowa_beta_qc_20261029",
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "nonlinear_T": "Beta thermal",
+    "residual_RF": "RF",
+    "residual_MLP": "MLP",
+    "thermal_transformer": "Transformer"
+  },
+  "thermal_response": "Yin beta; not a power of the triangular reference",
+  "beta_curvature_grid": [
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "linear_reference_remains_distinct": true,
+  "thermal_time_units": "°C d",
+  "accumulation_interval_d": 1.0,
+  "plotted_quantity": "Equivalent thermal-time increment accumulated over one day",
+  "pixels": [
+    2244,
+    1098
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "Daily mean temperature (°C)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.25686474780701757,
+        0.06077188806750299,
+        0.3283757675438596,
+        0.04553038194444444
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10865964912280703,
+        0.12147550776583035,
+        0.014259649122807028,
+        0.04551971326164875
+      ]
+    },
+    {
+      "text": "8",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.21483813882532418,
+        0.12147550776583035,
+        0.014259649122807028,
+        0.04551971326164875
+      ]
+    },
+    {
+      "text": "20",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.36697604881769635,
+        0.12147550776583035,
+        0.028519298245614055,
+        0.04551971326164875
+      ]
+    },
+    {
+      "text": "30",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4996991609458429,
+        0.12147550776583035,
+        0.028519298245614055,
+        0.04551971326164875
+      ]
+    },
+    {
+      "text": "44",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6855115179252479,
+        0.12147550776583035,
+        0.028519298245614055,
+        0.04551971326164875
+      ]
+    },
+    {
+      "text": "Thermal time (°C d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.044560275036549725,
+        0.3251975806451613,
+        0.02228592379385965,
+        0.45713172043010747
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08853274853801171,
+        0.1653208305331541,
+        0.014259649122807014,
+        0.04551971326164875
+      ]
+    },
+    {
+      "text": "6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08853274853801171,
+        0.34542835741487454,
+        0.014259649122807014,
+        0.04551971326164872
+      ]
+    },
+    {
+      "text": "12",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0742730994152047,
+        0.5255358842965949,
+        0.028519298245614028,
+        0.04551971326164872
+      ]
+    },
+    {
+      "text": "18",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0742730994152047,
+        0.7056434111783153,
+        0.028519298245614028,
+        0.04551971326164872
+      ]
+    },
+    {
+      "text": "24",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0742730994152047,
+        0.8857509380600357,
+        0.028519298245614028,
+        0.04551971326164872
+      ]
+    },
+    {
+      "text": "Linear thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8148596491228071,
+        0.8274803707437275,
+        0.16493289473684203,
+        0.045530381944444476
+      ]
+    },
+    {
+      "text": "Beta κ = 0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8148596491228071,
+        0.7591901321684588,
+        0.15462807017543856,
+        0.04551971326164872
+      ]
+    },
+    {
+      "text": "Beta κ = 0.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8148596491228071,
+        0.6908998935931899,
+        0.1403684210526316,
+        0.04551971326164872
+      ]
+    },
+    {
+      "text": "Beta κ = 1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8148596491228071,
+        0.6226096550179211,
+        0.11897894736842107,
+        0.04551971326164872
+      ]
+    },
+    {
+      "text": "Beta κ = 2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8148596491228071,
+        0.5543194164426523,
+        0.11897894736842107,
+        0.04551971326164872
+      ]
+    },
+    {
+      "text": "Beta κ = 4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8148596491228071,
+        0.4860291778673835,
+        0.11897894736842107,
+        0.045519713261648775
+      ]
+    }
+  ],
+  "figure_sha256": "406d3516d605e8046f56c79e9cbed3722789fb997e07f21899cb1406b1d06316",
+  "plot_data_sha256": "cf20e6a2e07ed0ec624c1cc11fa4217d7a08199049c46735f75d2ea502f380de"
+}

@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "all_input_checksums_match": true,
+  "all_output_checksums_match": true,
+  "matched_protocol_sequences": 30480,
+  "independent_daily_overlap_rows": 91440,
+  "maximum_absolute_exposure_replay_difference_d": 3.019806626980426e-14,
+  "interpretation": "Pooled DWD and C2D2 recorded dates receive identical exposure-window treatment.",
+  "independent_verification": "pooled_exposure_verification.json",
+  "independent_verification_sha256": "11f363a067fbc385b3dfd8f345d7fb4d66238d685a49d2ad9a99eefe5978af7c",
+  "summary_sha256": "958e4bdd50e9438dd4528b57fd7a2bf186353b18bb2b74821d2443b5226ce12d"
+}

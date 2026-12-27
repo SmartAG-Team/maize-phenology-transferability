@@ -1,0 +1,71 @@
+{
+  "complete": true,
+  "families": [
+    "T",
+    "nonlinear_T",
+    "residual_MLP"
+  ],
+  "comparators": [
+    "T",
+    "residual_MLP"
+  ],
+  "historical_sequences": 52669,
+  "observation_locations": 4521,
+  "historical_eligible_sequences": 53049,
+  "common_selected_model_support_exactly_verified": true,
+  "selected_overall_scores_independently_replayed": true,
+  "only_selected_model_families_in_outputs": true,
+  "recorded_window_common_sequences": {
+    "spatial": 22887,
+    "temporal_2011": 7593
+  },
+  "date_record_common_support": {
+    "random": 218901,
+    "spatial": 218728,
+    "temporal_2011": 80273
+  },
+  "regional_family_size": 60,
+  "interaction_family_size": 54,
+  "regional_bootstrap_replicates": 4000,
+  "timing_bootstrap_replicates": 2000,
+  "regional_seed": 20261110,
+  "timing_seed": 17029,
+  "regional_bootstrap": "Shared positive whole-cluster Exp(1) multiplier draws",
+  "regional_intervals": "Fixed-SE maximum standardized deviation; selected family 60 regional effects and 54 direct regional interactions",
+  "timing_bootstrap": "Whole-weather-cell resampling after equal observation-location aggregation; pointwise percentile 95% intervals",
+  "aggregation": "Average selected model pairs within sequence, sequences within source-specific observation location, then equal locations",
+  "ensembles": {
+    "three_models": [
+      "T",
+      "nonlinear_T",
+      "residual_MLP"
+    ],
+    "beta_pair": [
+      "nonlinear_T",
+      "residual_MLP"
+    ]
+  },
+  "model_spread_pairs": {
+    "three_models": 3,
+    "beta_pair": 1
+  },
+  "recorded_window_models": {
+    "three_models": 3,
+    "beta_pair": 2
+  },
+  "original_pointwise_intervals_retained": [
+    "overall_scores",
+    "window_prediction_scores",
+    "native_exposure_scores",
+    "joint_means",
+    "quadrant_fractions",
+    "evaluation_scores"
+  ],
+  "conditional_scope": "All summaries condition on unchanged fitted predictions, fixed weather and retained observation composition",
+  "minimum_primary_regional_weather_cells": 16,
+  "median_location_three_model_exposure_range_d": 0.6093516031901042,
+  "percentile90_location_three_model_exposure_range_d": 6.066588083902995,
+  "zero_range_locations": 863,
+  "no_model_fits_performed": true,
+  "original_sources_unchanged": true
+}

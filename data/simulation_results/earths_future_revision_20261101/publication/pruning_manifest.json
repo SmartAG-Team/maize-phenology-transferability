@@ -1,0 +1,161 @@
+{
+  "complete": true,
+  "main_figures": 7,
+  "supplementary_figures": 6,
+  "previous_main_figures": 7,
+  "previous_supplementary_figures": 24,
+  "retained_old_assets": {
+    "fig1": "fig1",
+    "fig2": "fig2",
+    "fig3": "fig3",
+    "fig5": "fig6",
+    "figs1": "figs1",
+    "figs13": "figs3",
+    "figs10": "figs4",
+    "figs11": "figs5",
+    "figs17": "figs7",
+    "figs24": "figs8",
+    "figs12": "figs9"
+  },
+  "removed_old_supplementary_figures": [
+    "figs2",
+    "figs3",
+    "figs4",
+    "figs5",
+    "figs6",
+    "figs7",
+    "figs8",
+    "figs9",
+    "figs14",
+    "figs15",
+    "figs16",
+    "figs18",
+    "figs19",
+    "figs20",
+    "figs21",
+    "figs22",
+    "figs23"
+  ],
+  "sections_consolidated": {
+    "1": [
+      1
+    ],
+    "2": [
+      1
+    ],
+    "3": [
+      2
+    ],
+    "4": [
+      3
+    ],
+    "5": [
+      3
+    ],
+    "6": [
+      4
+    ],
+    "7": [
+      12
+    ],
+    "8": [
+      9
+    ],
+    "9": [
+      1
+    ],
+    "10": [
+      5
+    ],
+    "11": [
+      10
+    ],
+    "12": [
+      5
+    ],
+    "13": [
+      6
+    ],
+    "14": [
+      6
+    ],
+    "15": [
+      8
+    ],
+    "16": [
+      5
+    ],
+    "17": [
+      11
+    ],
+    "18": [
+      7
+    ],
+    "19": [
+      7
+    ],
+    "20": [
+      9
+    ],
+    "21": [
+      3
+    ],
+    "22": [
+      5,
+      6,
+      7
+    ],
+    "23": [
+      10,
+      11
+    ],
+    "24": [
+      8
+    ]
+  },
+  "removed_reading_results": [
+    "Repeated stage/local error maps and distributions",
+    "Uniform-temperature/reference-MAT, maturity and VT\u2013R6 response narratives",
+    "Small controlled illustrative cohort and repeated former-main discussion"
+  ],
+  "safeguards_retained": [
+    "Native targets and interval operators",
+    "Calendar/curvature and warm-domain validity",
+    "Source evaluation and fitting weights",
+    "Recorded-window absolute errors",
+    "Spatial-block sensitivity",
+    "Missing endpoints, fixed support and calibration sensitivity"
+  ],
+  "full_numerical_evidence_preserved": true,
+  "focused_supplement": {
+    "complete": true,
+    "main_figures": 7,
+    "supplementary_figures": 6,
+    "previous_supplementary_figures": 10,
+    "selection": "Regional effects \u2192 recorded windows \u2192 historical accounting \u2192 validity \u2192 future sensitivity \u2192 essential methods",
+    "retained_figures": {
+      "figs2": "figs1",
+      "figs8": "figs2",
+      "figs9": "figs3",
+      "figs10": "figs4",
+      "figs6": "figs5",
+      "focus_threshold_ensemble": "figs6"
+    },
+    "removed_reading_figures": [
+      "Native observation/count schematic",
+      "Small native-target MLP contrast plot",
+      "Routine curvature/calendar controls",
+      "Warm-domain rank plot",
+      "Source-weight refit curves"
+    ],
+    "checks_retained_in_text": [
+      "Native-target/occupancy interpretation",
+      "Warm-domain null result",
+      "Evaluation versus calibration weighting",
+      "Future calibration sensitivity"
+    ],
+    "full_crosswalk_rows": 63,
+    "all_original_equations_preserved": true,
+    "full_numerical_evidence_preserved": true
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 19.6,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Harmonized output labels; native definitions remain source specific",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#0072B2",
+    "nonlinear_T": "#E69F00",
+    "residual_RF": "#009E73",
+    "residual_MLP": "#CC79A7",
+    "thermal_transformer": "#56B4E9"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "Mean absolute contribution (d)",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        9.0
+      ],
+      "y_limits": [
+        10.6,
+        -0.6
+      ],
+      "x_ticks": [
+        0.0,
+        3.0,
+        6.0,
+        9.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "Mean absolute contribution (d)",
+      "ylabel": "",
+      "x_limits": [
+        0.0,
+        9.0
+      ],
+      "y_limits": [
+        10.6,
+        -0.6
+      ],
+      "x_ticks": [
+        0.0,
+        3.0,
+        6.0,
+        9.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/verification.json": "c180410557066364271619014a9d2ca7d89eee19c8194a050ffae4a80b207435",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/contribution_summary.csv": "7b2d2e976ec94dd0913f007bf12c601cf6563cd5a29ea6ee4dd4055608efa81d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/controlled_sensitivity.csv": "bb22bb2be080de79d2ced1e6c343e33eb521ebc86bb5e6688f8642785d97a5a8",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/example_weather.csv": "95c92489bef32fe79d05089bda5f839ade0c4332709b4d1b48ac7f5f73f8ba23",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/timing_exposure/example_windows.csv": "f0980ea5dd4b77b9f1c644008461f121164d7876e57ff4557fd23e01d84a3cea",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/timing_exposure_figures.py": "40380efd369b63398b9bc658733b78f4f148efb6e1100a4af20869676207e32e",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/figures.py": "a64229909ccefe18fe5c9f4aae4336e905c5c4d0d5b9c6ef8dd860ab890d2ff2"
+  },
+  "caption_words": 150,
+  "revision": "earths_future_revision_20261101",
+  "stage_labels": "Harmonized output labels; native definitions remain source specific",
+  "panels": 2,
+  "primary_threshold_c": 30,
+  "all_text_collision_checked": true,
+  "pixels": [
+    2244,
+    2314
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "(a)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.15789473684210525,
+        0.9093877551020406,
+        0.03163859649122808,
+        0.021603701636904726
+      ]
+    },
+    {
+      "text": "Mean absolute contribution (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.36831578947368415,
+        0.5084274775014171,
+        0.3475789473684211,
+        0.021603701636904726
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.15076491228070174,
+        0.5372307256235828,
+        0.014259649122807028,
+        0.02159863945578222
+      ]
+    },
+    {
+      "text": "3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4069052631578947,
+        0.5372307256235828,
+        0.014259649122807028,
+        0.02159863945578222
+      ]
+    },
+    {
+      "text": "6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6630456140350877,
+        0.5372307256235828,
+        0.014259649122806972,
+        0.02159863945578222
+      ]
+    },
+    {
+      "text": "9",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.9191859649122807,
+        0.5372307256235828,
+        0.014259649122806972,
+        0.02159863945578222
+      ]
+    },
+    {
+      "text": "All",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.11726959064327483,
+        0.8670702536594994,
+        0.027628070175438613,
+        0.021603701636904726
+      ]
+    },
+    {
+      "text": "MDS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.09409766081871343,
+        0.8379182657996234,
+        0.05080000000000001,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "MDN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.09186959064327484,
+        0.8087637468491861,
+        0.053028070175438605,
+        0.02159863945578222
+      ]
+    },
+    {
+      "text": "MDM",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08919590643274852,
+        0.7796092278987488,
+        0.05570175438596492,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "PAN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10131800073099413,
+        0.7504547089483113,
+        0.04357966008771931,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "LUS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10278017178362571,
+        0.7213001899978742,
+        0.04211748903508773,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "CON",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0954345029239766,
+        0.6921456710474369,
+        0.04946315789473685,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "ATC",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10336504020467835,
+        0.6629911520969994,
+        0.04153262061403509,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "ATN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10117178362573098,
+        0.6338366331465621,
+        0.04372587719298246,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "NEM",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.09498888888888887,
+        0.6046821141961248,
+        0.04990877192982457,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "ALS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10300994152046782,
+        0.5755275952456876,
+        0.041887719298245626,
+        0.02159863945578222
+      ]
+    },
+    {
+      "text": "Spatial recorded windows",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3979421600877192,
+        0.9071695409934807,
+        0.28832620614035087,
+        0.021603701636904726
+      ]
+    },
+    {
+      "text": "(b)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.15789473684210525,
+        0.4399999999999999,
+        0.0320842105263158,
+        0.021603701636904782
+      ]
+    },
+    {
+      "text": "Mean absolute contribution (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.36831578947368415,
+        0.03903972239937643,
+        0.3475789473684211,
+        0.02160370163690476
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.15076491228070174,
+        0.06784297052154195,
+        0.014259649122807028,
+        0.021598639455782317
+      ]
+    },
+    {
+      "text": "3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4069052631578947,
+        0.06784297052154195,
+        0.014259649122807028,
+        0.021598639455782317
+      ]
+    },
+    {
+      "text": "6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6630456140350877,
+        0.06784297052154195,
+        0.014259649122806972,
+        0.021598639455782317
+      ]
+    },
+    {
+      "text": "9",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.9191859649122807,
+        0.06784297052154195,
+        0.014259649122806972,
+        0.021598639455782317
+      ]
+    },
+    {
+      "text": "All",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.11726959064327483,
+        0.3976824985574587,
+        0.027628070175438613,
+        0.021603701636904782
+      ]
+    },
+    {
+      "text": "MDS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.09409766081871343,
+        0.36853051069758264,
+        0.05080000000000001,
+        0.021598639455782276
+      ]
+    },
+    {
+      "text": "MDN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.09186959064327484,
+        0.3393759917471453,
+        0.053028070175438605,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "MDM",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08919590643274852,
+        0.310221472796708,
+        0.05570175438596492,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "PAN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10131800073099413,
+        0.2810669538462707,
+        0.04357966008771931,
+        0.02159863945578233
+      ]
+    },
+    {
+      "text": "LUS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10278017178362571,
+        0.25191243489583337,
+        0.04211748903508773,
+        0.021598639455782276
+      ]
+    },
+    {
+      "text": "CON",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0954345029239766,
+        0.22275791594539604,
+        0.04946315789473685,
+        0.021598639455782304
+      ]
+    },
+    {
+      "text": "ATC",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10336504020467835,
+        0.1936033969949587,
+        0.04153262061403509,
+        0.021598639455782304
+      ]
+    },
+    {
+      "text": "ATN",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10117178362573098,
+        0.1644488780445214,
+        0.04372587719298246,
+        0.021598639455782304
+      ]
+    },
+    {
+      "text": "NEM",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.09498888888888887,
+        0.13529435909408408,
+        0.04990877192982457,
+        0.021598639455782304
+      ]
+    },
+    {
+      "text": "ALS",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10300994152046782,
+        0.10613984014364676,
+        0.041887719298245626,
+        0.021598639455782317
+      ]
+    },
+    {
+      "text": "Later-year recorded windows",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.37924377741228066,
+        0.43778178589143996,
+        0.3257229714912281,
+        0.021603701636904726
+      ]
+    },
+    {
+      "text": "Flowering date",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.18645246710526323,
+        0.9589575228528912,
+        0.16710526315789473,
+        0.021603701636904837
+      ]
+    },
+    {
+      "text": "Duration",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.42485597587719304,
+        0.9589575228528912,
+        0.09803508771929825,
+        0.021603701636904837
+      ]
+    },
+    {
+      "text": "5 models",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5941893092105264,
+        0.9589575228528912,
+        0.1029368421052631,
+        0.021603701636904837
+      ]
+    },
+    {
+      "text": "Without linear",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7684243969298246,
+        0.9589575228528912,
+        0.15859682017543864,
+        0.021603701636904837
+      ]
+    }
+  ],
+  "figure_sha256": "6dc071a20d740bb0d1477056320e8daa2ee524e64155d41ad3690df9b06ce1bc",
+  "plot_data_sha256": "386577ec8a2fb6cd8e59ab3299cc4398479b524f545472979751fc8c57484480"
+}

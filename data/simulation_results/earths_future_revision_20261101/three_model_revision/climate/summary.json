@@ -1,0 +1,634 @@
+{
+  "complete": true,
+  "estimand": "Equal-location regional mean future-minus-historical Tmax-threshold exposure change (days)",
+  "period_years": {
+    "historical": "1995\u20132014",
+    "future": "2041\u20132060"
+  },
+  "years_per_period": 20,
+  "families": [
+    "T",
+    "nonlinear_T",
+    "residual_MLP"
+  ],
+  "beta_pair_families": [
+    "nonlinear_T",
+    "residual_MLP"
+  ],
+  "gcms": [
+    "ACCESS-CM2",
+    "CNRM-CM6-1",
+    "IPSL-CM6A-LR",
+    "MIROC6",
+    "MPI-ESM1-2-HR"
+  ],
+  "thresholds_c": [
+    25.0,
+    30.0,
+    35.0
+  ],
+  "primary_threshold_c": 30.0,
+  "total_sites": 4285,
+  "primary_sites": 4030,
+  "fixed_composition_support_sites": 4030,
+  "beta_pair_available_sites": 4279,
+  "primary_30c": [
+    {
+      "scenario": "ssp245",
+      "europe": {
+        "grand_mean_d": 2.717184373265558,
+        "ensemble_sd_d": 1.0582811831267789,
+        "ensemble_range_d": 3.7666602938583402,
+        "dominant_component": "gcm",
+        "phenology_share": 0.39286951741559645,
+        "gcm_share": 0.5503249311792702,
+        "interaction_share": 0.05680555140513345,
+        "phenology_sd_d": 0.663323281992465,
+        "gcm_sd_d": 0.7850741328225316,
+        "interaction_sd_d": 0.25222983982849717
+      },
+      "regional_dominance": {
+        "gcm": 8,
+        "phenology": 2
+      },
+      "regional_ranges": {
+        "ensemble_sd_d": [
+          0.990237492961839,
+          2.055325346666464
+        ],
+        "ensemble_range_d": [
+          2.7371142578124994,
+          5.8289601778579945
+        ],
+        "phenology_share": [
+          0.033441136717632824,
+          0.6291952257683101
+        ],
+        "gcm_share": [
+          0.2650270076747929,
+          0.9259539428369178
+        ],
+        "interaction_share": [
+          0.03596364764225171,
+          0.1292168935555242
+        ]
+      }
+    },
+    {
+      "scenario": "ssp585",
+      "europe": {
+        "grand_mean_d": 3.4621816536325207,
+        "ensemble_sd_d": 0.9424610514288806,
+        "ensemble_range_d": 2.930573549294304,
+        "dominant_component": "phenology",
+        "phenology_share": 0.8485399538821541,
+        "gcm_share": 0.11363078483376711,
+        "interaction_share": 0.03782926128407907,
+        "phenology_sd_d": 0.8681595749291309,
+        "gcm_sd_d": 0.31769575694558705,
+        "interaction_sd_d": 0.18330627904704339
+      },
+      "regional_dominance": {
+        "gcm": 1,
+        "phenology": 9
+      },
+      "regional_ranges": {
+        "ensemble_sd_d": [
+          0.5032322087306578,
+          1.9753802659561828
+        ],
+        "ensemble_range_d": [
+          2.0032973353068013,
+          5.749866347002239
+        ],
+        "phenology_share": [
+          0.14699089835757814,
+          0.9027666540802987
+        ],
+        "gcm_share": [
+          0.0488596560851774,
+          0.7720849995239294
+        ],
+        "interaction_share": [
+          0.01666787969549785,
+          0.10939268106975285
+        ]
+      }
+    }
+  ],
+  "beta_pair_30c": [
+    {
+      "scenario": "ssp245",
+      "europe": {
+        "grand_mean_d": 3.18211373863504,
+        "ensemble_sd_d": 0.9393966022662023,
+        "ensemble_range_d": 3.1149744114745648,
+        "dominant_component": "gcm",
+        "phenology_share": 0.013052877515944777,
+        "gcm_share": 0.9821402412985454,
+        "interaction_share": 0.0048068811855100065,
+        "phenology_sd_d": 0.10732530130996998,
+        "gcm_sd_d": 0.9309701106638406,
+        "interaction_sd_d": 0.06512994010872496
+      },
+      "regional_dominance": {
+        "gcm": 10
+      },
+      "regional_ranges": {
+        "ensemble_sd_d": [
+          0.7222347388260429,
+          1.8532306182096387
+        ],
+        "ensemble_range_d": [
+          2.0437238883972153,
+          5.1491598211801985
+        ],
+        "phenology_share": [
+          2.3150529144246013e-06,
+          0.04277309833481311
+        ],
+        "gcm_share": [
+          0.9405311542474822,
+          0.9989785672503569
+        ],
+        "interaction_share": [
+          0.0010191176967284412,
+          0.016695747417704153
+        ]
+      }
+    },
+    {
+      "scenario": "ssp585",
+      "europe": {
+        "grand_mean_d": 4.070112448751486,
+        "ensemble_sd_d": 0.39208870791234396,
+        "ensemble_range_d": 1.191889117408929,
+        "dominant_component": "gcm",
+        "phenology_share": 0.14188194872531595,
+        "gcm_share": 0.8182145001512793,
+        "interaction_share": 0.039903551123405254,
+        "phenology_sd_d": 0.14768891749133495,
+        "gcm_sd_d": 0.35466466381129175,
+        "interaction_sd_d": 0.07832314323514153
+      },
+      "regional_dominance": {
+        "gcm": 10
+      },
+      "regional_ranges": {
+        "ensemble_sd_d": [
+          0.34635369227093143,
+          1.3095946150189255
+        ],
+        "ensemble_range_d": [
+          1.0931887665501319,
+          4.286409951631845
+        ],
+        "phenology_share": [
+          0.0022778377209331496,
+          0.22989921543547218
+        ],
+        "gcm_share": [
+          0.7311202295789099,
+          0.9890554110423788
+        ],
+        "interaction_share": [
+          0.0014867089502245598,
+          0.17528830386936128
+        ]
+      }
+    }
+  ],
+  "hotspot_counts_30c": [
+    {
+      "role": "three_models",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "ATN",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "NEM",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "ALS",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "CON",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "ATC",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "LUS",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "MDM",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "PAN",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "MDN",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "MDS",
+      "leading_combinations": 15,
+      "total_combinations": 15,
+      "leading_fraction": 1.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "ATN",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "NEM",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "ALS",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "CON",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "ATC",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "LUS",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "MDM",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "PAN",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "MDN",
+      "leading_combinations": 0,
+      "total_combinations": 15,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "three_models",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "MDS",
+      "leading_combinations": 15,
+      "total_combinations": 15,
+      "leading_fraction": 1.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "ATN",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "NEM",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "ALS",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "CON",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "ATC",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "LUS",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "MDM",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "PAN",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "MDN",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp245",
+      "threshold_c": 30.0,
+      "en_zone": "MDS",
+      "leading_combinations": 10,
+      "total_combinations": 10,
+      "leading_fraction": 1.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "ATN",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "NEM",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "ALS",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "CON",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "ATC",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "LUS",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "MDM",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "PAN",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "MDN",
+      "leading_combinations": 0,
+      "total_combinations": 10,
+      "leading_fraction": 0.0,
+      "tie_combinations": 0
+    },
+    {
+      "role": "beta_pair",
+      "scenario": "ssp585",
+      "threshold_c": 30.0,
+      "en_zone": "MDS",
+      "leading_combinations": 10,
+      "total_combinations": 10,
+      "leading_fraction": 1.0,
+      "tie_combinations": 0
+    }
+  ],
+  "method": "Exact balanced crossed GCM \u00d7 phenology-model sums of squares recomputed from selected-family regional means",
+  "absolute_spread": "Population SD=sqrt(total_SS/(G*M)); component SD=sqrt(component_SS/(G*M)); component SD squares sum to total variance",
+  "interpretation": "Descriptive finite tested ensemble only; no independent-model ANOVA or probabilistic total uncertainty",
+  "limitations": [
+    "Beta + MLP shares the fitted beta backbone.",
+    "Regional averaging precedes decomposition; these are not averages of site-level shares.",
+    "Complete support requires every GCM, period, year and threshold; unresolved windows remain missing.",
+    "Flowering-proxy-to-milk exposure does not establish female silking, injury or yield loss.",
+    "Sowing dates, fitted parameters and historical reference-climate predictors remain fixed."
+  ],
+  "source_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/heat_exposure_arrays.npz": "dff4072f96e26c56cc01dc9ec05fcf88b197435030324abb5fe450ea739401aa",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/heat_site_support.csv": "43191a389656f856069306cbfc5658891e15149d10058bc4749e3f1acfc396cd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/heat_gcm_responses.csv": "6405d3b66f1cda2c95e1a6280b105598b170b6e1fa1f18dd5f6c33a31be70533",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/climate/heat_ensemble_responses.csv": "f952f65f4848aaf5b1a51a6c365a6cce43a3d978cf4783028586ae1b4f072f70",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/three_model_climate.py": "32e29fee2d95db4776fb88d75da4d5cf918283dca2f160c655351b1ba9fced38",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/three_model_config.py": "f522987ca3f958ac646ff8345924afb6ad1398f5145e0ead9f4347a4824ddf72",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/heat_partition.py": "b25dbae70ffca6ba208183bdafb167e115336f87d0e4f1e6c270da5323a3ac6e",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/climate.py": "7b99c50bcc1045fad7b0191c23b1927cd3c0692011beb0d2f8bdf4bc0e523a69"
+  },
+  "output_sha256": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/three_model_revision/climate/regional_gcm_responses.csv": "fd2194b15be4e7d0f5359e8998caad25ba658b88022af7f5465f22f6005204a4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/three_model_revision/climate/regional_ensemble_responses.csv": "be100b3fcd7eca73378c3eff7cda674aca2c362dc92d6d09ba494778678d8aca",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/three_model_revision/climate/factorial_components.csv": "8fc6f2525b49c83c2e290c9ea15fc95bdb0e1d9a5c798689bc22888b8933defa",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/three_model_revision/climate/composition_sensitivity.csv": "90be263e0480f72587344e0f282ccb46a29d926ebc82cb4c1e35f3a910154ebd",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/three_model_revision/climate/regional_support.csv": "9d383f329e8c8cc876f74f6e393578e8457ab92abb8fd3f18a992c2362407f72",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/three_model_revision/climate/site_support.csv": "e3858c09cfa820f5d86b756e543d503a12480c4add403c2bac62c70c2a3896f4",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/three_model_revision/climate/hotspot_leaders.csv": "e04b74dec0cfafd4f977cad6b369b3a4390ad8069b92e76059082fd5f097f5a9",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/three_model_revision/climate/hotspot_counts.csv": "f407ae2b0535f6788e0cb7bfd8d9ec651d130a682bb213c38162066ae38dce64",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/three_model_revision/climate/heat_exposure_arrays.npz": "84a6d7aa0d603d777308d3eb77554ca1905c86e145c7220979a9d016fc41b5fc"
+  }
+}

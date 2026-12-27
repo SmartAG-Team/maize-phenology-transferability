@@ -1,0 +1,779 @@
+{
+  "complete": true,
+  "families": [
+    "T",
+    "linear_MLP"
+  ],
+  "names": {
+    "T": "Linear thermal",
+    "linear_MLP": "Linear + MLP"
+  },
+  "completed_cases": 11,
+  "bootstrap_draws": 4000,
+  "seed": 20261113,
+  "bootstrap_unit": "whole weather cell; paired shared draws",
+  "phenology_estimand": "equal retained native observation record",
+  "exposure_estimand": "mean absolute sequence error within observation location, then equal-location mean",
+  "evaluation_scope": "Combined observation cohort; equal-record, equal-location and equal-region sensitivities",
+  "primary_family": "spatial and later-year heat-exposure absolute/relative paired gains at30C; two comparisons",
+  "primary_interval": "pointwise95% and Bonferroni97.5%; conditional on fitted models",
+  "regional_family": "10 environmental zones per protocol at30C; Bonferroni99.5%",
+  "sparse_definition": "fewer than30 weather cells or100 recorded sequences; descriptive",
+  "attribution": "symmetric fixed-weather exposure-error reduction; all four windows valid; no clipping/imputation",
+  "historical_common_sequences": 52671,
+  "historical_common_locations": 4521,
+  "phenology_support": [
+    {
+      "protocol": "random",
+      "eligible_records": 220281,
+      "common_two": 218901,
+      "T_available": 218901,
+      "linear_MLP_available": 218901
+    },
+    {
+      "protocol": "spatial",
+      "eligible_records": 220281,
+      "common_two": 218728,
+      "T_available": 218728,
+      "linear_MLP_available": 218728
+    },
+    {
+      "protocol": "temporal_2011",
+      "eligible_records": 80323,
+      "common_two": 80273,
+      "T_available": 80273,
+      "linear_MLP_available": 80273
+    }
+  ],
+  "window_support": [
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "eligible_sequences": 23006,
+      "observed_available": 23006,
+      "common_sequences": 22887,
+      "locations": 1978,
+      "weather_cells": 1955,
+      "T_available": 22887,
+      "linear_MLP_available": 22887
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "eligible_sequences": 23006,
+      "observed_available": 23006,
+      "common_sequences": 22887,
+      "locations": 1978,
+      "weather_cells": 1955,
+      "T_available": 22887,
+      "linear_MLP_available": 22887
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "eligible_sequences": 23006,
+      "observed_available": 23006,
+      "common_sequences": 22887,
+      "locations": 1978,
+      "weather_cells": 1955,
+      "T_available": 22887,
+      "linear_MLP_available": 22887
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "eligible_sequences": 7593,
+      "observed_available": 7593,
+      "common_sequences": 7593,
+      "locations": 1193,
+      "weather_cells": 1181,
+      "T_available": 7593,
+      "linear_MLP_available": 7593
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "eligible_sequences": 7593,
+      "observed_available": 7593,
+      "common_sequences": 7593,
+      "locations": 1193,
+      "weather_cells": 1181,
+      "T_available": 7593,
+      "linear_MLP_available": 7593
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "eligible_sequences": 7593,
+      "observed_available": 7593,
+      "common_sequences": 7593,
+      "locations": 1193,
+      "weather_cells": 1181,
+      "T_available": 7593,
+      "linear_MLP_available": 7593
+    }
+  ],
+  "attribution_support": [
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "all",
+      "scored_sequences": 22887,
+      "eligible_sequences": 22887,
+      "excluded_sequences": 0,
+      "scored_locations": 1978,
+      "eligible_locations": 1978
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "ATN",
+      "scored_sequences": 5666,
+      "eligible_sequences": 5666,
+      "excluded_sequences": 0,
+      "scored_locations": 448,
+      "eligible_locations": 448
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "NEM",
+      "scored_sequences": 6,
+      "eligible_sequences": 6,
+      "excluded_sequences": 0,
+      "scored_locations": 3,
+      "eligible_locations": 3
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "ALS",
+      "scored_sequences": 223,
+      "eligible_sequences": 223,
+      "excluded_sequences": 0,
+      "scored_locations": 22,
+      "eligible_locations": 22
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "CON",
+      "scored_sequences": 13559,
+      "eligible_sequences": 13559,
+      "excluded_sequences": 0,
+      "scored_locations": 1051,
+      "eligible_locations": 1051
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "ATC",
+      "scored_sequences": 2831,
+      "eligible_sequences": 2831,
+      "excluded_sequences": 0,
+      "scored_locations": 248,
+      "eligible_locations": 248
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "LUS",
+      "scored_sequences": 23,
+      "eligible_sequences": 23,
+      "excluded_sequences": 0,
+      "scored_locations": 19,
+      "eligible_locations": 19
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "MDM",
+      "scored_sequences": 61,
+      "eligible_sequences": 61,
+      "excluded_sequences": 0,
+      "scored_locations": 32,
+      "eligible_locations": 32
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "PAN",
+      "scored_sequences": 398,
+      "eligible_sequences": 398,
+      "excluded_sequences": 0,
+      "scored_locations": 85,
+      "eligible_locations": 85
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "MDN",
+      "scored_sequences": 78,
+      "eligible_sequences": 78,
+      "excluded_sequences": 0,
+      "scored_locations": 49,
+      "eligible_locations": 49
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 25,
+      "en_zone": "MDS",
+      "scored_sequences": 42,
+      "eligible_sequences": 42,
+      "excluded_sequences": 0,
+      "scored_locations": 21,
+      "eligible_locations": 21
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "all",
+      "scored_sequences": 22887,
+      "eligible_sequences": 22887,
+      "excluded_sequences": 0,
+      "scored_locations": 1978,
+      "eligible_locations": 1978
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "ATN",
+      "scored_sequences": 5666,
+      "eligible_sequences": 5666,
+      "excluded_sequences": 0,
+      "scored_locations": 448,
+      "eligible_locations": 448
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "NEM",
+      "scored_sequences": 6,
+      "eligible_sequences": 6,
+      "excluded_sequences": 0,
+      "scored_locations": 3,
+      "eligible_locations": 3
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "ALS",
+      "scored_sequences": 223,
+      "eligible_sequences": 223,
+      "excluded_sequences": 0,
+      "scored_locations": 22,
+      "eligible_locations": 22
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "CON",
+      "scored_sequences": 13559,
+      "eligible_sequences": 13559,
+      "excluded_sequences": 0,
+      "scored_locations": 1051,
+      "eligible_locations": 1051
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "ATC",
+      "scored_sequences": 2831,
+      "eligible_sequences": 2831,
+      "excluded_sequences": 0,
+      "scored_locations": 248,
+      "eligible_locations": 248
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "LUS",
+      "scored_sequences": 23,
+      "eligible_sequences": 23,
+      "excluded_sequences": 0,
+      "scored_locations": 19,
+      "eligible_locations": 19
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "MDM",
+      "scored_sequences": 61,
+      "eligible_sequences": 61,
+      "excluded_sequences": 0,
+      "scored_locations": 32,
+      "eligible_locations": 32
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "PAN",
+      "scored_sequences": 398,
+      "eligible_sequences": 398,
+      "excluded_sequences": 0,
+      "scored_locations": 85,
+      "eligible_locations": 85
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "MDN",
+      "scored_sequences": 78,
+      "eligible_sequences": 78,
+      "excluded_sequences": 0,
+      "scored_locations": 49,
+      "eligible_locations": 49
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 30,
+      "en_zone": "MDS",
+      "scored_sequences": 42,
+      "eligible_sequences": 42,
+      "excluded_sequences": 0,
+      "scored_locations": 21,
+      "eligible_locations": 21
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "all",
+      "scored_sequences": 22887,
+      "eligible_sequences": 22887,
+      "excluded_sequences": 0,
+      "scored_locations": 1978,
+      "eligible_locations": 1978
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "ATN",
+      "scored_sequences": 5666,
+      "eligible_sequences": 5666,
+      "excluded_sequences": 0,
+      "scored_locations": 448,
+      "eligible_locations": 448
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "NEM",
+      "scored_sequences": 6,
+      "eligible_sequences": 6,
+      "excluded_sequences": 0,
+      "scored_locations": 3,
+      "eligible_locations": 3
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "ALS",
+      "scored_sequences": 223,
+      "eligible_sequences": 223,
+      "excluded_sequences": 0,
+      "scored_locations": 22,
+      "eligible_locations": 22
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "CON",
+      "scored_sequences": 13559,
+      "eligible_sequences": 13559,
+      "excluded_sequences": 0,
+      "scored_locations": 1051,
+      "eligible_locations": 1051
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "ATC",
+      "scored_sequences": 2831,
+      "eligible_sequences": 2831,
+      "excluded_sequences": 0,
+      "scored_locations": 248,
+      "eligible_locations": 248
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "LUS",
+      "scored_sequences": 23,
+      "eligible_sequences": 23,
+      "excluded_sequences": 0,
+      "scored_locations": 19,
+      "eligible_locations": 19
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "MDM",
+      "scored_sequences": 61,
+      "eligible_sequences": 61,
+      "excluded_sequences": 0,
+      "scored_locations": 32,
+      "eligible_locations": 32
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "PAN",
+      "scored_sequences": 398,
+      "eligible_sequences": 398,
+      "excluded_sequences": 0,
+      "scored_locations": 85,
+      "eligible_locations": 85
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "MDN",
+      "scored_sequences": 78,
+      "eligible_sequences": 78,
+      "excluded_sequences": 0,
+      "scored_locations": 49,
+      "eligible_locations": 49
+    },
+    {
+      "protocol": "spatial",
+      "threshold_c": 35,
+      "en_zone": "MDS",
+      "scored_sequences": 42,
+      "eligible_sequences": 42,
+      "excluded_sequences": 0,
+      "scored_locations": 21,
+      "eligible_locations": 21
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "all",
+      "scored_sequences": 7593,
+      "eligible_sequences": 7593,
+      "excluded_sequences": 0,
+      "scored_locations": 1193,
+      "eligible_locations": 1193
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "ATN",
+      "scored_sequences": 1788,
+      "eligible_sequences": 1788,
+      "excluded_sequences": 0,
+      "scored_locations": 232,
+      "eligible_locations": 232
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "NEM",
+      "scored_sequences": 5,
+      "eligible_sequences": 5,
+      "excluded_sequences": 0,
+      "scored_locations": 2,
+      "eligible_locations": 2
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "ALS",
+      "scored_sequences": 74,
+      "eligible_sequences": 74,
+      "excluded_sequences": 0,
+      "scored_locations": 12,
+      "eligible_locations": 12
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "CON",
+      "scored_sequences": 4503,
+      "eligible_sequences": 4503,
+      "excluded_sequences": 0,
+      "scored_locations": 618,
+      "eligible_locations": 618
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "ATC",
+      "scored_sequences": 841,
+      "eligible_sequences": 841,
+      "excluded_sequences": 0,
+      "scored_locations": 144,
+      "eligible_locations": 144
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "LUS",
+      "scored_sequences": 21,
+      "eligible_sequences": 21,
+      "excluded_sequences": 0,
+      "scored_locations": 18,
+      "eligible_locations": 18
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "MDM",
+      "scored_sequences": 59,
+      "eligible_sequences": 59,
+      "excluded_sequences": 0,
+      "scored_locations": 32,
+      "eligible_locations": 32
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "PAN",
+      "scored_sequences": 198,
+      "eligible_sequences": 198,
+      "excluded_sequences": 0,
+      "scored_locations": 74,
+      "eligible_locations": 74
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "MDN",
+      "scored_sequences": 63,
+      "eligible_sequences": 63,
+      "excluded_sequences": 0,
+      "scored_locations": 41,
+      "eligible_locations": 41
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 25,
+      "en_zone": "MDS",
+      "scored_sequences": 41,
+      "eligible_sequences": 41,
+      "excluded_sequences": 0,
+      "scored_locations": 20,
+      "eligible_locations": 20
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "all",
+      "scored_sequences": 7593,
+      "eligible_sequences": 7593,
+      "excluded_sequences": 0,
+      "scored_locations": 1193,
+      "eligible_locations": 1193
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "ATN",
+      "scored_sequences": 1788,
+      "eligible_sequences": 1788,
+      "excluded_sequences": 0,
+      "scored_locations": 232,
+      "eligible_locations": 232
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "NEM",
+      "scored_sequences": 5,
+      "eligible_sequences": 5,
+      "excluded_sequences": 0,
+      "scored_locations": 2,
+      "eligible_locations": 2
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "ALS",
+      "scored_sequences": 74,
+      "eligible_sequences": 74,
+      "excluded_sequences": 0,
+      "scored_locations": 12,
+      "eligible_locations": 12
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "CON",
+      "scored_sequences": 4503,
+      "eligible_sequences": 4503,
+      "excluded_sequences": 0,
+      "scored_locations": 618,
+      "eligible_locations": 618
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "ATC",
+      "scored_sequences": 841,
+      "eligible_sequences": 841,
+      "excluded_sequences": 0,
+      "scored_locations": 144,
+      "eligible_locations": 144
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "LUS",
+      "scored_sequences": 21,
+      "eligible_sequences": 21,
+      "excluded_sequences": 0,
+      "scored_locations": 18,
+      "eligible_locations": 18
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "MDM",
+      "scored_sequences": 59,
+      "eligible_sequences": 59,
+      "excluded_sequences": 0,
+      "scored_locations": 32,
+      "eligible_locations": 32
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "PAN",
+      "scored_sequences": 198,
+      "eligible_sequences": 198,
+      "excluded_sequences": 0,
+      "scored_locations": 74,
+      "eligible_locations": 74
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "MDN",
+      "scored_sequences": 63,
+      "eligible_sequences": 63,
+      "excluded_sequences": 0,
+      "scored_locations": 41,
+      "eligible_locations": 41
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 30,
+      "en_zone": "MDS",
+      "scored_sequences": 41,
+      "eligible_sequences": 41,
+      "excluded_sequences": 0,
+      "scored_locations": 20,
+      "eligible_locations": 20
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "all",
+      "scored_sequences": 7593,
+      "eligible_sequences": 7593,
+      "excluded_sequences": 0,
+      "scored_locations": 1193,
+      "eligible_locations": 1193
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "ATN",
+      "scored_sequences": 1788,
+      "eligible_sequences": 1788,
+      "excluded_sequences": 0,
+      "scored_locations": 232,
+      "eligible_locations": 232
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "NEM",
+      "scored_sequences": 5,
+      "eligible_sequences": 5,
+      "excluded_sequences": 0,
+      "scored_locations": 2,
+      "eligible_locations": 2
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "ALS",
+      "scored_sequences": 74,
+      "eligible_sequences": 74,
+      "excluded_sequences": 0,
+      "scored_locations": 12,
+      "eligible_locations": 12
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "CON",
+      "scored_sequences": 4503,
+      "eligible_sequences": 4503,
+      "excluded_sequences": 0,
+      "scored_locations": 618,
+      "eligible_locations": 618
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "ATC",
+      "scored_sequences": 841,
+      "eligible_sequences": 841,
+      "excluded_sequences": 0,
+      "scored_locations": 144,
+      "eligible_locations": 144
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "LUS",
+      "scored_sequences": 21,
+      "eligible_sequences": 21,
+      "excluded_sequences": 0,
+      "scored_locations": 18,
+      "eligible_locations": 18
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "MDM",
+      "scored_sequences": 59,
+      "eligible_sequences": 59,
+      "excluded_sequences": 0,
+      "scored_locations": 32,
+      "eligible_locations": 32
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "PAN",
+      "scored_sequences": 198,
+      "eligible_sequences": 198,
+      "excluded_sequences": 0,
+      "scored_locations": 74,
+      "eligible_locations": 74
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "MDN",
+      "scored_sequences": 63,
+      "eligible_sequences": 63,
+      "excluded_sequences": 0,
+      "scored_locations": 41,
+      "eligible_locations": 41
+    },
+    {
+      "protocol": "temporal_2011",
+      "threshold_c": 35,
+      "en_zone": "MDS",
+      "scored_sequences": 41,
+      "eligible_sequences": 41,
+      "excluded_sequences": 0,
+      "scored_locations": 20,
+      "eligible_locations": 20
+    }
+  ],
+  "original_inputs_unchanged": true
+}
