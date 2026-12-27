@@ -15,8 +15,15 @@
     "Pillow": "12.3.0",
     "pytest": "9.1.1",
     "pyproj": "3.8.0",
-    "pyshp": "3.1.6"
+    "pyshp": "3.1.6",
+    "shapely": "2.2.0",
+    "h5py": "3.16.0"
   },
   "full_environment_lock": "requirements.lock.txt",
-  "cpu_reproduction": true
+  "cpu_reproduction": true,
+  "optional_live_acquisition": {
+    "earthengine-api": "1.7.46",
+    "requirements": "requirements-weather.txt",
+    "required_for_offline_reproduction": false
+  }
 }

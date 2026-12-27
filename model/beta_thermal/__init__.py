@@ -1,0 +1,1 @@
+"""beta thermal model components."""

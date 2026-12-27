@@ -1,0 +1,656 @@
+{
+  "format": "maize_phenology_thermal_parameters_v1",
+  "model_version": "iowa_beta_qc_20261029",
+  "family": "nonlinear_T",
+  "stage_order": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "threshold_unit": "equivalent_degree_days",
+  "experiments": {
+    "iowa_beta_qc_20261029": {
+      "random_f0_w0.25": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 160.21124267578125,
+            "V1": 210.88131713867188,
+            "V2": 279.02557373046875,
+            "V3": 351.1485900878906,
+            "V4": 430.4924621582031,
+            "V5": 510.4610595703125,
+            "V6": 594.0326538085938,
+            "V7": 675.614501953125,
+            "V8": 755.4322509765625,
+            "V9": 830.9312133789062,
+            "VT": 1230.0364990234375,
+            "R1": 1397.43115234375,
+            "R2": 1638.58154296875,
+            "R3": 1877.2781982421875,
+            "R4": 2130.073974609375,
+            "R5": 2271.24853515625,
+            "R6": 2369.345458984375
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 160,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/random_f0_w0.25/model.json",
+        "checkpoint_sha256": "115cb34bb24230b3eff4d2383b5fc8a7d9820513222f497b949c2ac0f33c8503",
+        "source_bundle_sha256": "c1c421110a07de7887cb7a0ea12f2f0e2e8acd6865f209f8bd9ed7a8819c4092",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 17,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 160
+          }
+        },
+        "validation": {
+          "protocol": "random",
+          "fold": 0,
+          "joint_weight": 0.25,
+          "cutoff": 0
+        }
+      },
+      "random_f1_w0.25": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 161.87969970703125,
+            "V1": 215.24090576171875,
+            "V2": 283.40814208984375,
+            "V3": 355.8619689941406,
+            "V4": 435.2935791015625,
+            "V5": 517.5143432617188,
+            "V6": 602.38330078125,
+            "V7": 685.5938720703125,
+            "V8": 765.0700073242188,
+            "V9": 841.786376953125,
+            "VT": 1232.303466796875,
+            "R1": 1403.5811767578125,
+            "R2": 1648.6376953125,
+            "R3": 1893.0142822265625,
+            "R4": 2146.277587890625,
+            "R5": 2286.7138671875,
+            "R6": 2388.07373046875
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 160,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/random_f1_w0.25/model.json",
+        "checkpoint_sha256": "8ce296ada1fa644b999be409bfe94d5b6d91ef9b1f75bb7f18524b042a0f30b7",
+        "source_bundle_sha256": "ae2ae81077d438e0587c9eab6577bd81860214eef03fc9829c4e106cde9579ca",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 18,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 160
+          }
+        },
+        "validation": {
+          "protocol": "random",
+          "fold": 1,
+          "joint_weight": 0.25,
+          "cutoff": 0
+        }
+      },
+      "random_f2_w0.25": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 157.32037353515625,
+            "V1": 215.63929748535156,
+            "V2": 282.6573791503906,
+            "V3": 354.3566589355469,
+            "V4": 429.99334716796875,
+            "V5": 510.7210998535156,
+            "V6": 593.623046875,
+            "V7": 694.3837890625,
+            "V8": 791.6893310546875,
+            "V9": 889.993408203125,
+            "VT": 1234.2977294921875,
+            "R1": 1407.9190673828125,
+            "R2": 1655.3109130859375,
+            "R3": 1890.63818359375,
+            "R4": 2133.449951171875,
+            "R5": 2279.125244140625,
+            "R6": 2378.156982421875
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 320,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/random_f2_w0.25/model.json",
+        "checkpoint_sha256": "f6544c87b37919a778de855794b02ad306b06b7e44787ba5b35afe1c5c536a51",
+        "source_bundle_sha256": "c026db4857acc1f3c9a7b9736397298e682139278d11edca4a8080cd5aa8b7f6",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 19,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 320
+          }
+        },
+        "validation": {
+          "protocol": "random",
+          "fold": 2,
+          "joint_weight": 0.25,
+          "cutoff": 0
+        }
+      },
+      "random_f3_w0.25": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 160.1470184326172,
+            "V1": 216.8877410888672,
+            "V2": 281.411376953125,
+            "V3": 351.2279052734375,
+            "V4": 425.183349609375,
+            "V5": 506.9191589355469,
+            "V6": 592.3674926757812,
+            "V7": 690.81494140625,
+            "V8": 782.644287109375,
+            "V9": 876.1473388671875,
+            "VT": 1214.1964111328125,
+            "R1": 1392.390380859375,
+            "R2": 1640.57470703125,
+            "R3": 1875.6788330078125,
+            "R4": 2120.924560546875,
+            "R5": 2261.007080078125,
+            "R6": 2355.964599609375
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 320,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/random_f3_w0.25/model.json",
+        "checkpoint_sha256": "55922e0c640049019111248807654be6298c91364c3194457e4a3919220c0dc1",
+        "source_bundle_sha256": "146a8f5b728cd461b671da67028e282529132570e3e73015fca17d579f86676d",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 20,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 320
+          }
+        },
+        "validation": {
+          "protocol": "random",
+          "fold": 3,
+          "joint_weight": 0.25,
+          "cutoff": 0
+        }
+      },
+      "random_f4_w0.25": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 159.0768585205078,
+            "V1": 215.619384765625,
+            "V2": 281.47772216796875,
+            "V3": 353.7989807128906,
+            "V4": 430.22467041015625,
+            "V5": 511.4720458984375,
+            "V6": 600.752197265625,
+            "V7": 696.5224609375,
+            "V8": 791.966552734375,
+            "V9": 886.0370483398438,
+            "VT": 1227.7850341796875,
+            "R1": 1404.9312744140625,
+            "R2": 1652.072265625,
+            "R3": 1887.4609375,
+            "R4": 2127.07763671875,
+            "R5": 2272.248779296875,
+            "R6": 2367.81689453125
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 320,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/random_f4_w0.25/model.json",
+        "checkpoint_sha256": "3b70c42e0ee856ce2aa882ff86aaf4f5dcc556dbe298a2bcf685466343f6f7c9",
+        "source_bundle_sha256": "7e1c923cf958cd3948366b28f8acda07c066280b198b1dcb6921a109d556486c",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 21,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 320
+          }
+        },
+        "validation": {
+          "protocol": "random",
+          "fold": 4,
+          "joint_weight": 0.25,
+          "cutoff": 0
+        }
+      },
+      "spatial_f0_w0.25": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 156.62814331054688,
+            "V1": 208.67123413085938,
+            "V2": 277.47406005859375,
+            "V3": 352.1932067871094,
+            "V4": 427.9646301269531,
+            "V5": 508.26513671875,
+            "V6": 594.6567993164062,
+            "V7": 677.5265502929688,
+            "V8": 755.4390869140625,
+            "V9": 830.20068359375,
+            "VT": 1224.609619140625,
+            "R1": 1397.453369140625,
+            "R2": 1638.96142578125,
+            "R3": 1874.2427978515625,
+            "R4": 2124.213134765625,
+            "R5": 2256.31396484375,
+            "R6": 2357.6904296875
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 160,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/spatial_f0_w0.25/model.json",
+        "checkpoint_sha256": "0d852fafdab36d46b0161fb203919f0b6f3f6a094e3e7f13f69adb32669c7ea5",
+        "source_bundle_sha256": "f2ca0653c7abd177eb58afd33e5e26052704101b0defa203274a10c79dd1d7f3",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 17,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 160
+          }
+        },
+        "validation": {
+          "protocol": "spatial",
+          "fold": 0,
+          "joint_weight": 0.25,
+          "cutoff": 0
+        }
+      },
+      "spatial_f1_w0.25": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 162.60560607910156,
+            "V1": 220.27525329589844,
+            "V2": 285.6622009277344,
+            "V3": 355.8230285644531,
+            "V4": 431.34600830078125,
+            "V5": 513.9539794921875,
+            "V6": 598.63818359375,
+            "V7": 691.8201293945312,
+            "V8": 783.3177490234375,
+            "V9": 875.31982421875,
+            "VT": 1219.918701171875,
+            "R1": 1388.40673828125,
+            "R2": 1629.2479248046875,
+            "R3": 1859.8470458984375,
+            "R4": 2094.1220703125,
+            "R5": 2232.070556640625,
+            "R6": 2329.598388671875
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 320,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/spatial_f1_w0.25/model.json",
+        "checkpoint_sha256": "c4215b655a87b414503f13c1618085d4600296902028b3df2c720f67a864470f",
+        "source_bundle_sha256": "90e59a2d219c29692587450051a611a234662333e5b6c0724322b029cedb7499",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 18,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 320
+          }
+        },
+        "validation": {
+          "protocol": "spatial",
+          "fold": 1,
+          "joint_weight": 0.25,
+          "cutoff": 0
+        }
+      },
+      "spatial_f2_w0.25": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 158.3312225341797,
+            "V1": 217.377197265625,
+            "V2": 282.62603759765625,
+            "V3": 352.5826110839844,
+            "V4": 429.4324951171875,
+            "V5": 510.23162841796875,
+            "V6": 594.3102416992188,
+            "V7": 692.885986328125,
+            "V8": 789.4110107421875,
+            "V9": 885.9529418945312,
+            "VT": 1231.240966796875,
+            "R1": 1407.85595703125,
+            "R2": 1656.870849609375,
+            "R3": 1899.821533203125,
+            "R4": 2145.66357421875,
+            "R5": 2284.705322265625,
+            "R6": 2383.6455078125
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 320,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/spatial_f2_w0.25/model.json",
+        "checkpoint_sha256": "42957817853840640be7a5d0bdb349948b46a93e01d22f47fe2d8b3cee64c04f",
+        "source_bundle_sha256": "0432d46d8c492a7b1531b2f422f2cbbe76198571f954b7c78b94292839267a26",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 19,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 320
+          }
+        },
+        "validation": {
+          "protocol": "spatial",
+          "fold": 2,
+          "joint_weight": 0.25,
+          "cutoff": 0
+        }
+      },
+      "spatial_f3_w0.25": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 159.4476776123047,
+            "V1": 215.76394653320312,
+            "V2": 278.658203125,
+            "V3": 345.09173583984375,
+            "V4": 419.8017883300781,
+            "V5": 499.8316650390625,
+            "V6": 582.5223388671875,
+            "V7": 678.8621215820312,
+            "V8": 773.8419189453125,
+            "V9": 870.7510375976562,
+            "VT": 1215.9892578125,
+            "R1": 1389.37353515625,
+            "R2": 1644.7607421875,
+            "R3": 1882.9095458984375,
+            "R4": 2124.709228515625,
+            "R5": 2264.38623046875,
+            "R6": 2362.584716796875
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 320,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/spatial_f3_w0.25/model.json",
+        "checkpoint_sha256": "2f911e0fc9163bc7e47234bb8d0e6c90bde41508782eaaad81716fd92c644ed1",
+        "source_bundle_sha256": "88273eab34234762b3a9bd8348b8c1c0649471acbe54df96c7f4fa8dc29ed364",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 20,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 320
+          }
+        },
+        "validation": {
+          "protocol": "spatial",
+          "fold": 3,
+          "joint_weight": 0.25,
+          "cutoff": 0
+        }
+      },
+      "spatial_f4_w0.25": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 157.70138549804688,
+            "V1": 213.42042541503906,
+            "V2": 278.973876953125,
+            "V3": 347.7465515136719,
+            "V4": 423.63372802734375,
+            "V5": 505.17144775390625,
+            "V6": 591.4082641601562,
+            "V7": 689.1260986328125,
+            "V8": 782.8173828125,
+            "V9": 876.8162841796875,
+            "VT": 1216.1519775390625,
+            "R1": 1390.3717041015625,
+            "R2": 1641.0274658203125,
+            "R3": 1878.940185546875,
+            "R4": 2117.21435546875,
+            "R5": 2258.34375,
+            "R6": 2357.754638671875
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 320,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/spatial_f4_w0.25/model.json",
+        "checkpoint_sha256": "3124be3604e9212d90bfb80e39035d6b86832d837f0f8d33e13d85818a2e9a39",
+        "source_bundle_sha256": "0ab832fe6529a5e2f5ef93820d6db4c2fca73f54e3beccc5101e738b793f9aac",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 21,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 320
+          }
+        },
+        "validation": {
+          "protocol": "spatial",
+          "fold": 4,
+          "joint_weight": 0.25,
+          "cutoff": 0
+        }
+      },
+      "temporal_f0_w0.25_before2011": {
+        "parameters": {
+          "kind": "thermal",
+          "response": "beta",
+          "curvature": 0.25,
+          "cardinal_temperatures_c": {
+            "base": 8.0,
+            "optimum": 30.0,
+            "maximum": 44.0
+          },
+          "peak_rate_equivalent_degree_days_per_day": 22.0,
+          "source_doi": "10.1016/0168-1923(95)02236-Q",
+          "source_equation": "Yin et al. (1995), p.12, Eq.8b",
+          "thresholds": {
+            "VE": 153.36383056640625,
+            "V1": 202.31512451171875,
+            "V2": 261.05023193359375,
+            "V3": 328.9762878417969,
+            "V4": 401.5154724121094,
+            "V5": 479.2919616699219,
+            "V6": 561.796875,
+            "V7": 658.2811889648438,
+            "V8": 756.9058837890625,
+            "V9": 854.6021728515625,
+            "VT": 1196.98046875,
+            "R1": 1371.387451171875,
+            "R2": 1631.6729736328125,
+            "R3": 1871.543212890625,
+            "R4": 2113.4443359375,
+            "R5": 2261.478271484375,
+            "R6": 2354.657470703125
+          },
+          "threshold_estimation": "joint mixed-loss Adam calibration; weighted DWD medians initialize only",
+          "calibration_updates": 320,
+          "baseline_family": "nonlinear_T"
+        },
+        "threshold_dtype": "float32",
+        "checkpoint": "weights/iowa_beta_qc_20261029/temporal_f0_w0.25_before2011/model.json",
+        "checkpoint_sha256": "d72f11d32df12779cc066a4ff2d657be105f0e2cf15d0c63fd8f7f65ca009d58",
+        "source_bundle_sha256": "4a0369052ad5fb582335b5d3f8006cf1d150e4fa93903c9583a8b4fb7f41288a",
+        "calibration": {
+          "joint_weight": 0.25,
+          "seed": 17,
+          "max_updates": 320,
+          "selected": {
+            "response": "beta",
+            "curvature": 0.25,
+            "selected_steps": 320
+          }
+        },
+        "validation": {
+          "protocol": "temporal",
+          "fold": 0,
+          "joint_weight": 0.25,
+          "cutoff": 2011
+        }
+      }
+    }
+  }
+}

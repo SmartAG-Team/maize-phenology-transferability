@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "version": "iowa_beta_qc_20261029",
+  "active_families": [
+    "T",
+    "nonlinear_T",
+    "residual_RF",
+    "residual_MLP",
+    "thermal_transformer"
+  ],
+  "model_folders": {
+    "T": "linear_thermal",
+    "nonlinear_T": "beta_thermal",
+    "residual_RF": "random_forest",
+    "residual_MLP": "mlp",
+    "thermal_transformer": "transformer"
+  },
+  "model_implementations": {
+    "T": "model/linear_thermal/model.py",
+    "nonlinear_T": "model/beta_thermal/model.py",
+    "residual_RF": "model/random_forest/model.py",
+    "residual_MLP": "model/mlp/model.py",
+    "thermal_transformer": "model/transformer/model.py"
+  },
+  "calibration": {
+    "T": "simulation/linear_thermal/calibration.py",
+    "nonlinear_T": "simulation/beta_thermal/calibration.py",
+    "residual_RF": "simulation/random_forest/calibration.py",
+    "residual_MLP": "simulation/mlp/calibration.py",
+    "thermal_transformer": "simulation/transformer/calibration.py"
+  },
+  "validation": {
+    "T": "simulation/linear_thermal/validation.py",
+    "nonlinear_T": "simulation/beta_thermal/validation.py",
+    "residual_RF": "simulation/random_forest/validation.py",
+    "residual_MLP": "simulation/mlp/validation.py",
+    "thermal_transformer": "simulation/transformer/validation.py"
+  },
+  "original_source_archive": "data/other/provenance/source_before_model_simulation_20261101/source.zip",
+  "original_source_index": "data/other/provenance/source_before_model_simulation_20261101/index.json",
+  "numerical_reference": "simulation/tests/data/before_reorganization.npz",
+  "immutable_fit_release": "data/simulation_results/iowa_beta_qc_20261029",
+  "source_layout_only": true,
+  "retraining_performed": false,
+  "shared_thermal_prediction": "model/common/schedules.py:predict_thermal",
+  "trained_weights": {
+    "T": "model/linear_thermal/weights/iowa_beta_qc_20261029",
+    "nonlinear_T": "model/beta_thermal/weights/iowa_beta_qc_20261029",
+    "residual_RF": "model/random_forest/weights/iowa_beta_qc_20261029",
+    "residual_MLP": "model/mlp/weights/iowa_beta_qc_20261029",
+    "thermal_transformer": "model/transformer/weights/iowa_beta_qc_20261029"
+  },
+  "checkpoint_export": "simulation/checkpoints.py",
+  "thermal_calibrated_parameters": {
+    "T": "model/linear_thermal/parameters.json",
+    "nonlinear_T": "model/beta_thermal/parameters.json"
+  },
+  "historical": {
+    "T": "simulation/linear_thermal/historical.py",
+    "nonlinear_T": "simulation/beta_thermal/historical.py",
+    "residual_RF": "simulation/random_forest/historical.py",
+    "residual_MLP": "simulation/mlp/historical.py",
+    "thermal_transformer": "simulation/transformer/historical.py"
+  },
+  "climate_change": {
+    "T": "simulation/linear_thermal/climate_change.py",
+    "nonlinear_T": "simulation/beta_thermal/climate_change.py",
+    "residual_RF": "simulation/random_forest/climate_change.py",
+    "residual_MLP": "simulation/mlp/climate_change.py",
+    "thermal_transformer": "simulation/transformer/climate_change.py"
+  },
+  "sensitivity": {
+    "T": "simulation/linear_thermal/sensitivity.py",
+    "nonlinear_T": "simulation/beta_thermal/sensitivity.py",
+    "residual_RF": "simulation/random_forest/sensitivity.py",
+    "residual_MLP": "simulation/mlp/sensitivity.py",
+    "thermal_transformer": "simulation/transformer/sensitivity.py"
+  },
+  "prepared_input_reader": "simulation/common/data.py:load_dataset",
+  "shared_day_error": "simulation/common/metrics.py:stage_interval_error",
+  "default_workflow_outputs": "data/simulation_results/model_simulations/<experiment>/<model>/<workflow>",
+  "ssp_daily_inputs": "data/weather/ssp.h5",
+  "ssp_site_inputs": "data/simulation_results/iowa_ssp_20261030/sites.csv",
+  "selected_model_calibration": true,
+  "shared_data_paths": "data_paths.py",
+  "prepared_observations": "data/phen_ob/iowa_beta_qc_20261029",
+  "prepared_weather": "data/weather/historical.h5",
+  "shared_tables": {
+    "site": "data/phen_ob/site.csv",
+    "phen_ob": "data/phen_ob/phen_ob.csv.gz",
+    "weather": "data/weather/historical.h5"
+  },
+  "shared_table_manifest": "data/other/shared_data_manifest.json",
+  "shared_table_reader": "simulation/common/shared_data.py",
+  "current_paper": "paper",
+  "baseline_daily_inputs": "data/weather/baseline.h5",
+  "weather_manifest": "data/other/weather_manifest.json"
+}

@@ -1,0 +1,2 @@
+# Optional live Earth Engine acquisition; offline reproduction uses archived forcing.
+earthengine-api==1.7.46
