@@ -1,0 +1,431 @@
+{
+  "owner": "Nature-Paper-Skills",
+  "schema": 1,
+  "skills": {
+    "anti-defensive-writing": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "LICENSE": "cc3d842a912f0ed1fc80ae8d2ca7ab6cff37756422069424bf2edec554219fc9",
+        "SKILL.md": "e0c9804b167d88bbe40e42288d2cd12b6ba76e7d0c371b9a160abd1ed59db979",
+        "UPSTREAM.md": "7a04fa6e282f2b1e9e183bea72b7a0f371d5342e0bbdf667128764ee75f883a2",
+        "references/worked-examples.md": "424034941fa2a4da1c3f3e622c13e4961e257fe4661133539948fd417412b0c7"
+      }
+    },
+    "citation-verifier": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "be096f9f9d767139ea2bb106d24233c90e22c63e750b09697e94f980d248d6f0",
+        "SKILL.md": "0190f692a1e68d9c1851b89deb0d9cdf0a9271ced946c8c31596e10b7aa23542",
+        "references/bibtex-toolchain.md": "eff1e0c18582ed4c1de5fc2c27c811b3a292e6c8674fea2da4da304177889608",
+        "scripts/audit_bib.py": "48769b5854441267c424840b8769da9b3604a0578898839900e41cd50e957069:x",
+        "scripts/citation_syntax.py": "c5335510a424db7d84fcdd9681f4f9690a58e4d8a01a87d4d5819c181d7aafe1",
+        "scripts/scan_citations.py": "83b1d5c7114ff036a503ed36f9a1cd7e84b83677daf21df79da75b93fba949ae:x"
+      }
+    },
+    "claim-source-verification": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "cd7890fec1752db997e25f1e00840eaaa7efb4606e16c08509578937dc97cde5",
+        "references/adversarial-protocol.md": "fab7e7c2043076c6f01a8a948ee2f087144ae7cdb020be0bda49ac49d169ca0e",
+        "references/rejection-taxonomy.md": "c4607fbbc586412630e43340830c2ccd3835ac701f87ca98e03accfba827b13b"
+      }
+    },
+    "data-availability": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "be096f9f9d767139ea2bb106d24233c90e22c63e750b09697e94f980d248d6f0",
+        "SKILL.md": "8dfc07708b98cf3d08cf565a956b5a969948f21dafc7a2a4c5a93dd86effab5e",
+        "references/chinese-author-alignment.md": "b2cbab1fb5145251b401d7e770c7965e240453534128281072ab3cdbd4ed5f83",
+        "references/fair-metadata-checklist.md": "35fb836b3310ae50976434f4a36611cf9d0d145c513705e576cffb616fc01f2a",
+        "references/repository-routing.md": "c490926c7c3c0d0247022d802fa32f9e16b719b3d0a4730cb017ac5afebb87de",
+        "references/source-data-checks.md": "e44cc2cb3a3ef091363309c32964918bab0b64283bafeef1c226e36485ba89a7",
+        "references/statement-patterns.md": "03704311e48081f727c2ea23be6b2ebf45d6b95f2e0ce200add8a0ff63615871"
+      }
+    },
+    "draft-marker-discipline": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "f9fb02c8e6a52693cfc19c0f103409b90be133de25113a94ae3357bffa0d4f78",
+        "references/scripted-edit-safety.md": "e2a3b09fba143644b0ec807b6c067b3cc378572684a594ec32c903f733ebf78c",
+        "scripts/prose_wordcount.py": "0909774ff02d5202e49352c88511f788bb54be42d8ebc7bb252f19d697a2a7f3:x"
+      }
+    },
+    "figure-planner": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "be096f9f9d767139ea2bb106d24233c90e22c63e750b09697e94f980d248d6f0",
+        "SKILL.md": "d257b2ef12ecdf8374393ff4ad7b9f1afe59bbf1aa123bf155dbe304791af1f3"
+      }
+    },
+    "manuscript-optimizer": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "7e8a1cab6902287d7cf36d5f306afee23851d531104aeec41cf43d5453a4f5f9"
+      }
+    },
+    "paper-bootstrap": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "c0f5f71b753eb886d27ae871fe782d26db39adb6b3490ddc9428f516d0fbc962",
+        "scripts/init_paper_layout.py": "2a6fcf582746f3212b2e36e9c8bcc11726f2807168c0f750b3d0f6da9e478b5a:x"
+      }
+    },
+    "paper-workflow": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "a6b9b937dde9942d5a00bd181e3a8d71d3adef20dd282325b1a084829f3cede4",
+        "references/section-contracts.md": "a3fa4ffca3836e1d9c8ff7437c0fabab6df3ad7e6f788564fd5932710eacfd4c",
+        "references/section-evidence.md": "c80aa126bef7ca13f5fba8f6291ae46e94fc03128cd62d2caf54dee129b7e0c9"
+      }
+    },
+    "rebuttal-response": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "dbad4612ec6da2ba0a8be1955ee1187489af2a5fe8478e4f723e31ee2b272959",
+        "references/final-audit.md": "b150851543459f8714bb95d71bfcdd03e205df0a09c837a24339cb81fac0369e",
+        "references/response-patterns.md": "7709629aa91e3a18db64be3288d77c330e9fbdcc9a69472e37f7643af1148a24",
+        "references/triage-and-stance.md": "8c20d6c938b7a8cdebe6d60e2452ae7828bd32f35b0e760aebabe7f29124587b"
+      }
+    },
+    "results-section-revision": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "a7f62bb67eaea61ef905d64035ca1f28747547f90df9f16cba9026510db9968b"
+      }
+    },
+    "review-article-architecture": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "237a8900f2d8d79a6834bd0a8b2f5a07a0edb114340e1066dc685747133981f1",
+        "references/drift-audit.md": "20c28765e7205a7d4c7c42dfe406d8428042bbce801af6501717659232fc823d",
+        "references/governing-document.md": "26dd98ad7a22672336fe5974696d3783a681d788959c0eab3ddb59657e99e6b6"
+      }
+    },
+    "scientific-prose-style": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "be096f9f9d767139ea2bb106d24233c90e22c63e750b09697e94f980d248d6f0",
+        "SKILL.md": "15a38850a06e4b901456981ef6c4b6fffa1fc3073a0043ef890ac8972331f68f",
+        "references/ai-tells.md": "447758e05c9af44bf8b33eb5acf5fe66e7031941c22041cb670aaa98dd568ca5",
+        "scripts/ai_tells.py": "934280934b2a62ccdd596bec6bbb75e0c707a87a1de6130c8c943399df92e0bb"
+      }
+    },
+    "scientific-writing": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "be096f9f9d767139ea2bb106d24233c90e22c63e750b09697e94f980d248d6f0",
+        "SKILL.md": "c379e9df9465ea0e69119e8c7ebdf77ef1c95997753fa3a3bfb958c3933a84ef",
+        "references/citation_styles.md": "23e4e2d07858d8a73f8c4168fbc74436cfbee4b484a2fa38a6d3d72c09eeaaa9",
+        "references/editor-first-impression.md": "d5bcaca722552d0de4e6ae15ce2ce157180b8007afbc508d04e0591a25aa8f61",
+        "references/figures_tables.md": "fdbd4a65f624c0582fb9ee07ede8279e05955bcf1ac1eeaa7c03baf5288f30e3",
+        "references/imrad_structure.md": "d6f44d22c2179329fd9cde7b816a942ab985fd9cdaf8040b3c0832ac1d7e4a05",
+        "references/latex-layout.md": "83e05dbdf9cac4483278ecda0b5b6eb464993b10a4c9f6b4dcab24508f8952a0",
+        "references/reporting_guidelines.md": "02a58157e8e7fe54e241fedb6bc7721c435c16399bdfad62200c1124c766f43c",
+        "references/writing_principles.md": "c786f9fe6f21b346fe3e43da20c4fa19206e93e5488ba9600d45a3b34b8c6c40"
+      }
+    },
+    "stats-reporting-audit": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "be096f9f9d767139ea2bb106d24233c90e22c63e750b09697e94f980d248d6f0",
+        "SKILL.md": "a58c2fa55ea014677e01f28fa2f5464dbf969e575a3296c623ccc521764b9e32",
+        "references/common-failure-modes.md": "e5d8b56664b2ad94b451569a8a790ffcf04415f330ae1810aa98b25fd98a35e4",
+        "references/figure-statistics.md": "734e4b6b6f196f1459dd31c5a99873cbffaa22b6983b3e572c2a19f25b246d02",
+        "references/reviewer-checklist.md": "4e5576e64a28a29bb9fc81f11c44e680d7920d2dea87028cb4102c329c259958",
+        "references/source-basis.md": "a8b511079aa799d858c771fb15ab7b0bfe88d2e2fa6ac0b3fe2f342a2b2bfd9a",
+        "references/statistical-reporting.md": "7715a2e90130d473c890261c6db3044c1404bcbd0b0b8f8115dec0c2dec66f73"
+      }
+    },
+    "submission-audit": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "54fb74a7b4a666e19f43563bdbde829617bc038ea9e4aed61cb7e7fbb3a01804",
+        "scripts/check_figure_refs.py": "3fb82e3a47286de50346d038e3d9dab786128878980d4c44ade5c26d092f1bc5:x"
+      }
+    },
+    "write-scientific-manuscript": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "7e2881dbc12bb9b5a0aac75a8a1a948b1c1965d922c6ba44da7e6163060baef7",
+        "references/language-guide.md": "a7293f9fe9938c23c3fbe0f7a644bfe14bfff1e49ab9c404ba79e48bf66c4641",
+        "references/section-logic.md": "f16ac9afc6759ad036aff83df61bf50b67383838a9ade00e8a3d03d49fa19e1c"
+      }
+    },
+    "figure-style": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "be096f9f9d767139ea2bb106d24233c90e22c63e750b09697e94f980d248d6f0",
+        "SKILL.md": "4c07c16dd8f7363cd012cb511cf032c7190e5bcbcffa342cabd7009654b0a94a",
+        "kernel.py": "88a84dd9f01048e3575b1ade030d8564056710a40a3b3566cb37f4657ba8483f"
+      }
+    },
+    "nature-figure": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "be096f9f9d767139ea2bb106d24233c90e22c63e750b09697e94f980d248d6f0",
+        "README.md": "6456ddab198fdcd84547002e685555bb540538e431b67d0f322ff0ca05cc7441",
+        "README_EN.md": "3475ffbcdbc30a7522edec961cc3101b38550340ef67666e2b3b43dcfd7d267b",
+        "SKILL.md": "ae341c5aae6faad2c0f47d5d4907173671bbf5e078b986d427a5d21d2b0191b5",
+        "THIRD_PARTY_NOTICES.md": "7e538e1096f452242c196ab2fa8329d17b58a7f461fdd32a734b5bffb85be09c",
+        "manifest.yaml": "8131c7e22e888e48c5c119797f5d6bf713b508497722142616c5bb9499fea178",
+        "evals/evals.json": "c5d4c7b8c64ee251771262dff2a50d346054b4f871116f4b119bcf9c707c697c",
+        "references/ai-graphical-abstract-workflow.md": "9ba79850d12a95e57889acfa2f91354be686248568efbc4494758c47c9cb2126",
+        "references/api.md": "3b098d0d94a36d4e6606b28fbf490bb5bf148b5b2a04407f01c1d43f038cc453",
+        "references/asset-adaptation.md": "ccc5d520cb3a8880bb2577d063fc8bf641ff3143e791146a4252c2632720bd0f",
+        "references/backend-selection.md": "f882a712deaa78f948d36fd685759e4e9db12332008da5c0c5f61fe1dfec68f1",
+        "references/chart-types.md": "7f502642a6e9fff1e4f83d20f487f33aeea7b76ae4e1a6b62a329cf3bef928a4",
+        "references/common-patterns.md": "c73bf5cb50c2674bf85971a2937e3cfb91de1cee1ba16528fb912065d818ef87",
+        "references/demos.md": "d29a512e9346c41494978ea303215053bcad874207df104648547e421080b059",
+        "references/design-theory.md": "99dd1bb127ad67154a9a0366f422e85cd75541f1ccc6d451be0d5d3fb3d067d6",
+        "references/figure-contract.md": "d989b4ebdb3aeab14c09e261980756abe72a67bc5eb866e1b91cdaac9c5d5201",
+        "references/figure-delivery-bundle.md": "e143255dee79736c2148ffb72c6154c403ff1287bee68b8f55e5fb114bd675e3",
+        "references/figure-legend-conventions.md": "ac48ef873eb74d4446f76ea08b2df213e791a6cfff0da8ad79c2fdd8bdd466ac",
+        "references/multipanel-evidence-architecture.md": "94152796a483940236df8dae583be73b090fb36d12d0bbd4f794ba9fdcafbe36",
+        "references/nature-2026-observations.md": "e4f7800316740297ae3573b2f1830a2d150e3e306546144f6c0547806431c307",
+        "references/nature-article-requirements.md": "12a9a91a08be23a586aec68d90223256b5a8d82f7043686a6284fc63802ee1b9",
+        "references/openrouter-image-generation.md": "c5f4416a0da20e0961384b71e1e4b1b43dd7564ff1dd331ef41e24eb9a0b240f",
+        "references/qa-contract.md": "00b129baf25a994127086934ea306b2bf43a9696f80423c67952eb763dc78133",
+        "references/r-template-index.md": "0ebbbd4171896b61639d7969a010401d0aa257bafb99783026a1ba32c91ce19e",
+        "references/r-workflow.md": "67ca5126e54b22373a6646c7f7c23c892ef237174092a2b5c94edbd9b25ead5e",
+        "references/tutorials.md": "c569a9eb7efcfa5e26b13c7d475c02e32abc38f5cb1657aabe62a83465b6e37e",
+        "scripts/audit_figure_collisions.py": "3c5201d24fca53567c4bec47df89d69406e9c702c2caaafd1524a165a1705f54:x",
+        "scripts/audit_panel_alignment.py": "1dc620febce40bc43e5213f6263c6510220d6ef85e8c3ecdb1f99c31d7a9fe3e",
+        "scripts/audit_pdf_text.py": "aeeb63fb8a396595ecb833ed921a8e76c8bdb3bc86177aee712c926195d3940b:x",
+        "scripts/figure_safety.py": "cc5994f182695ca19d68ab6b28e3e3a7fd842172814cf7fdbb6a3a3c2042e57d",
+        "scripts/figure_source_data.py": "7de3692e07b306ad6aad37a9bcedd1cb57a4621a163a3cce45c75c7983e8ab51:x",
+        "scripts/generate_openrouter_schematic.py": "8caeb8ab9051bdab6690e66b55007c577f1a7bd575398be5eed81e362e6c2389:x",
+        "scripts/nature_figure_backend.py": "e6aaf13360ac897bba9515d8c60209f8d016988d15fac2fc2a2b243020fa8c4f:x",
+        "scripts/validate_figure.py": "bf76c13e1ef39bfbbc05f2bff6949daef22a1d72be96faef230d368312414bfa:x",
+        "static/core/contract.md": "63e2bd470f879dd4a02db49ca3e37c33c0c06b623c4bf97caa4d7ba6451a5155",
+        "static/core/stance.md": "068d08559456e58f33e575d439b5f4b2fa0c84721d2023345379298bb0acbd4f",
+        "static/fragments/backend/python.md": "e7848f376f2d90b50b0b59bf6dd68a4d1a0c7f3098838f180e42e7282733d3ff",
+        "static/fragments/backend/r.md": "8ee84fd50e73f60ccd232f2f313a8641ef54f0e5944eeb6e37af03078a06a3f8"
+      }
+    },
+    "academic-presentations": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "fce9bcbd47c256d06298edf660d1e896c70cf6b2a8711d8e173f42f1ce89b1cc",
+        "references/pptx-conversion.md": "401e725e9a5c0713f3374b241feb686a6ca1957950e1d1252ffefa381d560880",
+        "references/slide-generation.md": "68fb722cfc7b6cd40ee8e4e88700ba11c4b275ebc17cf78b6138c485761958b7",
+        "references/tts-engines.md": "f13b570413570532e193d32179f17ed787608831be6183e4da826f82e3f62e01",
+        "scripts/batch_tts_edge.py": "e85aa00ec5c181260002e741050c432b43e6751bd1b7b4507cf6da309173bec8",
+        "scripts/batch_tts_kokoro.py": "de2053180f8357d991cd4f9613297cfa2a54a55f849a53baa025541b9e6bfbe7"
+      }
+    },
+    "conference-paper-writing": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "47cbf9e449abf473a6f814110b47dcbe8d62d9e532e75bd1582cce0a3cebffc7",
+        "references/checklists.md": "033aa8b30e3b7e29cc1c82be18576435148d5730bc280acf591ad4efffb25ea0",
+        "references/citation-workflow.md": "9668b249cc8f5ebbaa2fbdc218f4c811a3da23486a8da760ea48ce0e333bfbf6",
+        "references/reviewer-guidelines.md": "3c70be5fb8568b64991aa78b61cf47d36110827c482e2492be7fdfbb838a10e0",
+        "references/sources.md": "7baf1a564febfd24677b316cf473ecdf0dc86d28e0b1cdb77b7a20bdd0ea0aa6",
+        "references/writing-guide.md": "ed5ff6960a04bd385b6a28577a26428056e35920001b1916240a4eb563f54709",
+        "templates/README.md": "e65dc1a22cb150da124dbd4dfb08ec3a4b68978436918a880e8581d6f74e39e5",
+        "templates/aaai2026/README.md": "ee2c61a8b06e1471c0df7c774074d2ff1be824e6377a9e38f6adca5c68ddbb60",
+        "templates/aaai2026/aaai2026-unified-supp.aux": "e04fd6a7b47a00144f47aaceaa10a040bdb25a53145f5af38b797b6385223cf4",
+        "templates/aaai2026/aaai2026-unified-supp.bbl": "079d34e7057069dd2cf4a0b120a132a26ad50627b281f640e343672f8e7c9861",
+        "templates/aaai2026/aaai2026-unified-supp.blg": "1666f556857e172f29853c9a0102f51a1e4eb7eeb3abdbb4fdff874c58704194",
+        "templates/aaai2026/aaai2026-unified-supp.pdf": "1e77d2b6118bf63f55160ff4d33c86b41a1bf1507d988f1f7e2da368e3f13202",
+        "templates/aaai2026/aaai2026-unified-supp.synctex.gz": "0ddb7d16bcb6fb10d6c1dcf1f5bca68d4576aab3e89c54aaa19e727caa677369",
+        "templates/aaai2026/aaai2026-unified-supp.tex": "35adcff419efc25a032140c520d40520d0d0fc69123e9d8e38ad161c40ad07b7",
+        "templates/aaai2026/aaai2026-unified-template.tex": "bed12c50b5e027fd88097d238ec4e7ebf1ae7b450cb06d6df7c8ae126a620aea",
+        "templates/aaai2026/aaai2026.bib": "d8fcf3dc09b9d489aeff13631174c5998a48cb0d0800ac8a00a2f7bdbc40295b",
+        "templates/aaai2026/aaai2026.bst": "ac26e2c66047435c0ed25f21ae36ad42d731cf3d794c4a8b5f05a62141a27294",
+        "templates/aaai2026/aaai2026.sty": "a39f1866a04dd1e2603613c876fa446aaea2c2f3e34d02be868fd21520bfade5",
+        "templates/acl/README.md": "e55608f9bc0b564f58d864d43197547785ef021c3ec1c5f0a6d2057aa615681e",
+        "templates/acl/acl.sty": "19dfeddc2c0e448f3926a0bef048a9db3f3611b46265b760caabd7ada4f361de",
+        "templates/acl/acl_latex.tex": "339c9ee9705c1767d44ef24b85365c0bb8619ecc3fcf66172bf1356292389614",
+        "templates/acl/acl_lualatex.tex": "0d9987ba833331a996f9abcd1a03eebba7d7ae331145793e7ddb6b5ae8db27b3",
+        "templates/acl/acl_natbib.bst": "e332fd51dcea48e2a8a89754892c3cb99674a1cd70b527b661e9aaffc235e83c",
+        "templates/acl/anthology.bib.txt": "2b78d2d9aeda62e14c4e46099e8225b5fc116387d8e0a54aad776485e249ceff",
+        "templates/acl/custom.bib": "d76ccb30ddceb70c9e1ad0be3f43dfe301ad5765aab2c960fc830ef67bf8232a",
+        "templates/acl/formatting.md": "9e004a136c5dd43300d97e5bef5eb3a77d0e2a2d3502f0f2436ec011d1c49e9c",
+        "templates/colm2025/README.md": "7c2c585d565482357dffdf499b567929e07a9f09619608c19ce9eb2984697ea1",
+        "templates/colm2025/colm2025_conference.bib": "c5fabf46cc7d7a6e527b82860b9a9d658eb07f63abaafa9b7beb631d8abb91bd",
+        "templates/colm2025/colm2025_conference.bst": "2d67552db7ed38ccfccb5957b52f95656e25c249724761d3cf5f7922ad1844c5",
+        "templates/colm2025/colm2025_conference.pdf": "7008395239a14a81569eefd438a2ab6568296755edc8bcfba8b2f661c89b9826",
+        "templates/colm2025/colm2025_conference.sty": "79df8b2a1b142dfb324a0a7e87fabcd9d5dc2a34700e1c6c083a9bbb9e5daa8e",
+        "templates/colm2025/colm2025_conference.tex": "baf01cd056ccd1b35165d190019414946217de1683f8ae3ddc66b11e3c653dbc",
+        "templates/colm2025/fancyhdr.sty": "b56ec4434b9f4607529a4b23dc68ad8d4b94f1f631c8cddaf7da78140d53a5ea",
+        "templates/colm2025/math_commands.tex": "90473c4d0542070db244cea73ef962d6cddc5b2a746757e6a40ddf5fdfb90ba9",
+        "templates/colm2025/natbib.sty": "88bc70c0e48461934cab5b2accef06b74a8b3ac45ad03ccd3f2a6b7e0d6d530d",
+        "templates/iclr2026/fancyhdr.sty": "b56ec4434b9f4607529a4b23dc68ad8d4b94f1f631c8cddaf7da78140d53a5ea",
+        "templates/iclr2026/iclr2026_conference.bib": "cdd86e7d4c31854dcf2145871657c944588a6d44c3b72e160ff4baa8df1a52fb",
+        "templates/iclr2026/iclr2026_conference.bst": "2d67552db7ed38ccfccb5957b52f95656e25c249724761d3cf5f7922ad1844c5",
+        "templates/iclr2026/iclr2026_conference.pdf": "ba4b54d3897e1904984694ef700e4cd371af85da4981793241ba66b177d32d8e",
+        "templates/iclr2026/iclr2026_conference.sty": "a4852f68e080d6c5245057ca2039100b409e31727898aa93c03d78ddb84374a3",
+        "templates/iclr2026/iclr2026_conference.tex": "941b58de6e52f5538de0ebfe2d20425a79e1768cb271d453b7436904b5159859",
+        "templates/iclr2026/math_commands.tex": "90473c4d0542070db244cea73ef962d6cddc5b2a746757e6a40ddf5fdfb90ba9",
+        "templates/iclr2026/natbib.sty": "88bc70c0e48461934cab5b2accef06b74a8b3ac45ad03ccd3f2a6b7e0d6d530d",
+        "templates/icml2026/algorithm.sty": "93fd0eb31c112eb405833db8f1d7f5d238c7e691b1c05680d7276e68f36d564a",
+        "templates/icml2026/algorithmic.sty": "48d18794a5d97c0479a588cc2eac0917992feb9da83acc4631b8f55757d80f9b",
+        "templates/icml2026/example_paper.bib": "df950103d38f9cfc81b1f40d84c9be2a3525d046d2991a6973a4446922c06bd1",
+        "templates/icml2026/example_paper.pdf": "ec902d8de21e528df54f0611ed1bf892a9c4bcc4a1a8a0d198ed021ddca11a3a",
+        "templates/icml2026/example_paper.tex": "c2ca8140bf255d1ff77d1278eb3eefed4018b4b1e71065b8e1ccbc68b74c8acf",
+        "templates/icml2026/fancyhdr.sty": "9130c52f91087abc6d223164ffa587e207e3257fcbcd069ef09ecb5391043f14",
+        "templates/icml2026/icml2026.bst": "0ec3d5eb9b02efb7e0b44a32f3775882f42a743d0bdc618f34e6936309b98764",
+        "templates/icml2026/icml2026.sty": "7cdcf90f6a59c5219e7f15c88f7ed09fcaf598dad91e6cdddc4dc3cb0e397a95",
+        "templates/icml2026/icml_numpapers.pdf": "303f4cf1e334b6a4d1a7904b5f47febd8d1d12273f2754113f20db90a9ec1ddf",
+        "templates/neurips2025/Makefile": "0983425d74e769f2457f6ff0654cf76fc0c95f8d158fc8eaec66c5697ba0594f",
+        "templates/neurips2025/extra_pkgs.tex": "fcd6b09156fa193c347f6acd8188d430fa28f769fb6e2c2514cbbd215c39014a",
+        "templates/neurips2025/main.tex": "366c093fbc3018c46de28f3fe0ecb063b4aba10a089afe037837bbf673a9c4d6",
+        "templates/neurips2025/neurips.sty": "ef7a55f0a7c9da12fea39af7990a6a314a721b74a23b1544f252e55fcba940cd"
+      }
+    },
+    "reference-audit-guide": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "025be632bab446785100ba1d08090fcd17d6fb171635c0310a694ebee3974f54",
+        "references/README.md": "144dae0a2f4c011cd89be890e65f15ddd1500a2bef1ab3287a474233bdadd5a7",
+        "references/api-usage.md": "c3ed43dc41deac35fff5c33e60e064f7e9132d7b3d5cc04b6fda7a66a3346719",
+        "references/common-errors.md": "f3e8fe91edc22d5d8ba798c9fecaf68ddb9ff327873b4b6f5aec7630f1819d2a",
+        "references/verification-rules.md": "f5781c3d5d47d194a68228256909e73b2e15495426e089bfacb9cbcee7aaeb1f",
+        "scripts/README.md": "80687260fad60cfada3461ae1525069cf406fb2967f89fe1abb961889d007dda",
+        "scripts/api-clients.py": "586d610791424e2ea2ce8bdd02d0b30a220299aaa4fb9e0c11d78e760c09b760",
+        "scripts/citation_io.py": "62948626b8283706d020c7b32185e435f22f73e053f4532c01935c6c99cdd228",
+        "scripts/format-checker.py": "2c290913d2cf944b001181948884af73589a7bc74f018d633cdcd9162003fd1a",
+        "scripts/verify-citations.py": "0e74994663cdc2371ef7b52f2a936a19015dc7a523b2091fd1c9ce650005a61e"
+      }
+    },
+    "academic-researcher": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "894901b0dfb02b137a4c714dee8668c0a3d42627d03f558e48e069cef9222a60"
+      }
+    },
+    "paper-analyzer": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "953768303fc4ca35a43f418033276654d55eef7c778b95c175a3a8c059b27007",
+        "scripts/generate_note.py": "ef3c589a4af4238cf95479bdcd653a311d7450c1cef9ee74501bed778de43670",
+        "scripts/update_graph.py": "ff00e8a6bc3cb61c11412cae67770da19305cd1679156d70100583bdf9fa7706"
+      }
+    },
+    "results-analysis": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "9265a9817bc3e3cf3ce68860d9c5a5cac7f24c8c04865f0fc64e7e4872d7ee44",
+        "USAGE.md": "511c62fcf5272235d55ba058c683f167bb8c264e2c714d18d82f282154611da8",
+        "examples/benchmark-runs.csv": "a1dee21902111c56a412cc95fcfd758011a1ffcb7d1052c8dfc6a2623cf2d611",
+        "examples/example-analysis-report.md": "99edbf56e911efceba8641fce37d029ba79e5d16383fc80dea420281233d222a",
+        "examples/example-results-section.md": "5443dd73080f1265adc2e1bbb3ee44811a0c10dbf11502bfc248c4971250585e",
+        "examples/usage-runs.csv": "7bf21d1adff5cf76cd827929cabafc4bf9fae0961d4585f748d34542cc097fde",
+        "references/common-pitfalls.md": "8eaebe5166490a00b9ce241fda737470766f4368a5bd95bc01c5e096a1cdf1c2",
+        "references/results-writing-guide.md": "f3b245e1478d86e1de080708f6553b8d3722c05ce3294d0d3b27bf9f1797dfa9",
+        "references/statistical-methods.md": "84895bb944b4a4181b0ac5ba8b55c9b91bd88054cac6e3aa8505b7b01feaac2c",
+        "references/visualization-best-practices.md": "28c2a9b9ab51abcd697b5db63fb78597b86b2f87cfa91902613fcb5d2c17b3fe",
+        "scripts/example_statistics.py": "94820d5ed01447aa17f8a700873815b7fcf37713a849998c751e3fe875461158"
+      }
+    },
+    "paper-reviewer": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "f6b68028400d8f3f91eac5b3f314dd8c5eb65e575df9690bd295760d9315ca58",
+        "references/comment_splitting.md": "ecd1c924bbfda663090079ac4edbf84663a1d5828ac4434335c079233bd51757",
+        "references/common_issues.md": "4b655ffadb3e0f37ab599f0a7aadf265e4bf9001987bc460bf7aed7cebd7bdbf",
+        "references/reply_blocks.md": "e287eb8a808664b7cdaedf0627da1eeccdc6cad49e404db66e7bb29d9f0cec00",
+        "references/reporting_standards.md": "14413db9df53b79d81bc3ffd82ff94ee49916fd1fe17a37db33095d7d5908714",
+        "references/review_checklist.md": "ed9dca5146307ecfff414f23aaa1e165f9baf62da14f20d59c827b4a82f9e331",
+        "scripts/check_coverage.py": "6f6411b06a735b76d8e1edb8291dc4fbd5ce5523f3ccec2d1a2955e7552e20fd"
+      }
+    },
+    "nature-portfolio-playbook": {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "requested_ref": "local checkout at /tmp/nature-paper-skills (modified)",
+      "commit": "59e5050bf8eb6158740959ed3073e71298d8eaba+dirty",
+      "version": "0.2.0",
+      "files": {
+        "SKILL.md": "3e5e40270b4e60460614466b9391b3ded80ba895231e5570a9ee2e971d9c9d42",
+        "SOURCES.md": "0b920a084d622809a7badba9a4cefb9adf0a253917e394a8baebee5b51e3e41d"
+      }
+    }
+  }
+}

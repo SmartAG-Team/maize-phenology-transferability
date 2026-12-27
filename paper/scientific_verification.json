@@ -1,0 +1,55 @@
+{
+  "revision": "earths_future_revision_20261101",
+  "publication_scope_revision": "two_model_revision_20261113",
+  "published_families": [
+    "T",
+    "linear_MLP"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "linear_MLP": "Residual ML"
+  },
+  "complete": true,
+  "numerical_evidence": {
+    "complete": true,
+    "published_families": [
+      "T",
+      "linear_MLP"
+    ],
+    "checked_hashes": 217,
+    "domains": {
+      "two_model_revision_20261113/historical/verification.json": {
+        "complete": true,
+        "checked_hashes": 129,
+        "sha256": "e943bbe227eddd4435ee67efffdc0ebba835f68a3319e79ade6546532a60b000"
+      },
+      "two_model_revision_20261113/climate/verification.json": {
+        "complete": true,
+        "checked_hashes": 12,
+        "sha256": "391e6a6cdb9f4de946f9d9d12001f02409bc1b0073784b13d1a8f0927494ea5f"
+      },
+      "two_model_revision_20261113/weather_validation/verification.json": {
+        "complete": true,
+        "checked_hashes": 20,
+        "sha256": "0bcc4e4d896ee3b6fffffa2d3cdf80bccbe6b5213d2cbb7b90e9b27eaa86dca5"
+      },
+      "two_model_revision_20261113/cold_diagnostics/verification.json": {
+        "complete": true,
+        "checked_hashes": 50,
+        "sha256": "28eab4946d71a66f52484a1a089c8ed0a3cfaef43c04feada89b6bb767bbe4a0"
+      },
+      "two_model_revision_20261113/yield_sensitivity_20261121/verification.json": {
+        "complete": true,
+        "checked_hashes": 6,
+        "sha256": "d3f19f8050b5e38773b6b965f557b3aabc7d80a04c061e9a7572bc0f2b6a251d"
+      }
+    }
+  },
+  "document_verification_sha256": "7e480ce8f756eaa4f370e6526c5604cf84db49cadc0f5e751183bcf7551f51ee",
+  "article_source_sha256": "367a19220855de850196bce50c3f863bddc6f0d2855232d3940e73e07dfe134e",
+  "supplementary_source_sha256": "a0a86e2341260700a3238cba17b6843d3ca2128b6b27e013be4b185097e332dc",
+  "original_linear_fits_preserved": true,
+  "no_new_fitting_in_publication_build": true,
+  "unresolved_arrivals_imputed": false,
+  "conditional_fitted_model_inference": true
+}

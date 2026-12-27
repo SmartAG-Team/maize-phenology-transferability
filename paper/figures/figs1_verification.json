@@ -1,0 +1,485 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 15.5,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Recorded flowering-proxy and milk endpoints",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#3B7D9D",
+    "linear_MLP": "#E88C46"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": null,
+      "xlabel": "Exposure MAE reduction (d)",
+      "ylabel": "",
+      "x_limits": [
+        -0.04000922465890452,
+        1.5463326650200098
+      ],
+      "y_limits": [
+        -0.5,
+        6.5
+      ],
+      "x_ticks": [
+        -0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "y_ticks": [
+        6.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_supplement_figures.py": "78fe45e6816049aada3379fc14dbab2ebee61d03b25610d4ec93113aed47d9fc",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/evaluation_weight_gains.csv": "ecf9901c8b6324fe0637e50769caa740fc627553f73ba4af6a6f4e655b387294",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/block_gains.csv": "56258965a32e2ab0dd84e8ee1ca792c6c183277dda1254a8f5cce8c74f11ccec",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/window_support.csv": "ab64c98a00f98787b4f37985de13b404928f5922e889ae99a6250f082e84f4ab",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/summary.json": "c7da4068d3f546dd17c32cd88666c2e759492c2d92a88b8b569afb704d8a9e0c",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_export.py": "5160d334c029cce86300e85e3f19667384ef67374e238473120089cffa173f01",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_config.py": "2b71f1f2d1bbbe5b7672bceefc135accdec9cc8d2afe2372ef3e84fc277de167",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/nature_reference_style.py": "45fc51cb5bc646fd6360e5479fc304e1470e60d9b972f77c7bd5cee79fa9c7e5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_maps.py": "17d9da13d44e3c745534077a0ba0bf130cf06646b3ed428fb4a428feaa068695"
+  },
+  "caption_words": 164,
+  "publication_model_scope": [
+    "T",
+    "linear_MLP"
+  ],
+  "all_text_collision_checked": true,
+  "visual_reference": "https://www.nature.com/articles/s41467-026-74564-1",
+  "visual_profile": "Black axes, bold panel letters, cool/warm palette and combined maps/distributions",
+  "all_text_nonoverlapping": true,
+  "families": [
+    "T",
+    "linear_MLP"
+  ],
+  "new_fits": false,
+  "new_resampling": false,
+  "stage_labels": "Recorded flowering-proxy and milk endpoints",
+  "visual_revision": "Two-model supplement, 2026-12-17",
+  "panels": 1,
+  "figure_title_in_image": false,
+  "panel_titles": false,
+  "uncertainty": "Pointwise95% paired bootstrap; each row retains its declared evaluation estimand",
+  "pixels": [
+    2244,
+    1830
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "0.30  [0.23, 0.37]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.7679583969374039,
+        0.1960701754385964,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "0.13  [0.11, 0.15]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.6670367379512288,
+        0.1960701754385964,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "1.01  [0.62, 1.44]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.5661150789650538,
+        0.1960701754385964,
+        0.027318229166666597
+      ]
+    },
+    {
+      "text": "0.30  [0.23, 0.39]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.46519341997887853,
+        0.1960701754385964,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "0.30  [0.22, 0.39]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.3642717609927035,
+        0.1960701754385964,
+        0.027318229166666652
+      ]
+    },
+    {
+      "text": "0.30  [0.21, 0.42]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.26335010200652836,
+        0.1960701754385964,
+        0.027318229166666652
+      ]
+    },
+    {
+      "text": "0.30  [0.21, 0.42]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.16242844302035328,
+        0.1960701754385964,
+        0.027318229166666652
+      ]
+    },
+    {
+      "text": "0.41  [0.32, 0.51]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.7296081665226573,
+        0.1960701754385964,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "0.21  [0.17, 0.25]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.6286865075364821,
+        0.1960701754385964,
+        0.027318229166666597
+      ]
+    },
+    {
+      "text": "0.98  [0.61, 1.38]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.5277648485503071,
+        0.1960701754385964,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "0.41  [0.30, 0.54]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.42684318956413203,
+        0.1960701754385964,
+        0.027318229166666652
+      ]
+    },
+    {
+      "text": "0.41  [0.30, 0.54]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.3259215305779569,
+        0.1960701754385964,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "0.41  [0.27, 0.59]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.22499987159178184,
+        0.1960701754385964,
+        0.02731822916666668
+      ]
+    },
+    {
+      "text": "0.41  [0.28, 0.58]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7502807017543859,
+        0.12407821260560675,
+        0.1960701754385964,
+        0.02731822916666668
+      ]
+    },
+    {
+      "text": "Exposure MAE reduction (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3094207236842105,
+        0.02678571348566307,
+        0.3127375,
+        0.02731822916666667
+      ]
+    },
+    {
+      "text": "−0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.125274937548859,
+        0.0632078853046595,
+        0.06862456140350878,
+        0.02731182795698925
+      ]
+    },
+    {
+      "text": "0.00",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2109421275054404,
+        0.0632078853046595,
+        0.04990877192982457,
+        0.02731182795698925
+      ]
+    },
+    {
+      "text": "0.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2872514227251797,
+        0.0632078853046595,
+        0.04990877192982457,
+        0.02731182795698925
+      ]
+    },
+    {
+      "text": "0.50",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.36356071794491895,
+        0.0632078853046595,
+        0.04990877192982457,
+        0.02731182795698925
+      ]
+    },
+    {
+      "text": "0.75",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.43987001316465824,
+        0.0632078853046595,
+        0.04990877192982457,
+        0.02731182795698925
+      ]
+    },
+    {
+      "text": "1.00",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5161793083843975,
+        0.0632078853046595,
+        0.04990877192982457,
+        0.02731182795698925
+      ]
+    },
+    {
+      "text": "1.25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5924886036041368,
+        0.0632078853046595,
+        0.04990877192982457,
+        0.02731182795698925
+      ]
+    },
+    {
+      "text": "1.50",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.668797898823876,
+        0.0632078853046595,
+        0.04990877192982457,
+        0.02731182795698925
+      ]
+    },
+    {
+      "text": "1.75",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7451071940436155,
+        0.0632078853046595,
+        0.04990877192982457,
+        0.02731182795698925
+      ]
+    },
+    {
+      "text": "Equal location",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.049746198830409365,
+        0.7455026617703532,
+        0.15908421052631577,
+        0.027318229166666597
+      ]
+    },
+    {
+      "text": "Equal window",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05375672514619884,
+        0.644581002784178,
+        0.1550736842105263,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "Equal region",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06761253654970761,
+        0.543659343798003,
+        0.14121787280701753,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "50 km, origin",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.059995321637426914,
+        0.44273768481182785,
+        0.14883508771929824,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "50 km, shifted",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0474624269005848,
+        0.3418160258256528,
+        0.16136798245614034,
+        0.027318229166666652
+      ]
+    },
+    {
+      "text": "100 km, origin",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.04573567251461989,
+        0.24089436683947768,
+        0.16309473684210524,
+        0.027318229166666652
+      ]
+    },
+    {
+      "text": "100 km, shifted",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.03320277777777779,
+        0.1399727078533026,
+        0.17562763157894734,
+        0.027318229166666652
+      ]
+    },
+    {
+      "text": "1,978 locations · 22,887 windows",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06217368421052631,
+        0.901179595094086,
+        0.37565263157894735,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "1,193 locations · 7,593 windows",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5693035087719298,
+        0.901179595094086,
+        0.36139298245614027,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "Sensitivity",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.04872456140350879,
+        0.8282763692876346,
+        0.13412982456140352,
+        0.027318229166666597
+      ]
+    },
+    {
+      "text": "Daily Tmax ≥30 °C",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3499298245614035,
+        0.8282763692876346,
+        0.23171929824561405,
+        0.027318229166666597
+      ]
+    },
+    {
+      "text": "Days [95% interval]",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7242131030701754,
+        0.8282763692876346,
+        0.24841589912280704,
+        0.027318229166666597
+      ]
+    },
+    {
+      "text": "Spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.23685438596491226,
+        0.9476312079973118,
+        0.07753684210526318,
+        0.027318229166666708
+      ]
+    },
+    {
+      "text": "Later years",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7119,
+        0.9476312079973118,
+        0.1274456140350877,
+        0.027311827956989276
+      ]
+    }
+  ],
+  "figure_sha256": "a0c3b3a2658ebc158b55f89d1b792aa2bcec11942fc29508c59e7e416362916a",
+  "plot_data_sha256": "3d6ce4f57ab853640d983bc197854bc7527ba9f04e01ca2f6676a7603181abec"
+}

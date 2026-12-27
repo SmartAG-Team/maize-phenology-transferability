@@ -1,0 +1,136 @@
+{
+  "format": "maize_phenology_model_weights_v1",
+  "model_version": "iowa_beta_qc_20261029",
+  "family": "thermal_transformer",
+  "stage_order": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "cases": {
+    "random_f0_w0.25": {
+      "model": "random_f0_w0.25/model.json",
+      "weights_sha256": "e4e12915904b06b592167c708e37d636005c19e8c3692dacb51a9d51ee554e1f",
+      "validation": {
+        "protocol": "random",
+        "fold": 0,
+        "joint_weight": 0.25,
+        "cutoff": 0
+      }
+    },
+    "random_f1_w0.25": {
+      "model": "random_f1_w0.25/model.json",
+      "weights_sha256": "e6a1c7a68eddf61f0942a8aea9608afa5ffc865cd49b3c42bd8066a65352d2c5",
+      "validation": {
+        "protocol": "random",
+        "fold": 1,
+        "joint_weight": 0.25,
+        "cutoff": 0
+      }
+    },
+    "random_f2_w0.25": {
+      "model": "random_f2_w0.25/model.json",
+      "weights_sha256": "8d29533b2428f8ec479cd9e7ef4ae326c6c5df3c272d9dca762a829bdac21ecb",
+      "validation": {
+        "protocol": "random",
+        "fold": 2,
+        "joint_weight": 0.25,
+        "cutoff": 0
+      }
+    },
+    "random_f3_w0.25": {
+      "model": "random_f3_w0.25/model.json",
+      "weights_sha256": "df05eb9148772e3238781f7e57287566958d7c3eddbd9b13d8dff2f934d8c8b5",
+      "validation": {
+        "protocol": "random",
+        "fold": 3,
+        "joint_weight": 0.25,
+        "cutoff": 0
+      }
+    },
+    "random_f4_w0.25": {
+      "model": "random_f4_w0.25/model.json",
+      "weights_sha256": "105ab81a70a037afe0a5de54d640c973e8b0dd91007af42c0b9723625a3bc4af",
+      "validation": {
+        "protocol": "random",
+        "fold": 4,
+        "joint_weight": 0.25,
+        "cutoff": 0
+      }
+    },
+    "spatial_f0_w0.25": {
+      "model": "spatial_f0_w0.25/model.json",
+      "weights_sha256": "4c1bb4d494cebfd21cdabb6e1eb24b0ad7a52d679229b8c4bffe13f8db7749bb",
+      "validation": {
+        "protocol": "spatial",
+        "fold": 0,
+        "joint_weight": 0.25,
+        "cutoff": 0
+      }
+    },
+    "spatial_f1_w0.25": {
+      "model": "spatial_f1_w0.25/model.json",
+      "weights_sha256": "3edfbbaad84e8cf4b5d0be47ea42cb23415e796410f2ee4dd35e3de3e0bfe43a",
+      "validation": {
+        "protocol": "spatial",
+        "fold": 1,
+        "joint_weight": 0.25,
+        "cutoff": 0
+      }
+    },
+    "spatial_f2_w0.25": {
+      "model": "spatial_f2_w0.25/model.json",
+      "weights_sha256": "e1ee4da472db0cdfa8f83d62218178343a1d809dbf47aa1bd7375c3603980c27",
+      "validation": {
+        "protocol": "spatial",
+        "fold": 2,
+        "joint_weight": 0.25,
+        "cutoff": 0
+      }
+    },
+    "spatial_f3_w0.25": {
+      "model": "spatial_f3_w0.25/model.json",
+      "weights_sha256": "4e635cc5426717356d31f8a15d74c6253eb3742465c573d323724a560a25a2c9",
+      "validation": {
+        "protocol": "spatial",
+        "fold": 3,
+        "joint_weight": 0.25,
+        "cutoff": 0
+      }
+    },
+    "spatial_f4_w0.25": {
+      "model": "spatial_f4_w0.25/model.json",
+      "weights_sha256": "30a85ff10d6a83c4193454d52d889894bad4c8af077f9bf6f5824d971a09fe11",
+      "validation": {
+        "protocol": "spatial",
+        "fold": 4,
+        "joint_weight": 0.25,
+        "cutoff": 0
+      }
+    },
+    "temporal_f0_w0.25_before2011": {
+      "model": "temporal_f0_w0.25_before2011/model.json",
+      "weights_sha256": "b3203e9318e63ae67462a6298c737168aa0b85f77aedcbae21f8743073232a11",
+      "validation": {
+        "protocol": "temporal",
+        "fold": 0,
+        "joint_weight": 0.25,
+        "cutoff": 2011
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "revision": "earths_future_revision_20261101",
+  "publication_scope_revision": "two_model_revision_20261113",
+  "published_families": [
+    "T",
+    "linear_MLP"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "linear_MLP": "Residual ML"
+  },
+  "complete": true,
+  "current_organization": {
+    "main_story": "Residual correction and heat-exposure estimation",
+    "workflow": "fig1",
+    "observations": "fig2",
+    "overall_accuracy": "fig3",
+    "historical_exposure_validation": "fig4",
+    "regional_windows_and_error_gain_attribution": "fig5",
+    "historical_heat_exposure": "fig6",
+    "future_heat_exposure": "fig7",
+    "robustness": "figs1",
+    "endpoint_errors": "figs2",
+    "regional_attribution_support": "figs3",
+    "threshold_scenario_sensitivity": "figs4",
+    "cold_response_diagnostics": "figs5",
+    "primary_exposure_family_size": 2,
+    "regional_gain_family_size_per_design": 10
+  },
+  "retained_supplementary": [
+    "figs1",
+    "figs2",
+    "figs3",
+    "figs4",
+    "figs5"
+  ],
+  "model_selection_plan": "docs/superpowers/plans/2026-11-13-two-model-results-plan.md",
+  "visual_reference": "https://www.nature.com/articles/s41467-026-74564-1",
+  "visual_design": "docs/superpowers/specs/2026-11-13-nature-reference-figures.md",
+  "original_source_archive": "data/other/provenance/earths_future_revision_20261101/before_revision.zip"
+}

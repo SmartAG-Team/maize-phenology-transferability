@@ -1,0 +1,72 @@
+{
+  "format": "maize_phenology_model_weights_v1",
+  "model_version": "iowa_beta_qc_20261029",
+  "family": "thermal_transformer",
+  "stage_order": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "weights": "weights.pkl",
+  "weights_sha256": "e6a1c7a68eddf61f0942a8aea9608afa5ffc865cd49b3c42bd8066a65352d2c5",
+  "source": {
+    "fit_directory": "../../../../../data/results/iowa_beta_qc_20261029/fits/random_f1_w0.25",
+    "bundle_sha256": "ae2ae81077d438e0587c9eab6577bd81860214eef03fc9829c4e106cde9579ca",
+    "case": {
+      "protocol": "random",
+      "fold": 1,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    "complete_sha256": "e3cc3979ce14600e031a76e1dc0cfcaf2ac0d4bbc11112596fa7639b7ebfb657",
+    "dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187"
+  },
+  "calibration": {
+    "joint_weight": 0.25,
+    "seed": 18,
+    "max_updates": 320,
+    "selected": {
+      "selected_steps": 2560,
+      "initial_budget": 320,
+      "final_selection_budget": 2560,
+      "budget_extensions": [
+        {
+          "from_updates": 320,
+          "to_updates": 640,
+          "source_validation_loss": 1.4334980694304975,
+          "invalid_fraction": 0.00011350737797956867,
+          "reason": "maximum-budget winner improved validation availability, or reduced loss by >0.001 at unchanged availability"
+        },
+        {
+          "from_updates": 640,
+          "to_updates": 1280,
+          "source_validation_loss": 1.3455637775261353,
+          "invalid_fraction": 0.00011350737797956867,
+          "reason": "maximum-budget winner improved validation availability, or reduced loss by >0.001 at unchanged availability"
+        },
+        {
+          "from_updates": 1280,
+          "to_updates": 2560,
+          "source_validation_loss": 1.2910027260124857,
+          "invalid_fraction": 2.837684449489217e-05,
+          "reason": "maximum-budget winner improved validation availability, or reduced loss by >0.001 at unchanged availability"
+        }
+      ],
+      "maximum_budget_reached": true
+    }
+  }
+}

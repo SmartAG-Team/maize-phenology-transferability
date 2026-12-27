@@ -1,0 +1,30 @@
+{
+  "revision": "earths_future_revision_20261101",
+  "publication_scope_revision": "two_model_revision_20261113",
+  "published_families": [
+    "T",
+    "linear_MLP"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "linear_MLP": "Residual ML"
+  },
+  "available_location_axis": 4285,
+  "matched_heat_locations": 4030,
+  "climate_models": [
+    "ACCESS-CM2",
+    "CNRM-CM6-1",
+    "IPSL-CM6A-LR",
+    "MIROC6",
+    "MPI-ESM1-2-HR"
+  ],
+  "fixed_support_across_models": true,
+  "missing_values_imputed": false,
+  "future_accuracy_validated": false,
+  "sources": [
+    "data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/climate/summary.json",
+    "data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/climate/site_support.csv",
+    "data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/climate/regional_ensemble_responses.csv",
+    "data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/climate/correction_effects.csv"
+  ]
+}

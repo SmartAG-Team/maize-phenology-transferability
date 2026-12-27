@@ -1,0 +1,109 @@
+{
+  "authors": [
+    {
+      "name": "Linjia Yao",
+      "equal_contribution": true,
+      "affiliation_ids": [
+        1
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Mengshuai Wang",
+      "equal_contribution": true,
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Bin Chen",
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Dingrong Wu",
+      "affiliation_ids": [
+        3
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Liang He",
+      "affiliation_ids": [
+        4
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Amit Kumar Srivastava",
+      "affiliation_ids": [
+        5
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Linchao Li",
+      "affiliation_ids": [
+        6
+      ],
+      "corresponding": false
+    },
+    {
+      "name": "Gang Zhao",
+      "affiliation_ids": [
+        2
+      ],
+      "corresponding": true
+    }
+  ],
+  "affiliations": [
+    {
+      "id": 1,
+      "text": "College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China",
+      "source": "grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx, author block and affiliations a"
+    },
+    {
+      "id": 2,
+      "text": "State Key Laboratory of Soil and Water Conservation and Desertification Control, College of Soil and Water Conservation Science and Engineering, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+      "source": "User-confirmed Gang Zhao full affiliation; Bin Chen shares grape manuscript affiliation b"
+    },
+    {
+      "id": 3,
+      "text": "State Key Laboratory of Severe Weather Meteorological Science and Technology, Shenyang Institute of Agricultural and Ecological Meteorology, Chinese Academy of Meteorological Sciences, Beijing, 100081, China",
+      "source": "Full English affiliation supplied by user on 2026-10-26"
+    },
+    {
+      "id": 4,
+      "text": "National Meteorological Centre, Beijing 100081, China",
+      "source": "Full English affiliation supplied by user on 2026-10-26 for Liang He"
+    },
+    {
+      "id": 5,
+      "text": "Leibniz-Centre for Agricultural Landscape Research (ZALF), Eberswalder Straße 84, 15374 Müncheberg, Germany",
+      "source": "ZALF wording follows the grape manuscript affiliation d; user confirms ZALF as Amit Kumar Srivastava’s sole affiliation"
+    },
+    {
+      "id": 6,
+      "text": "State Key Laboratory of Water Engineering Ecology and Environment in Arid Area, Inner Mongolia Agricultural University, Hohhot 010018, China",
+      "source": "grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx, author block and affiliations e"
+    }
+  ],
+  "pending_author_affiliations": [],
+  "pending_full_english_affiliations": [],
+  "affiliation_reference": {
+    "path": "/Users/gangzhao/Documents/workspace/grape_growth_stage-main/paper/grape_pheno_manuscript_ylj.docx",
+    "sha256": "166eb2b3a3ef4077877d896ca54632a8790ffaa05ac19263f005c2c1894971e6",
+    "author_paragraph_index_zero_based": 21,
+    "affiliation_paragraph_indices_zero_based": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "scope": "Requested authors and affiliations only; Gang Zhao retains latest user-confirmed full affiliation; Amit Kumar Srivastava retains ZALF only per latest user instruction"
+  }
+}

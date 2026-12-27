@@ -1,0 +1,14 @@
+{
+  "fig1": "Study design for residual learning and heat-exposure evaluation",
+  "fig2": "Coverage of the 231,954-record quality-controlled source inventory",
+  "fig3": "Residual learning improves held-out phenology predictions",
+  "fig4": "Residual ML improves agreement with the recorded-window indicator on average",
+  "fig5": "Spatial distribution and regional probability of exposure-error improvement",
+  "fig6": "Residual correction changes historical heat-exposure estimates",
+  "fig7": "Phenology correction changes future exposure projections",
+  "figs1": "Robustness of the paired reduction in recorded-window heat-exposure MAE",
+  "figs2": "Absolute differences from recorded window endpoints and durations across observation locations",
+  "figs3": "Regional signed attribution of held-out exposure-error reduction at daily Tmax \u226530 \u00b0C",
+  "figs4": "Heat-threshold and climate-scenario sensitivity",
+  "figs5": "Fitted milk-to-maturity duration response to prescribed warming in cool conditions"
+}

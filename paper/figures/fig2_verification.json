@@ -1,0 +1,968 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 21.2,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#3B7D9D",
+    "linear_MLP": "#E88C46"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "",
+      "ylabel": "",
+      "x_limits": [
+        2544999.973811034,
+        5924999.988823191
+      ],
+      "y_limits": [
+        1464999.9469448074,
+        4064999.9798883116
+      ],
+      "x_ticks": [],
+      "y_ticks": []
+    },
+    {
+      "panel": null,
+      "xlabel": "Distinct observation years",
+      "ylabel": "",
+      "x_limits": [
+        0.5,
+        45.5
+      ],
+      "y_limits": [
+        0.0,
+        1.0
+      ],
+      "x_ticks": [
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        15.5,
+        33.0
+      ],
+      "y_ticks": []
+    },
+    {
+      "panel": "(c)",
+      "xlabel": "Observation year",
+      "ylabel": "Inventory records",
+      "x_limits": [
+        1980.0,
+        2026.0
+      ],
+      "y_limits": [
+        0.0,
+        10000.0
+      ],
+      "x_ticks": [
+        1980.0,
+        1995.0,
+        2010.0,
+        2025.0
+      ],
+      "y_ticks": [
+        0.0,
+        2500.0,
+        5000.0,
+        7500.0,
+        10000.0
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "Inventory records",
+      "ylabel": "Harmonized output",
+      "x_limits": [
+        0.0,
+        50000.0
+      ],
+      "y_limits": [
+        16.6,
+        -0.6
+      ],
+      "x_ticks": [
+        0.0,
+        20000.0,
+        40000.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        15.0,
+        16.0
+      ]
+    },
+    {
+      "panel": "(d)",
+      "xlabel": "Reported sowing date (DOY)",
+      "ylabel": "Planting sequences",
+      "x_limits": [
+        50.0,
+        220.0
+      ],
+      "y_limits": [
+        0.0,
+        25000.0
+      ],
+      "x_ticks": [
+        60.0,
+        90.0,
+        120.0,
+        150.0,
+        180.0,
+        210.0
+      ],
+      "y_ticks": [
+        0.0,
+        5000.0,
+        10000.0,
+        15000.0,
+        20000.0,
+        25000.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/dwd_c2d2_iowa_qc_20261029/phenology_observations.csv": "6e08a402e4ea7392967691327aa75868e349fb5ebab668c822a3bd892f063b7a",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/dwd_c2d2_iowa_qc_20261029/observation_audit.csv.gz": "741fbf837b4ae1c0bc26f48ec12fe820f60020e1296a2274adc71077635ad411",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/dwd_c2d2_iowa_qc_20261029/c2d2_daily_audit.csv.gz": "3befb328557e949b0476cfa8f5ddce245ab3698e5a8160e5c4dee1152d32f80d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/dwd_c2d2_iowa_qc_20261029/verification.json": "20474d0651c0305d14d06a56f4915e22a16bdd89e238be0087c5d2b89b8f0c8b",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/iowa_beta_qc/coverage_figures.py": "1bbf35e35abce80f0c9d621500be046d943bf16a16b503655dc297e6ea0721c3",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/phen_ob/iowa_beta_qc_20261029/manifest.json": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_figures.py": "de619fc59af72aea42f92084caea851dac4dcdb3045da80d41bdf8cd28b01f58",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_export.py": "5160d334c029cce86300e85e3f19667384ef67374e238473120089cffa173f01",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_config.py": "2b71f1f2d1bbbe5b7672bceefc135accdec9cc8d2afe2372ef3e84fc277de167",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/nature_reference_style.py": "45fc51cb5bc646fd6360e5479fc304e1470e60d9b972f77c7bd5cee79fa9c7e5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_maps.py": "17d9da13d44e3c745534077a0ba0bf130cf06646b3ed428fb4a428feaa068695"
+  },
+  "caption_words": 133,
+  "publication_model_scope": [
+    "T",
+    "linear_MLP"
+  ],
+  "all_text_collision_checked": true,
+  "visual_reference": "https://www.nature.com/articles/s41467-026-74564-1",
+  "visual_profile": "Black axes, bold panel letters, cool/warm palette and combined maps/distributions",
+  "dataset": "First-stage-per-site-year Iowa source table",
+  "selection_rule": "Earliest observation date per source/site/year/stage",
+  "plotted_records": 231954,
+  "source_record_counts": {
+    "DWD": 191941,
+    "C2D2": 40013
+  },
+  "projection_epsg": 3035,
+  "year_colorbar_label": "Distinct observation years",
+  "year_colorbar_label_position": "below",
+  "observation_year_count_limits": [
+    1,
+    45
+  ],
+  "year_colorbar_boundaries": [
+    0.5,
+    1.5,
+    2.5,
+    5.5,
+    10.5,
+    20.5,
+    45.5
+  ],
+  "year_colorbar_labels": [
+    "1",
+    "2",
+    "3–5",
+    "6–10",
+    "11–20",
+    "21–45"
+  ],
+  "year_colorbar_colors": [
+    [
+      0.7506343713956171,
+      0.8478431372549019,
+      0.9282122260668974,
+      1.0
+    ],
+    [
+      0.5733333333333334,
+      0.7667512495194155,
+      0.8723721645520953,
+      1.0
+    ],
+    [
+      0.366643598615917,
+      0.6461822376009227,
+      0.8185467128027681,
+      1.0
+    ],
+    [
+      0.2035063437139562,
+      0.5172318339100346,
+      0.7479738562091504,
+      1.0
+    ],
+    [
+      0.07789311803152635,
+      0.37719338715878503,
+      0.6582852748942715,
+      1.0
+    ],
+    [
+      0.03137254901960784,
+      0.23695501730103807,
+      0.4919492502883507,
+      1.0
+    ]
+  ],
+  "panel_layout": {
+    "upper_left": "(a)",
+    "upper_right": "(b)",
+    "lower_left": "(c)",
+    "lower_right": "(d)"
+  },
+  "repeated_year_weighting": "Distinct observation_date calendar years per source/latitude/longitude; co-located trial groups pooled",
+  "sowing_date_weighting": "One value per unique source/site/year/planting_date sequence",
+  "sowing_bin_width_days": 10,
+  "sowing_y_axis": "Count of planting sequences",
+  "missing_coordinate_records": 10387,
+  "stage_labels": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "all_observations_in_count_panels": true,
+  "inventory_records": 231954,
+  "located_inventory_records": 221567,
+  "inventory_source_colors": {
+    "DWD": "#486B83",
+    "C2D2": "#C38538"
+  },
+  "inventory_counts": "Stacked by source within stage or year",
+  "model_records": 220281,
+  "sowing_sequences": 57134,
+  "dated_sowing_sequences": 56835,
+  "pixels": [
+    2244,
+    2503
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "a",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.011052631578947363,
+        0.927975329247533,
+        0.015150877192982456,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "500 km",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.20305478541565516,
+        0.6070427063049171,
+        0.0846666666666667,
+        0.019973233588836514
+      ]
+    },
+    {
+      "text": "Observation sites",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.03684210526315789,
+        0.9280262046733717,
+        0.19607017543859648,
+        0.019973233588836403
+      ]
+    },
+    {
+      "text": "Distinct observation years",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.12618596491228062,
+        0.4811536007927148,
+        0.2949964912280702,
+        0.01997323358883646
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.06918596491228068,
+        0.5061189727463312,
+        0.014259649122807014,
+        0.01996855345911941
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.14813333333333328,
+        0.5061189727463312,
+        0.014259649122807028,
+        0.01996855345911941
+      ]
+    },
+    {
+      "text": "3–5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2143807017543859,
+        0.5061189727463312,
+        0.039659649122807006,
+        0.01996855345911941
+      ]
+    },
+    {
+      "text": "6–10",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.28619824561403495,
+        0.5061189727463312,
+        0.053919298245614034,
+        0.01996855345911941
+      ]
+    },
+    {
+      "text": "11–20",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3580157894736841,
+        0.5061189727463312,
+        0.06817894736842106,
+        0.01996855345911941
+      ]
+    },
+    {
+      "text": "21–45",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4369631578947367,
+        0.5061189727463312,
+        0.068178947368421,
+        0.01996855345911941
+      ]
+    },
+    {
+      "text": "c",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10473684210526317,
+        0.408490566037736,
+        0.013368421052631557,
+        0.019968553459119465
+      ]
+    },
+    {
+      "text": "Observation year",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.20706666666666665,
+        0.04652964901074426,
+        0.1942877192982456,
+        0.019973233588836473
+      ]
+    },
+    {
+      "text": "1980",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10200701754386077,
+        0.07315906708595389,
+        0.05703859649122808,
+        0.019968553459119506
+      ]
+    },
+    {
+      "text": "1995",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.21527932875667416,
+        0.07315906708595389,
+        0.057038596491228055,
+        0.019968553459119506
+      ]
+    },
+    {
+      "text": "2010",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3285516399694908,
+        0.07315906708595389,
+        0.057038596491228055,
+        0.019968553459119506
+      ]
+    },
+    {
+      "text": "2025",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.4418239511823042,
+        0.07315906708595389,
+        0.057038596491228055,
+        0.019968553459119506
+      ]
+    },
+    {
+      "text": "Inventory records",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.009388345211988296,
+        0.16561482900943403,
+        0.022285923793859665,
+        0.17773260613207548
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10326959064327486,
+        0.09988130773388366,
+        0.014259649122807014,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "2,500",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05336081871345029,
+        0.17098979829992142,
+        0.06416842105263158,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "5,000",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05336081871345029,
+        0.2420982888659592,
+        0.06416842105263158,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "7,500",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05336081871345029,
+        0.3132067794319969,
+        0.06416842105263158,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "10,000",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.039101169590643275,
+        0.38431526999803467,
+        0.0784280701754386,
+        0.019968553459119465
+      ]
+    },
+    {
+      "text": "Annual coverage",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.13052631578947368,
+        0.4085414414635745,
+        0.18938596491228069,
+        0.01997323358883646
+      ]
+    },
+    {
+      "text": "b",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6163157894736842,
+        0.949056603773585,
+        0.01604210526315797,
+        0.019973233588836514
+      ]
+    },
+    {
+      "text": "Inventory records",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6995281250000001,
+        0.46769710184093294,
+        0.19831217105263155,
+        0.019973233588836514
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6349754385964912,
+        0.4943265199161426,
+        0.014259649122807083,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "20,000",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7281543859649122,
+        0.4943265199161426,
+        0.07842807017543862,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "40,000",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8534175438596492,
+        0.4943265199161426,
+        0.07842807017543862,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "Harmonized output",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5760377604166667,
+        0.6343319575471699,
+        0.02228592379385963,
+        0.19454363207547187
+      ]
+    },
+    {
+      "text": "VE",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6061961988304094,
+        0.9105329093135239,
+        0.029410526315789443,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "V1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6061961988304094,
+        0.8866189119462576,
+        0.029410526315789443,
+        0.01996855345911941
+      ]
+    },
+    {
+      "text": "V2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6061961988304094,
+        0.8627049145789912,
+        0.029410526315789443,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "V3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6061961988304094,
+        0.8387909172117248,
+        0.029410526315789443,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "V4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6061961988304094,
+        0.8148769198444585,
+        0.029410526315789443,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "V5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6061961988304094,
+        0.7909629224771922,
+        0.029410526315789443,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "V6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6061961988304094,
+        0.767048925109926,
+        0.029410526315789443,
+        0.01996855345911941
+      ]
+    },
+    {
+      "text": "V7",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6061961988304094,
+        0.7431349277426595,
+        0.029410526315789443,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "V8",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6061961988304094,
+        0.7192209303753931,
+        0.029410526315789443,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "V9",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6061961988304094,
+        0.695306933008127,
+        0.029410526315789443,
+        0.01996855345911941
+      ]
+    },
+    {
+      "text": "VT",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6066418128654971,
+        0.6713929356408606,
+        0.02896491228070175,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "R1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6057505847953216,
+        0.6474789382735943,
+        0.029856140350877247,
+        0.01996855345911941
+      ]
+    },
+    {
+      "text": "R2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6057505847953216,
+        0.6235649409063279,
+        0.029856140350877247,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "R3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6057505847953216,
+        0.5996509435390615,
+        0.029856140350877247,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "R4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6057505847953216,
+        0.5757369461717952,
+        0.029856140350877247,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "R5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6057505847953216,
+        0.5518229488045288,
+        0.029856140350877247,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "R6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6057505847953216,
+        0.5279089514372625,
+        0.029856140350877247,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "Records by stage",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6421052631578947,
+        0.9491074791994235,
+        0.19334078947368416,
+        0.019973233588836514
+      ]
+    },
+    {
+      "text": "d",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6163157894736842,
+        0.408490566037736,
+        0.01604210526315797,
+        0.01997323358883646
+      ]
+    },
+    {
+      "text": "Reported sowing date (DOY)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6393737116228071,
+        0.054017856557914065,
+        0.31862099780701747,
+        0.019973233588836486
+      ]
+    },
+    {
+      "text": "60",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6462666666666667,
+        0.08064727463312371,
+        0.028519298245614055,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "90",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7015298245614034,
+        0.08064727463312371,
+        0.028519298245614055,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "120",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7496631578947368,
+        0.08064727463312371,
+        0.04277894736842103,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "150",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8049263157894736,
+        0.08064727463312371,
+        0.04277894736842114,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "180",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8601894736842105,
+        0.08064727463312371,
+        0.04277894736842103,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "210",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.9154526315789473,
+        0.08064727463312371,
+        0.04277894736842103,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "Planting sequences",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5209672925804093,
+        0.15683490566037744,
+        0.02228592379385963,
+        0.19529245283018865
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6148485380116958,
+        0.09988130773388366,
+        0.014259649122807083,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "5,000",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5649397660818714,
+        0.1567681001867139,
+        0.06416842105263154,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "10,000",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5506801169590643,
+        0.21365489263954407,
+        0.07842807017543862,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "15,000",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5506801169590643,
+        0.27054168509237425,
+        0.07842807017543862,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "20,000",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5506801169590643,
+        0.3274284775452045,
+        0.07842807017543862,
+        0.01996855345911952
+      ]
+    },
+    {
+      "text": "25,000",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5506801169590643,
+        0.38431526999803467,
+        0.07842807017543862,
+        0.019968553459119465
+      ]
+    },
+    {
+      "text": "Sowing dates",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6421052631578947,
+        0.4085414414635745,
+        0.1506175438596491,
+        0.01997323358883646
+      ]
+    },
+    {
+      "text": "DWD",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.42867543859649127,
+        0.01797169811320755,
+        0.05659298245614036,
+        0.019968553459119492
+      ]
+    },
+    {
+      "text": "C2D2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5922157894736843,
+        0.01797169811320755,
+        0.06149473684210527,
+        0.019968553459119492
+      ]
+    }
+  ],
+  "figure_sha256": "5d3ea929b103d5d13d56a4828b21bb3eba1c0713638206df2b9f107eb5f7b703",
+  "plot_data_sha256": "bee81223e49599eb9c1a0ff040091beec6bfa54cc755ca881e9e9630bd567bdd"
+}

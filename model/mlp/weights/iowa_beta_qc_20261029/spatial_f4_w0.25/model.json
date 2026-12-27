@@ -1,0 +1,68 @@
+{
+  "format": "maize_phenology_model_weights_v1",
+  "model_version": "iowa_beta_qc_20261029",
+  "family": "residual_MLP",
+  "stage_order": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "weights": "weights.pkl",
+  "weights_sha256": "dc5c0aa21cbd432d04109201f8f9204b76646a3aec5d1fe70c07d1f0bc5a24c0",
+  "source": {
+    "fit_directory": "../../../../../data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25",
+    "bundle_sha256": "0ab832fe6529a5e2f5ef93820d6db4c2fca73f54e3beccc5101e738b793f9aac",
+    "case": {
+      "protocol": "spatial",
+      "fold": 4,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    "complete_sha256": "9a4786431e7c774b1af6c545d83e51811187bfb38d096591cacdc0cadd0d9144",
+    "dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187"
+  },
+  "calibration": {
+    "joint_weight": 0.25,
+    "seed": 21,
+    "max_updates": 320,
+    "selected": {
+      "selected_steps": 640,
+      "baseline_family": "nonlinear_T",
+      "baseline_response": "beta",
+      "baseline_curvature": 0.25,
+      "initial_budget": 320,
+      "final_selection_budget": 1280,
+      "budget_extensions": [
+        {
+          "from_updates": 320,
+          "to_updates": 640,
+          "source_validation_loss": 1.2110803555052954,
+          "invalid_fraction": 0.00011796626164916834,
+          "reason": "maximum-budget winner improved validation availability, or reduced loss by >0.001 at unchanged availability"
+        },
+        {
+          "from_updates": 640,
+          "to_updates": 1280,
+          "source_validation_loss": 1.2010330325326697,
+          "invalid_fraction": 0.00011796626164916834,
+          "reason": "maximum-budget winner improved validation availability, or reduced loss by >0.001 at unchanged availability"
+        }
+      ],
+      "maximum_budget_reached": false
+    }
+  }
+}

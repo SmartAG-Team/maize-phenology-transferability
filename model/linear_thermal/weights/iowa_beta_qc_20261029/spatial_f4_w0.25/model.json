@@ -1,0 +1,46 @@
+{
+  "format": "maize_phenology_model_weights_v1",
+  "model_version": "iowa_beta_qc_20261029",
+  "family": "T",
+  "stage_order": [
+    "VE",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "VT",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "weights": "weights.pkl",
+  "weights_sha256": "ee3a6808906c36cda020c6cc945151e01e3686c27f25b0ba191c70c0f73787ed",
+  "source": {
+    "fit_directory": "../../../../../data/results/iowa_beta_qc_20261029/fits/spatial_f4_w0.25",
+    "bundle_sha256": "0ab832fe6529a5e2f5ef93820d6db4c2fca73f54e3beccc5101e738b793f9aac",
+    "case": {
+      "protocol": "spatial",
+      "fold": 4,
+      "joint_weight": 0.25,
+      "cutoff": 0
+    },
+    "complete_sha256": "9a4786431e7c774b1af6c545d83e51811187bfb38d096591cacdc0cadd0d9144",
+    "dataset_manifest_sha256": "d9de4fa2888241399d3012bd5d08a231fbe1d9637c562c2641b678a42be3d187"
+  },
+  "calibration": {
+    "joint_weight": 0.25,
+    "seed": 21,
+    "max_updates": 320,
+    "selected": {
+      "selected_steps": 80
+    }
+  }
+}

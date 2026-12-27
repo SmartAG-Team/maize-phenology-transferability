@@ -1,0 +1,391 @@
+{
+  "complete": true,
+  "study_version": "linear_mlp_trial_20261113",
+  "documents": [
+    {
+      "complete": true,
+      "document": "manuscript",
+      "figures": 7,
+      "placements": [
+        {
+          "figure": "fig1",
+          "section": "1. Introduction",
+          "paragraph": 4,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig2",
+          "section": "2.2. Phenological observations and stage conversion",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig3",
+          "section": "3.1. Residual learning improves held-out phenology predictions",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig4",
+          "section": "3.2. Residual correction reduces error in a recorded-window heat-exposure indicator",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig5",
+          "section": "3.3. Regional exposure gains reflect corrections to timing and duration",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig6",
+          "section": "3.4. Corrected phenology changes historical exposure patterns",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "fig7",
+          "section": "3.5. Phenology correction changes future exposure projections under fixed sowing",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        }
+      ],
+      "pdf_images": [
+        {
+          "figure": "fig1",
+          "page": 6,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.3621826171875,
+            566.9291381835938,
+            634.7862548828125
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig2",
+          "page": 8,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.36224365234375,
+            566.9291381835938,
+            663.1075439453125
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig3",
+          "page": 17,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.362152099609375,
+            566.9291381835938,
+            541.42236328125
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig4",
+          "page": 19,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.36224365234375,
+            566.9291381835938,
+            623.505859375
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig5",
+          "page": 21,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.36224365234375,
+            566.9291381835938,
+            637.6664428710938
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig6",
+          "page": 23,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.36224365234375,
+            566.9291381835938,
+            623.505859375
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "fig7",
+          "page": 25,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.3621826171875,
+            566.9291381835938,
+            620.6256713867188
+          ],
+          "caption_same_page": true
+        }
+      ],
+      "no_end_appended_figures": true,
+      "actual_embedded_images_match_sources": true,
+      "native_word_line_numbers": "continuous",
+      "pdf_line_numbers": {
+        "continuous": true,
+        "count": 671,
+        "first": 1,
+        "last": 671,
+        "numbers_per_page": [
+          23,
+          7,
+          34,
+          28,
+          17,
+          8,
+          16,
+          8,
+          21,
+          25,
+          28,
+          22,
+          21,
+          26,
+          28,
+          10,
+          13,
+          17,
+          12,
+          27,
+          9,
+          28,
+          10,
+          11,
+          10,
+          28,
+          28,
+          28,
+          25,
+          26,
+          28,
+          27,
+          22
+        ],
+        "font_size_pt": 8,
+        "right_edge_cm": 0.78,
+        "no_clipping_or_overlap": true
+      },
+      "descriptive_caption_titles": true,
+      "caption_titles_bold": true,
+      "pdf_pages": 33,
+      "formal_text_matches_frozen_source": true,
+      "editable_equations": 3,
+      "cross_references": {
+        "internal_references": 12,
+        "external_references": 15,
+        "caption_bookmarks": 8,
+        "table_font_pt": 8,
+        "caption_font_pt": 8
+      },
+      "table_font_pt": 8,
+      "caption_font_pt": 8,
+      "title_border": false,
+      "editable_tables": 1,
+      "table_contents_match_source": true,
+      "pdf_equations": "vector glyphs and rules",
+      "source_content_sha256": "367a19220855de850196bce50c3f863bddc6f0d2855232d3940e73e07dfe134e",
+      "equation_definitions_immediately_follow": true,
+      "equation_base_font_size_pt": 12,
+      "thermal_response_equation_profile": "linear",
+      "output_sha256": {
+        "docx": "3e44ac5475c0c2d7517f4d94b16436880f893f5619224d8271ab56628040b86c",
+        "pdf": "8a624d1dd3e79fd9a2787220678e33f8e9196c318fa9cbd1e9857a066c74a723"
+      },
+      "remote_pdf_cross_references": 15
+    },
+    {
+      "complete": true,
+      "document": "supplementary_material",
+      "figures": 5,
+      "placements": [
+        {
+          "figure": "figs1",
+          "section": "S1. Robustness of exposure gains",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "figs2",
+          "section": "S2. Endpoint and duration error distributions",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "figs3",
+          "section": "S3. Regional error-gain attribution and support",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "figs4",
+          "section": "S4. Threshold and climate-pathway sensitivity",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        },
+        {
+          "figure": "figs5",
+          "section": "S6. Fitted-model temperature replay",
+          "paragraph": 0,
+          "word_immediately_after_citation": true,
+          "pdf_immediately_after_citation": true
+        }
+      ],
+      "pdf_images": [
+        {
+          "figure": "figs1",
+          "page": 3,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.3621826171875,
+            566.9291381835938,
+            501.5806884765625
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "figs2",
+          "page": 6,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.36224365234375,
+            566.9291381835938,
+            623.505859375
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "figs3",
+          "page": 8,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.36224365234375,
+            566.9291381835938,
+            623.505859375
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "figs4",
+          "page": 10,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.36224365234375,
+            566.9291381835938,
+            623.505859375
+          ],
+          "caption_same_page": true
+        },
+        {
+          "figure": "figs5",
+          "page": 15,
+          "width_cm": 19,
+          "bounds_pt": [
+            28.346450805664062,
+            62.362274169921875,
+            566.9291381835938,
+            359.9747619628906
+          ],
+          "caption_same_page": true
+        }
+      ],
+      "no_end_appended_figures": true,
+      "actual_embedded_images_match_sources": true,
+      "native_word_line_numbers": "continuous",
+      "pdf_line_numbers": {
+        "continuous": true,
+        "count": 370,
+        "first": 1,
+        "last": 370,
+        "numbers_per_page": [
+          23,
+          7,
+          15,
+          25,
+          9,
+          11,
+          13,
+          12,
+          27,
+          12,
+          28,
+          24,
+          7,
+          12,
+          20,
+          22,
+          8,
+          9,
+          21,
+          17,
+          22,
+          26
+        ],
+        "font_size_pt": 8,
+        "right_edge_cm": 0.78,
+        "no_clipping_or_overlap": true
+      },
+      "descriptive_caption_titles": true,
+      "caption_titles_bold": true,
+      "pdf_pages": 22,
+      "formal_text_matches_frozen_source": true,
+      "editable_equations": 8,
+      "cross_references": {
+        "internal_references": 12,
+        "external_references": 0,
+        "caption_bookmarks": 10,
+        "table_font_pt": 8,
+        "caption_font_pt": 8
+      },
+      "table_font_pt": 8,
+      "caption_font_pt": 8,
+      "title_border": false,
+      "editable_tables": 5,
+      "table_contents_match_source": true,
+      "pdf_equations": "vector glyphs and rules",
+      "source_content_sha256": "a0a86e2341260700a3238cba17b6843d3ca2128b6b27e013be4b185097e332dc",
+      "equation_definitions_immediately_follow": true,
+      "equation_base_font_size_pt": 12,
+      "thermal_response_equation_profile": "linear",
+      "output_sha256": {
+        "docx": "dc26607dfc8635ab4abbf56cd2682bfea9c33f930e70b48482589b251fb44454",
+        "pdf": "9d009b48c976a147d8420edce4dba942ce86aa19b481857ac9453d0b1768c6fe"
+      },
+      "remote_pdf_cross_references": 0
+    }
+  ],
+  "figure_placement": "Immediately after first citation; native 19 cm",
+  "external_paths_required": false
+}

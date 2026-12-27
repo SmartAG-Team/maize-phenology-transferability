@@ -1,0 +1,846 @@
+{
+  "width_cm": 19.0,
+  "height_cm": 19.8,
+  "font_pt": 12,
+  "dpi": 300,
+  "png_only": true,
+  "stage_categories": "Recorded flowering-proxy and milk endpoints",
+  "DWD_BBCH": [
+    10,
+    31,
+    53,
+    61,
+    75,
+    83,
+    87
+  ],
+  "model_colors": {
+    "T": "#3B7D9D",
+    "linear_MLP": "#E88C46"
+  },
+  "zone_colors": [
+    "#443983",
+    "#31688E",
+    "#21918C",
+    "#35B779",
+    "#FDE725"
+  ],
+  "axis_scales": [
+    {
+      "panel": "(a)",
+      "xlabel": "Daily Tmax threshold (°C)",
+      "ylabel": "MAE reduction (d)",
+      "x_limits": [
+        -0.4,
+        2.4
+      ],
+      "y_limits": [
+        -0.025660771797773946,
+        0.5388762077532528
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "y_ticks": [
+        -0.2,
+        0.0,
+        0.2,
+        0.4000000000000001,
+        0.6000000000000001
+      ]
+    },
+    {
+      "panel": "(b)",
+      "xlabel": "Daily Tmax threshold (°C)",
+      "ylabel": "MAE reduction (%)",
+      "x_limits": [
+        -0.4,
+        2.4
+      ],
+      "y_limits": [
+        -2.7644591996458994,
+        58.05364319256388
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "y_ticks": [
+        -20.0,
+        0.0,
+        20.0,
+        40.0,
+        60.0
+      ]
+    },
+    {
+      "panel": "(c)",
+      "xlabel": "Daily Tmax threshold (°C)",
+      "ylabel": "Future − baseline exposure (d)",
+      "x_limits": [
+        -0.4,
+        2.4
+      ],
+      "y_limits": [
+        0.0,
+        5.0
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    },
+    {
+      "panel": "(d)",
+      "xlabel": "Daily Tmax threshold (°C)",
+      "ylabel": "Future − baseline exposure (d)",
+      "x_limits": [
+        -0.4,
+        2.4
+      ],
+      "y_limits": [
+        0.0,
+        5.0
+      ],
+      "x_ticks": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "y_ticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    }
+  ],
+  "source_files": {
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_supplement_figures.py": "78fe45e6816049aada3379fc14dbab2ebee61d03b25610d4ec93113aed47d9fc",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/exposure_gains.csv": "7ae89f50ceaef266158f86ef303ca464452951dadb540b29ce182b41f81ec46d",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/exposure_scores.csv": "ca8c159a690396800b6a70619f6a730314e5063a34885c352a5ea5c30f377f28",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/window_support.csv": "ab64c98a00f98787b4f37985de13b404928f5922e889ae99a6250f082e84f4ab",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/historical/summary.json": "c7da4068d3f546dd17c32cd88666c2e759492c2d92a88b8b569afb704d8a9e0c",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/climate/regional_gcm_responses.csv": "9b36baafc593edd563bdc9f8d30651ea453506768d185efd679432228bf1f9e0",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/climate/regional_ensemble_responses.csv": "5a556b7a6ef434b20ed5f2bd0ecf2ae5552002012f71edf8fa2f108ab985e39f",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113/climate/summary.json": "ca34a6335430628eb91af469e9290ca83adee69cce31f2802baef7aef222da8e",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_export.py": "5160d334c029cce86300e85e3f19667384ef67374e238473120089cffa173f01",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_config.py": "2b71f1f2d1bbbe5b7672bceefc135accdec9cc8d2afe2372ef3e84fc277de167",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/nature_reference_style.py": "45fc51cb5bc646fd6360e5479fc304e1470e60d9b972f77c7bd5cee79fa9c7e5",
+    "/Users/gangzhao/Documents/workspace/maize_phenology_transferability_paper/code/research/earths_future_revision/two_model_maps.py": "17d9da13d44e3c745534077a0ba0bf130cf06646b3ed428fb4a428feaa068695"
+  },
+  "caption_words": 190,
+  "publication_model_scope": [
+    "T",
+    "linear_MLP"
+  ],
+  "all_text_collision_checked": true,
+  "visual_reference": "https://www.nature.com/articles/s41467-026-74564-1",
+  "visual_profile": "Black axes, bold panel letters, cool/warm palette and combined maps/distributions",
+  "all_text_nonoverlapping": true,
+  "families": [
+    "T",
+    "linear_MLP"
+  ],
+  "new_fits": false,
+  "new_resampling": false,
+  "stage_labels": "Recorded flowering-proxy and milk endpoints",
+  "visual_revision": "Two-model supplement, 2026-12-17",
+  "panels": 4,
+  "historical_uncertainty": "Pointwise95% bootstrap CI",
+  "future_uncertainty": "Five-GCM full range; not CI",
+  "pixels": [
+    2244,
+    2338
+  ],
+  "complete": true,
+  "all_text_within_canvas": true,
+  "text": [
+    {
+      "text": "a",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10526315789473684,
+        0.8915277777777778,
+        0.015150877192982443,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "Daily Tmax threshold (°C)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1330296600877193,
+        0.6017766949003928,
+        0.2918354166666667,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.14062756892230574,
+        0.6302890011223344,
+        0.028519298245614055,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "30",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2646877192982456,
+        0.6302890011223344,
+        0.028519298245614055,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "35",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.38874786967418545,
+        0.6302890011223344,
+        0.028519298245614055,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "MAE reduction (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0269041346856725,
+        0.6773702125420875,
+        0.022285923793859658,
+        0.19323937289562287
+      ]
+    },
+    {
+      "text": "−0.2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.03790116959064327,
+        0.5830366191852145,
+        0.054364912280701755,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "0.0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05661695906432748,
+        0.6608692422568487,
+        0.03564912280701754,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "0.2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05661695906432748,
+        0.7387018653284829,
+        0.03564912280701754,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "0.4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05661695906432748,
+        0.8165344884001172,
+        0.03564912280701754,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "0.6",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.05661695906432748,
+        0.8943671114717514,
+        0.03564912280701754,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "b",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5894736842105263,
+        0.8915277777777778,
+        0.016042105263157858,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "Daily Tmax threshold (°C)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6172401864035088,
+        0.6017766949003928,
+        0.29183541666666657,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6248380952380952,
+        0.6302890011223344,
+        0.028519298245614055,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "30",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7488982456140351,
+        0.6302890011223344,
+        0.028519298245613944,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "35",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8729583959899749,
+        0.6302890011223344,
+        0.028519298245614055,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "MAE reduction (%)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5182444855628653,
+        0.6739493371212121,
+        0.02228592379385974,
+        0.20008112373737375
+      ]
+    },
+    {
+      "text": "−20",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5292415204678361,
+        0.5886220128776202,
+        0.047235087719298297,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5622169590643273,
+        0.6608692422568487,
+        0.014259649122807083,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "20",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5479573099415204,
+        0.7331164716360774,
+        0.028519298245614055,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "40",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5479573099415204,
+        0.805363701015306,
+        0.028519298245614055,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "60",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5479573099415204,
+        0.8776109303945346,
+        0.028519298245614055,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "c",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.10526315789473684,
+        0.3050227272727272,
+        0.013368421052631557,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "Daily Tmax threshold (°C)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.1330296600877193,
+        0.019453462577160508,
+        0.2918354166666667,
+        0.021385482428451178
+      ]
+    },
+    {
+      "text": "25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.14062756892230574,
+        0.047965768799102144,
+        0.028519298245614055,
+        0.02138047138047138
+      ]
+    },
+    {
+      "text": "30",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2646877192982456,
+        0.047965768799102144,
+        0.028519298245614055,
+        0.02138047138047138
+      ]
+    },
+    {
+      "text": "35",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.38874786967418545,
+        0.047965768799102144,
+        0.028519298245614055,
+        0.02138047138047138
+      ]
+    },
+    {
+      "text": "Future − baseline exposure (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.04829360836988303,
+        0.022407749368686888,
+        0.02228592379385967,
+        0.3344774305555555
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07800643274853801,
+        0.06855978403829967,
+        0.014259649122807014,
+        0.021380471380471375
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07800643274853801,
+        0.1116910971696128,
+        0.014259649122807014,
+        0.021380471380471375
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07800643274853801,
+        0.15482241030092594,
+        0.014259649122807014,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07800643274853801,
+        0.19795372343223905,
+        0.014259649122807014,
+        0.02138047138047136
+      ]
+    },
+    {
+      "text": "4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07800643274853801,
+        0.24108503656355218,
+        0.014259649122807014,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07800643274853801,
+        0.2842163496948653,
+        0.014259649122807014,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "SSP2–4.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.22747894736842106,
+        0.31728230657267115,
+        0.10293684210526316,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "d",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5894736842105263,
+        0.3050227272727272,
+        0.016042105263157858,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "Daily Tmax threshold (°C)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6172401864035088,
+        0.019453462577160508,
+        0.29183541666666657,
+        0.021385482428451178
+      ]
+    },
+    {
+      "text": "25",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6248380952380952,
+        0.047965768799102144,
+        0.028519298245614055,
+        0.02138047138047138
+      ]
+    },
+    {
+      "text": "30",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7488982456140351,
+        0.047965768799102144,
+        0.028519298245613944,
+        0.02138047138047138
+      ]
+    },
+    {
+      "text": "35",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8729583959899749,
+        0.047965768799102144,
+        0.028519298245614055,
+        0.02138047138047138
+      ]
+    },
+    {
+      "text": "Future − baseline exposure (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5325041346856724,
+        0.022407749368686888,
+        0.02228592379385963,
+        0.3344774305555555
+      ]
+    },
+    {
+      "text": "0",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5622169590643273,
+        0.06855978403829967,
+        0.014259649122807083,
+        0.021380471380471375
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5622169590643273,
+        0.1116910971696128,
+        0.014259649122807083,
+        0.021380471380471375
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5622169590643273,
+        0.15482241030092594,
+        0.014259649122807083,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "3",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5622169590643273,
+        0.19795372343223905,
+        0.014259649122807083,
+        0.02138047138047136
+      ]
+    },
+    {
+      "text": "4",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5622169590643273,
+        0.24108503656355218,
+        0.014259649122807083,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5622169590643273,
+        0.2842163496948653,
+        0.014259649122807083,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "SSP5–8.5",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7116894736842104,
+        0.31728230657267115,
+        0.10293684210526322,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "Historical MAE reduction with pointwise 95% intervals",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.15821403508771928,
+        0.9554697364267677,
+        0.6835719298245614,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "MAE (d)",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.08474736842105264,
+        0.549913319391835,
+        0.09892631578947368,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "25 °C",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.33259122807017544,
+        0.5499158249158248,
+        0.06639649122807018,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "30 °C",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5683807017543858,
+        0.5499158249158248,
+        0.06639649122807023,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "35 °C",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.8041701754385965,
+        0.5499158249158248,
+        0.06639649122807012,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "Spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.0954421052631579,
+        0.5145597840382997,
+        0.07753684210526317,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "3.43 → 3.13",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2993929824561404,
+        0.5145622895622897,
+        0.13279298245614035,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "1.19 → 0.89",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5351824561403508,
+        0.5145622895622897,
+        0.13279298245614035,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "0.16 → 0.09",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7709719298245614,
+        0.5145622895622897,
+        0.13279298245614035,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "Later years",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.07048771929824561,
+        0.4807239057239057,
+        0.12744561403508775,
+        0.021380471380471333
+      ]
+    },
+    {
+      "text": "3.78 → 3.51",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.2993929824561404,
+        0.4807239057239057,
+        0.13279298245614035,
+        0.021380471380471333
+      ]
+    },
+    {
+      "text": "1.62 → 1.21",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5351824561403508,
+        0.4807239057239057,
+        0.13279298245614035,
+        0.021380471380471333
+      ]
+    },
+    {
+      "text": "0.25 → 0.15",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.7709719298245614,
+        0.4807239057239057,
+        0.13279298245614035,
+        0.021380471380471333
+      ]
+    },
+    {
+      "text": "Arrows show linear thermal → residual ML",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.265815899122807,
+        0.4453687263257575,
+        0.468368201754386,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "Projected exposure change and five-GCM range",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.19987894736842104,
+        0.3943586253156566,
+        0.6002421052631579,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "Spatial",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.3752280701754386,
+        0.9145597840382995,
+        0.07753684210526318,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "Later years",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.5597122807017544,
+        0.9145597840382995,
+        0.1274456140350877,
+        0.02138047138047139
+      ]
+    },
+    {
+      "text": "Linear thermal",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.32846644736842107,
+        0.348903218381734,
+        0.16493289473684208,
+        0.021385482428451175
+      ]
+    },
+    {
+      "text": "Residual ML",
+      "font_pt": 12,
+      "bounds_fraction": [
+        0.6003467105263157,
+        0.348903218381734,
+        0.13357280701754393,
+        0.021385482428451175
+      ]
+    }
+  ],
+  "figure_sha256": "55ed6a84452f202e7f374f52b2fc03bd7d7c4d31b742c27e42035eec2de12719",
+  "plot_data_sha256": "56321d37af839aafa2783a2e0fc33d9cd7fe732ca53ba6f43d55eaf04633149f"
+}

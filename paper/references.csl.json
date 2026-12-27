@@ -1,0 +1,2264 @@
+[
+  {
+    "id": "ploton2020_spatial_validation",
+    "type": "article-journal",
+    "title": "Spatial validation reveals poor predictive performance of large-scale ecological mapping models",
+    "author": [
+      {
+        "family": "Ploton",
+        "given": "Pierre"
+      },
+      {
+        "family": "Mortier",
+        "given": "Frédéric"
+      },
+      {
+        "family": "Réjou-Méchain",
+        "given": "Maxime"
+      },
+      {
+        "family": "Barbier",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Picard",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Rossi",
+        "given": "Vivien"
+      },
+      {
+        "family": "Dormann",
+        "given": "Carsten"
+      },
+      {
+        "family": "Cornu",
+        "given": "Guillaume"
+      },
+      {
+        "family": "Viennois",
+        "given": "Gaëlle"
+      },
+      {
+        "family": "Bayol",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Lyapustin",
+        "given": "Alexei"
+      },
+      {
+        "family": "Gourlet-Fleury",
+        "given": "Sylvie"
+      },
+      {
+        "family": "Pélissier",
+        "given": "Raphaël"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Nature Communications",
+    "volume": "11",
+    "page": "4540",
+    "DOI": "10.1038/s41467-020-18321-y"
+  },
+  {
+    "id": "reichstein2019_hybrid_earth",
+    "type": "article-journal",
+    "title": "Deep learning and process understanding for data-driven Earth system science",
+    "author": [
+      {
+        "family": "Reichstein",
+        "given": "Markus"
+      },
+      {
+        "family": "Camps-Valls",
+        "given": "Gustau"
+      },
+      {
+        "family": "Stevens",
+        "given": "Bjorn"
+      },
+      {
+        "family": "Jung",
+        "given": "Martin"
+      },
+      {
+        "family": "Denzler",
+        "given": "Joachim"
+      },
+      {
+        "family": "Carvalhais",
+        "given": "Nuno"
+      },
+      {
+        "family": "Prabhat",
+        "given": ""
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Nature",
+    "volume": "566",
+    "page": "195-204",
+    "DOI": "10.1038/s41586-019-0912-1"
+  },
+  {
+    "type": "article-journal",
+    "title": "How well do crop modeling groups predict wheat phenology, given calibration data from the target population?",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-3500-8179",
+        "authenticated-orcid": false,
+        "given": "Daniel",
+        "family": "Wallach",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Taru",
+        "family": "Palosuo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Peter",
+        "family": "Thorburn",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emmanuelle",
+        "family": "Gourdain",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Senthold",
+        "family": "Asseng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bruno",
+        "family": "Basso",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Samuel",
+        "family": "Buis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Neil",
+        "family": "Crout",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Camilla",
+        "family": "Dibari",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Benjamin",
+        "family": "Dumont",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Roberto",
+        "family": "Ferrise",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thomas",
+        "family": "Gaiser",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cécile",
+        "family": "Garcia",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sebastian",
+        "family": "Gayler",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Afshin",
+        "family": "Ghahramani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zvi",
+        "family": "Hochman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Steven",
+        "family": "Hoek",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gerrit",
+        "family": "Hoogenboom",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Heidi",
+        "family": "Horan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mingxia",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mohamed",
+        "family": "Jabloun",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Qi",
+        "family": "Jing",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Eric",
+        "family": "Justes",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kurt Christian",
+        "family": "Kersebaum",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anne",
+        "family": "Klosterhalfen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marie",
+        "family": "Launay",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Qunying",
+        "family": "Luo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bernardo",
+        "family": "Maestrini",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Henrike",
+        "family": "Mielenz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marco",
+        "family": "Moriondo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hasti",
+        "family": "Nariman Zadeh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jørgen Eivind",
+        "family": "Olesen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Arne",
+        "family": "Poyda",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Eckart",
+        "family": "Priesack",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Johannes Wilhelmus Maria",
+        "family": "Pullens",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Budong",
+        "family": "Qian",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Niels",
+        "family": "Schütze",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vakhtang",
+        "family": "Shelia",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Amir",
+        "family": "Souissi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xenia",
+        "family": "Specka",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Amit Kumar",
+        "family": "Srivastava",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tommaso",
+        "family": "Stella",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thilo",
+        "family": "Streck",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giacomo",
+        "family": "Trombi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Evelyn",
+        "family": "Wallor",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jing",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tobias K.D.",
+        "family": "Weber",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lutz",
+        "family": "Weihermüller",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Allard",
+        "family": "de Wit",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thomas",
+        "family": "Wöhling",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Liujun",
+        "family": "Xiao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chuang",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yan",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sabine J.",
+        "family": "Seidel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "European Journal of Agronomy",
+    "volume": "124",
+    "page": "126195",
+    "article-number": "126195",
+    "id": "wallach2021_phenology",
+    "DOI": "10.1016/j.eja.2020.126195",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S1161030120302021",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "type": "article-journal",
+    "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-5997-290X",
+        "authenticated-orcid": false,
+        "given": "Joaquín",
+        "family": "Muñoz-Sabater",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0643-2643",
+        "authenticated-orcid": false,
+        "given": "Emanuel",
+        "family": "Dutra",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anna",
+        "family": "Agustí-Panareda",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1095-2702",
+        "authenticated-orcid": false,
+        "given": "Clément",
+        "family": "Albergel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6564-1699",
+        "authenticated-orcid": false,
+        "given": "Gabriele",
+        "family": "Arduini",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1745-3634",
+        "authenticated-orcid": false,
+        "given": "Gianpaolo",
+        "family": "Balsamo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8646-8701",
+        "authenticated-orcid": false,
+        "given": "Souhail",
+        "family": "Boussetta",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4393-931X",
+        "authenticated-orcid": false,
+        "given": "Margarita",
+        "family": "Choulga",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0992-3667",
+        "authenticated-orcid": false,
+        "given": "Shaun",
+        "family": "Harrigan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5330-7071",
+        "authenticated-orcid": false,
+        "given": "Hans",
+        "family": "Hersbach",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7368-7953",
+        "authenticated-orcid": false,
+        "given": "Brecht",
+        "family": "Martens",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6186-5751",
+        "authenticated-orcid": false,
+        "given": "Diego G.",
+        "family": "Miralles",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1169-3098",
+        "authenticated-orcid": false,
+        "given": "María",
+        "family": "Piles",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3796-149X",
+        "authenticated-orcid": false,
+        "given": "Nemesio J.",
+        "family": "Rodríguez-Fernández",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7998-0130",
+        "authenticated-orcid": false,
+        "given": "Ervin",
+        "family": "Zsoter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1874-5380",
+        "authenticated-orcid": false,
+        "given": "Carlo",
+        "family": "Buontempo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jean-Noël",
+        "family": "Thépaut",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Earth System Science Data",
+    "volume": "13",
+    "issue": "9",
+    "page": "4349-4383",
+    "id": "munoz2021_era5land",
+    "DOI": "10.5194/essd-13-4349-2021",
+    "URL": "https://essd.copernicus.org/articles/13/4349/2021/",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          9,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "type": "article-journal",
+    "title": "Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+    "author": [
+      {
+        "given": "David R.",
+        "family": "Roberts",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Dept of Biometry and Environmental System Analysis Univ. of Freiburg Freiburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Volker",
+        "family": "Bahn",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biological Sciences Wright State Univ. Dayton OH USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Simone",
+        "family": "Ciuti",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biometry and Environmental System Analysis Univ. of Freiburg Freiburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark S.",
+        "family": "Boyce",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biological Sciences Univ. of Alberta Edmonton AB Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jane",
+        "family": "Elith",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of BioSciences, Univ. of Melbourne Melbourne Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gurutzeta",
+        "family": "Guillera‐Arroita",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of BioSciences, Univ. of Melbourne Melbourne Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Severin",
+        "family": "Hauenstein",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biometry and Environmental System Analysis Univ. of Freiburg Freiburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "José J.",
+        "family": "Lahoz‐Monfort",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of BioSciences, Univ. of Melbourne Melbourne Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Boris",
+        "family": "Schröder",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Inst. of Geoecology, Div. of Landscape Ecology and Environmental Systems Analysis, Technische Univ. Braunschweig, Braunschweig, Germany, and: Berlin‐Brandenburg Inst. of Advanced Biodiversity Research (BBIB) Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wilfried",
+        "family": "Thuiller",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Lab. d’Écologie Alpine, Univ. Joseph Fourier Grenoble France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David I.",
+        "family": "Warton",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Mathematics and Statistics and Evolution and Ecology Research Centre, The Univ. of New South Wales Sydney Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brendan A.",
+        "family": "Wintle",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of BioSciences, Univ. of Melbourne Melbourne Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Florian",
+        "family": "Hartig",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biometry and Environmental System Analysis Univ. of Freiburg Freiburg Germany"
+          },
+          {
+            "name": "Theoretical Ecology, Univ. of Regensburg Regensburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carsten F.",
+        "family": "Dormann",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biometry and Environmental System Analysis Univ. of Freiburg Freiburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Ecography",
+    "volume": "40",
+    "issue": "8",
+    "page": "913-929",
+    "id": "roberts2017_validation",
+    "DOI": "10.1111/ecog.02881",
+    "URL": "https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.02881",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-3239-8960",
+        "authenticated-orcid": false,
+        "given": "James W.",
+        "family": "Jones",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "John M.",
+        "family": "Antle",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bruno",
+        "family": "Basso",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kenneth J.",
+        "family": "Boote",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Richard T.",
+        "family": "Conant",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ian",
+        "family": "Foster",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "H. Charles J.",
+        "family": "Godfray",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mario",
+        "family": "Herrero",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Richard E.",
+        "family": "Howitt",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sander",
+        "family": "Janssen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brian A.",
+        "family": "Keating",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2838-1514",
+        "authenticated-orcid": false,
+        "given": "Rafael",
+        "family": "Munoz-Carpena",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cheryl H.",
+        "family": "Porter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7885-671X",
+        "authenticated-orcid": false,
+        "given": "Cynthia",
+        "family": "Rosenzweig",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tim R.",
+        "family": "Wheeler",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "volume": "155",
+    "page": "269-288",
+    "id": "jones2017_systems",
+    "type": "article-journal",
+    "title": "Toward a new generation of agricultural system data, models, and knowledge products: State of agricultural systems science",
+    "container-title": "Agricultural Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          7
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.agsy.2016.09.021",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0308521X1630590X"
+  },
+  {
+    "id": "kumudini2014_maize_functions",
+    "type": "article-journal",
+    "title": "Predicting Maize Phenology: Intercomparison of Functions for Developmental Response to Temperature",
+    "author": [
+      {
+        "given": "S.",
+        "family": "Kumudini"
+      },
+      {
+        "given": "F. H.",
+        "family": "Andrade"
+      },
+      {
+        "given": "K. J.",
+        "family": "Boote"
+      },
+      {
+        "given": "G. A.",
+        "family": "Brown"
+      },
+      {
+        "given": "K. A.",
+        "family": "Dzotsi"
+      },
+      {
+        "given": "G. O.",
+        "family": "Edmeades"
+      },
+      {
+        "given": "T.",
+        "family": "Gocken"
+      },
+      {
+        "given": "M.",
+        "family": "Goodwin"
+      },
+      {
+        "given": "A. L.",
+        "family": "Halter"
+      },
+      {
+        "given": "G. L.",
+        "family": "Hammer"
+      },
+      {
+        "given": "J. L.",
+        "family": "Hatfield"
+      },
+      {
+        "given": "J. W.",
+        "family": "Jones"
+      },
+      {
+        "given": "A. R.",
+        "family": "Kemanian"
+      },
+      {
+        "given": "S.-H.",
+        "family": "Kim"
+      },
+      {
+        "given": "J.",
+        "family": "Kiniry"
+      },
+      {
+        "given": "J. I.",
+        "family": "Lizaso"
+      },
+      {
+        "given": "C.",
+        "family": "Nendel"
+      },
+      {
+        "given": "R. L.",
+        "family": "Nielsen"
+      },
+      {
+        "given": "B.",
+        "family": "Parent"
+      },
+      {
+        "given": "C. O.",
+        "family": "Stöckle"
+      },
+      {
+        "given": "F.",
+        "family": "Tardieu"
+      },
+      {
+        "given": "P. R.",
+        "family": "Thomison"
+      },
+      {
+        "given": "D. J.",
+        "family": "Timlin"
+      },
+      {
+        "given": "T. J.",
+        "family": "Vyn"
+      },
+      {
+        "given": "D.",
+        "family": "Wallach"
+      },
+      {
+        "given": "H. S.",
+        "family": "Yang"
+      },
+      {
+        "given": "M.",
+        "family": "Tollenaar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Agronomy Journal",
+    "volume": "106",
+    "page": "2087-2097",
+    "DOI": "10.2134/agronj14.0200",
+    "URL": "https://acsess.onlinelibrary.wiley.com/doi/10.2134/agronj14.0200",
+    "issue": "6"
+  },
+  {
+    "id": "wang2015_supraoptimal_uncertainty",
+    "type": "article-journal",
+    "title": "Increased uncertainty in simulated maize phenology with more frequent supra-optimal temperature under climate warming",
+    "author": [
+      {
+        "given": "Na",
+        "family": "Wang"
+      },
+      {
+        "given": "Jing",
+        "family": "Wang"
+      },
+      {
+        "given": "Enli",
+        "family": "Wang"
+      },
+      {
+        "given": "Qiang",
+        "family": "Yu"
+      },
+      {
+        "given": "Ying",
+        "family": "Shi"
+      },
+      {
+        "given": "Di",
+        "family": "He"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "European Journal of Agronomy",
+    "volume": "71",
+    "page": "19-33",
+    "DOI": "10.1016/j.eja.2015.08.005",
+    "URL": "https://www.sciencedirect.com/science/article/abs/pii/S1161030115300204"
+  },
+  {
+    "id": "ou2025_aglpf",
+    "type": "article-journal",
+    "title": "A continuous learning framework based on physics-guided deep learning for crop phenology simulation",
+    "author": [
+      {
+        "given": "Junji",
+        "family": "Ou"
+      },
+      {
+        "given": "Fangzheng",
+        "family": "Chen"
+      },
+      {
+        "given": "Min",
+        "family": "Zhang"
+      },
+      {
+        "given": "William David",
+        "family": "Batchelor"
+      },
+      {
+        "given": "Bin",
+        "family": "Wang"
+      },
+      {
+        "given": "Dingrong",
+        "family": "Wu"
+      },
+      {
+        "given": "Xiaodong",
+        "family": "Ma"
+      },
+      {
+        "given": "Zengguang",
+        "family": "Zhang"
+      },
+      {
+        "given": "Kelin",
+        "family": "Hu"
+      },
+      {
+        "given": "Puyu",
+        "family": "Feng"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Agricultural and Forest Meteorology",
+    "volume": "368",
+    "page": "110562",
+    "DOI": "10.1016/j.agrformet.2025.110562",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0168192325001820"
+  },
+  {
+    "id": "minoli2022_calendar_adaptation",
+    "type": "article-journal",
+    "title": "Global crop yields can be lifted by timely adaptation of growing periods to climate change",
+    "author": [
+      {
+        "given": "Sara",
+        "family": "Minoli"
+      },
+      {
+        "given": "Jonas",
+        "family": "Jägermeyr"
+      },
+      {
+        "given": "Senthold",
+        "family": "Asseng"
+      },
+      {
+        "given": "Anton",
+        "family": "Urfels"
+      },
+      {
+        "given": "Christoph",
+        "family": "Müller"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          11,
+          18
+        ]
+      ]
+    },
+    "container-title": "Nature Communications",
+    "volume": "13",
+    "page": "7079",
+    "DOI": "10.1038/s41467-022-34411-5",
+    "URL": "https://www.nature.com/articles/s41467-022-34411-5"
+  },
+  {
+    "id": "hughes2023_c2d2",
+    "type": "dataset",
+    "title": "C2D2: An Open-Source, Pan-European, Harmonised Crop Development Database for Use in Regulatory Pesticide Exposure Modelling and Risk Assessment.",
+    "author": [
+      {
+        "family": "Hughes",
+        "given": "GO"
+      },
+      {
+        "family": "Eatherall",
+        "given": "A."
+      },
+      {
+        "family": "Bird",
+        "given": "M."
+      },
+      {
+        "family": "Blake",
+        "given": "J."
+      },
+      {
+        "family": "Branford",
+        "given": "P.R."
+      },
+      {
+        "family": "Gebler",
+        "given": "S."
+      },
+      {
+        "family": "Lozano",
+        "given": "A."
+      },
+      {
+        "family": "Massey",
+        "given": "P.A."
+      },
+      {
+        "family": "Reinken",
+        "given": "G."
+      },
+      {
+        "family": "Terry",
+        "given": "A.S."
+      },
+      {
+        "family": "Whitworth",
+        "given": "E.H."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          27
+        ]
+      ]
+    },
+    "version": "2.0.0",
+    "publisher": "Zenodo",
+    "DOI": "10.5281/zenodo.8393135",
+    "URL": "https://doi.org/10.5281/zenodo.8393135"
+  },
+  {
+    "id": "licht2026_stages",
+    "type": "webpage",
+    "title": "Corn growth stages",
+    "author": [
+      {
+        "family": "Licht",
+        "given": "Mark"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          15
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          28
+        ]
+      ]
+    },
+    "publisher": "Iowa State University Extension and Outreach",
+    "container-title": "Integrated Crop Management",
+    "URL": "https://crops.extension.iastate.edu/encyclopedia/corn-growth-stages"
+  },
+  {
+    "id": "Metzger2018EnS",
+    "type": "dataset",
+    "title": "The Environmental Stratification of Europe",
+    "author": [
+      {
+        "family": "Metzger",
+        "given": "Marc J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "publisher": "University of Edinburgh",
+    "DOI": "10.7488/ds/2356",
+    "URL": "https://doi.org/10.7488/ds/2356"
+  },
+  {
+    "id": "willmott1985_model_evaluation",
+    "type": "article-journal",
+    "title": "Statistics for the evaluation and comparison of models",
+    "author": [
+      {
+        "family": "Willmott",
+        "given": "Cort J."
+      },
+      {
+        "family": "Ackleson",
+        "given": "Steven G."
+      },
+      {
+        "family": "Davis",
+        "given": "Robert E."
+      },
+      {
+        "family": "Feddema",
+        "given": "Johannes J."
+      },
+      {
+        "family": "Klink",
+        "given": "Katherine M."
+      },
+      {
+        "family": "Legates",
+        "given": "David R."
+      },
+      {
+        "family": "O'Donnell",
+        "given": "James"
+      },
+      {
+        "family": "Rowe",
+        "given": "Clinton M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1985,
+          9,
+          20
+        ]
+      ]
+    },
+    "container-title": "Journal of Geophysical Research",
+    "volume": "90",
+    "issue": "C5",
+    "page": "8995-9005",
+    "publisher": "American Geophysical Union",
+    "DOI": "10.1029/JC090iC05p08995",
+    "URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/JC090iC05p08995"
+  },
+  {
+    "id": "fox1981_model_bias",
+    "type": "article-journal",
+    "title": "Judging Air Quality Model Performance: A Summary of the AMS Workshop on Dispersion Model Performance, Woods Hole, Mass., 8–11 September 1980",
+    "author": [
+      {
+        "family": "Fox",
+        "given": "Douglas G."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1981,
+          5,
+          1
+        ]
+      ]
+    },
+    "container-title": "Bulletin of the American Meteorological Society",
+    "volume": "62",
+    "issue": "5",
+    "page": "599-609",
+    "publisher": "American Meteorological Society",
+    "DOI": "10.1175/1520-0477(1981)062<0599:JAQMP>2.0.CO;2",
+    "URL": "https://journals.ametsoc.org/abstract/journals/bams/62/5/1520-0477_1981_062_0599_jaqmp_2_0_co_2.xml"
+  },
+  {
+    "id": "lizaso2018_maize_heat",
+    "type": "article-journal",
+    "title": "Impact of high temperatures in maize: Phenology and yield components",
+    "author": [
+      {
+        "family": "Lizaso",
+        "given": "J.I."
+      },
+      {
+        "family": "Ruiz-Ramos",
+        "given": "M."
+      },
+      {
+        "family": "Rodríguez",
+        "given": "L."
+      },
+      {
+        "family": "Gabaldon-Leal",
+        "given": "C."
+      },
+      {
+        "family": "Oliveira",
+        "given": "J.A."
+      },
+      {
+        "family": "Lorite",
+        "given": "I.J."
+      },
+      {
+        "family": "Sánchez",
+        "given": "D."
+      },
+      {
+        "family": "García",
+        "given": "E."
+      },
+      {
+        "family": "Rodríguez",
+        "given": "A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "216",
+    "page": "129-140",
+    "publisher": "Elsevier BV",
+    "DOI": "10.1016/j.fcr.2017.11.013",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0378429017310183",
+    "container-title": "Field Crops Research"
+  },
+  {
+    "id": "thrasher2022_nex_gddp_cmip6",
+    "type": "article-journal",
+    "title": "NASA Global Daily Downscaled Projections, CMIP6",
+    "author": [
+      {
+        "family": "Thrasher",
+        "given": "Bridget"
+      },
+      {
+        "family": "Wang",
+        "given": "Weile"
+      },
+      {
+        "family": "Michaelis",
+        "given": "Andrew"
+      },
+      {
+        "family": "Melton",
+        "given": "Forrest"
+      },
+      {
+        "family": "Lee",
+        "given": "Tsengdar"
+      },
+      {
+        "family": "Nemani",
+        "given": "Ramakrishna"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          6,
+          2
+        ]
+      ]
+    },
+    "container-title": "Scientific Data",
+    "volume": "9",
+    "page": "262",
+    "DOI": "10.1038/s41597-022-01393-4",
+    "URL": "https://www.nature.com/articles/s41597-022-01393-4"
+  },
+  {
+    "id": "busschaert2026aquacrop",
+    "type": "article-journal",
+    "title": "Future projections of European maize yields using AquaCrop with an adaptive growing season",
+    "author": [
+      {
+        "family": "Busschaert",
+        "given": "Louise"
+      },
+      {
+        "family": "Deketelaere",
+        "given": "Vincent"
+      },
+      {
+        "family": "Thiery",
+        "given": "Wim"
+      },
+      {
+        "family": "Raes",
+        "given": "Dirk"
+      },
+      {
+        "family": "De Lannoy",
+        "given": "Gabriëlle J. M."
+      }
+    ],
+    "container-title": "European Journal of Agronomy",
+    "volume": "173",
+    "page": "127920",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.eja.2025.127920"
+  },
+  {
+    "id": "parent2018maize",
+    "type": "article-journal",
+    "title": "Maize yields over Europe may increase in spite of climate change, with an appropriate use of the genetic variability of flowering time",
+    "author": [
+      {
+        "family": "Parent",
+        "given": "Boris"
+      },
+      {
+        "family": "Leclere",
+        "given": "Margot"
+      },
+      {
+        "family": "Lacube",
+        "given": "Sébastien"
+      },
+      {
+        "family": "Semenov",
+        "given": "Mikhail A."
+      },
+      {
+        "family": "Welcker",
+        "given": "Claude"
+      },
+      {
+        "family": "Martre",
+        "given": "Pierre"
+      },
+      {
+        "family": "Tardieu",
+        "given": "François"
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "volume": "115",
+    "issue": "42",
+    "page": "10642–10647",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1073/pnas.1720716115"
+  },
+  {
+    "id": "yao2026maize-reproducibility",
+    "type": "dataset",
+    "title": "European maize phenology and hot-day exposure reproducibility package",
+    "author": [
+      {
+        "family": "Yao",
+        "given": "Linjia"
+      },
+      {
+        "family": "Chen",
+        "given": "Bin"
+      },
+      {
+        "family": "Wu",
+        "given": "Dingrong"
+      },
+      {
+        "family": "He",
+        "given": "Liang"
+      },
+      {
+        "family": "Srivastava",
+        "given": "Amit Kumar"
+      },
+      {
+        "family": "Li",
+        "given": "Linchao"
+      },
+      {
+        "family": "Zhao",
+        "given": "Gang"
+      }
+    ],
+    "version": "2026-11-20",
+    "publisher": "Confidential review archive",
+    "archive_location": "maize_phenology_earths_future_review_20261120.zip",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "butler2015phaseheat",
+    "type": "article-journal",
+    "title": "Variations in the sensitivity of US maize yield to extreme temperatures by region and growth phase",
+    "author": [
+      {
+        "family": "Butler",
+        "given": "Ethan E."
+      },
+      {
+        "family": "Huybers",
+        "given": "Peter"
+      }
+    ],
+    "container-title": "Environmental Research Letters",
+    "volume": "10",
+    "issue": "3",
+    "page": "034009",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.1088/1748-9326/10/3/034009"
+  },
+  {
+    "id": "dwd_annual",
+    "type": "dataset",
+    "title": "Phenological observations: annual reporters, crops",
+    "author": [
+      {
+        "literal": "Deutscher Wetterdienst"
+      }
+    ],
+    "URL": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/"
+  },
+  {
+    "id": "arvalis2014_stages",
+    "type": "report",
+    "title": "Les stades du maïs: échelles ARVALIS, BBCH et Iowa",
+    "author": [
+      {
+        "literal": "ARVALIS"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "publisher": "ARVALIS–Institut du végétal and AGPM-GIE",
+    "URL": "https://www.arvalis.fr/file-download/download/public/256985"
+  }
+]

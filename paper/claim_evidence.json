@@ -1,0 +1,63 @@
+{
+  "revision": "earths_future_revision_20261101",
+  "publication_scope_revision": "two_model_revision_20261113",
+  "published_families": [
+    "T",
+    "linear_MLP"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "linear_MLP": "Residual ML"
+  },
+  "complete": true,
+  "article_content_sha256": "367a19220855de850196bce50c3f863bddc6f0d2855232d3940e73e07dfe134e",
+  "evidence_base": "data/simulation_results/earths_future_revision_20261101/two_model_revision_20261113",
+  "issue_evidence": {
+    "1": [
+      "observations/native_criteria_counts.csv",
+      "two_model_revision_20261113/historical/phenology_scores.csv"
+    ],
+    "2": [
+      "two_model_revision_20261113/historical/window_support.csv",
+      "two_model_revision_20261113/historical/phenology_support.csv"
+    ],
+    "3": [
+      "two_model_revision_20261113/historical/exposure_gains.csv",
+      "two_model_revision_20261113/historical/regional_gains.csv",
+      "two_model_revision_20261113/weather_validation/weather_scores.csv",
+      "two_model_revision_20261113/weather_validation/weather_contrasts.csv",
+      "two_model_revision_20261113/weather_validation/temperature_cutoffs.csv",
+      "two_model_revision_20261113/cold_diagnostics/temperature_pulse_summary.csv",
+      "two_model_revision_20261113/cold_diagnostics/temperature_pulse_replay_checks.csv"
+    ],
+    "4": [
+      "two_model_revision_20261113/historical/evaluation_weight_gains.csv",
+      "two_model_revision_20261113/historical/block_gains.csv"
+    ],
+    "5": [
+      "two_model_revision_20261113/historical/attribution_summary.csv",
+      "two_model_revision_20261113/historical/attribution_support.csv"
+    ],
+    "6": [
+      "two_model_revision_20261113/historical/historical_regional_means.csv"
+    ],
+    "7": [
+      "two_model_revision_20261113/climate/site_support.csv",
+      "two_model_revision_20261113/climate/regional_ensemble_responses.csv",
+      "two_model_revision_20261113/yield_sensitivity_20261121/gcm_results.csv",
+      "two_model_revision_20261113/yield_sensitivity_20261121/ensemble_results.csv",
+      "two_model_revision_20261113/yield_sensitivity_20261121/paired_effects.csv",
+      "two_model_revision_20261113/yield_sensitivity_20261121/cell_support.csv",
+      "two_model_revision_20261113/yield_sensitivity_20261121/heat_dose_arrays.npz",
+      "two_model_revision_20261113/yield_sensitivity_20261121/stage_dates.npz",
+      "two_model_revision_20261113/yield_sensitivity_20261121/verification.json"
+    ]
+  },
+  "numerical_domains": {
+    "historical": "e943bbe227eddd4435ee67efffdc0ebba835f68a3319e79ade6546532a60b000",
+    "climate": "391e6a6cdb9f4de946f9d9d12001f02409bc1b0073784b13d1a8f0927494ea5f",
+    "weather_validation": "0bcc4e4d896ee3b6fffffa2d3cdf80bccbe6b5213d2cbb7b90e9b27eaa86dca5",
+    "cold_diagnostics": "28eab4946d71a66f52484a1a089c8ed0a3cfaef43c04feada89b6bb767bbe4a0"
+  },
+  "verification_scope": "Two-model native predictions, paired exposure gains, support, signed error-gain attribution, temperature-condition and cold-response diagnostics, historical application and fixed-support future consequences"
+}

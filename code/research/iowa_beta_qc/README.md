@@ -1,0 +1,11 @@
+# Current European maize study
+
+This directory contains observation preparation, numerical analysis, figure generation and manuscript rendering for the latest paper. Current model implementations are in [`model/`](../../../model/README.md). Calibration, model selection, validation, historical simulations, SSP projections and temperature sensitivity workflows are in [`simulation/`](../../../simulation/README.md), organized by the same five models.
+
+The release contains 220,281 qualified observations in 53,049 planting sequences at 4,285 weather cells across 22 European countries. The combined source-tagged CSV and Excel table retains 231,954 observations. The model outputs are VE, V1–V9, VT and R1–R6. The published comparison uses five random folds, five spatial folds and the 2011 temporal cutoff; the original twelve fitted bundles remain immutable provenance.
+
+`data.py`, `calendar_qc.py` and `calendar_report.py` retain observation and calendar processing. `day_metrics.py`, `regional_metrics.py`, `site_accuracy.py`, `europe_exposure.py`, `beta_diagnostics.py` and the `ssp_*` modules retain the corresponding post-fit analyses and climate acquisition. `ssp_analysis.py` forwards to the shared simulation engine; climate input preparation and inference live in `simulation/common/`. `large_area.py` retains sensitivity summaries and calls the shared sensitivity generator. `publication_figures.py` reproduces the latest five-model displays. `manuscript.py` renders the final article and supplementary JSON content. `submission.py` builds the code and data deliverables. Shared observation, plotting and publication helpers are in `code/observations`, `code/plotting` and `code/publication`.
+
+`PYTHONPATH=code:. JOINT_EUROPE_DEVICE=cpu python -m research.iowa_beta_qc.r5_diagnostics` reproduces the R5 interval-end diagnosis and descriptive R6-threshold perturbations in Section S12. It reads the frozen spatial fits and shared weather without changing calibrated parameters; numerical outputs and their evidence receipt are stored in the release's `analysis/` directory.
+
+Superseded modelling implementations and obsolete paper versions are removed from the active source tree. Their exact original bytes remain in the [source provenance archive](../../../data/other/provenance/source_before_model_simulation_20261101/).

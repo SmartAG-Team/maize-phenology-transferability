@@ -1,0 +1,11 @@
+# Matched linear + MLP experiment
+
+The user approved trying linear + MLP after reviewing the four-model design: linear, linear + MLP, beta and beta + MLP. Test whether learned corrections help a less accurate thermal formulation more, then examine regional development and heat exposure. The hypothesis is not a predetermined conclusion.
+
+Use the eleven existing outer cases (five grouped random, five buffered spatial, pre-2011 temporal calibration). Freeze each original calibrated linear base. Reconstruct its source-only selection base from the recorded selected update count. Train the same 48/32 GELU MLP, AdamW0.003/0.001, mixed date/assessment loss0.25 and 320-update starting budget with identical source-only extensions through2560. Linear excluded-group teachers must select linear update counts using their own remaining groups; training features must accumulate linear thermal response. No beta-derived teacher or thermal-feature information enters the linear correction. Preserve native targets, temporal fitting prefixes and missing predictions.
+
+All new code and evidence are isolated: research/linear_mlp_* modules and data/simulation_results/linear_mlp_trial_20261113. Original fitted artifacts, outputs and active paper remain unchanged. Compare all four models on identical finite records, reporting availability separately. Estimate absolute and relative correction gains, their paired interaction, corrected-model differences, native dated-event and assessment scores, regional timing/duration and historical recorded-window heat errors. Apply saved new spatial fits to climate forcing if feasible within the existing application pipeline; never substitute illustrative climate numbers.
+
+Approaches: reattach the existing beta-trained MLP weights (invalid training/inference match; rejected); refactor the global five-family implementation (unnecessary provenance risk for a trial); isolated matched trainer using unchanged prediction, loss, weighting and selection primitives (chosen). User approval of the described experiment authorizes execution without another permission question. Inline implementation and one final fresh review.
+
+Deliver reviewable experiment results and fitted artifacts before deciding whether to replace the published three-model manuscript. No RF/Transformer results are reintroduced.

@@ -1,0 +1,44 @@
+{
+  "revision": "earths_future_revision_20261101",
+  "publication_scope_revision": "two_model_revision_20261113",
+  "published_families": [
+    "T",
+    "linear_MLP"
+  ],
+  "model_display_names": {
+    "T": "Linear thermal",
+    "linear_MLP": "Residual ML"
+  },
+  "target_journal": "Earth's Future",
+  "article_type": "Research Article",
+  "study_version": "linear_mlp_trial_20261113",
+  "abstract_format": "single paragraph",
+  "abstract_words": 190,
+  "key_point_characters": [
+    105,
+    105,
+    97
+  ],
+  "plain_language_summary_words": 102,
+  "main_figures": 7,
+  "supplementary_figures": 5,
+  "main_tables": 1,
+  "supplementary_tables": 5,
+  "figure_width_cm": 19,
+  "figure_font_pt": 12,
+  "figure_dpi": 300,
+  "external_submission": false,
+  "submission_ready": false,
+  "public_data_code_archive_doi": null,
+  "review_archive": "maize_phenology_earths_future_review_20261120.zip",
+  "conflict_of_interest": "None declared",
+  "funding_status": "No grant number supplied",
+  "corresponding_author_orcid": "https://orcid.org/0009-0003-0619-5849",
+  "corresponding_author_orcid_source": "https://essd.copernicus.org/articles/18/97/2026/",
+  "pending_author_fields": [
+    "Final author approval and CRediT confirmation",
+    "Link corresponding-author ORCID in the submission system",
+    "Provide confidential reviewer access and preserve the release by publication"
+  ],
+  "status": "Submission files assembled for author approval and confidential peer-review delivery"
+}

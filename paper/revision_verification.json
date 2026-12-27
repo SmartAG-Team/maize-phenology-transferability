@@ -1,0 +1,239 @@
+{
+  "complete": true,
+  "revision": "earths_future_revision_20261101",
+  "evidence_files": {
+    "observations/native_criteria_counts.csv": "ae718cbf626e8268d11bb356789a2af3a0236b6440bf7258c23ff0c4e9f6d89c",
+    "two_model_revision_20261113/historical/phenology_scores.csv": "18766f0f05c333b3f9e10a8cc7f962b7678cb8110182e352b879ac5e58383fc1",
+    "two_model_revision_20261113/historical/window_support.csv": "ab64c98a00f98787b4f37985de13b404928f5922e889ae99a6250f082e84f4ab",
+    "two_model_revision_20261113/historical/phenology_support.csv": "a0dbd43093f561ad72c6fa36906ebe95f825133fa4e30edcd0687a046113560c",
+    "two_model_revision_20261113/historical/exposure_gains.csv": "7ae89f50ceaef266158f86ef303ca464452951dadb540b29ce182b41f81ec46d",
+    "two_model_revision_20261113/historical/regional_gains.csv": "4e84ad471bacafff92989ecaef69b2b125aea3f4099c3cdf3be3af0388c7dc46",
+    "two_model_revision_20261113/weather_validation/weather_scores.csv": "e5d235689945894f5ee9538c080d35b4839f9401ddec73345d816c6b092224e0",
+    "two_model_revision_20261113/weather_validation/weather_contrasts.csv": "5b23a730385ae6a23c5deaa036b7d5b110c7b98efee4aa911a1b90d615b1210d",
+    "two_model_revision_20261113/weather_validation/temperature_cutoffs.csv": "3be3520b31ecd7acd595a3d095752840de65f214dbaa335f95958dfcd389888d",
+    "two_model_revision_20261113/cold_diagnostics/temperature_pulse_summary.csv": "8c768e6d4ec4c441b79e232148fc52dafa8e4d0389b0d4aa9dbd490698ababaa",
+    "two_model_revision_20261113/cold_diagnostics/temperature_pulse_replay_checks.csv": "7b3885df8e864d13c2e4e0ec4be15e748808f97d7d9881c6f33a3ce424b987d1",
+    "two_model_revision_20261113/historical/evaluation_weight_gains.csv": "ecf9901c8b6324fe0637e50769caa740fc627553f73ba4af6a6f4e655b387294",
+    "two_model_revision_20261113/historical/block_gains.csv": "56258965a32e2ab0dd84e8ee1ca792c6c183277dda1254a8f5cce8c74f11ccec",
+    "two_model_revision_20261113/historical/attribution_summary.csv": "cb8c5f46692ff5a9cf4d9e31173ab5b099100a5e4e7071acd7359571ddc3cbbe",
+    "two_model_revision_20261113/historical/attribution_support.csv": "6d1d79e70699020ba49bd4317e98d72644ee1503d1f36f013e6c18c6fdddd5d6",
+    "two_model_revision_20261113/historical/historical_regional_means.csv": "9a272659a5b2766b8b8e8c2dffe0a65803bff2de4cc756e66d6707cd55dc3cd0",
+    "two_model_revision_20261113/climate/site_support.csv": "58a16bce70e4184015109ca67025583816f23343a649727f88991d69be1508c9",
+    "two_model_revision_20261113/climate/regional_ensemble_responses.csv": "5a556b7a6ef434b20ed5f2bd0ecf2ae5552002012f71edf8fa2f108ab985e39f",
+    "two_model_revision_20261113/yield_sensitivity_20261121/gcm_results.csv": "f653ceafca41f2506f2e88b1af6ed9c4ecdd44bb7e12603426c138406c5ef5c1",
+    "two_model_revision_20261113/yield_sensitivity_20261121/ensemble_results.csv": "4654e472edb96af502fb9ff0617afd4cb743aefa57ca3dbef8bb0fc9a00ed997",
+    "two_model_revision_20261113/yield_sensitivity_20261121/paired_effects.csv": "7a69372c9ba6079e759b6024bae05a728f8c64b249f2e000755cd24a2809c067",
+    "two_model_revision_20261113/yield_sensitivity_20261121/cell_support.csv": "a287cc3c9029e2194aee4ca076cc0084fc74db2ab656f7739698408178a4d336",
+    "two_model_revision_20261113/yield_sensitivity_20261121/heat_dose_arrays.npz": "ea6365f8a15ba526acdc44db7ead17302168a0ca07fb80db71f9ef4f5eac3c76",
+    "two_model_revision_20261113/yield_sensitivity_20261121/stage_dates.npz": "d6da66c226b1f77e1b197562312f67f3edfd3192e5c5ffeffd317c7fa9ec4ae9",
+    "two_model_revision_20261113/yield_sensitivity_20261121/verification.json": "d3f19f8050b5e38773b6b965f557b3aabc7d80a04c061e9a7572bc0f2b6a251d"
+  },
+  "figures": [
+    {
+      "complete": true,
+      "stem": "fig1",
+      "numerical_sheets": [
+        "workflow",
+        "study_counts",
+        "map_locations",
+        "models",
+        "validation",
+        "application_design",
+        "diagram_notes"
+      ],
+      "sha256": {
+        ".png": "5d30d354d24c828b53d1afc974618b9a0309a5f54a512bb8c25909713a6010a5",
+        ".xlsx": "67db3b271cde0e7c6af206926c62c0a33cf8cc8c9d1c77e0229b34e354e79a83",
+        "_caption.txt": "5652599e78fc6481379b409c6ac210be220c7b5c38df849db588576813961dfd",
+        "_verification.json": "0b98cd8823a7b24ad5bb44437f356a764ec952e4b63d4d5cf41ac6da9a2bc034"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "fig2",
+      "numerical_sheets": [
+        "coverage_points",
+        "source_inventory",
+        "annual_observation_counts",
+        "stage_observation_counts",
+        "sowing_sequences",
+        "sowing_doy_distribution",
+        "sowing_date_availability"
+      ],
+      "sha256": {
+        ".png": "5d3ea929b103d5d13d56a4828b21bb3eba1c0713638206df2b9f107eb5f7b703",
+        ".xlsx": "bee81223e49599eb9c1a0ff040091beec6bfa54cc755ca881e9e9630bd567bdd",
+        "_caption.txt": "15974fa1b4ee7212ae2ed6902eb8e2a45c7c8ab0c7dfde67ba88686138614cb2",
+        "_verification.json": "686cf862d71387f066cb1254885cd1d98c79a70cbd6f6acd8886c1557ffb5ca9"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "fig3",
+      "numerical_sheets": [
+        "phenology_scores",
+        "phenology_gains",
+        "error_ecdf"
+      ],
+      "sha256": {
+        ".png": "8bb91e024c40f7b883f603c10e1dfc5858abe56db2f06f8bf19cf356cfd1b948",
+        ".xlsx": "30685dd01f90f7f11a852bc72b3686c7dd74ee4d650117b69a7047ebdc88cae3",
+        "_caption.txt": "a28ad395430942194de3e6e796d86864f311c10a2f7d1f1fe725bb0abc727c31",
+        "_verification.json": "9605064d85d2da275eae084f86901de58a0fae86b2f0c18f987dcff4b92535ff"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "fig4",
+      "numerical_sheets": [
+        "location_exposure_errors",
+        "map_support",
+        "exposure_scores",
+        "exposure_gains",
+        "location_outcomes"
+      ],
+      "sha256": {
+        ".png": "4c4a9aa37a321d3b5d88370349981d41e29f1a6c8dba02fa31923a477a487e02",
+        ".xlsx": "4ae5820c855fab31134d0a998f34efa211d0314d0cd9da49db786f9bc6b4073e",
+        "_caption.txt": "bd0925b029cbe1e1203614e4f8ef5c09659dbc424be90c34529921f5b0b6b56b",
+        "_verification.json": "713a7d63dbccc72343b441e3f10cf4e53841988777f7a4c96535240cb6c1e2f0"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "fig5",
+      "numerical_sheets": [
+        "location_total_attribution",
+        "probability_summary",
+        "probability_location_inputs",
+        "regional_mean_windows",
+        "window_differences",
+        "attribution_support",
+        "all_error_attribution"
+      ],
+      "sha256": {
+        ".png": "e8aa6b06c20b6c61d9ec5c207966fcde720ae1721a9fb39aaafa1ad220afe553",
+        ".xlsx": "9bdf834dec550c502a8b13cfe0e5a4a02282373e00ba1a60ac0331acb6998d52",
+        "_caption.txt": "a5b862967757c2593188f4f73622aedb1f71de8fa572ddbf8245124f1ff7a74b",
+        "_verification.json": "961e0173ddc7f16a987d02d55eb70bb52769fde250cc8541c884cbe2058fa778"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "fig6",
+      "numerical_sheets": [
+        "location_exposure_maps",
+        "regional_exposure_means"
+      ],
+      "sha256": {
+        ".png": "faf3b4d80ed28fc860a5d4fb4511d0b7d7ef6261331075a4f581dabaddc1717e",
+        ".xlsx": "039c5f94d8134340fa867eab045b3ea210de3f88291e7485e40a6e2c73eb48ab",
+        "_caption.txt": "57a35bf3bbcb7ea1e3d5f0ae647aec3a3818c19433ad9f417aebe9263804db1e",
+        "_verification.json": "2e1d7a991c5f1240a491d7660b35b5153a9727dae7259742d8d71f913eeadc18"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "fig7",
+      "numerical_sheets": [
+        "all_region_climate_means",
+        "individual_GCMs",
+        "regional_future_means",
+        "local_future_correction",
+        "climate_support"
+      ],
+      "sha256": {
+        ".png": "6ffb50c89a4b6a19a95901a669348811222a1bbdebebc2eb67c9d8b87b8b0ea6",
+        ".xlsx": "bd2d7900258fc7839db719b2443982c9126ee76cacefca60278f5a39e203f941",
+        "_caption.txt": "9634469b63963c42082d19455b6f9d629ae9faa5ae4376e058f8eebd198bbf81",
+        "_verification.json": "ae0eae2d478893c053824ebb255c1447163a6c407eed423f2476d2282bf1cb87"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "figs1",
+      "numerical_sheets": [
+        "displayed_robustness",
+        "all_evaluation_weight_estimates",
+        "all_block_estimates",
+        "window_support"
+      ],
+      "sha256": {
+        ".png": "a0c3b3a2658ebc158b55f89d1b792aa2bcec11942fc29508c59e7e416362916a",
+        ".xlsx": "3d6ce4f57ab853640d983bc197854bc7527ba9f04e01ca2f6676a7603181abec",
+        "_caption.txt": "2c2ccf27c961df03e2b2b35d106755dce559d4b9afe981c3ece34f1a8268dd21",
+        "_verification.json": "f972e938fa998677e3dd23705c97a5a2d7e2be3eae5557f50db486d14ea48471"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "figs2",
+      "numerical_sheets": [
+        "saved_mean_and_pointwise_CI",
+        "location_absolute_errors",
+        "ridge_density_traces",
+        "all_location_point_traces",
+        "window_support"
+      ],
+      "sha256": {
+        ".png": "2971c5b3918121d18b580ca98e6b101914cd81829d47ab0ce12b6f71502619e1",
+        ".xlsx": "4ebc5538b2b957e9b061ff58a98e26b1d34d98096cd21781f14acf154bcf5202",
+        "_caption.txt": "0197e60910251cf658b53ceaf490ef2bbfab877bcf67d21ad191eb469c7a037e",
+        "_verification.json": "0f344a108ee3c4fdfe3977fc0f2bfee0a437e50d8dd8734a3086dd7941c606f3"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "figs3",
+      "numerical_sheets": [
+        "signed_components_and_CI",
+        "counterfactual_support",
+        "regional_paired_error_gains"
+      ],
+      "sha256": {
+        ".png": "8e7fa6909b4a2dd777b516d9d1633164848381f24665d3b46177a063acc07740",
+        ".xlsx": "18eafb9b156a1895eab14f022516f36c544daeaed765e2eb140a06b76676c6cd",
+        "_caption.txt": "93347c28328a700efb4885e0d558b92e12c4d55173df7d83a1e9531cb2a137fa",
+        "_verification.json": "3d6d2d5ad508f240823be6357e6c2d48477cdbef2f529b89e537f35c545c5a56"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "figs4",
+      "numerical_sheets": [
+        "historical_error_gains",
+        "historical_absolute_MAEs",
+        "historical_window_support",
+        "future_GCM_sensitivity",
+        "future_ensemble_sensitivity"
+      ],
+      "sha256": {
+        ".png": "55ed6a84452f202e7f374f52b2fc03bd7d7c4d31b742c27e42035eec2de12719",
+        ".xlsx": "56321d37af839aafa2783a2e0fc33d9cd7fe732ca53ba6f43d55eaf04633149f",
+        "_caption.txt": "67af417ec5026b0cd802c2d22a9f8f79b851d02d545403c86c6aef04b2165a69",
+        "_verification.json": "c264b6e5334904e614e708cfff02f8e35c07957976733b0790b0bdd7078e927c"
+      }
+    },
+    {
+      "complete": true,
+      "stem": "figs5",
+      "numerical_sheets": [
+        "replay_response",
+        "replay_support"
+      ],
+      "sha256": {
+        ".png": "117ceff15948abc3cb22d69e0666657205af3779bc6edd2e9dc2e862fecff4f0",
+        ".xlsx": "d6198deaa20994a11d4ce061e6b6bd1fb00af35e4c0d02bc961a5b417a8d051d",
+        "_caption.txt": "20c450042ea89e49e7922af652d1a0fa87389df8fe4d35614e3043baff51ecd5",
+        "_verification.json": "9ce56b1bce73fd05db64f0dac6cda9ea3ea7c9a22f8c620fe7fe26ac270b7a6b"
+      }
+    }
+  ],
+  "abstract_words": 190,
+  "plain_language_summary_words": 102,
+  "key_point_characters": [
+    105,
+    105,
+    97
+  ]
+}
