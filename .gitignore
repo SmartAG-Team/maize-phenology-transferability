@@ -4,6 +4,7 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 outputs/
+/local/
 ~$*
 
 # Data files larger than GitHub’s 100 MiB per-file limit.
